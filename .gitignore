@@ -1,0 +1,16 @@
+# Local virtual environment
+.venv/
+
+# Large generated media/data archives
+images/
+images.tar.gz
+crops/
+
+# Oversized dataset and index files (GitHub hard 100 MB per-file limit)
+LecSlides-370K_qa_train.json
+index/index.csv
+index/segments.jsonl
+
+# Python cache
+__pycache__/
+*.py[cod]

@@ -1,0 +1,21 @@
+domain=Business & Management done=0 todo=54853
+[50/54853] 3.51s/slide ETA 53.4h kept=22 | 19309_012 concept_diagram:excluded_by_verify:code_or_text, concept_diagram:excluded_by_verify:code_or_text
+[100/54853] 3.40s/slide ETA 51.7h kept=75 | 6702_054 table:kept
+[150/54853] 3.49s/slide ETA 53.0h kept=102 | 17237_001 bar_chart:kept
+[200/54853] 3.37s/slide ETA 51.1h kept=124 | 3835_011 decorative:excluded:decorative, decorative:excluded:decorative, decorative:excluded:decorative, decorative:excluded:decorative
+[250/54853] 3.34s/slide ETA 50.7h kept=181 | 19249_088 line_chart:kept, line_chart:kept
+[300/54853] 3.27s/slide ETA 49.6h kept=219 | 3057_331 bar_chart:kept
+[350/54853] 3.30s/slide ETA 50.0h kept=272 | 20678_015 flowchart:kept
+[400/54853] 3.26s/slide ETA 49.4h kept=302 | 23663_044 other_diagram:kept, concept_diagram:kept
+[450/54853] 3.22s/slide ETA 48.7h kept=334 | 6149_004 bar_chart:kept
+[500/54853] 3.23s/slide ETA 48.8h kept=384 | 18193_033 scatter_plot:kept, bar_chart:kept, table:kept, table:kept, table:kept, table:kept
+[550/54853] 3.22s/slide ETA 48.6h kept=427 | 16212_020 table:kept
+[600/54853] 3.22s/slide ETA 48.5h kept=483 | 19910_040 table:kept
+[650/54853] 3.20s/slide ETA 48.2h kept=521 | 8263_022 line_chart:kept
+[700/54853] 3.19s/slide ETA 48.0h kept=561 | 24508_021 bar_chart:kept
+[750/54853] 3.19s/slide ETA 47.9h kept=608 | 7394_018 map:kept
+[800/54853] 3.19s/slide ETA 47.9h kept=652 | 4366_026 software_screenshot:excluded:software_screenshot, software_screenshot:excluded:software_screenshot
+[850/54853] 3.21s/slide ETA 48.2h kept=683 | 15091_000 decorative:excluded:decorative
+[900/54853] 3.20s/slide ETA 48.0h kept=722 | 12014_015 architecture_diagram:kept
+[950/54853] 3.22s/slide ETA 48.2h kept=772 | 16339_006 decorative:excluded:decorative, decorative:excluded:decorative
+[1000/54853] 3.24s/slide ETA 48.5h kept=823 | 21433_012 architecture_diagram:kept

@@ -1,0 +1,256 @@
+model=qwen3.8:27b think=False total=25467 done=36 todo=25431
+[100/25431] 1.11s/course ETA 7.8h | 10122 Computer Science & Information Technology
+[200/25431] 1.11s/course ETA 7.8h | 10212 Earth & Environmental Sciences
+[300/25431] 1.14s/course ETA 8.0h | 10302 Education
+[400/25431] 1.13s/course ETA 7.9h | 10393 Business & Management
+[500/25431] 1.16s/course ETA 8.0h | 10483 Mathematics & Statistics
+[600/25431] 1.15s/course ETA 7.9h | 10573 Education
+[700/25431] 1.16s/course ETA 7.9h | 10663 Computer Science & Information Technology
+[800/25431] 1.16s/course ETA 7.9h | 10753 Chemistry & Materials Science
+[900/25431] 1.16s/course ETA 7.9h | 10843 Engineering & Technology
+[1000/25431] 1.16s/course ETA 7.9h | 10933 Biology & Life Sciences
+[1100/25431] 1.17s/course ETA 7.9h | 11022 Business & Management
+[1200/25431] 1.17s/course ETA 7.9h | 11112 Biology & Life Sciences
+[1300/25431] 1.17s/course ETA 7.8h | 11202 Computer Science & Information Technology
+[1400/25431] 1.17s/course ETA 7.8h | 11293 Engineering & Technology
+[1500/25431] 1.16s/course ETA 7.7h | 11383 Business & Management
+[1600/25431] 1.16s/course ETA 7.7h | 11473 Computer Science & Information Technology
+[1700/25431] 1.16s/course ETA 7.6h | 11563 Business & Management
+[1800/25431] 1.16s/course ETA 7.6h | 11653 Business & Management
+[1900/25431] 1.15s/course ETA 7.5h | 11743 Business & Management
+[2000/25431] 1.15s/course ETA 7.5h | 11833 Business & Management
+[2100/25431] 1.15s/course ETA 7.4h | 11923 Arts & Design
+[2200/25431] 1.15s/course ETA 7.4h | 12012 Computer Science & Information Technology
+[2300/25431] 1.15s/course ETA 7.4h | 12102 Business & Management
+[2400/25431] 1.15s/course ETA 7.4h | 12193 Business & Management
+[2500/25431] 1.16s/course ETA 7.4h | 12283 Computer Science & Information Technology
+[2600/25431] 1.16s/course ETA 7.4h | 12373 Mathematics & Statistics
+[2700/25431] 1.16s/course ETA 7.3h | 12463 Business & Management
+[2800/25431] 1.16s/course ETA 7.3h | 12553 Business & Management
+[2900/25431] 1.16s/course ETA 7.3h | 12643 Engineering & Technology
+[3000/25431] 1.17s/course ETA 7.3h | 12733 Business & Management
+[3100/25431] 1.17s/course ETA 7.2h | 12823 Mathematics & Statistics
+[3200/25431] 1.17s/course ETA 7.2h | 12913 Business & Management
+[3300/25431] 1.17s/course ETA 7.2h | 13002 Computer Science & Information Technology
+[3400/25431] 1.17s/course ETA 7.1h | 13093 Business & Management
+[3500/25431] 1.17s/course ETA 7.1h | 13183 Computer Science & Information Technology
+[3600/25431] 1.17s/course ETA 7.1h | 13273 Computer Science & Information Technology
+[3700/25431] 1.17s/course ETA 7.0h | 13363 Computer Science & Information Technology
+[3800/25431] 1.17s/course ETA 7.0h | 13453 Computer Science & Information Technology
+[3900/25431] 1.17s/course ETA 7.0h | 13543 Biology & Life Sciences
+[4000/25431] 1.17s/course ETA 6.9h | 13633 Mathematics & Statistics
+[4100/25431] 1.17s/course ETA 6.9h | 13723 Mathematics & Statistics
+[4200/25431] 1.17s/course ETA 6.9h | 13813 Engineering & Technology
+[4300/25431] 1.17s/course ETA 6.9h | 13903 Biology & Life Sciences
+[4400/25431] 1.17s/course ETA 6.8h | 13994 Mathematics & Statistics
+[4500/25431] 1.17s/course ETA 6.8h | 14083 Mathematics & Statistics
+[4600/25431] 1.17s/course ETA 6.8h | 14173 Computer Science & Information Technology
+[4700/25431] 1.17s/course ETA 6.7h | 14263 Computer Science & Information Technology
+[4800/25431] 1.17s/course ETA 6.7h | 14353 Computer Science & Information Technology
+[4900/25431] 1.17s/course ETA 6.7h | 14443 Computer Science & Information Technology
+[5000/25431] 1.17s/course ETA 6.6h | 14533 Computer Science & Information Technology
+[5100/25431] 1.17s/course ETA 6.6h | 14623 Computer Science & Information Technology
+[5200/25431] 1.17s/course ETA 6.6h | 14713 Computer Science & Information Technology
+[5300/25431] 1.17s/course ETA 6.6h | 14803 Computer Science & Information Technology
+[5400/25431] 1.17s/course ETA 6.5h | 14894 Computer Science & Information Technology
+[5500/25431] 1.17s/course ETA 6.5h | 14984 Computer Science & Information Technology
+[5600/25431] 1.17s/course ETA 6.5h | 15073 Engineering & Technology
+[5700/25431] 1.17s/course ETA 6.4h | 15163 Business & Management
+[5800/25431] 1.17s/course ETA 6.4h | 15253 Computer Science & Information Technology
+[5900/25431] 1.18s/course ETA 6.4h | 15343 Business & Management
+[6000/25431] 1.18s/course ETA 6.3h | 15433 Business & Management
+[6100/25431] 1.18s/course ETA 6.3h | 15523 Business & Management
+[6200/25431] 1.17s/course ETA 6.3h | 15613 Mathematics & Statistics
+[6300/25431] 1.18s/course ETA 6.3h | 15703 Mathematics & Statistics
+[6400/25431] 1.18s/course ETA 6.2h | 15794 Law & Political Science
+[6500/25431] 1.18s/course ETA 6.2h | 15884 Medicine & Health Sciences
+[6600/25431] 1.18s/course ETA 6.2h | 15974 Computer Science & Information Technology
+[6700/25431] 1.18s/course ETA 6.1h | 16063 Mathematics & Statistics
+[6800/25431] 1.18s/course ETA 6.1h | 16153 Law & Political Science
+[6900/25431] 1.18s/course ETA 6.1h | 16243 Mathematics & Statistics
+[7000/25431] 1.18s/course ETA 6.0h | 16333 Mathematics & Statistics
+[7100/25431] 1.18s/course ETA 6.0h | 16423 Computer Science & Information Technology
+[7200/25431] 1.18s/course ETA 6.0h | 16513 Computer Science & Information Technology
+[7300/25431] 1.18s/course ETA 5.9h | 16603 Computer Science & Information Technology
+[7400/25431] 1.18s/course ETA 5.9h | 16694 Mathematics & Statistics
+[7500/25431] 1.17s/course ETA 5.9h | 16784 Computer Science & Information Technology
+[7600/25431] 1.18s/course ETA 5.8h | 16874 Business & Management
+[7700/25431] 1.18s/course ETA 5.8h | 16964 Education
+[7800/25431] 1.18s/course ETA 5.8h | 17053 Computer Science & Information Technology
+[7900/25431] 1.18s/course ETA 5.7h | 17143 Arts & Design
+[8000/25431] 1.18s/course ETA 5.7h | 17233 Business & Management
+[8100/25431] 1.18s/course ETA 5.7h | 17323 Mathematics & Statistics
+[8200/25431] 1.18s/course ETA 5.6h | 17413 Economics & Finance
+[8300/25431] 1.18s/course ETA 5.6h | 17503 Computer Science & Information Technology
+[8400/25431] 1.18s/course ETA 5.6h | 17594 Biology & Life Sciences
+[8500/25431] 1.18s/course ETA 5.5h | 17684 Computer Science & Information Technology
+[8600/25431] 1.18s/course ETA 5.5h | 17774 Computer Science & Information Technology
+[8700/25431] 1.18s/course ETA 5.5h | 17864 Business & Management
+[8800/25431] 1.18s/course ETA 5.4h | 17954 Computer Science & Information Technology
+[8900/25431] 1.18s/course ETA 5.4h | 18043 Business & Management
+[9000/25431] 1.18s/course ETA 5.4h | 18133 Computer Science & Information Technology
+[9100/25431] 1.18s/course ETA 5.3h | 18223 Engineering & Technology
+[9200/25431] 1.18s/course ETA 5.3h | 18313 Mathematics & Statistics
+[9300/25431] 1.18s/course ETA 5.3h | 18403 Computer Science & Information Technology
+[9400/25431] 1.18s/course ETA 5.2h | 18494 Computer Science & Information Technology
+[9500/25431] 1.18s/course ETA 5.2h | 18584 Business & Management
+[9600/25431] 1.18s/course ETA 5.2h | 18674 Engineering & Technology
+[9700/25431] 1.18s/course ETA 5.1h | 18764 Computer Science & Information Technology
+[9800/25431] 1.18s/course ETA 5.1h | 18854 Biology & Life Sciences
+[9900/25431] 1.18s/course ETA 5.1h | 18944 Engineering & Technology
+[10000/25431] 1.18s/course ETA 5.1h | 19033 Biology & Life Sciences
+[10100/25431] 1.18s/course ETA 5.0h | 19123 Biology & Life Sciences
+[10200/25431] 1.18s/course ETA 5.0h | 19213 Computer Science & Information Technology
+[10300/25431] 1.18s/course ETA 5.0h | 19303 Business & Management
+[10400/25431] 1.18s/course ETA 4.9h | 19394 Mathematics & Statistics
+[10500/25431] 1.18s/course ETA 4.9h | 19484 Earth & Environmental Sciences
+[10600/25431] 1.18s/course ETA 4.9h | 19574 Education
+[10700/25431] 1.18s/course ETA 4.8h | 19664 Computer Science & Information Technology
+[10800/25431] 1.18s/course ETA 4.8h | 19754 Earth & Environmental Sciences
+[10900/25431] 1.18s/course ETA 4.8h | 19844 Business & Management
+[11000/25431] 1.18s/course ETA 4.7h | 19934 Business & Management
+[11100/25431] 1.18s/course ETA 4.7h | 20022 Computer Science & Information Technology
+[11200/25431] 1.18s/course ETA 4.7h | 20112 Business & Management
+[11300/25431] 1.18s/course ETA 4.6h | 20202 Education
+[11400/25431] 1.18s/course ETA 4.6h | 20293 Engineering & Technology
+[11500/25431] 1.18s/course ETA 4.6h | 20383 Business & Management
+[11600/25431] 1.18s/course ETA 4.5h | 20473 Computer Science & Information Technology
+[11700/25431] 1.18s/course ETA 4.5h | 20563 Business & Management
+[11800/25431] 1.18s/course ETA 4.5h | 20653 Engineering & Technology
+[11900/25431] 1.18s/course ETA 4.5h | 20743 Computer Science & Information Technology
+[12000/25431] 1.18s/course ETA 4.4h | 20833 Economics & Finance
+[12100/25431] 1.19s/course ETA 4.4h | 20923 Economics & Finance
+[12200/25431] 1.19s/course ETA 4.4h | 21012 Business & Management
+[12300/25431] 1.19s/course ETA 4.3h | 21102 Education
+[12400/25431] 1.19s/course ETA 4.3h | 21193 Earth & Environmental Sciences
+[12500/25431] 1.19s/course ETA 4.3h | 21283 Earth & Environmental Sciences
+[12600/25431] 1.19s/course ETA 4.2h | 21373 Computer Science & Information Technology
+[12700/25431] 1.19s/course ETA 4.2h | 21463 Computer Science & Information Technology
+[12800/25431] 1.19s/course ETA 4.2h | 21553 Education
+[12900/25431] 1.19s/course ETA 4.1h | 21643 Business & Management
+[13000/25431] 1.19s/course ETA 4.1h | 21733 Mathematics & Statistics
+[13100/25431] 1.19s/course ETA 4.1h | 21823 Computer Science & Information Technology
+[13200/25431] 1.19s/course ETA 4.1h | 21913 Business & Management
+[13300/25431] 1.19s/course ETA 4.0h | 22002 Computer Science & Information Technology
+[13400/25431] 1.20s/course ETA 4.0h | 22093 Engineering & Technology
+[13500/25431] 1.20s/course ETA 4.0h | 22183 Engineering & Technology
+[13600/25431] 1.20s/course ETA 3.9h | 22273 Education
+[13700/25431] 1.20s/course ETA 3.9h | 22363 Physics & Astronomy
+[13800/25431] 1.20s/course ETA 3.9h | 22453 Biology & Life Sciences
+[13900/25431] 1.20s/course ETA 3.8h | 22543 Education
+[14000/25431] 1.20s/course ETA 3.8h | 22633 Computer Science & Information Technology
+[14100/25431] 1.20s/course ETA 3.8h | 22723 Business & Management
+[14200/25431] 1.20s/course ETA 3.7h | 22813 Engineering & Technology
+[14300/25431] 1.20s/course ETA 3.7h | 22903 Computer Science & Information Technology
+[14400/25431] 1.20s/course ETA 3.7h | 22994 Medicine & Health Sciences
+[14500/25431] 1.20s/course ETA 3.7h | 23083 Computer Science & Information Technology
+[14600/25431] 1.20s/course ETA 3.6h | 23173 Computer Science & Information Technology
+[14700/25431] 1.20s/course ETA 3.6h | 23263 Computer Science & Information Technology
+[14800/25431] 1.20s/course ETA 3.6h | 23353 Mathematics & Statistics
+[14900/25431] 1.20s/course ETA 3.5h | 23443 Computer Science & Information Technology
+[15000/25431] 1.21s/course ETA 3.5h | 23533 Business & Management
+[15100/25431] 1.21s/course ETA 3.5h | 23623 Business & Management
+[15200/25431] 1.21s/course ETA 3.4h | 23713 Computer Science & Information Technology
+[15300/25431] 1.21s/course ETA 3.4h | 23803 Computer Science & Information Technology
+[15400/25431] 1.21s/course ETA 3.4h | 23894 Business & Management
+[15500/25431] 1.21s/course ETA 3.3h | 23984 Business & Management
+[15600/25431] 1.21s/course ETA 3.3h | 24073 Computer Science & Information Technology
+[15700/25431] 1.21s/course ETA 3.3h | 24163 Engineering & Technology
+[15800/25431] 1.21s/course ETA 3.2h | 24253 Business & Management
+[15900/25431] 1.21s/course ETA 3.2h | 24343 Social Sciences
+[16000/25431] 1.21s/course ETA 3.2h | 24433 Business & Management
+[16100/25431] 1.21s/course ETA 3.1h | 24523 Business & Management
+[16200/25431] 1.21s/course ETA 3.1h | 24613 Computer Science & Information Technology
+[16300/25431] 1.21s/course ETA 3.1h | 24703 Mathematics & Statistics
+[16400/25431] 1.21s/course ETA 3.0h | 24794 Computer Science & Information Technology
+[16500/25431] 1.21s/course ETA 3.0h | 24884 Mathematics & Statistics
+[16600/25431] 1.22s/course ETA 3.0h | 24974 Business & Management
+[16700/25431] 1.22s/course ETA 2.9h | 25063 Computer Science & Information Technology
+[16800/25431] 1.22s/course ETA 2.9h | 25153 Business & Management
+[16900/25431] 1.22s/course ETA 2.9h | 25243 Business & Management
+[17000/25431] 1.22s/course ETA 2.8h | 25333 Business & Management
+[17100/25431] 1.22s/course ETA 2.8h | 25423 Engineering & Technology
+[17200/25431] 1.21s/course ETA 2.8h | 2592 Business & Management
+[17300/25431] 1.22s/course ETA 2.7h | 2682 Education
+[17400/25431] 1.22s/course ETA 2.7h | 2772 Computer Science & Information Technology
+[17500/25431] 1.22s/course ETA 2.7h | 2862 Biology & Life Sciences
+[17600/25431] 1.22s/course ETA 2.6h | 2952 Business & Management
+[17700/25431] 1.22s/course ETA 2.6h | 3041 Engineering & Technology
+[17800/25431] 1.22s/course ETA 2.6h | 3131 Social Sciences
+[17900/25431] 1.22s/course ETA 2.5h | 3221 Business & Management
+[18000/25431] 1.22s/course ETA 2.5h | 3311 Arts & Design
+[18100/25431] 1.22s/course ETA 2.5h | 3401 Computer Science & Information Technology
+[18200/25431] 1.22s/course ETA 2.4h | 3492 Arts & Design
+[18300/25431] 1.22s/course ETA 2.4h | 3582 Business & Management
+[18400/25431] 1.22s/course ETA 2.4h | 3672 Business & Management
+[18500/25431] 1.22s/course ETA 2.3h | 3762 Business & Management
+[18600/25431] 1.22s/course ETA 2.3h | 3852 Business & Management
+[18700/25431] 1.22s/course ETA 2.3h | 3942 Earth & Environmental Sciences
+[18800/25431] 1.22s/course ETA 2.2h | 4031 Business & Management
+[18900/25431] 1.22s/course ETA 2.2h | 4121 Business & Management
+[19000/25431] 1.22s/course ETA 2.2h | 4211 Computer Science & Information Technology
+[19100/25431] 1.22s/course ETA 2.1h | 4301 Business & Management
+[19200/25431] 1.22s/course ETA 2.1h | 4392 Computer Science & Information Technology
+[19300/25431] 1.22s/course ETA 2.1h | 4482 Social Sciences
+[19400/25431] 1.22s/course ETA 2.0h | 4572 Economics & Finance
+[19500/25431] 1.22s/course ETA 2.0h | 4662 Computer Science & Information Technology
+[19600/25431] 1.22s/course ETA 2.0h | 4752 Computer Science & Information Technology
+[19700/25431] 1.22s/course ETA 1.9h | 4842 Business & Management
+[19800/25431] 1.22s/course ETA 1.9h | 4932 Business & Management
+[19900/25431] 1.22s/course ETA 1.9h | 5021 Business & Management
+[20000/25431] 1.23s/course ETA 1.8h | 5111 Business & Management
+[20100/25431] 1.23s/course ETA 1.8h | 5201 Business & Management
+[20200/25431] 1.23s/course ETA 1.8h | 5292 Business & Management
+[20300/25431] 1.23s/course ETA 1.7h | 5382 Business & Management
+[20400/25431] 1.23s/course ETA 1.7h | 5472 Computer Science & Information Technology
+[20500/25431] 1.23s/course ETA 1.7h | 5562 Computer Science & Information Technology
+[20600/25431] 1.23s/course ETA 1.6h | 5652 Computer Science & Information Technology
+[20700/25431] 1.23s/course ETA 1.6h | 5742 Education
+[20800/25431] 1.23s/course ETA 1.6h | 5832 Business & Management
+[20900/25431] 1.23s/course ETA 1.5h | 5922 Computer Science & Information Technology
+[21000/25431] 1.23s/course ETA 1.5h | 6011 Business & Management
+[21100/25431] 1.23s/course ETA 1.5h | 6101 Business & Management
+[21200/25431] 1.23s/course ETA 1.4h | 6192 Computer Science & Information Technology
+[21300/25431] 1.23s/course ETA 1.4h | 6282 Business & Management
+[21400/25431] 1.23s/course ETA 1.4h | 6372 Economics & Finance
+[21500/25431] 1.23s/course ETA 1.3h | 6462 Economics & Finance
+[21600/25431] 1.23s/course ETA 1.3h | 6552 Biology & Life Sciences
+[21700/25431] 1.23s/course ETA 1.3h | 6642 Business & Management
+[21800/25431] 1.23s/course ETA 1.2h | 6732 Humanities
+[21900/25431] 1.23s/course ETA 1.2h | 6822 Computer Science & Information Technology
+[22000/25431] 1.23s/course ETA 1.2h | 6912 Social Sciences
+[22100/25431] 1.24s/course ETA 1.1h | 7001 Business & Management
+[22200/25431] 1.24s/course ETA 1.1h | 7092 Computer Science & Information Technology
+[22300/25431] 1.24s/course ETA 1.1h | 7182 Earth & Environmental Sciences
+[22400/25431] 1.24s/course ETA 1.0h | 7272 Business & Management
+[22500/25431] 1.24s/course ETA 1.0h | 7362 Computer Science & Information Technology
+[22600/25431] 1.24s/course ETA 1.0h | 7452 Chemistry & Materials Science
+[22700/25431] 1.24s/course ETA 0.9h | 7542 Business & Management
+[22800/25431] 1.24s/course ETA 0.9h | 7632 Mathematics & Statistics
+[22900/25431] 1.24s/course ETA 0.9h | 7722 Economics & Finance
+[23000/25431] 1.24s/course ETA 0.8h | 7812 Computer Science & Information Technology
+[23100/25431] 1.24s/course ETA 0.8h | 7902 Business & Management
+[23200/25431] 1.24s/course ETA 0.8h | 7993 Computer Science & Information Technology
+[23300/25431] 1.24s/course ETA 0.7h | 8082 Business & Management
+[23400/25431] 1.24s/course ETA 0.7h | 8172 Business & Management
+[23500/25431] 1.24s/course ETA 0.7h | 8262 Business & Management
+[23600/25431] 1.24s/course ETA 0.6h | 8352 Business & Management
+[23700/25431] 1.24s/course ETA 0.6h | 8442 Business & Management
+[23800/25431] 1.24s/course ETA 0.6h | 8532 Business & Management
+[23900/25431] 1.24s/course ETA 0.5h | 8622 Education
+[24000/25431] 1.24s/course ETA 0.5h | 8712 Business & Management
+[24100/25431] 1.24s/course ETA 0.5h | 8802 Computer Science & Information Technology
+[24200/25431] 1.24s/course ETA 0.4h | 8893 Social Sciences
+[24300/25431] 1.24s/course ETA 0.4h | 8983 Physics & Astronomy
+[24400/25431] 1.24s/course ETA 0.4h | 9072 Education
+[24500/25431] 1.24s/course ETA 0.3h | 9162 Economics & Finance
+[24600/25431] 1.24s/course ETA 0.3h | 9252 Computer Science & Information Technology
+[24700/25431] 1.24s/course ETA 0.3h | 9342 Engineering & Technology
+[24800/25431] 1.24s/course ETA 0.2h | 9432 Business & Management
+[24900/25431] 1.25s/course ETA 0.2h | 9522 Business & Management
+[25000/25431] 1.25s/course ETA 0.1h | 9612 Economics & Finance
+[25100/25431] 1.25s/course ETA 0.1h | 9702 Law & Political Science
+[25200/25431] 1.25s/course ETA 0.1h | 9793 Business & Management
+[25300/25431] 1.25s/course ETA 0.0h | 9883 Business & Management
+[25400/25431] 1.25s/course ETA 0.0h | 9973 Economics & Finance
+[25431/25431] 1.25s/course ETA 0.0h | 9 Business & Management
