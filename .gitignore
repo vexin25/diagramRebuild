@@ -6,8 +6,10 @@ images/
 images.tar.gz
 crops/
 
+# LecSlides datasets and any other oversized data are local-only
+LecSlides-*
+
 # Oversized dataset and index files (GitHub hard 100 MB per-file limit)
-LecSlides-370K_qa_train.json
 index/index.csv
 index/segments.jsonl
 
