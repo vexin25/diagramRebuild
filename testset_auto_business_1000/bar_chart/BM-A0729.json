@@ -1,0 +1,65 @@
+{
+ "figure_id": "BM-A0729",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0729.png",
+ "source": {
+  "course_id": "7746",
+  "split": "train",
+  "slide": "7746_004",
+  "slide_path": "images/final_images/7746_004.jpg",
+  "crop_path": "crops/business_management/bar_chart/7746_004_r0.png",
+  "bbox_0_1000": [
+   0,
+   178,
+   1000,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Percent of sample",
+   "unit": "%"
+  },
+  "categories": [
+   "Growth of business",
+   "Improve accuracy & efficiency",
+   "Consolidate systems",
+   "Modernize",
+   "Integrate with other systems",
+   "Automate manual methods",
+   "Need better support",
+   "Need cloud-based system",
+   "Current too expensive"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     35,
+     26,
+     16,
+     16,
+     14,
+     10,
+     10,
+     6,
+     5
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

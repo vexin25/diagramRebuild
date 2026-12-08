@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0697",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0697.png",
+ "source": {
+  "course_id": "24102",
+  "split": "train",
+  "slide": "24102_017",
+  "slide_path": "images/final_images/24102_017.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24102_017_r0.png",
+  "bbox_0_1000": [
+   138,
+   188,
+   870,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Ability to Execute",
+   "low": "Niche",
+   "high": "Leaders"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "Challengers",
+   "Niche"
+  ],
+  "col_labels": [
+   "",
+   "Leaders"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Interactyx\nUpside Learning\nSuccessFactors (for SMB)"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Docebo\nAbsorb\nTotara\nLitmos"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "eFront\nCogentys\nPrometheus"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Cornerstone on Demand (for SMB)\nFirmwater"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

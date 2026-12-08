@@ -1,0 +1,100 @@
+{
+ "figure_id": "BM-A0650",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0650.png",
+ "source": {
+  "course_id": "11693",
+  "split": "train",
+  "slide": "11693_011",
+  "slide_path": "images/final_images/11693_011.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11693_011_r0.png",
+  "bbox_0_1000": [
+   148,
+   162,
+   925,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Web"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Search"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "CRM"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Mobile"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Content"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Analytics"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Social"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "CMS"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Creativity"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

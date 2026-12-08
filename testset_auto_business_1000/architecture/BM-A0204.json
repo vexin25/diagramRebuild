@@ -1,0 +1,125 @@
+{
+ "figure_id": "BM-A0204",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0204.png",
+ "source": {
+  "course_id": "18142",
+  "split": "train",
+  "slide": "18142_015",
+  "slide_path": "images/final_images/18142_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18142_015_r0.png",
+  "bbox_0_1000": [
+   1,
+   235,
+   998,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "Cloud Accounting Solutions",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Cloud Accounting Solutions",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Bill.com",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "SURE PAYROLL A Paychex Company",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "HARVEST",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "FATHOM",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "OrderHarmony",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "invitbox",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "salesforce",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Tallie",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

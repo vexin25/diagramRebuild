@@ -1,0 +1,138 @@
+{
+ "figure_id": "CS-A0144",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0144.png",
+ "source": {
+  "course_id": "1975",
+  "split": "train",
+  "slide": "1975_022",
+  "slide_path": "images/final_images/1975_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/1975_022_r0.png",
+  "bbox_0_1000": [
+   93,
+   307,
+   845,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Generation",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Power Plant",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Coal 45%\nNatural Gas 23%\nNuclear 20%\nHydro 7%\nOther 5%",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Transmission",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Substation\nStep up\ntransformer",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "HV\nlines",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "750, 500, 345,\n230, and 138 kV",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Distribution",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Substation\nHV to MV\nStep down\ntransformer",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "MV to LV\ntransformer",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "69, 26, 13 & 4 kV",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "120 & 240 V",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Customer Premises",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Meter",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Loads",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

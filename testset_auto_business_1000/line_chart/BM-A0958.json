@@ -1,0 +1,80 @@
+{
+ "figure_id": "BM-A0958",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0958.png",
+ "source": {
+  "course_id": "23373",
+  "split": "train",
+  "slide": "23373_530",
+  "slide_path": "images/final_images/23373_530.jpg",
+  "crop_path": "crops/business_management/line_chart/23373_530_r0.png",
+  "bbox_0_1000": [
+   58,
+   225,
+   935,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "W. Europe Wireless Carrier Service Revenues ($B)",
+   "unit": "$B"
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "2007",
+      "y": 153
+     },
+     {
+      "x": "2008",
+      "y": 152
+     },
+     {
+      "x": "2009E",
+      "y": 147
+     },
+     {
+      "x": "2010E",
+      "y": 146
+     },
+     {
+      "x": "2011E",
+      "y": 146
+     },
+     {
+      "x": "2012E",
+      "y": 145
+     },
+     {
+      "x": "2013E",
+      "y": 144
+     },
+     {
+      "x": "2014E",
+      "y": 145
+     },
+     {
+      "x": "2015E",
+      "y": 145
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

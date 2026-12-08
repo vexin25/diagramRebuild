@@ -1,0 +1,163 @@
+{
+ "figure_id": "BM-A0205",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0205.png",
+ "source": {
+  "course_id": "19650",
+  "split": "train",
+  "slide": "19650_010",
+  "slide_path": "images/final_images/19650_010.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/19650_010_r0.png",
+  "bbox_0_1000": [
+   28,
+   248,
+   668,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Metadata Integrators",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Metadata Repository",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "BI Systems",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Databases",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "ETL",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Modelling Tools",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Custom Attributes Annotations, Metapedia",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Consolidate",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Business Metadata",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Central Repository",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Integrate",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Analysis",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Audit",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Universe Creation",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

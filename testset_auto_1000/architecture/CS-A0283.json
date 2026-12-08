@@ -1,0 +1,111 @@
+{
+ "figure_id": "CS-A0283",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0283.png",
+ "source": {
+  "course_id": "2100",
+  "split": "train",
+  "slide": "2100_006",
+  "slide_path": "images/final_images/2100_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/2100_006_r0.png",
+  "bbox_0_1000": [
+   112,
+   185,
+   903,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "FOL/SCL",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "OWL",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "DLP (Horn)",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "RDF Schema",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "RDF M&S",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Data",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Data",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Self-desc. doc.",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "NAF etc.",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Rules (Datalog)",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "XML",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Namespaces",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "URI",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Unicode",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Signature",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Encryption",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

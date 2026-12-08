@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0968",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0968.png",
+ "source": {
+  "course_id": "551",
+  "split": "test",
+  "slide": "551_018",
+  "slide_path": "images/final_images/551_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/551_018_r0.png",
+  "bbox_0_1000": [
+   570,
+   288,
+   930,
+   586
+  ]
+ },
+ "typeir": {
+  "title": "OBJECTS CONNECTED IN THE WORLD",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "objects connected in the world"
+  },
+  "series": [
+   {
+    "name": "Objects Connected",
+    "points": [
+     {
+      "x": "2012",
+      "y": 1000000000
+     },
+     {
+      "x": "2014",
+      "y": 3000000000
+     },
+     {
+      "x": "2016",
+      "y": 5000000000
+     },
+     {
+      "x": "2018",
+      "y": 8000000000
+     },
+     {
+      "x": "2020",
+      "y": 10000000000
+     },
+     {
+      "x": "2022",
+      "y": 18000000000
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

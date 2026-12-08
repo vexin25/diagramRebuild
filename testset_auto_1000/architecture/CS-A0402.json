@@ -1,0 +1,172 @@
+{
+ "figure_id": "CS-A0402",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0402.png",
+ "source": {
+  "course_id": "15903",
+  "split": "train",
+  "slide": "15903_018",
+  "slide_path": "images/final_images/15903_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/15903_018_r0.png",
+  "bbox_0_1000": [
+   187,
+   265,
+   783,
+   668
+  ]
+ },
+ "typeir": {
+  "title": "Computer Architecture Block Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Execution Unit",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Control Unit",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Memory",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "I/O Unit",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Execution Unit Registers",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "ALU",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Instruction Register",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Instruction Counter",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Decoder",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Status Register (Flags)",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Signal Generator",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "Instruction",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "Value",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "Value",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "Address",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "label": "Job",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n2",
+    "label": "Reply",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "Address",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n2",
+    "label": "Value",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

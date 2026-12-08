@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0745",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0745.png",
+ "source": {
+  "course_id": "10476",
+  "split": "train",
+  "slide": "10476_031",
+  "slide_path": "images/final_images/10476_031.jpg",
+  "crop_path": "crops/business_management/bar_chart/10476_031_r0.png",
+  "bbox_0_1000": [
+   142,
+   218,
+   842,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Sales lift",
+   "Click-thru rate"
+  ],
+  "series": [
+   {
+    "name": "Predictive Analytics",
+    "values": [
+     8.3,
+     7.9
+    ]
+   },
+   {
+    "name": "Others",
+    "values": [
+     4.8,
+     4.5
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

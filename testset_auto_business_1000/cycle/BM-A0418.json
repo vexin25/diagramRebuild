@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0418",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0418.png",
+ "source": {
+  "course_id": "12044",
+  "split": "train",
+  "slide": "12044_001",
+  "slide_path": "images/final_images/12044_001.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/12044_001_r0.png",
+  "bbox_0_1000": [
+   248,
+   220,
+   720,
+   860
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Admin & Reports",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Product Planning"
+   },
+   {
+    "id": "n2",
+    "label": "Release Planning"
+   },
+   {
+    "id": "n3",
+    "label": "Sprint Planning"
+   },
+   {
+    "id": "n4",
+    "label": "Sprint Tracking"
+   },
+   {
+    "id": "n5",
+    "label": "Sprint Closing"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

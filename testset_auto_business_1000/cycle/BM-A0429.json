@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0429",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0429.png",
+ "source": {
+  "course_id": "5056",
+  "split": "train",
+  "slide": "5056_002",
+  "slide_path": "images/final_images/5056_002.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/5056_002_r0.png",
+  "bbox_0_1000": [
+   428,
+   362,
+   806,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "THE VIRAL LOOP",
+  "center_label": "THE VIRAL LOOP",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "SEE"
+   },
+   {
+    "id": "n2",
+    "label": "CLICK"
+   },
+   {
+    "id": "n3",
+    "label": "DESIRE TO SHARE"
+   },
+   {
+    "id": "n4",
+    "label": "SHARE"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

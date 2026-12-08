@@ -1,0 +1,198 @@
+{
+ "figure_id": "BM-A0932",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0932.png",
+ "source": {
+  "course_id": "24722",
+  "split": "train",
+  "slide": "24722_012",
+  "slide_path": "images/final_images/24722_012.jpg",
+  "crop_path": "crops/business_management/line_chart/24722_012_r0.png",
+  "bbox_0_1000": [
+   148,
+   242,
+   830,
+   755
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "periods",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "units",
+   "unit": "units"
+  },
+  "series": [
+   {
+    "name": "f(t)",
+    "points": [
+     {
+      "x": "1",
+      "y": 0
+     },
+     {
+      "x": "3",
+      "y": 3
+     },
+     {
+      "x": "5",
+      "y": 2
+     },
+     {
+      "x": "7",
+      "y": 1
+     },
+     {
+      "x": "9",
+      "y": 2
+     },
+     {
+      "x": "11",
+      "y": 0
+     },
+     {
+      "x": "13",
+      "y": 4
+     },
+     {
+      "x": "15",
+      "y": 0
+     },
+     {
+      "x": "17",
+      "y": 2
+     },
+     {
+      "x": "19",
+      "y": 0
+     },
+     {
+      "x": "21",
+      "y": 3
+     },
+     {
+      "x": "23",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "F(t)",
+    "points": [
+     {
+      "x": "1",
+      "y": 0
+     },
+     {
+      "x": "3",
+      "y": 3
+     },
+     {
+      "x": "5",
+      "y": 2
+     },
+     {
+      "x": "7",
+      "y": 1
+     },
+     {
+      "x": "9",
+      "y": 2
+     },
+     {
+      "x": "11",
+      "y": 0
+     },
+     {
+      "x": "13",
+      "y": 4
+     },
+     {
+      "x": "15",
+      "y": 0
+     },
+     {
+      "x": "17",
+      "y": 2
+     },
+     {
+      "x": "19",
+      "y": 0
+     },
+     {
+      "x": "21",
+      "y": 3
+     },
+     {
+      "x": "23",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "I(t)",
+    "points": [
+     {
+      "x": "1",
+      "y": 0
+     },
+     {
+      "x": "3",
+      "y": 0
+     },
+     {
+      "x": "5",
+      "y": 0
+     },
+     {
+      "x": "7",
+      "y": 0
+     },
+     {
+      "x": "9",
+      "y": 0
+     },
+     {
+      "x": "11",
+      "y": 0
+     },
+     {
+      "x": "13",
+      "y": 0
+     },
+     {
+      "x": "15",
+      "y": 0
+     },
+     {
+      "x": "17",
+      "y": 0
+     },
+     {
+      "x": "19",
+      "y": 0
+     },
+     {
+      "x": "21",
+      "y": 0
+     },
+     {
+      "x": "23",
+      "y": 0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

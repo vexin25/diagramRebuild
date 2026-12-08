@@ -1,0 +1,201 @@
+{
+ "figure_id": "BM-A0677",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0677.png",
+ "source": {
+  "course_id": "24433",
+  "split": "train",
+  "slide": "24433_040",
+  "slide_path": "images/final_images/24433_040.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24433_040_r0.png",
+  "bbox_0_1000": [
+   172,
+   275,
+   826,
+   925
+  ]
+ },
+ "typeir": {
+  "title": "Social Data Maturity Map",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "Dimension",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Desired Outcome",
+   "1. Scope",
+   "2. Strategy",
+   "3. Context",
+   "4. Governance",
+   "5. Metrics",
+   "6. Data"
+  ],
+  "col_labels": [
+   "",
+   "Stage 1 Ad-hoc",
+   "Stage 2 Formalized",
+   "Stage 3 Integrated",
+   "Stage 4 Holistic"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Learning"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Learning Business Relevance"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Learning Business Relevance Holistic View"
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "Learning Business Relevance Holistic View Scope The enterprise"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "One department or workshop only"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Across 1-2 departments"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "Across 4 or more departments"
+   },
+   {
+    "row": 1,
+    "col": 4,
+    "text": "All social metrics mapped to business outcomes"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "Metrics are volume-based"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Social metrics mapped to business outcomes"
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "Social metrics viewed in context of other business outcomes"
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "Benchmarks established and shared"
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "No benchmarks for social metrics"
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "Benchmarks emerging, some formally defined"
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "Most metrics benchmarked"
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "Bridging programs and integrated processes in place"
+   },
+   {
+    "row": 4,
+    "col": 1,
+    "text": "Ad-hoc"
+   },
+   {
+    "row": 4,
+    "col": 2,
+    "text": "Processes defined among social teams"
+   },
+   {
+    "row": 4,
+    "col": 3,
+    "text": "Processes defined among social and other business teams"
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": "Clearly defined, well-known processes and shared SOPs"
+   },
+   {
+    "row": 5,
+    "col": 1,
+    "text": "Undefined"
+   },
+   {
+    "row": 5,
+    "col": 2,
+    "text": "Defined for priority metrics"
+   },
+   {
+    "row": 5,
+    "col": 3,
+    "text": "Defined for most metrics for establishing new metrics"
+   },
+   {
+    "row": 5,
+    "col": 4,
+    "text": "All relevant customer data sets reviewed"
+   },
+   {
+    "row": 6,
+    "col": 1,
+    "text": "Social data only"
+   },
+   {
+    "row": 6,
+    "col": 2,
+    "text": "Social data only"
+   },
+   {
+    "row": 6,
+    "col": 3,
+    "text": "Social and enterprise data sets viewed in tandem"
+   },
+   {
+    "row": 6,
+    "col": 4,
+    "text": "All relevant customer data sets reviewed"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   7,
+   5
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

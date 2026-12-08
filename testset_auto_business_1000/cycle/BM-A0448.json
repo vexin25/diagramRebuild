@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0448",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0448.png",
+ "source": {
+  "course_id": "18599",
+  "split": "train",
+  "slide": "18599_016",
+  "slide_path": "images/final_images/18599_016.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/18599_016_r0.png",
+  "bbox_0_1000": [
+   195,
+   250,
+   795,
+   825
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Get ready for Scale",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Get to know your Customers"
+   },
+   {
+    "id": "n2",
+    "label": "Get Insights from you Data"
+   },
+   {
+    "id": "n3",
+    "label": "Data takes over your shop"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

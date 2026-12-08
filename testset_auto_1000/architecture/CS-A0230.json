@@ -1,0 +1,92 @@
+{
+ "figure_id": "CS-A0230",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0230.png",
+ "source": {
+  "course_id": "24570",
+  "split": "train",
+  "slide": "24570_009",
+  "slide_path": "images/final_images/24570_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24570_009_r0.png",
+  "bbox_0_1000": [
+   88,
+   228,
+   905,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "BLOCK",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Kernel 0",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Kernel 1",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Thread",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "per-thread local memory",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "per-block shared memory",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "per-device global memory",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

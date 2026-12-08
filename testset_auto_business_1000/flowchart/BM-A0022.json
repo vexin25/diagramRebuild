@@ -1,0 +1,143 @@
+{
+ "figure_id": "BM-A0022",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0022.png",
+ "source": {
+  "course_id": "19689",
+  "split": "train",
+  "slide": "19689_034",
+  "slide_path": "images/final_images/19689_034.jpg",
+  "crop_path": "crops/business_management/flowchart/19689_034_r0.png",
+  "bbox_0_1000": [
+   58,
+   325,
+   915,
+   650
+  ]
+ },
+ "typeir": {
+  "title": "Traditional",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Anonymous",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Known",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Engaged",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Lead",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Sales Lead",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Opportunity",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Won",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Recycling",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Disqualified",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Lost",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

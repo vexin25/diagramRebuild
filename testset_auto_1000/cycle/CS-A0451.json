@@ -1,0 +1,44 @@
+{
+ "figure_id": "CS-A0451",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0451.png",
+ "source": {
+  "course_id": "19083",
+  "split": "train",
+  "slide": "19083_005",
+  "slide_path": "images/final_images/19083_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/19083_005_r0.png",
+  "bbox_0_1000": [
+   275,
+   308,
+   645,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Performance",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Complexity\nMany query\nStrategies\n\n->may result in\ncontent rewrite"
+   },
+   {
+    "id": "n2",
+    "label": "Multi-Terabyte\nData Volume\n\n->DBA Database\n& HW tuning"
+   },
+   {
+    "id": "n3",
+    "label": "Environment\nVariety of MW"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

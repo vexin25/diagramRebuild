@@ -1,0 +1,134 @@
+{
+ "figure_id": "BM-A0272",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0272.png",
+ "source": {
+  "course_id": "15359",
+  "split": "train",
+  "slide": "15359_012",
+  "slide_path": "images/final_images/15359_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/15359_012_r0.png",
+  "bbox_0_1000": [
+   68,
+   375,
+   930,
+   645
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Executive Sponsors",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Program Sponsors",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Steering Committee",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Work Stream Committee",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Shared Services",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Finance",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Procurement",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "IT",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Set Vision\nEstablish Overall direction\nApprove funding",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Approve program strategy\nReview major milestones\nAddress escalations",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Approve program approach\nHandle major decisions",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Review project status\nAnd milestones",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "figure_id": "CS-A0304",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0304.png",
+ "source": {
+  "course_id": "5941",
+  "split": "train",
+  "slide": "5941_028",
+  "slide_path": "images/final_images/5941_028.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5941_028_r0.png",
+  "bbox_0_1000": [
+   615,
+   328,
+   953,
+   818
+  ]
+ },
+ "typeir": {
+  "title": "Video Surveillance System Architecture",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "CS CAMERAS",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "ZOOM CAMERA",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "PTZ CAMERA",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "OUTDOOR PTZ",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "SENSORS",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "IR CAMERA",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "PINHOLE CAMERA",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "WIRELESS CAMERA",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "NVR",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "PRINTER",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "TV MONITOR",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "NAS",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "LAN VIEW",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "LAN VIEW",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "REMOTE VIEW",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "REMOTE VIEW",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "INTERNET PSTN, ISDN, DSL",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

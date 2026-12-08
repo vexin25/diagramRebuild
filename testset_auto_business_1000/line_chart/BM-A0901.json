@@ -1,0 +1,72 @@
+{
+ "figure_id": "BM-A0901",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0901.png",
+ "source": {
+  "course_id": "2633",
+  "split": "train",
+  "slide": "2633_022",
+  "slide_path": "images/final_images/2633_022.jpg",
+  "crop_path": "crops/business_management/line_chart/2633_022_r1.png",
+  "bbox_0_1000": [
+   552,
+   278,
+   868,
+   488
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "+2pp YoY",
+    "points": [
+     {
+      "x": "1Q'13",
+      "y": 78
+     },
+     {
+      "x": "2Q'13",
+      "y": 79
+     },
+     {
+      "x": "3Q'13",
+      "y": 83
+     },
+     {
+      "x": "4Q'13",
+      "y": 84
+     },
+     {
+      "x": "1Q'14",
+      "y": 82
+     },
+     {
+      "x": "2Q'14",
+      "y": 85
+     },
+     {
+      "x": "3Q'14",
+      "y": 88
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

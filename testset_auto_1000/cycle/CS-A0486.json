@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0486",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0486.png",
+ "source": {
+  "course_id": "23539",
+  "split": "train",
+  "slide": "23539_003",
+  "slide_path": "images/final_images/23539_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/23539_003_r0.png",
+  "bbox_0_1000": [
+   100,
+   150,
+   920,
+   950
+  ]
+ },
+ "typeir": {
+  "title": "Digital Native",
+  "center_label": "Digital Native",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1st Screen"
+   },
+   {
+    "id": "n2",
+    "label": "2nd Screen"
+   },
+   {
+    "id": "n3",
+    "label": "3rd Screen"
+   },
+   {
+    "id": "n4",
+    "label": "4th Screen"
+   },
+   {
+    "id": "n5",
+    "label": "5th Screen"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

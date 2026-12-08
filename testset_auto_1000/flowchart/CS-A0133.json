@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0133",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0133.png",
+ "source": {
+  "course_id": "1333",
+  "split": "train",
+  "slide": "1333_140",
+  "slide_path": "images/final_images/1333_140.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/1333_140_r0.png",
+  "bbox_0_1000": [
+   135,
+   528,
+   865,
+   868
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "PROBLEM STATE\nSomething Negative\ne.g. FRUSTRATION",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "TRANSITION STATES\nSomething Somewhat Negative\ne.g. CONFUSION",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Something Somewhat Positive\ne.g. CURIOSITY",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "DESIRED STATE\nSomething Positive\ne.g. MOTIVATED TO LEARN",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

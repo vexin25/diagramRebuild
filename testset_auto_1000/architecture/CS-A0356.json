@@ -1,0 +1,184 @@
+{
+ "figure_id": "CS-A0356",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0356.png",
+ "source": {
+  "course_id": "23943",
+  "split": "train",
+  "slide": "23943_049",
+  "slide_path": "images/final_images/23943_049.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/23943_049_r0.png",
+  "bbox_0_1000": [
+   105,
+   382,
+   868,
+   801
+  ]
+ },
+ "typeir": {
+  "title": "OmniPeek Compass Architecture Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "OmniPeek Compass",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "OmniVirtual Virtual Servers",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Omnipliance Core",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Omnipliance Edge",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Omnipliance Portable",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "WatchPoint",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "TimeLine",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Virtual Servers",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "WAN",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Access Points",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Corporate Wireless Users",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Corporate Wired Users",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Controller",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "AP",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "AP",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "Server",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "Portable Device",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "40G",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "figure_id": "BM-A0515",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0515.png",
+ "source": {
+  "course_id": "25142",
+  "split": "val",
+  "slide": "25142_039",
+  "slide_path": "images/final_images/25142_039.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/25142_039_r0.png",
+  "bbox_0_1000": [
+   18,
+   75,
+   962,
+   982
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Event"
+   },
+   {
+    "id": "n2",
+    "label": "Interpretation"
+   },
+   {
+    "id": "n3",
+    "label": "Emotion"
+   },
+   {
+    "id": "n4",
+    "label": "Reaction"
+   },
+   {
+    "id": "n5",
+    "label": "Event"
+   },
+   {
+    "id": "n6",
+    "label": "Interpretation"
+   },
+   {
+    "id": "n7",
+    "label": "Emotion"
+   },
+   {
+    "id": "n8",
+    "label": "Reaction"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

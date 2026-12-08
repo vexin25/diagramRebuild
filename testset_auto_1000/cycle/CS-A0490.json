@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0490",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0490.png",
+ "source": {
+  "course_id": "24777",
+  "split": "train",
+  "slide": "24777_011",
+  "slide_path": "images/final_images/24777_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/24777_011_r0.png",
+  "bbox_0_1000": [
+   188,
+   38,
+   838,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "APPLICATION LIFECYCLE MANAGEMENT (ALM)",
+  "center_label": "APPLICATION LIFECYCLE MANAGEMENT (ALM)\n• Traceability\n• Process Automation\n• Reporting & Analytics",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Requirements"
+   },
+   {
+    "id": "n2",
+    "label": "Modeling"
+   },
+   {
+    "id": "n3",
+    "label": "Development"
+   },
+   {
+    "id": "n4",
+    "label": "Release"
+   },
+   {
+    "id": "n5",
+    "label": "Testing"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

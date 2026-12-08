@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0521",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0521.png",
+ "source": {
+  "course_id": "17672",
+  "split": "train",
+  "slide": "17672_011",
+  "slide_path": "images/final_images/17672_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/17672_011_r0.png",
+  "bbox_0_1000": [
+   148,
+   182,
+   852,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "Defense in Depth Cyber Security Strategy",
+  "center_label": "Defense in Depth Cyber Security Strategy",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Prediction"
+   },
+   {
+    "id": "n2",
+    "label": "Prevention"
+   },
+   {
+    "id": "n3",
+    "label": "Detection"
+   },
+   {
+    "id": "n4",
+    "label": "Response"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

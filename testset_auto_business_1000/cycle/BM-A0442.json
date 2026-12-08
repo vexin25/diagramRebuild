@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0442",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0442.png",
+ "source": {
+  "course_id": "11812",
+  "split": "train",
+  "slide": "11812_005",
+  "slide_path": "images/final_images/11812_005.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11812_005_r0.png",
+  "bbox_0_1000": [
+   175,
+   228,
+   793,
+   832
+  ]
+ },
+ "typeir": {
+  "title": "the organizational level",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "PLAN (strategizing)"
+   },
+   {
+    "id": "n2",
+    "label": "LEARN (updating)"
+   },
+   {
+    "id": "n3",
+    "label": "EXECUTION (responding)"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

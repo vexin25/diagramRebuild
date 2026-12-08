@@ -1,0 +1,258 @@
+{
+ "figure_id": "CS-A0990",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0990.png",
+ "source": {
+  "course_id": "23261",
+  "split": "train",
+  "slide": "23261_051",
+  "slide_path": "images/final_images/23261_051.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/23261_051_r0.png",
+  "bbox_0_1000": [
+   178,
+   188,
+   778,
+   727
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "MPI Tasks",
+   "unit": "",
+   "scale": "numeric"
+  },
+  "y_axis": {
+   "label": "Simulation Years per Day",
+   "unit": "Simulation Years per Day"
+  },
+  "series": [
+   {
+    "name": "POP 1.4.3, 0.1 degree benchmark",
+    "points": [
+     {
+      "x": "3000",
+      "y": 4.2
+     },
+     {
+      "x": "4000",
+      "y": 5.2
+     },
+     {
+      "x": "5000",
+      "y": 6.5
+     },
+     {
+      "x": "6000",
+      "y": 7.8
+     },
+     {
+      "x": "7000",
+      "y": 9.0
+     },
+     {
+      "x": "8000",
+      "y": 9.5
+     },
+     {
+      "x": "9000",
+      "y": 10.5
+     },
+     {
+      "x": "10000",
+      "y": 11.5
+     }
+    ]
+   },
+   {
+    "name": "Cray XT3 (VN, mod. allreduce)",
+    "points": [
+     {
+      "x": "3000",
+      "y": 4.0
+     },
+     {
+      "x": "4000",
+      "y": 4.8
+     },
+     {
+      "x": "5000",
+      "y": 5.8
+     },
+     {
+      "x": "6000",
+      "y": 6.8
+     },
+     {
+      "x": "7000",
+      "y": 7.8
+     },
+     {
+      "x": "8000",
+      "y": 8.5
+     },
+     {
+      "x": "9000",
+      "y": 9.0
+     },
+     {
+      "x": "10000",
+      "y": 9.5
+     }
+    ]
+   },
+   {
+    "name": "Cray XT3 (VN)",
+    "points": [
+     {
+      "x": "1000",
+      "y": 1.5
+     },
+     {
+      "x": "2000",
+      "y": 2.8
+     },
+     {
+      "x": "3000",
+      "y": 4.0
+     },
+     {
+      "x": "4000",
+      "y": 4.8
+     },
+     {
+      "x": "5000",
+      "y": 5.8
+     },
+     {
+      "x": "6000",
+      "y": 6.8
+     },
+     {
+      "x": "7000",
+      "y": 7.8
+     },
+     {
+      "x": "8000",
+      "y": 8.5
+     },
+     {
+      "x": "9000",
+      "y": 9.0
+     },
+     {
+      "x": "10000",
+      "y": 9.5
+     }
+    ]
+   },
+   {
+    "name": "Cray XT3/CNL (VN, MPI, COLL, OPT, ON, C-G)",
+    "points": [
+     {
+      "x": "3000",
+      "y": 3.2
+     },
+     {
+      "x": "4000",
+      "y": 3.8
+     },
+     {
+      "x": "5000",
+      "y": 4.5
+     },
+     {
+      "x": "6000",
+      "y": 5.2
+     },
+     {
+      "x": "7000",
+      "y": 5.8
+     }
+    ]
+   },
+   {
+    "name": "Cray XT3/CNL (VN, C-G)",
+    "points": [
+     {
+      "x": "3000",
+      "y": 3.2
+     },
+     {
+      "x": "4000",
+      "y": 3.8
+     },
+     {
+      "x": "5000",
+      "y": 4.5
+     },
+     {
+      "x": "6000",
+      "y": 5.2
+     },
+     {
+      "x": "7000",
+      "y": 5.8
+     }
+    ]
+   },
+   {
+    "name": "Cray XT3/CNL (VN, MPI, COLL, OPT, ON)",
+    "points": [
+     {
+      "x": "3000",
+      "y": 3.2
+     },
+     {
+      "x": "4000",
+      "y": 3.8
+     },
+     {
+      "x": "5000",
+      "y": 4.5
+     },
+     {
+      "x": "6000",
+      "y": 5.2
+     },
+     {
+      "x": "7000",
+      "y": 5.8
+     }
+    ]
+   },
+   {
+    "name": "Cray XT3/CNL (VN)",
+    "points": [
+     {
+      "x": "3000",
+      "y": 3.2
+     },
+     {
+      "x": "4000",
+      "y": 3.8
+     },
+     {
+      "x": "5000",
+      "y": 4.5
+     },
+     {
+      "x": "6000",
+      "y": 5.2
+     },
+     {
+      "x": "7000",
+      "y": 5.8
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

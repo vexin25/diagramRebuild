@@ -1,0 +1,84 @@
+{
+ "figure_id": "BM-A0670",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0670.png",
+ "source": {
+  "course_id": "24889",
+  "split": "train",
+  "slide": "24889_113",
+  "slide_path": "images/final_images/24889_113.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24889_113_r0.png",
+  "bbox_0_1000": [
+   175,
+   202,
+   935,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "PARTICIPANTS",
+   "low": "UNITARY",
+   "high": "COERCIVE"
+  },
+  "y_axis": {
+   "label": "SYSTEMS",
+   "low": "COMPLEX",
+   "high": "SIMPLE"
+  },
+  "row_labels": [
+   "SIMPLE",
+   "COMPLEX"
+  ],
+  "col_labels": [
+   "UNITARY",
+   "PLURALIST",
+   "COERCIVE"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "HARD SYSTEMS THINKING"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "SOFT SYSTEMS APPROACHES"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "EMANCIPATORY SYSTEMS THINKING"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "SYSTEM DYNAMICS ORGANIZATIONAL CYBERNETICS COMPLEXITY THEORY"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "POSTMODERN SYSTEMS THINKING"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

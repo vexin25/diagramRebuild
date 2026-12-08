@@ -1,0 +1,93 @@
+{
+ "figure_id": "BM-A0008",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0008.png",
+ "source": {
+  "course_id": "4550",
+  "split": "train",
+  "slide": "4550_017",
+  "slide_path": "images/final_images/4550_017.jpg",
+  "crop_path": "crops/business_management/flowchart/4550_017_r1.png",
+  "bbox_0_1000": [
+   48,
+   795,
+   448,
+   905
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Start",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Finish",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "A"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "C"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "B"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "D"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "E"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "F"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0150",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0150.png",
+ "source": {
+  "course_id": "3295",
+  "split": "train",
+  "slide": "3295_042",
+  "slide_path": "images/final_images/3295_042.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/3295_042_r2.png",
+  "bbox_0_1000": [
+   243,
+   612,
+   988,
+   702
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "PRO ACTION",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "PREVENTION",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "PREPARATION",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "RESPONSE",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "RECOVERY",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "AFTERCARE/ FOLLOW UP",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

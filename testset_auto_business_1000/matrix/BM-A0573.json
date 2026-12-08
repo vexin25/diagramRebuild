@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0573",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0573.png",
+ "source": {
+  "course_id": "2413",
+  "split": "train",
+  "slide": "2413_089",
+  "slide_path": "images/final_images/2413_089.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2413_089_r0.png",
+  "bbox_0_1000": [
+   393,
+   683,
+   591,
+   893
+  ]
+ },
+ "typeir": {
+  "title": "Strategy Palette",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Shaping Strategy"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Classical Strategy"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Adaptive Strategy"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Visionary Strategy"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

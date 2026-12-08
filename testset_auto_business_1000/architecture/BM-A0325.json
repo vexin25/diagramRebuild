@@ -1,0 +1,206 @@
+{
+ "figure_id": "BM-A0325",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0325.png",
+ "source": {
+  "course_id": "7643",
+  "split": "train",
+  "slide": "7643_039",
+  "slide_path": "images/final_images/7643_039.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/7643_039_r0.png",
+  "bbox_0_1000": [
+   152,
+   242,
+   846,
+   884
+  ]
+ },
+ "typeir": {
+  "title": "After",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Kanban board",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Operations team",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Scrum development teams",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Prod",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Support dev",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Projects",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Project Backlog",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Manager / Product Owner",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Sales",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Market A",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Business",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Market B",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Issue tracking system",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Platform team",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Frontend team",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Backend team",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Game team1",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Game team2",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Game team3",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

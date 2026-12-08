@@ -1,0 +1,54 @@
+{
+ "figure_id": "BM-A0805",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0805.png",
+ "source": {
+  "course_id": "9176",
+  "split": "train",
+  "slide": "9176_018",
+  "slide_path": "images/final_images/9176_018.jpg",
+  "crop_path": "crops/business_management/pie_chart/9176_018_r1.png",
+  "bbox_0_1000": [
+   708,
+   645,
+   984,
+   973
+  ]
+ },
+ "typeir": {
+  "title": "Distribution of Worldwide Internet Audience",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "North America",
+    "value": 18
+   },
+   {
+    "label": "Latin America",
+    "value": 8
+   },
+   {
+    "label": "Middle East - Africa",
+    "value": 7
+   },
+   {
+    "label": "Asia Pacific",
+    "value": 41
+   },
+   {
+    "label": "Europe",
+    "value": 28
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 102
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

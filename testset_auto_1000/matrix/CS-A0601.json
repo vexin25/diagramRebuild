@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0601",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0601.png",
+ "source": {
+  "course_id": "12495",
+  "split": "train",
+  "slide": "12495_005",
+  "slide_path": "images/final_images/12495_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/12495_005_r0.png",
+  "bbox_0_1000": [
+   33,
+   387,
+   970,
+   806
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Predicted",
+   "high": "Dependable"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Relies on Trust",
+   "high": "Without Pre-requisites"
+  },
+  "row_labels": [
+   "Without Pre-requisites",
+   "Relies on Trust"
+  ],
+  "col_labels": [
+   "Predicted",
+   "Dependable"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Perceived anonymity\n• broadcast responses in a DC-net"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Assured anonymity\n• queue state in a mixer node"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Reported anonymity\n• reported number of participants\ne.g. AN.ON"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Policy-enforced anonymity\n• mixer policy in high-latency mixers, no forwarding, before anonymity guaranteed"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

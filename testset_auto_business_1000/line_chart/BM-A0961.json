@@ -1,0 +1,121 @@
+{
+ "figure_id": "BM-A0961",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0961.png",
+ "source": {
+  "course_id": "5166",
+  "split": "train",
+  "slide": "5166_017",
+  "slide_path": "images/final_images/5166_017.jpg",
+  "crop_path": "crops/business_management/line_chart/5166_017_r0.png",
+  "bbox_0_1000": [
+   100,
+   250,
+   900,
+   880
+  ]
+ },
+ "typeir": {
+  "title": "Global device shipment forecast",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "million units"
+  },
+  "series": [
+   {
+    "name": "PCs",
+    "points": [
+     {
+      "x": "'09",
+      "y": 310
+     },
+     {
+      "x": "'10",
+      "y": 350
+     },
+     {
+      "x": "'11",
+      "y": 365
+     },
+     {
+      "x": "'12",
+      "y": 340
+     },
+     {
+      "x": "'13",
+      "y": 320
+     },
+     {
+      "x": "'14",
+      "y": 315
+     },
+     {
+      "x": "'15",
+      "y": 305
+     },
+     {
+      "x": "'16",
+      "y": 320
+     },
+     {
+      "x": "'17",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "name": "Tablets",
+    "points": [
+     {
+      "x": "'09",
+      "y": 0
+     },
+     {
+      "x": "'10",
+      "y": 15
+     },
+     {
+      "x": "'11",
+      "y": 60
+     },
+     {
+      "x": "'12",
+      "y": 120
+     },
+     {
+      "x": "'13",
+      "y": 210
+     },
+     {
+      "x": "'14",
+      "y": 230
+     },
+     {
+      "x": "'15",
+      "y": 240
+     },
+     {
+      "x": "'16",
+      "y": 260
+     },
+     {
+      "x": "'17",
+      "y": 280
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

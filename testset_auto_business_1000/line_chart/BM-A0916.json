@@ -1,0 +1,129 @@
+{
+ "figure_id": "BM-A0916",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0916.png",
+ "source": {
+  "course_id": "5614",
+  "split": "train",
+  "slide": "5614_008",
+  "slide_path": "images/final_images/5614_008.jpg",
+  "crop_path": "crops/business_management/line_chart/5614_008_r1.png",
+  "bbox_0_1000": [
+   100,
+   472,
+   890,
+   720
+  ]
+ },
+ "typeir": {
+  "title": "% OnTime",
+  "x_axis": {
+   "label": "Issued/Ready to Issue Month",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "% OnTime",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "% Processed 30 Day or less",
+    "points": [
+     {
+      "x": "January",
+      "y": 75.0
+     },
+     {
+      "x": "February",
+      "y": 78.0
+     },
+     {
+      "x": "March",
+      "y": 73.0
+     },
+     {
+      "x": "April",
+      "y": 77.0
+     },
+     {
+      "x": "May",
+      "y": 79.0
+     },
+     {
+      "x": "June",
+      "y": 80.0
+     },
+     {
+      "x": "July",
+      "y": 81.0
+     },
+     {
+      "x": "August",
+      "y": 85.0
+     },
+     {
+      "x": "September",
+      "y": 84.0
+     },
+     {
+      "x": "October",
+      "y": 81.0
+     }
+    ]
+   },
+   {
+    "name": "% Processed 20 Day or less",
+    "points": [
+     {
+      "x": "January",
+      "y": 52.0
+     },
+     {
+      "x": "February",
+      "y": 61.0
+     },
+     {
+      "x": "March",
+      "y": 55.0
+     },
+     {
+      "x": "April",
+      "y": 60.0
+     },
+     {
+      "x": "May",
+      "y": 63.0
+     },
+     {
+      "x": "June",
+      "y": 66.0
+     },
+     {
+      "x": "July",
+      "y": 68.0
+     },
+     {
+      "x": "August",
+      "y": 73.0
+     },
+     {
+      "x": "September",
+      "y": 69.0
+     },
+     {
+      "x": "October",
+      "y": 71.0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

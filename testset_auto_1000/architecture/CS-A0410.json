@@ -1,0 +1,155 @@
+{
+ "figure_id": "CS-A0410",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0410.png",
+ "source": {
+  "course_id": "10172",
+  "split": "train",
+  "slide": "10172_047",
+  "slide_path": "images/final_images/10172_047.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/10172_047_r0.png",
+  "bbox_0_1000": [
+   28,
+   281,
+   428,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "AWS VPC Architecture",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "VPC",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Public Subnet – Availability Zone 1",
+    "parent": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "Private Subnet – Availability Zone 2",
+    "parent": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Private Subnet – Availability Zone 3",
+    "parent": "n1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n5",
+    "label": "1",
+    "group": "n2"
+   },
+   {
+    "id": "n6",
+    "label": "Web / App EC2 Instances",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "2",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "3",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "4",
+    "group": "n3"
+   },
+   {
+    "id": "n10",
+    "label": "R",
+    "group": "n3"
+   },
+   {
+    "id": "n11",
+    "label": "R",
+    "group": "n3"
+   },
+   {
+    "id": "n12",
+    "label": "M",
+    "group": "n3"
+   },
+   {
+    "id": "n13",
+    "label": "5",
+    "group": "n4"
+   },
+   {
+    "id": "n14",
+    "label": "S",
+    "group": "n4"
+   },
+   {
+    "id": "n15",
+    "label": "R",
+    "group": "n4"
+   },
+   {
+    "id": "n16",
+    "label": "R",
+    "group": "n4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

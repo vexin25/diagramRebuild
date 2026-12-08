@@ -1,0 +1,181 @@
+{
+ "figure_id": "BM-A0707",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0707.png",
+ "source": {
+  "course_id": "5888",
+  "split": "train",
+  "slide": "5888_001",
+  "slide_path": "images/final_images/5888_001.jpg",
+  "crop_path": "crops/business_management/bar_chart/5888_001_r0.png",
+  "bbox_0_1000": [
+   48,
+   242,
+   670,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec",
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     4219,
+     3667,
+     3243,
+     3525,
+     3551,
+     3353,
+     3493,
+     4348,
+     3240,
+     2612,
+     2938,
+     2555,
+     2496
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     977,
+     1956,
+     1992,
+     1894,
+     2730,
+     1735,
+     1561,
+     1918,
+     1903,
+     1724,
+     1860,
+     1568,
+     1641
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     1001,
+     1266,
+     1223,
+     1087,
+     989,
+     719,
+     1122,
+     920,
+     1718,
+     642,
+     2500,
+     1919,
+     2298
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     888,
+     528,
+     672,
+     766,
+     795,
+     743,
+     547,
+     903,
+     655,
+     442,
+     740,
+     605,
+     576
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     708,
+     628,
+     495,
+     384,
+     638,
+     396,
+     668,
+     2642,
+     562,
+     731,
+     527,
+     521,
+     534
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     215,
+     528,
+     319,
+     908,
+     240,
+     773,
+     350,
+     232,
+     694,
+     338,
+     225,
+     573,
+     517
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     198,
+     467,
+     178,
+     171,
+     185,
+     168,
+     113,
+     66,
+     52,
+     37,
+     73,
+     50,
+     63
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

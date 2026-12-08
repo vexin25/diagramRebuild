@@ -1,0 +1,75 @@
+{
+ "figure_id": "BM-A0306",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0306.png",
+ "source": {
+  "course_id": "22666",
+  "split": "train",
+  "slide": "22666_041",
+  "slide_path": "images/final_images/22666_041.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/22666_041_r0.png",
+  "bbox_0_1000": [
+   145,
+   153,
+   855,
+   625
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "ERP/SCM Back-Office Operational Systems",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Enterprise Data Warehouse",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "CRM Front-Office Operational Systems",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "SAP PeopleSoft Oracle",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Teradata",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Siebel PeopleSoft Oracle",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

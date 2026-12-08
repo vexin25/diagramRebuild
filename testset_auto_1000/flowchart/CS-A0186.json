@@ -1,0 +1,548 @@
+{
+ "figure_id": "CS-A0186",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0186.png",
+ "source": {
+  "course_id": "5801",
+  "split": "train",
+  "slide": "5801_024",
+  "slide_path": "images/final_images/5801_024.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/5801_024_r0.png",
+  "bbox_0_1000": [
+   107,
+   232,
+   892,
+   945
+  ]
+ },
+ "typeir": {
+  "title": "Should I text him?",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Should I text him? By Becca Clason",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Are you drunk?",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "DON'T DO IT You'll only regret it.",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Is he a crush?",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Have you ever spoken to each other?",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Is he your boyfriend?",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Is he an ex?",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Did things end on good terms?",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Oh, so both of you have 'moved on' have you?",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "DON'T DO IT Believe me, this will only hurt your chances.",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "GO FOR IT This doesn't quite seem like moving on, but if you say so.",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Do you want to stay 'just friends'?",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "DON'T DO IT Hey, it's not looking good. The time is right to throw in the towel.",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Are you going to send sad or angry texts?",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "DON'T DO IT And you're taking this risk: WHAT?",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "DON'T DO IT or 'we-will-hook-later-we're-dealing-with-our-people' thing (compromise in a big mess. End it - not with a text.",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Has he asked you?",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "DON'T DO IT CRASHER! Why do you even have his number?",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Are you sure?",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "Do you want to get back together?",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Did HE break up with YOU?",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "Is he dating someone new?",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Have you already TRIED getting back together?",
+    "shape": "process"
+   },
+   {
+    "id": "n24",
+    "label": "GO FOR IT Text him already. But first, stop thinking out over nothing.",
+    "shape": "process"
+   },
+   {
+    "id": "n25",
+    "label": "Has he ever asked you out?",
+    "shape": "process"
+   },
+   {
+    "id": "n26",
+    "label": "Have you already texted him several times today?",
+    "shape": "process"
+   },
+   {
+    "id": "n27",
+    "label": "Did he text you first?",
+    "shape": "process"
+   },
+   {
+    "id": "n28",
+    "label": "DON'T DO IT Duno, girl. Give the guy some space!",
+    "shape": "process"
+   },
+   {
+    "id": "n29",
+    "label": "Has he seemed distant lately?",
+    "shape": "process"
+   },
+   {
+    "id": "n30",
+    "label": "Did he say he'd text or call later?",
+    "shape": "process"
+   },
+   {
+    "id": "n31",
+    "label": "DON'T DO IT Uh-oh, this doesn't look good. A heart-to-heart in person can't come too late.",
+    "shape": "process"
+   },
+   {
+    "id": "n32",
+    "label": "DON'T DO IT It's time to put out your best firing moves. If you don't have them, get them!",
+    "shape": "process"
+   },
+   {
+    "id": "n33",
+    "label": "Did you go out... TONIGHT?",
+    "shape": "process"
+   },
+   {
+    "id": "n34",
+    "label": "Do you KNOW that he likes you?",
+    "shape": "process"
+   },
+   {
+    "id": "n35",
+    "label": "Did he ACTUALLY say that to you?",
+    "shape": "process"
+   },
+   {
+    "id": "n36",
+    "label": "DON'T DO IT Shouldn't HE be the one texting YOU right now?",
+    "shape": "process"
+   },
+   {
+    "id": "n37",
+    "label": "DON'T DO IT Guys like the chase, remember? Don't be too available.",
+    "shape": "process"
+   },
+   {
+    "id": "n38",
+    "label": "Was the date in the past two weeks?",
+    "shape": "process"
+   },
+   {
+    "id": "n39",
+    "label": "DON'T DO IT He's just not that into you. Moving on.",
+    "shape": "process"
+   },
+   {
+    "id": "n40",
+    "label": "Did he already initiate contact today?",
+    "shape": "process"
+   },
+   {
+    "id": "n41",
+    "label": "Do you have a valid reason to contact him?",
+    "shape": "process"
+   },
+   {
+    "id": "n42",
+    "label": "GO FOR IT Go for it, but you're not going to play it cool.",
+    "shape": "process"
+   },
+   {
+    "id": "n43",
+    "label": "GO FOR IT Go all out in your proverbial court.",
+    "shape": "process"
+   },
+   {
+    "id": "n44",
+    "label": "Is he waiting for you?",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "YES"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "NO"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "YES"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "NO"
+   },
+   {
+    "source": "n5",
+    "target": "n17",
+    "condition": "YES"
+   },
+   {
+    "source": "n5",
+    "target": "n18",
+    "condition": "NO"
+   },
+   {
+    "source": "n6",
+    "target": "n15",
+    "condition": "YES"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "NO"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "YES"
+   },
+   {
+    "source": "n7",
+    "target": "n16",
+    "condition": "NO"
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": "YES"
+   },
+   {
+    "source": "n8",
+    "target": "n12",
+    "condition": "NO"
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": "YES"
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "condition": "NO"
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": "YES"
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "condition": "NO"
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": "YES"
+   },
+   {
+    "source": "n14",
+    "target": "n20",
+    "condition": "NO"
+   },
+   {
+    "source": "n17",
+    "target": "n18",
+    "condition": "NO"
+   },
+   {
+    "source": "n17",
+    "target": "n19",
+    "condition": "YES"
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "condition": "YES"
+   },
+   {
+    "source": "n19",
+    "target": "n21",
+    "condition": "NO"
+   },
+   {
+    "source": "n20",
+    "target": "n21",
+    "condition": "YES"
+   },
+   {
+    "source": "n20",
+    "target": "n22",
+    "condition": "NO"
+   },
+   {
+    "source": "n21",
+    "target": "n22",
+    "condition": "YES"
+   },
+   {
+    "source": "n21",
+    "target": "n23",
+    "condition": "NO"
+   },
+   {
+    "source": "n22",
+    "target": "n23",
+    "condition": "YES"
+   },
+   {
+    "source": "n22",
+    "target": "n24",
+    "condition": "NO"
+   },
+   {
+    "source": "n23",
+    "target": "n24",
+    "condition": "NO"
+   },
+   {
+    "source": "n23",
+    "target": "n25",
+    "condition": "YES"
+   },
+   {
+    "source": "n25",
+    "target": "n26",
+    "condition": "YES"
+   },
+   {
+    "source": "n25",
+    "target": "n27",
+    "condition": "NO"
+   },
+   {
+    "source": "n26",
+    "target": "n28",
+    "condition": "YES"
+   },
+   {
+    "source": "n26",
+    "target": "n29",
+    "condition": "NO"
+   },
+   {
+    "source": "n27",
+    "target": "n28",
+    "condition": "NO"
+   },
+   {
+    "source": "n27",
+    "target": "n29",
+    "condition": "YES"
+   },
+   {
+    "source": "n29",
+    "target": "n30",
+    "condition": "YES"
+   },
+   {
+    "source": "n29",
+    "target": "n31",
+    "condition": "NO"
+   },
+   {
+    "source": "n30",
+    "target": "n31",
+    "condition": "NO"
+   },
+   {
+    "source": "n30",
+    "target": "n32",
+    "condition": "YES"
+   },
+   {
+    "source": "n32",
+    "target": "n33",
+    "condition": "YES"
+   },
+   {
+    "source": "n32",
+    "target": "n34",
+    "condition": "NO"
+   },
+   {
+    "source": "n33",
+    "target": "n34",
+    "condition": "YES"
+   },
+   {
+    "source": "n33",
+    "target": "n35",
+    "condition": "NO"
+   },
+   {
+    "source": "n34",
+    "target": "n35",
+    "condition": "YES"
+   },
+   {
+    "source": "n34",
+    "target": "n36",
+    "condition": "NO"
+   },
+   {
+    "source": "n35",
+    "target": "n36",
+    "condition": "YES"
+   },
+   {
+    "source": "n35",
+    "target": "n37",
+    "condition": "NO"
+   },
+   {
+    "source": "n37",
+    "target": "n38",
+    "condition": "YES"
+   },
+   {
+    "source": "n37",
+    "target": "n39",
+    "condition": "NO"
+   },
+   {
+    "source": "n38",
+    "target": "n40",
+    "condition": "YES"
+   },
+   {
+    "source": "n38",
+    "target": "n39",
+    "condition": "NO"
+   },
+   {
+    "source": "n40",
+    "target": "n41",
+    "condition": "YES"
+   },
+   {
+    "source": "n40",
+    "target": "n42",
+    "condition": "NO"
+   },
+   {
+    "source": "n41",
+    "target": "n42",
+    "condition": "YES"
+   },
+   {
+    "source": "n41",
+    "target": "n43",
+    "condition": "NO"
+   },
+   {
+    "source": "n43",
+    "target": "n44",
+    "condition": "YES"
+   },
+   {
+    "source": "n43",
+    "target": "n42",
+    "condition": "NO"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

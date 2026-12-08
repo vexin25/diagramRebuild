@@ -1,0 +1,148 @@
+{
+ "figure_id": "BM-A0016",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0016.png",
+ "source": {
+  "course_id": "11879",
+  "split": "train",
+  "slide": "11879_012",
+  "slide_path": "images/final_images/11879_012.jpg",
+  "crop_path": "crops/business_management/flowchart/11879_012_r0.png",
+  "bbox_0_1000": [
+   100,
+   208,
+   895,
+   735
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Business/Functional/Technical Requirements",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Test Scenarios",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Test Cases",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Release specific test cases",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Reusable test cases",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Quality Center Reusable Suite",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Test Plan release folder in QC",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Release test cases (Test Lab)",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "\"Re-usable\" version",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Reusable test cases",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Release version",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Prepare"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "Identity"
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": "Upload"
+   },
+   {
+    "source": "n11",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n8",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

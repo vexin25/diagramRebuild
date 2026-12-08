@@ -1,0 +1,133 @@
+{
+ "figure_id": "CS-A0152",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0152.png",
+ "source": {
+  "course_id": "10431",
+  "split": "train",
+  "slide": "10431_031",
+  "slide_path": "images/final_images/10431_031.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/10431_031_r0.png",
+  "bbox_0_1000": [
+   98,
+   178,
+   905,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Operating Unit (OU)",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Items",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Suppliers",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Warehouse",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Purchase Order",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Purchase Items",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Receipts",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": "6"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": "5"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "condition": "4"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "condition": "2"
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": "1 (Start)"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "7"
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": "3"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

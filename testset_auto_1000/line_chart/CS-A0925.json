@@ -1,0 +1,157 @@
+{
+ "figure_id": "CS-A0925",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0925.png",
+ "source": {
+  "course_id": "15955",
+  "split": "train",
+  "slide": "15955_023",
+  "slide_path": "images/final_images/15955_023.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/15955_023_r0.png",
+  "bbox_0_1000": [
+   125,
+   228,
+   815,
+   821
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Maximum Continuous BW (in MHz) Number of non-contiguous channel blocks",
+   "unit": "MHz, blocks"
+  },
+  "series": [
+   {
+    "name": "Maximum Continuous BW (in MHz)",
+    "points": [
+     {
+      "x": "West Springfield",
+      "y": 36
+     },
+     {
+      "x": "Springfield",
+      "y": 36
+     },
+     {
+      "x": "Blandford",
+      "y": 36
+     },
+     {
+      "x": "Palmer",
+      "y": 24
+     },
+     {
+      "x": "Palmer",
+      "y": 18
+     },
+     {
+      "x": "Palmer",
+      "y": 24
+     },
+     {
+      "x": "Palmer",
+      "y": 12
+     },
+     {
+      "x": "Palmer",
+      "y": 12
+     },
+     {
+      "x": "Auburn",
+      "y": 24
+     },
+     {
+      "x": "Framingham",
+      "y": 24
+     },
+     {
+      "x": "Basing",
+      "y": 24
+     }
+    ]
+   },
+   {
+    "name": "Number of non-contiguous channel blocks",
+    "points": [
+     {
+      "x": "West Springfield",
+      "y": 10
+     },
+     {
+      "x": "Springfield",
+      "y": 11
+     },
+     {
+      "x": "Springfield",
+      "y": 13
+     },
+     {
+      "x": "Blandford",
+      "y": 13
+     },
+     {
+      "x": "Blandford",
+      "y": 14
+     },
+     {
+      "x": "Palmer",
+      "y": 15
+     },
+     {
+      "x": "Palmer",
+      "y": 13
+     },
+     {
+      "x": "Palmer",
+      "y": 13
+     },
+     {
+      "x": "Palmer",
+      "y": 14
+     },
+     {
+      "x": "Palmer",
+      "y": 14
+     },
+     {
+      "x": "Auburn",
+      "y": 13
+     },
+     {
+      "x": "Auburn",
+      "y": 14
+     },
+     {
+      "x": "Framingham",
+      "y": 14
+     },
+     {
+      "x": "Framingham",
+      "y": 11
+     },
+     {
+      "x": "Basing",
+      "y": 11
+     },
+     {
+      "x": "Basing",
+      "y": 10
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

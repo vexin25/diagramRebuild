@@ -1,0 +1,123 @@
+{
+ "figure_id": "CS-A0104",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0104.png",
+ "source": {
+  "course_id": "8415",
+  "split": "train",
+  "slide": "8415_022",
+  "slide_path": "images/final_images/8415_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/8415_022_r0.png",
+  "bbox_0_1000": [
+   255,
+   97,
+   745,
+   898
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Developer",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Stash",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Bamboo",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Salt Master",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "server1",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "server2",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "ZooKeeper",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Zoom",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "1 Pushes commit"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "2 Build triggered"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "3 Selects build to deploy"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "4 Tells salt to find matching daemons"
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": "5 Asks for hosts"
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": "6 Return hosts to target"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "7 Runs deploy state"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "7 Runs deploy state"
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": "8 Returns results"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "0 Displays real time status and dependency map"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

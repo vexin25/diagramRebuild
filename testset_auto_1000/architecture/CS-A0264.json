@@ -1,0 +1,90 @@
+{
+ "figure_id": "CS-A0264",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0264.png",
+ "source": {
+  "course_id": "17978",
+  "split": "train",
+  "slide": "17978_033",
+  "slide_path": "images/final_images/17978_033.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/17978_033_r1.png",
+  "bbox_0_1000": [
+   280,
+   326,
+   880,
+   894
+  ]
+ },
+ "typeir": {
+  "title": "ASA 5585 Cluster Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Data Center 1",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Data Center 2",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "2M TCP Conns/sec",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "ASA 5585 8x SSP60 nodes",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "320Gbps EMIX Throughput",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "ASA 5585 8x SSP60 nodes",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "200Gbps Tput HTTP 450B",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Data Center 1",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Data Center 2",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "ASA Cluster Control Link VLAN",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "Application VLAN",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

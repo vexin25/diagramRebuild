@@ -1,0 +1,126 @@
+{
+ "figure_id": "BM-A0957",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0957.png",
+ "source": {
+  "course_id": "14339",
+  "split": "train",
+  "slide": "14339_001",
+  "slide_path": "images/final_images/14339_001.jpg",
+  "crop_path": "crops/business_management/line_chart/14339_001_r0.png",
+  "bbox_0_1000": [
+   120,
+   492,
+   888,
+   867
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "C"
+  },
+  "series": [
+   {
+    "name": "Positive",
+    "points": [
+     {
+      "x": "Apr 6",
+      "y": 0
+     },
+     {
+      "x": "Apr 8",
+      "y": 0
+     },
+     {
+      "x": "Apr 10",
+      "y": 0
+     },
+     {
+      "x": "Apr 12",
+      "y": 0
+     },
+     {
+      "x": "Apr 14",
+      "y": 0
+     },
+     {
+      "x": "Apr 16",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "Negative",
+    "points": [
+     {
+      "x": "Apr 6",
+      "y": 0
+     },
+     {
+      "x": "Apr 8",
+      "y": 0
+     },
+     {
+      "x": "Apr 10",
+      "y": 0
+     },
+     {
+      "x": "Apr 12",
+      "y": 0
+     },
+     {
+      "x": "Apr 14",
+      "y": 0
+     },
+     {
+      "x": "Apr 16",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "All Mentions",
+    "points": [
+     {
+      "x": "Apr 6",
+      "y": 0
+     },
+     {
+      "x": "Apr 8",
+      "y": 0
+     },
+     {
+      "x": "Apr 10",
+      "y": 0
+     },
+     {
+      "x": "Apr 12",
+      "y": 0
+     },
+     {
+      "x": "Apr 14",
+      "y": 0
+     },
+     {
+      "x": "Apr 16",
+      "y": 0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

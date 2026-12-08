@@ -1,0 +1,91 @@
+{
+ "figure_id": "CS-A0735",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0735.png",
+ "source": {
+  "course_id": "14687",
+  "split": "train",
+  "slide": "14687_043",
+  "slide_path": "images/final_images/14687_043.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/14687_043_r0.png",
+  "bbox_0_1000": [
+   142,
+   378,
+   750,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "Features",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Performance (seconds)",
+   "unit": "seconds"
+  },
+  "categories": [
+   "Features",
+   "aspx?noc",
+   "css/features.css",
+   "m/css/print.css",
+   "overview",
+   ".tant-tall-bg.gif",
+   "n-fact-sheet.gif",
+   "ext/swfobject.js",
+   "mtext=Overview",
+   "23679998568",
+   ".aspx?noc",
+   "=V&amp;AQE=1",
+   "islanding_Page_1"
+  ],
+  "series": [
+   {
+    "name": "Series 1",
+    "values": [
+     0.7,
+     0.1,
+     0.15,
+     0.15,
+     0.7,
+     0.8,
+     1.3,
+     1.3,
+     1.5,
+     1.7,
+     1.7,
+     1.7,
+     2.4
+    ]
+   },
+   {
+    "name": "Series 2",
+    "values": [
+     null,
+     0.1,
+     0.15,
+     0.15,
+     0.7,
+     null,
+     null,
+     1.4,
+     null,
+     1.7,
+     null,
+     null,
+     2.5
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

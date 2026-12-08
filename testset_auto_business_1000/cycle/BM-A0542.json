@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0542",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0542.png",
+ "source": {
+  "course_id": "10328",
+  "split": "train",
+  "slide": "10328_028",
+  "slide_path": "images/final_images/10328_028.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/10328_028_r0.png",
+  "bbox_0_1000": [
+   345,
+   285,
+   700,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Start small with a platform to extend.",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": ""
+   },
+   {
+    "id": "n2",
+    "label": ""
+   },
+   {
+    "id": "n3",
+    "label": ""
+   },
+   {
+    "id": "n4",
+    "label": ""
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

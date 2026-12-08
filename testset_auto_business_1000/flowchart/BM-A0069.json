@@ -1,0 +1,93 @@
+{
+ "figure_id": "BM-A0069",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0069.png",
+ "source": {
+  "course_id": "22181",
+  "split": "train",
+  "slide": "22181_003",
+  "slide_path": "images/final_images/22181_003.jpg",
+  "crop_path": "crops/business_management/flowchart/22181_003_r0.png",
+  "bbox_0_1000": [
+   100,
+   162,
+   905,
+   869
+  ]
+ },
+ "typeir": {
+  "title": "Corporate Criterion Analytics Process",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Consumer",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Corporation Business user",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Corporate criterion Analytics Questionnaires, Surveys, statistics, scores, interaction history",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Criterion or Customer Support Alternative (complementary) channel",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Corporate data warehouse Corporate IT infrastructure",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": "1 Corporation provides access to consumers via registration tables"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "2 Submits assessments, evaluations electronically"
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": "via mail or call center"
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": "3 Assessments, electronically"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "Feeds DW with customer satisfaction data"
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "condition": "4 Gets Analytics, KPI reports Enhanced customer information"
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "condition": "Statistics & reports"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "figure_id": "BM-A0227",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0227.png",
+ "source": {
+  "course_id": "18599",
+  "split": "train",
+  "slide": "18599_008",
+  "slide_path": "images/final_images/18599_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18599_008_r0.png",
+  "bbox_0_1000": [
+   148,
+   225,
+   830,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Offsite",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Onsite/Shop",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "internal Tracking and Logging",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Collect and Distribute Messages",
+    "parent": "g2"
+   },
+   {
+    "id": "g5",
+    "label": "external Tracking",
+    "parent": "g2"
+   },
+   {
+    "id": "g6",
+    "label": "process and analyse",
+    "parent": "g2"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Adwords",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Marketplaces",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Affiliates",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Banner",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Visitor Actions",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Order Data",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Logistics",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Service and Operations",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Own Visitor Tracking",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Application Logging",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "RabbitMQ",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "Logstash & Lumberjack",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "webrekit",
+    "group": "g5"
+   },
+   {
+    "id": "n14",
+    "label": "google analytics",
+    "group": "g5"
+   },
+   {
+    "id": "n15",
+    "label": "HDFS",
+    "group": "g6"
+   },
+   {
+    "id": "n16",
+    "label": "Hadoop",
+    "group": "g6"
+   },
+   {
+    "id": "n17",
+    "label": "DWH + BI",
+    "group": "g6"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "g5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g5",
+    "target": "g6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

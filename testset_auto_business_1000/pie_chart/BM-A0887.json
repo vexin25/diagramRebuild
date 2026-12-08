@@ -1,0 +1,46 @@
+{
+ "figure_id": "BM-A0887",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0887.png",
+ "source": {
+  "course_id": "5682",
+  "split": "train",
+  "slide": "5682_007",
+  "slide_path": "images/final_images/5682_007.jpg",
+  "crop_path": "crops/business_management/pie_chart/5682_007_r0.png",
+  "bbox_0_1000": [
+   148,
+   400,
+   460,
+   790
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Expected spend is unchanged",
+    "value": 56
+   },
+   {
+    "label": "Increased expected spend",
+    "value": 31
+   },
+   {
+    "label": "Decreased expected spend",
+    "value": 13
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "figure_id": "BM-A0046",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0046.png",
+ "source": {
+  "course_id": "23722",
+  "split": "train",
+  "slide": "23722_014",
+  "slide_path": "images/final_images/23722_014.jpg",
+  "crop_path": "crops/business_management/flowchart/23722_014_r1.png",
+  "bbox_0_1000": [
+   458,
+   321,
+   826,
+   843
+  ]
+ },
+ "typeir": {
+  "title": "125 Employees",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "New Process",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Purchasing",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Force receiving",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Accounts payable",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Database",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Purchase order"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Goods"
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": "Payment"
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

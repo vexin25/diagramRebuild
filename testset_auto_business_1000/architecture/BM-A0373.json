@@ -1,0 +1,99 @@
+{
+ "figure_id": "BM-A0373",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0373.png",
+ "source": {
+  "course_id": "21310",
+  "split": "train",
+  "slide": "21310_013",
+  "slide_path": "images/final_images/21310_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21310_013_r2.png",
+  "bbox_0_1000": [
+   258,
+   367,
+   915,
+   778
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Avnet Services",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "CloudReady™",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "NetworkPath™",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "VirtualPath®",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "MobilityPath™",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "SecurePath™",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "StoragePath™",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "HealthPath®",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Financ.aPath™",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "RetailPath™",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "EnergyPath™",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "GovPath™",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "figure_id": "BM-A0223",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0223.png",
+ "source": {
+  "course_id": "12305",
+  "split": "train",
+  "slide": "12305_005",
+  "slide_path": "images/final_images/12305_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/12305_005_r0.png",
+  "bbox_0_1000": [
+   352,
+   202,
+   920,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "CommonIT Architecture for Radiology and Cardiology",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Radiology",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Cardiology",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Common IT Network for Radiology and Cardiology",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "ORs",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "ICUs",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "ED",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "HIS",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "RIS",
+    "parent": ""
+   },
+   {
+    "id": "g9",
+    "label": "CWS",
+    "parent": ""
+   },
+   {
+    "id": "g10",
+    "label": "Common Radiology and Cardiology Archive",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "CT",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "MRI",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "NM",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "US",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Radiology Workstations",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "DR/CR",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "X-Ray",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Echo",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Cath Lab",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Cardiology Workstations",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Nuclear Cardiology",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Physician's Office",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Imaging Clinic",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Outpatient Facility",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g10",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g10",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g10",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

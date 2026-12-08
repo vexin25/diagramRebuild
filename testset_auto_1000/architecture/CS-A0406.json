@@ -1,0 +1,137 @@
+{
+ "figure_id": "CS-A0406",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0406.png",
+ "source": {
+  "course_id": "2127",
+  "split": "train",
+  "slide": "2127_005",
+  "slide_path": "images/final_images/2127_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/2127_005_r0.png",
+  "bbox_0_1000": [
+   218,
+   218,
+   781,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "H2O",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "H2O",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Parallel Distributed Processing",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "Deep Learning",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Flow",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Nano Fast Scoring Engine",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "In-Memory Columnar Compression",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Features",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "Outliers",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Cluster",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Classification",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Regression",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Boosting",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Forests",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Solvers",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Ensembles",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Spark",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "hadoop",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "HDFS",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "S3",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "SQL",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "NoSQL",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

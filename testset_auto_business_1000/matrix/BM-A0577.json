@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0577",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0577.png",
+ "source": {
+  "course_id": "24698",
+  "split": "train",
+  "slide": "24698_005",
+  "slide_path": "images/final_images/24698_005.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24698_005_r0.png",
+  "bbox_0_1000": [
+   254,
+   273,
+   731,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Identity\nhow we present\nourselves"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Experience\nwhat it's like to\nwork with us"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "what we're\ngood at\nCapabilities"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "how we behave\nCulture"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

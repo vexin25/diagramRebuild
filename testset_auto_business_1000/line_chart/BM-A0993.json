@@ -1,0 +1,123 @@
+{
+ "figure_id": "BM-A0993",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0993.png",
+ "source": {
+  "course_id": "14622",
+  "split": "train",
+  "slide": "14622_014",
+  "slide_path": "images/final_images/14622_014.jpg",
+  "crop_path": "crops/business_management/line_chart/14622_014_r0.png",
+  "bbox_0_1000": [
+   63,
+   62,
+   425,
+   368
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "blue",
+    "points": [
+     {
+      "x": "2007",
+      "y": 2531029
+     },
+     {
+      "x": "2008",
+      "y": 3417251
+     },
+     {
+      "x": "2009",
+      "y": 3197896
+     },
+     {
+      "x": "2010",
+      "y": 3036913
+     }
+    ]
+   },
+   {
+    "name": "red",
+    "points": [
+     {
+      "x": "2007",
+      "y": 1745
+     },
+     {
+      "x": "2008",
+      "y": 1294827
+     },
+     {
+      "x": "2009",
+      "y": 2531031
+     },
+     {
+      "x": "2010",
+      "y": 3036913
+     }
+    ]
+   },
+   {
+    "name": "green",
+    "points": [
+     {
+      "x": "2007",
+      "y": 1745
+     },
+     {
+      "x": "2008",
+      "y": 1294827
+     },
+     {
+      "x": "2009",
+      "y": 2531031
+     },
+     {
+      "x": "2010",
+      "y": 3036913
+     }
+    ]
+   },
+   {
+    "name": "purple",
+    "points": [
+     {
+      "x": "2007",
+      "y": 1745
+     },
+     {
+      "x": "2008",
+      "y": 1294827
+     },
+     {
+      "x": "2009",
+      "y": 2531031
+     },
+     {
+      "x": "2010",
+      "y": 3036913
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

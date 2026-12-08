@@ -1,0 +1,93 @@
+{
+ "figure_id": "CS-A0086",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0086.png",
+ "source": {
+  "course_id": "20022",
+  "split": "train",
+  "slide": "20022_010",
+  "slide_path": "images/final_images/20022_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/20022_010_r0.png",
+  "bbox_0_1000": [
+   48,
+   292,
+   412,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Curate",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Enrich",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Segment",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Rank\n(within segments)",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Enrich",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Rank",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Enrich",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Suggest",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

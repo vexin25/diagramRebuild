@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0561",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0561.png",
+ "source": {
+  "course_id": "11585",
+  "split": "train",
+  "slide": "11585_040",
+  "slide_path": "images/final_images/11585_040.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11585_040_r0.png",
+  "bbox_0_1000": [
+   218,
+   210,
+   795,
+   868
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Quantifiable",
+   "high": "Qualifiable"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Non-Functional",
+   "high": "Functional"
+  },
+  "row_labels": [
+   "Functional",
+   "Non-Functional"
+  ],
+  "col_labels": [
+   "Quantifiable",
+   "Qualifiable"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "finding knowledge +30% finding expertise +15% travel costs -20% time to market -20%"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "successful innovation +15% more effective hiring N/A visibility into operations N/A"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "lower OpEx -10% customer retention +10% revenue +10% profit growth +26%"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "customer satisfaction +18% worker satisfaction +20% breaking down silos N/A better competitiveness N/A"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

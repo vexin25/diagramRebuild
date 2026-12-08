@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0778",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0778.png",
+ "source": {
+  "course_id": "5593",
+  "split": "train",
+  "slide": "5593_009",
+  "slide_path": "images/final_images/5593_009.jpg",
+  "crop_path": "crops/business_management/bar_chart/5593_009_r3.png",
+  "bbox_0_1000": [
+   258,
+   642,
+   480,
+   865
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "Publisher Type",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Ad Length",
+   "unit": ""
+  },
+  "categories": [
+   "Broadcast",
+   "Other"
+  ],
+  "series": [
+   {
+    "name": "15\"",
+    "values": [
+     0.3,
+     0.5
+    ]
+   },
+   {
+    "name": "30\"",
+    "values": [
+     0.4,
+     0.4
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

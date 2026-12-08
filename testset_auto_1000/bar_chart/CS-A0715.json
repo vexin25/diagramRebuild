@@ -1,0 +1,107 @@
+{
+ "figure_id": "CS-A0715",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0715.png",
+ "source": {
+  "course_id": "10792",
+  "split": "train",
+  "slide": "10792_021",
+  "slide_path": "images/final_images/10792_021.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/10792_021_r0.png",
+  "bbox_0_1000": [
+   130,
+   275,
+   770,
+   465
+  ]
+ },
+ "typeir": {
+  "title": "Average Query Latency",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Full",
+   "L400",
+   "L200",
+   "L100",
+   "L10",
+   "L1",
+   "SL400SL200SL100SL10",
+   "SL1",
+   "AND"
+  ],
+  "series": [
+   {
+    "name": "Series 1",
+    "values": [
+     283,
+     null,
+     null,
+     120,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Series 2",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     90.7,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Series 3",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     42.2,
+     null
+    ]
+   },
+   {
+    "name": "Series 4",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     47.8
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

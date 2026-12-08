@@ -1,0 +1,82 @@
+{
+ "figure_id": "BM-A0732",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0732.png",
+ "source": {
+  "course_id": "16728",
+  "split": "train",
+  "slide": "16728_052",
+  "slide_path": "images/final_images/16728_052.jpg",
+  "crop_path": "crops/business_management/bar_chart/16728_052_r0.png",
+  "bbox_0_1000": [
+   100,
+   250,
+   800,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Relative Comparison",
+   "unit": "% (implied by axis labels)"
+  },
+  "categories": [
+   "A. Grid Energy",
+   "B. ClimateSmart",
+   "C. PV purchase",
+   "D. PV lease"
+  ],
+  "series": [
+   {
+    "name": "NPV",
+    "values": [
+     80.0,
+     75.0,
+     25.0,
+     90.0
+    ]
+   },
+   {
+    "name": "IRR",
+    "values": [
+     95.0,
+     90.0,
+     5.0,
+     65.0
+    ]
+   },
+   {
+    "name": "Capit",
+    "values": [
+     5.0,
+     5.0,
+     95.0,
+     10.0
+    ]
+   },
+   {
+    "name": "Payb",
+    "values": [
+     10.0,
+     8.0,
+     90.0,
+     8.0
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

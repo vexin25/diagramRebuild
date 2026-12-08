@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0011",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0011.png",
+ "source": {
+  "course_id": "21710",
+  "split": "train",
+  "slide": "21710_023",
+  "slide_path": "images/final_images/21710_023.jpg",
+  "crop_path": "crops/business_management/flowchart/21710_023_r1.png",
+  "bbox_0_1000": [
+   178,
+   620,
+   875,
+   856
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Customer Discovery",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Customer Validation",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Customer Creation",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Company Building",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "stop"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "stop"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "stop"
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

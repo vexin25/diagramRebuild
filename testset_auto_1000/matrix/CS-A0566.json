@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0566",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0566.png",
+ "source": {
+  "course_id": "21471",
+  "split": "train",
+  "slide": "21471_013",
+  "slide_path": "images/final_images/21471_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/21471_013_r2.png",
+  "bbox_0_1000": [
+   158,
+   675,
+   400,
+   948
+  ]
+ },
+ "typeir": {
+  "title": "ECM",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Document Capture"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Document and Records Management"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Workflow"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Archive"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0576",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0576.png",
+ "source": {
+  "course_id": "2171",
+  "split": "train",
+  "slide": "2171_055",
+  "slide_path": "images/final_images/2171_055.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2171_055_r0.png",
+  "bbox_0_1000": [
+   283,
+   348,
+   968,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "consciousness",
+   "low": "(-)",
+   "high": "(+)"
+  },
+  "y_axis": {
+   "label": "ability",
+   "low": "(-)",
+   "high": "(+)"
+  },
+  "row_labels": [
+   "(+)",
+   "(-)"
+  ],
+  "col_labels": [
+   "(-)",
+   "(+)"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "unconscious ability"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "conscious ability"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "unconscious inability"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "conscious inability"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

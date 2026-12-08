@@ -1,0 +1,143 @@
+{
+ "figure_id": "BM-A0049",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0049.png",
+ "source": {
+  "course_id": "16642",
+  "split": "train",
+  "slide": "16642_018",
+  "slide_path": "images/final_images/16642_018.jpg",
+  "crop_path": "crops/business_management/flowchart/16642_018_r0.png",
+  "bbox_0_1000": [
+   10,
+   258,
+   950,
+   903
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Where",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Facebook",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Linkedin",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Twitter",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Wordpress Blog",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Picasa Web Albums",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "What",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Jobs",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Events",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Thought leadership",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Awards",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Media Ads",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Pictures",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "News/PR",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Who",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Recruiting",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Marketing",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Communications",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "PR",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "Ambassadors",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n15",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "figure_id": "BM-A0802",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0802.png",
+ "source": {
+  "course_id": "6925",
+  "split": "train",
+  "slide": "6925_101",
+  "slide_path": "images/final_images/6925_101.jpg",
+  "crop_path": "crops/business_management/pie_chart/6925_101_r2.png",
+  "bbox_0_1000": [
+   624,
+   162,
+   727,
+   348
+  ]
+ },
+ "typeir": {
+  "title": "INDIA",
+  "kind": "donut",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "",
+    "value": 37.0
+   },
+   {
+    "label": "",
+    "value": 26.0
+   },
+   {
+    "label": "",
+    "value": 24.0
+   },
+   {
+    "label": "",
+    "value": 13.0
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100.0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

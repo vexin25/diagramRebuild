@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0121",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0121.png",
+ "source": {
+  "course_id": "12095",
+  "split": "train",
+  "slide": "12095_025",
+  "slide_path": "images/final_images/12095_025.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/12095_025_r1.png",
+  "bbox_0_1000": [
+   28,
+   528,
+   920,
+   648
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Which functionality is important?",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "What type of content is required?",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Which privacy settings are needed?",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Is it important to export or import data?",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Budget of the task.",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

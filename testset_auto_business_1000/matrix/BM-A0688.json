@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0688",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0688.png",
+ "source": {
+  "course_id": "23815",
+  "split": "train",
+  "slide": "23815_006",
+  "slide_path": "images/final_images/23815_006.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/23815_006_r0.png",
+  "bbox_0_1000": [
+   225,
+   278,
+   812,
+   901
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Customers",
+   "high": "Enthusiasts"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Remixers",
+   "high": "Creators"
+  },
+  "row_labels": [
+   "Creators",
+   "Remixers"
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Creators\nProduction metadata"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Enthusiasts\nAttention Metadata"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Remixers\nUsage metadata"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Customers\nDescriptive Metadata"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

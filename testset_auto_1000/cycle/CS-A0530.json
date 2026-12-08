@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0530",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0530.png",
+ "source": {
+  "course_id": "10057",
+  "split": "train",
+  "slide": "10057_022",
+  "slide_path": "images/final_images/10057_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/10057_022_r0.png",
+  "bbox_0_1000": [
+   262,
+   192,
+   715,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "CONTROL"
+   },
+   {
+    "id": "n2",
+    "label": "DEFINE"
+   },
+   {
+    "id": "n3",
+    "label": "DISCOVER"
+   },
+   {
+    "id": "n4",
+    "label": "DESIGN"
+   },
+   {
+    "id": "n5",
+    "label": "EXECUTE"
+   },
+   {
+    "id": "n6",
+    "label": "EVALUATE"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

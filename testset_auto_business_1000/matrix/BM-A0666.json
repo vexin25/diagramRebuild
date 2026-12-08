@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0666",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0666.png",
+ "source": {
+  "course_id": "25263",
+  "split": "val",
+  "slide": "25263_009",
+  "slide_path": "images/final_images/25263_009.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/25263_009_r0.png",
+  "bbox_0_1000": [
+   130,
+   202,
+   650,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Overall satisfaction",
+   "low": "Below average",
+   "high": "over average"
+  },
+  "y_axis": {
+   "label": "Motivation index",
+   "low": "Below average",
+   "high": "over average"
+  },
+  "row_labels": [
+   "over average",
+   "Below average"
+  ],
+  "col_labels": [
+   "Below average",
+   "over average"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "24% 21%"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "7% 22%"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "26%"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

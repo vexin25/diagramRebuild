@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0188",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0188.png",
+ "source": {
+  "course_id": "19281",
+  "split": "train",
+  "slide": "19281_042",
+  "slide_path": "images/final_images/19281_042.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/19281_042_r2.png",
+  "bbox_0_1000": [
+   395,
+   120,
+   665,
+   195
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Top",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "A",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "B",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "C",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

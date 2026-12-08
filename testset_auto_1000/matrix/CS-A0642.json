@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0642",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0642.png",
+ "source": {
+  "course_id": "10297",
+  "split": "train",
+  "slide": "10297_004",
+  "slide_path": "images/final_images/10297_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/10297_004_r1.png",
+  "bbox_0_1000": [
+   560,
+   348,
+   920,
+   648
+  ]
+ },
+ "typeir": {
+  "title": "The SDN Framework For Highly Automated Networks",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "ABSTRACTION"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "AUTOMATION"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "CONTROL"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "VISIBILITY"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

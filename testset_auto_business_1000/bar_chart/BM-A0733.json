@@ -1,0 +1,97 @@
+{
+ "figure_id": "BM-A0733",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0733.png",
+ "source": {
+  "course_id": "20333",
+  "split": "train",
+  "slide": "20333_002",
+  "slide_path": "images/final_images/20333_002.jpg",
+  "crop_path": "crops/business_management/bar_chart/20333_002_r0.png",
+  "bbox_0_1000": [
+   483,
+   307,
+   940,
+   621
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": "year"
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "$"
+  },
+  "categories": [
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018"
+  ],
+  "series": [
+   {
+    "name": "Actual",
+    "values": [
+     1.9,
+     1.9,
+     1.9,
+     2.2,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Projected",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     2.4,
+     2.6,
+     2.7,
+     2.8,
+     3.0,
+     3.2,
+     3.4,
+     3.6,
+     3.9,
+     4.2,
+     4.5
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

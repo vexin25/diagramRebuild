@@ -1,0 +1,231 @@
+{
+ "figure_id": "BM-A0225",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0225.png",
+ "source": {
+  "course_id": "1268",
+  "split": "train",
+  "slide": "1268_014",
+  "slide_path": "images/final_images/1268_014.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1268_014_r1.png",
+  "bbox_0_1000": [
+   60,
+   200,
+   940,
+   980
+  ]
+ },
+ "typeir": {
+  "title": "Vector",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Suppliers",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Consolidators",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Shippers",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Airline Caterers",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Packing Deboarding",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Aircraft Delivery Cleaning",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "In-Flight Management",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Onboard Sales & Coms",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Personal / Account Management",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Airline HQ SUPER USER",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Concessionaire SUPER USER",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Outsource In-Flight SUPER USER",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "vPDS",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "vOMS",
+    "group": "g1"
+   },
+   {
+    "id": "n15",
+    "label": "vWMS",
+    "group": "g1"
+   },
+   {
+    "id": "n16",
+    "label": "vPOS",
+    "group": "g1"
+   },
+   {
+    "id": "n17",
+    "label": "vPOS Control",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

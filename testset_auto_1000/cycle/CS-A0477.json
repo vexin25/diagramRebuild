@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0477",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0477.png",
+ "source": {
+  "course_id": "21838",
+  "split": "train",
+  "slide": "21838_002",
+  "slide_path": "images/final_images/21838_002.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/21838_002_r0.png",
+  "bbox_0_1000": [
+   230,
+   230,
+   760,
+   770
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Information security",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Assessment"
+   },
+   {
+    "id": "n2",
+    "label": "Audit"
+   },
+   {
+    "id": "n3",
+    "label": "Training"
+   },
+   {
+    "id": "n4",
+    "label": "Implementation"
+   },
+   {
+    "id": "n5",
+    "label": "Policy"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

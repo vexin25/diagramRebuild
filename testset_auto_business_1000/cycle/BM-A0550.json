@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0550",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0550.png",
+ "source": {
+  "course_id": "6519",
+  "split": "train",
+  "slide": "6519_004",
+  "slide_path": "images/final_images/6519_004.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/6519_004_r0.png",
+  "bbox_0_1000": [
+   158,
+   292,
+   826,
+   713
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "EXPERIMENT",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Hypothesis"
+   },
+   {
+    "id": "n2",
+    "label": "Brainstorm Concepts"
+   },
+   {
+    "id": "n3",
+    "label": "Prioritize Insight"
+   },
+   {
+    "id": "n4",
+    "label": "Research Observe"
+   },
+   {
+    "id": "n5",
+    "label": "Clear Need"
+   },
+   {
+    "id": "n6",
+    "label": "Revise Hypothesis"
+   },
+   {
+    "id": "n7",
+    "label": "NEW IDEAS"
+   },
+   {
+    "id": "n8",
+    "label": "FEEDBACK"
+   },
+   {
+    "id": "n9",
+    "label": "EXPLORE"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

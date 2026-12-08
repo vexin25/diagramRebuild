@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0676",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0676.png",
+ "source": {
+  "course_id": "3672",
+  "split": "train",
+  "slide": "3672_013",
+  "slide_path": "images/final_images/3672_013.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/3672_013_r0.png",
+  "bbox_0_1000": [
+   63,
+   202,
+   830,
+   821
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "Importance of User Need",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Opportunity"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Competitive Market"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Not Worth Going After"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

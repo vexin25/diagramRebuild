@@ -1,0 +1,183 @@
+{
+ "figure_id": "CS-A0013",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0013.png",
+ "source": {
+  "course_id": "12217",
+  "split": "train",
+  "slide": "12217_029",
+  "slide_path": "images/final_images/12217_029.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/12217_029_r0.png",
+  "bbox_0_1000": [
+   115,
+   158,
+   878,
+   751
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Dig Pole Hole",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Pole Hole Digger",
+    "shape": "data"
+   },
+   {
+    "id": "n3",
+    "label": "Pole Hole Worker",
+    "shape": "data"
+   },
+   {
+    "id": "n4",
+    "label": "Install Pole",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Utility Pole",
+    "shape": "data"
+   },
+   {
+    "id": "n6",
+    "label": "Pole installer",
+    "shape": "data"
+   },
+   {
+    "id": "n7",
+    "label": "Installer Worker",
+    "shape": "data"
+   },
+   {
+    "id": "n8",
+    "label": "Install Transformer",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Transformer",
+    "shape": "data"
+   },
+   {
+    "id": "n10",
+    "label": "Pull Cable",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Cable",
+    "shape": "data"
+   },
+   {
+    "id": "n12",
+    "label": "Cable Puller",
+    "shape": "data"
+   },
+   {
+    "id": "n13",
+    "label": "Cable Worker",
+    "shape": "data"
+   },
+   {
+    "id": "n14",
+    "label": "Test",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Tester",
+    "shape": "data"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

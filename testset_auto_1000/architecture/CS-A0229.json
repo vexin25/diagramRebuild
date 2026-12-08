@@ -1,0 +1,270 @@
+{
+ "figure_id": "CS-A0229",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0229.png",
+ "source": {
+  "course_id": "20978",
+  "split": "train",
+  "slide": "20978_009",
+  "slide_path": "images/final_images/20978_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/20978_009_r0.png",
+  "bbox_0_1000": [
+   468,
+   235,
+   905,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "Runtime for OpenStack",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "NFV Management and Orchestration",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Virtualization Layer",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Hardware resources",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application Information",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "OSS/BSS",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Service, VNF and Infrastructure Description",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Orchestrator",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Solver Scheduler",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "EMS 1",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "EMS 2",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "EMS 3",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "VNF 1",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "VNF 2",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "VNF 3",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Virtual Computing",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Virtual Storage",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Virtual Network",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "openstack",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Computing Hardware",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Storage Hardware",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "Network Hardware",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "Os-Ma",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "Se-Ma",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "Or-VnfM",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n15",
+    "label": "VnfM-Vnf",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "VnfM-EMS",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "VnfM-EMS",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "VnfM-EMS",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "label": "VnfM-Vnf",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "label": "VnfM-Vnf",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "VnfM-Vnf",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n12",
+    "label": "NF-Vi",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n13",
+    "label": "NF-Vi",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "label": "NF-Vi",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n15",
+    "label": "Or-Vi",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "figure_id": "CS-A0302",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0302.png",
+ "source": {
+  "course_id": "7093",
+  "split": "train",
+  "slide": "7093_003",
+  "slide_path": "images/final_images/7093_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7093_003_r0.png",
+  "bbox_0_1000": [
+   95,
+   68,
+   882,
+   668
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Bob's repos",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Alice's repos",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Dave's repos",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "build repos",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Build Server",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "add\nremove\nupdate\nlog\ncommit\ndiff\nmerge\n...",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "push\npull",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "push\npull",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "push\npull",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "push pull",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "push pull",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "push pull",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

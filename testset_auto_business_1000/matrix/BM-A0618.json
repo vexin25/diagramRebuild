@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0618",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0618.png",
+ "source": {
+  "course_id": "11288",
+  "split": "train",
+  "slide": "11288_057",
+  "slide_path": "images/final_images/11288_057.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11288_057_r0.png",
+  "bbox_0_1000": [
+   282,
+   142,
+   825,
+   907
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "PLAYERS",
+   "low": "",
+   "high": "PLAYERS"
+  },
+  "y_axis": {
+   "label": "ACTING",
+   "low": "",
+   "high": "ACTING"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "RESS\nCustomize\nBuild\nPurchase\nDecorate\nChoose\nDesign\nLayout\nDress up\nShow off"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "COMPETE\nFace\nWin\nChallenge\nPass\nShow off (achievement)\nBrag\nBeat\nCompare"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "ORE\nComplete\nView\nRead\nSearch\nCurate\nCollect\nVote\nRate\nReview"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "COLLABORAT\nComment\nHelp\nGin\nGreet\nLike\nGive\nExchange\nJoin\nTrade\nShare"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

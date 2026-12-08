@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0468",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0468.png",
+ "source": {
+  "course_id": "6300",
+  "split": "train",
+  "slide": "6300_000",
+  "slide_path": "images/final_images/6300_000.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/6300_000_r0.png",
+  "bbox_0_1000": [
+   63,
+   152,
+   945,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "App Downloads",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "App Downloads"
+   },
+   {
+    "id": "n2",
+    "label": "App Rankings"
+   },
+   {
+    "id": "n3",
+    "label": "ASO keywords\nFREE organic traffic from\napp store search"
+   },
+   {
+    "id": "n4",
+    "label": "ASO on-page\nConversions"
+   },
+   {
+    "id": "n5",
+    "label": "Inbound traffic: paid\nads, PR and etc."
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

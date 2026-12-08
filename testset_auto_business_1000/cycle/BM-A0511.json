@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0511",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0511.png",
+ "source": {
+  "course_id": "2945",
+  "split": "train",
+  "slide": "2945_034",
+  "slide_path": "images/final_images/2945_034.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/2945_034_r0.png",
+  "bbox_0_1000": [
+   73,
+   292,
+   448,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "OODA Loop",
+  "center_label": "OODA Loop",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "O: Observe"
+   },
+   {
+    "id": "n2",
+    "label": "O: Orient"
+   },
+   {
+    "id": "n3",
+    "label": "D: Decide"
+   },
+   {
+    "id": "n4",
+    "label": "A: Act"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "figure_id": "BM-A0626",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0626.png",
+ "source": {
+  "course_id": "13355",
+  "split": "train",
+  "slide": "13355_007",
+  "slide_path": "images/final_images/13355_007.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/13355_007_r0.png",
+  "bbox_0_1000": [
+   212,
+   295,
+   905,
+   795
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [],
+  "col_labels": [],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Blue Ocean (Value Innovation) Model"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Sweet Spot Model"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Luxury Spot (Differentiated/ Sustaining- [R]evolutionary) Model"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Disruption Spot/Lean (Disruptive Innovation) Model"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Oasis ('Stuck-in-the-middle') Model"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Volcano Model"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Green Ocean Model"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "No-Man's-Island Model"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Red Ocean Model"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

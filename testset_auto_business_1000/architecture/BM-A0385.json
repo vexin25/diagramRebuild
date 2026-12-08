@@ -1,0 +1,201 @@
+{
+ "figure_id": "BM-A0385",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0385.png",
+ "source": {
+  "course_id": "5120",
+  "split": "train",
+  "slide": "5120_016",
+  "slide_path": "images/final_images/5120_016.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5120_016_r0.png",
+  "bbox_0_1000": [
+   145,
+   312,
+   865,
+   770
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "organization",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Centralized Communication Platform",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "customer",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "CRM",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Order",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Bill",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Help",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "interactive",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "e-mail",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "print",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "sms",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "mobile",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

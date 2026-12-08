@@ -1,0 +1,80 @@
+{
+ "figure_id": "CS-A0914",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0914.png",
+ "source": {
+  "course_id": "24751",
+  "split": "train",
+  "slide": "24751_123",
+  "slide_path": "images/final_images/24751_123.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/24751_123_r0.png",
+  "bbox_0_1000": [
+   312,
+   63,
+   862,
+   192
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Order of Matrix",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "sU"
+  },
+  "series": [
+   {
+    "name": "Core2 Quad",
+    "points": [
+     {
+      "x": "64",
+      "y": 0
+     },
+     {
+      "x": "128",
+      "y": 0
+     },
+     {
+      "x": "256",
+      "y": 0
+     },
+     {
+      "x": "512",
+      "y": 0
+     },
+     {
+      "x": "1024",
+      "y": 0
+     },
+     {
+      "x": "2048",
+      "y": 0
+     },
+     {
+      "x": "4096",
+      "y": 0
+     },
+     {
+      "x": "8192",
+      "y": 0
+     },
+     {
+      "x": "16384",
+      "y": 0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

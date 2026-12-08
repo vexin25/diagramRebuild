@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0090",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0090.png",
+ "source": {
+  "course_id": "14775",
+  "split": "train",
+  "slide": "14775_008",
+  "slide_path": "images/final_images/14775_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/14775_008_r1.png",
+  "bbox_0_1000": [
+   468,
+   258,
+   920,
+   588
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Generate random strings\n0 0 0\n1 0 0\n1 0 1\n...",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "1011\n2000",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "1011\n2000",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "1101",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "1000",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "No (Accept)"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "Yes (Reject)"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

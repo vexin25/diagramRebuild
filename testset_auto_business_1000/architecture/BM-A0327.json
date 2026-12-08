@@ -1,0 +1,130 @@
+{
+ "figure_id": "BM-A0327",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0327.png",
+ "source": {
+  "course_id": "11238",
+  "split": "train",
+  "slide": "11238_007",
+  "slide_path": "images/final_images/11238_007.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11238_007_r0.png",
+  "bbox_0_1000": [
+   78,
+   382,
+   920,
+   905
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Campaign Management",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business rules",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Scoring models",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Analytical Environment",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Algolytics: Analytical data marts + SNA variables",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Customers Data Warehouse",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Retention",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Up-sell\nCross-sell",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Acquisition\n(member gets\nmember, saturation\nconversion)",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Credit scoring\nDebt\ncollection\nFraud scoring",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Customer\nExperience\nManagement ent\n(customer loyalty\n& satisfaction)",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g5",
+    "target": "g6",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

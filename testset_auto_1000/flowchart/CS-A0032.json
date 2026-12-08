@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0032",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0032.png",
+ "source": {
+  "course_id": "18483",
+  "split": "train",
+  "slide": "18483_008",
+  "slide_path": "images/final_images/18483_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/18483_008_r0.png",
+  "bbox_0_1000": [
+   248,
+   317,
+   905,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Training Documents",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Preprocessing",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Tf-Idf Calculator",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Retrieved Information",
+    "shape": "data"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

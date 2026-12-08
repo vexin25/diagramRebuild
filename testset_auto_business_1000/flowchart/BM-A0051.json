@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0051",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0051.png",
+ "source": {
+  "course_id": "19023",
+  "split": "train",
+  "slide": "19023_016",
+  "slide_path": "images/final_images/19023_016.jpg",
+  "crop_path": "crops/business_management/flowchart/19023_016_r0.png",
+  "bbox_0_1000": [
+   555,
+   342,
+   868,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "STRATEGIC & TACTICAL PLANNING",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "CORPORATE STRATEGIC CONCERNS",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "CORPORATE INFORMATION DATABASES",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "CORPORATE RESEARCH RESULTS",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "CORPORATE STRATEGIC PLAN",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "DEPARTMENT STRATEGIC PLANS",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "DEPARTMENT TACTICAL PLANS",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "REFLEX ON INVESTMENT TECHNOLOGY IMPLEMENTATION ORGANIZATION EFFICIENCIES VALUE ADDED SERVICE CUSTOMER & PUBLIC PERCEPTION",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

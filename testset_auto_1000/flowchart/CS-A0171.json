@@ -1,0 +1,93 @@
+{
+ "figure_id": "CS-A0171",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0171.png",
+ "source": {
+  "course_id": "8643",
+  "split": "train",
+  "slide": "8643_051",
+  "slide_path": "images/final_images/8643_051.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/8643_051_r0.png",
+  "bbox_0_1000": [
+   113,
+   255,
+   885,
+   400
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Input: Moving Objects",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Temporal Contrast Detection",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Orientation Detection",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Feature Representation",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "2D - WIA Selection (SAC)",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Soft State Machine (SSM)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": "top-down attentional feedback"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

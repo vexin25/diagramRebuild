@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0646",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0646.png",
+ "source": {
+  "course_id": "3732",
+  "split": "train",
+  "slide": "3732_004",
+  "slide_path": "images/final_images/3732_004.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/3732_004_r0.png",
+  "bbox_0_1000": [
+   285,
+   178,
+   752,
+   812
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Challenger\nGreen Supply Chains\nPredictive analytics\nNew Channels for Last-mile Delivery"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Visionary\nConnectivity - Big Data and the Internet\n3D Printing\nAutomation"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Niche Player"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Game-changer\nMobile Technology"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

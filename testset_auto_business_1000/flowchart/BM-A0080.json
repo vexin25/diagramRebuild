@@ -1,0 +1,113 @@
+{
+ "figure_id": "BM-A0080",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0080.png",
+ "source": {
+  "course_id": "14414",
+  "split": "train",
+  "slide": "14414_033",
+  "slide_path": "images/final_images/14414_033.jpg",
+  "crop_path": "crops/business_management/flowchart/14414_033_r0.png",
+  "bbox_0_1000": [
+   63,
+   225,
+   930,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Open Account",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Register",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Registration Process",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Sign in",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Forget Password",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Change Password",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Account Selection",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "44%"
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": "56%"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "condition": "55% (24% of Total)"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "83% (46% of Total)"
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": "30% (14% of Total)"
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "80% (26% of Total)"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

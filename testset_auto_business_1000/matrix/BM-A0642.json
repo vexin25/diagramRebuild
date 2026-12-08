@@ -1,0 +1,100 @@
+{
+ "figure_id": "BM-A0642",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0642.png",
+ "source": {
+  "course_id": "21688",
+  "split": "train",
+  "slide": "21688_046",
+  "slide_path": "images/final_images/21688_046.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/21688_046_r0.png",
+  "bbox_0_1000": [
+   130,
+   241,
+   915,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   "Internal",
+   "External"
+  ],
+  "col_labels": [
+   "",
+   "Things to leverage",
+   "Things to mitigate"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Things to leverage"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Things to mitigate"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Internal"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Strengths\n• High international brand awareness\n• High ROIC (35%) to sustain constant new store investment\n• Diversified brand portfolio with high growth potential\n• Strategic partnerships with high profile designers\n• Sales stronghold in Western Europe\n• Top 12 organic brand – focus on green initiatives\n• Consistent customer experience and uniform branding across all markets\n• Lease locations to enable flexibility\n• Experienced, talented employee pool"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Weaknesses\n• Weak position in high-growth Asia Pacific markets\n• Lack of integration across offline and online channels\n• Product cycles that are 5x longer than best-in-class benchmarks\n• Lack of coordination in competitor identification\n• Lack of recruiting strategy for business students"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "External"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "Opportunities\n• Trends of trading up and trading down – disappearance of the middle market\n• Growing importance of expression and individuality in clothing choice\n• Growing popularity of e-commerce and online brand interaction\n• Demand for innovation in product dev’t\n• High growth in menswear and accessories\n• High growth in Asia-Pacific markets\n• Growing trend for sustainable products"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Threats\n• Low switching costs and low brand loyalty in retail industry\n• Mature to declining growth in Western Europe and North American markets\n• Vertical integration of competitors decreases their lead time and cost pressure\n• Barriers to entry are low for new designers"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

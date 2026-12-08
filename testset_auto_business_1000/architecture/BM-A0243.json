@@ -1,0 +1,131 @@
+{
+ "figure_id": "BM-A0243",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0243.png",
+ "source": {
+  "course_id": "13556",
+  "split": "train",
+  "slide": "13556_014",
+  "slide_path": "images/final_images/13556_014.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/13556_014_r0.png",
+  "bbox_0_1000": [
+   10,
+   107,
+   988,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Other GDS Systems",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "API.PRAKRITI.IN",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "PLUG & PLAY MODULE FOR AFFILIATES",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "HOTEL BOOKING",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "FIXED TOUR WITH HOTEL CUSTOMIZATION",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "T2 WEBSITES",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "SUNTRAVEL",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "OTHERS",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

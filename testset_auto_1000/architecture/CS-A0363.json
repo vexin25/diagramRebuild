@@ -1,0 +1,59 @@
+{
+ "figure_id": "CS-A0363",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0363.png",
+ "source": {
+  "course_id": "987",
+  "split": "train",
+  "slide": "987_003",
+  "slide_path": "images/final_images/987_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/987_003_r0.png",
+  "bbox_0_1000": [
+   83,
+   270,
+   895,
+   545
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Client Browser",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Internet or WAN",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Web Server",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Page Delivery Time",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Page Delivery Time",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

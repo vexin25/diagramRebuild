@@ -1,0 +1,116 @@
+{
+ "figure_id": "CS-A0380",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0380.png",
+ "source": {
+  "course_id": "12725",
+  "split": "train",
+  "slide": "12725_010",
+  "slide_path": "images/final_images/12725_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12725_010_r2.png",
+  "bbox_0_1000": [
+   688,
+   188,
+   988,
+   581
+  ]
+ },
+ "typeir": {
+  "title": "Hybrid SON",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Hybrid SON",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "RAN self-optimization",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SON O&M",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "SON",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "SON",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "SON",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "SON",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "High level network tuning",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "High level network tuning",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "High level network tuning",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "High level KPIs, Counter, KPIs",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "High level KPIs, Counter, KPIs",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "label": "High level KPIs, Counter, KPIs",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "High level SON policies, KPIs, specific settings",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

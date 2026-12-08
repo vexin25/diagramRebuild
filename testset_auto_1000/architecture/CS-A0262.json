@@ -1,0 +1,141 @@
+{
+ "figure_id": "CS-A0262",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0262.png",
+ "source": {
+  "course_id": "6064",
+  "split": "train",
+  "slide": "6064_040",
+  "slide_path": "images/final_images/6064_040.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6064_040_r1.png",
+  "bbox_0_1000": [
+   428,
+   118,
+   650,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Encoder",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Code layer",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Decoder",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Input Image",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "2000",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "1000",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "500",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "30",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "500",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "1000",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "2000",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Output Image",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "W1",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "W2",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "W3",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "W4",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "W4^T",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "W3^T",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "W2^T",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "W1^T",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

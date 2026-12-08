@@ -1,0 +1,87 @@
+{
+ "figure_id": "CS-A0285",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0285.png",
+ "source": {
+  "course_id": "6210",
+  "split": "train",
+  "slide": "6210_027",
+  "slide_path": "images/final_images/6210_027.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6210_027_r0.png",
+  "bbox_0_1000": [
+   258,
+   217,
+   738,
+   586
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "(embedded) device",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "interfaces",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "microcontroller (memory)",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "location module",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "user interface",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "communication module",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "figure_id": "BM-A0381",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0381.png",
+ "source": {
+  "course_id": "11994",
+  "split": "train",
+  "slide": "11994_001",
+  "slide_path": "images/final_images/11994_001.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11994_001_r0.png",
+  "bbox_0_1000": [
+   132,
+   357,
+   855,
+   694
+  ]
+ },
+ "typeir": {
+  "title": "COMARCH SFA Integration Architecture",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Mobile Sales Force",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Online Sales Support",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Online Distribution",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "COMARCH SFA",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Integration with Producer ERP systems",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Integration with Producer ERP systems",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Integration with the Distributor ERP systems",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "figure_id": "BM-A0237",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0237.png",
+ "source": {
+  "course_id": "9874",
+  "split": "train",
+  "slide": "9874_013",
+  "slide_path": "images/final_images/9874_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/9874_013_r0.png",
+  "bbox_0_1000": [
+   128,
+   25,
+   892,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "Telco Next-gen Platform",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Brands",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Publishers",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "3rd Party VARs",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Ad Agencies",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "eTailers",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Reporting",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Targeting Engine",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Carrier Shared Services",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "User Profiles",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Advertising Engine",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Content Engine",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "Consumer",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Device",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Platform",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

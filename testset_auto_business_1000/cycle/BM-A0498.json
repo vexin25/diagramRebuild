@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0498",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0498.png",
+ "source": {
+  "course_id": "11780",
+  "split": "train",
+  "slide": "11780_009",
+  "slide_path": "images/final_images/11780_009.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11780_009_r0.png",
+  "bbox_0_1000": [
+   178,
+   448,
+   452,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "6σ",
+  "center_label": "6σ",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Define"
+   },
+   {
+    "id": "n2",
+    "label": "Measure"
+   },
+   {
+    "id": "n3",
+    "label": "Analyze"
+   },
+   {
+    "id": "n4",
+    "label": "Improve"
+   },
+   {
+    "id": "n5",
+    "label": "Control"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

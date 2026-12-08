@@ -1,0 +1,148 @@
+{
+ "figure_id": "BM-A0198",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0198.png",
+ "source": {
+  "course_id": "15646",
+  "split": "train",
+  "slide": "15646_008",
+  "slide_path": "images/final_images/15646_008.jpg",
+  "crop_path": "crops/business_management/flowchart/15646_008_r0.png",
+  "bbox_0_1000": [
+   98,
+   178,
+   920,
+   786
+  ]
+ },
+ "typeir": {
+  "title": "Example: Automotive Supply Chain",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Module Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "System Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Logistic Partner",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Automotive Producer (OEM)",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Dealer Network",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Customer",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Industry Park",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Logistic Partner",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n7",
+    "condition": "Make to stock"
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "condition": "Direct to OEM"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "condition": "JIT-Supply"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n8",
+    "condition": "about 50% purchased"
+   },
+   {
+    "source": "n12",
+    "target": "n8",
+    "condition": "about 2-3 h"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

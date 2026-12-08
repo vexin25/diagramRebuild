@@ -1,0 +1,46 @@
+{
+ "figure_id": "CS-A0870",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0870.png",
+ "source": {
+  "course_id": "7875",
+  "split": "train",
+  "slide": "7875_005",
+  "slide_path": "images/final_images/7875_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/7875_005_r1.png",
+  "bbox_0_1000": [
+   672,
+   640,
+   878,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "WHAT IS YOUR ORGANIZATION'S STANCE ON USING OPEN SOURCE SOFTWARE?",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Use whenever possible",
+    "value": 76.2
+   },
+   {
+    "label": "Use sparingly",
+    "value": 14.3
+   },
+   {
+    "label": "Only when commercial support is available",
+    "value": 9.5
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100.0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

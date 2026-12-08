@@ -1,0 +1,272 @@
+{
+ "figure_id": "BM-A0611",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0611.png",
+ "source": {
+  "course_id": "9675",
+  "split": "train",
+  "slide": "9675_042",
+  "slide_path": "images/final_images/9675_042.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/9675_042_r0.png",
+  "bbox_0_1000": [
+   228,
+   165,
+   775,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "Top analytics domains",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Tenant attraction and retention",
+   "Lease revenue optimization",
+   "Portfolio management",
+   "Energy management",
+   "Capital deployment",
+   "Tenant management"
+  ],
+  "col_labels": [
+   "Key focus areas",
+   "Analytical insights and decision support",
+   "Customer",
+   "Finance",
+   "Risk",
+   "Workforce",
+   "Supply chain"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Tenant attraction and retention"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "• Project tenant performance\n• Predict tenant default\n• Improve tenant satisfaction"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "High"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "High"
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "High"
+   },
+   {
+    "row": 0,
+    "col": 5,
+    "text": "High"
+   },
+   {
+    "row": 0,
+    "col": 6,
+    "text": "Medium"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Lease revenue optimization"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "• Forecast fee-to-fee demand based on macroeconomic and local market factors\n• Optimize revenue from available space\n• Determine appropriate lease rates"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Medium"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "High"
+   },
+   {
+    "row": 1,
+    "col": 4,
+    "text": "High"
+   },
+   {
+    "row": 1,
+    "col": 5,
+    "text": "High"
+   },
+   {
+    "row": 1,
+    "col": 6,
+    "text": "Medium"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Portfolio management"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "• Analyze use by data performance\n• Determine best performing properties\n• Manage common-cost assets"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Medium"
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "High"
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "High"
+   },
+   {
+    "row": 2,
+    "col": 5,
+    "text": "High"
+   },
+   {
+    "row": 2,
+    "col": 6,
+    "text": "Medium"
+   },
+   {
+    "row": 3,
+    "col": 0,
+    "text": "Energy management"
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "• Assess optimum energy requirements\n• Analyze operations that can be shared or modified to the grid\n• Manage data center efficiency"
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "Medium"
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "High"
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "High"
+   },
+   {
+    "row": 3,
+    "col": 5,
+    "text": "High"
+   },
+   {
+    "row": 3,
+    "col": 6,
+    "text": "Medium"
+   },
+   {
+    "row": 4,
+    "col": 0,
+    "text": "Capital deployment"
+   },
+   {
+    "row": 4,
+    "col": 1,
+    "text": "• Decide on new development/renovation\n• Perform budgeting and forecasting\n• Determine potential M&A opportunities"
+   },
+   {
+    "row": 4,
+    "col": 2,
+    "text": "Medium"
+   },
+   {
+    "row": 4,
+    "col": 3,
+    "text": "High"
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": "High"
+   },
+   {
+    "row": 4,
+    "col": 5,
+    "text": "High"
+   },
+   {
+    "row": 4,
+    "col": 6,
+    "text": "Medium"
+   },
+   {
+    "row": 5,
+    "col": 0,
+    "text": "Tenant management"
+   },
+   {
+    "row": 5,
+    "col": 1,
+    "text": "• Evaluate and optimize workforce processes and intelligence\n• Attract and retain the appropriate talent for current and future business needs"
+   },
+   {
+    "row": 5,
+    "col": 2,
+    "text": "Medium"
+   },
+   {
+    "row": 5,
+    "col": 3,
+    "text": "High"
+   },
+   {
+    "row": 5,
+    "col": 4,
+    "text": "High"
+   },
+   {
+    "row": 5,
+    "col": 5,
+    "text": "High"
+   },
+   {
+    "row": 5,
+    "col": 6,
+    "text": "Medium"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   6,
+   7
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

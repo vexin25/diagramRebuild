@@ -1,0 +1,80 @@
+{
+ "figure_id": "BM-A0954",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0954.png",
+ "source": {
+  "course_id": "2633",
+  "split": "train",
+  "slide": "2633_022",
+  "slide_path": "images/final_images/2633_022.jpg",
+  "crop_path": "crops/business_management/line_chart/2633_022_r2.png",
+  "bbox_0_1000": [
+   132,
+   578,
+   508,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Cum. +504 YoY",
+    "points": [
+     {
+      "x": "Jan",
+      "y": -111
+     },
+     {
+      "x": "Feb",
+      "y": -107
+     },
+     {
+      "x": "Mar",
+      "y": -75
+     },
+     {
+      "x": "Apr",
+      "y": -97
+     },
+     {
+      "x": "May",
+      "y": -124
+     },
+     {
+      "x": "Jun",
+      "y": -82
+     },
+     {
+      "x": "Jul",
+      "y": -80
+     },
+     {
+      "x": "Aug",
+      "y": -2
+     },
+     {
+      "x": "Sep",
+      "y": -18
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0587",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0587.png",
+ "source": {
+  "course_id": "9467",
+  "split": "train",
+  "slide": "9467_023",
+  "slide_path": "images/final_images/9467_023.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/9467_023_r0.png",
+  "bbox_0_1000": [
+   82,
+   142,
+   892,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "IMPACT",
+   "low": "",
+   "high": "High"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Medium Risk\nMitigate"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "High Risk\nRemediate & Prevent"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Low Risk\nAccept"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Medium Risk\nMonitor Controls"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

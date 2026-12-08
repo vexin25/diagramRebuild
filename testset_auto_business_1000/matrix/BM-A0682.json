@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0682",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0682.png",
+ "source": {
+  "course_id": "6713",
+  "split": "train",
+  "slide": "6713_126",
+  "slide_path": "images/final_images/6713_126.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/6713_126_r0.png",
+  "bbox_0_1000": [
+   248,
+   228,
+   812,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Interest",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Power",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "High",
+   "Low"
+  ],
+  "col_labels": [
+   "Low",
+   "High"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Keep Satisfied"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Manage Closely"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Monitor (Minimum Effort)"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Keep Informed"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

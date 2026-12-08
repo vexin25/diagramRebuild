@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0033",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0033.png",
+ "source": {
+  "course_id": "22321",
+  "split": "train",
+  "slide": "22321_071",
+  "slide_path": "images/final_images/22321_071.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/22321_071_r0.png",
+  "bbox_0_1000": [
+   105,
+   245,
+   855,
+   528
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Start some test with EC2 instance",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Start EC2 Instance",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Read EC2 instance Information",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Extract EC2 instance FQDN",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Run Simple AutoPilot CLI Test",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Shutdown unused EC2 Instances",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

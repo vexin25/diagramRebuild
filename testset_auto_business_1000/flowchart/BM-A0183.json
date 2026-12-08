@@ -1,0 +1,303 @@
+{
+ "figure_id": "BM-A0183",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0183.png",
+ "source": {
+  "course_id": "22806",
+  "split": "train",
+  "slide": "22806_012",
+  "slide_path": "images/final_images/22806_012.jpg",
+  "crop_path": "crops/business_management/flowchart/22806_012_r0.png",
+  "bbox_0_1000": [
+   75,
+   152,
+   900,
+   932
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Social Networks",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Apps & Widgets",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Domains",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "SEM",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Blogs",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Email",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "SEO",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "PR",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Campaigns, Contests",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Affiliates",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Biz Dev",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Direct, Tel, TV",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "ACQUISITION",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Activation",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Retention",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Referral",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Revenue",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Emails & Alerts",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Blogs, RSS, News Feeds",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "System Events & Time-based Features",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Viral Loops",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "Emails & widgets",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Affiliates, Contests",
+    "shape": "process"
+   },
+   {
+    "id": "n24",
+    "label": "Homepage / Landing Page",
+    "shape": "process"
+   },
+   {
+    "id": "n25",
+    "label": "Product Features",
+    "shape": "process"
+   },
+   {
+    "id": "n26",
+    "label": "Ads, Lead Gen, Subscriptions, ECommerce",
+    "shape": "process"
+   },
+   {
+    "id": "n27",
+    "label": "Biz Dev",
+    "shape": "process"
+   },
+   {
+    "id": "n28",
+    "label": "Website.com",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n19",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n20",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n21",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n22",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n23",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n24",
+    "target": "n25",
+    "condition": ""
+   },
+   {
+    "source": "n25",
+    "target": "n26",
+    "condition": ""
+   },
+   {
+    "source": "n26",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n27",
+    "target": "n28",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

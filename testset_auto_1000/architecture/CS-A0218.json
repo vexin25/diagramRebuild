@@ -1,0 +1,152 @@
+{
+ "figure_id": "CS-A0218",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0218.png",
+ "source": {
+  "course_id": "13450",
+  "split": "train",
+  "slide": "13450_008",
+  "slide_path": "images/final_images/13450_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13450_008_r0.png",
+  "bbox_0_1000": [
+   38,
+   235,
+   953,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "PRODUCTION (2)",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "STAGE (2)",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "TEST / QC (4)",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "DEVELOPMENT (4)",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Web Tier",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Application Tier",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Storage",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Database Tier",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Exadata ¼ Rack",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Web Tier",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Application Tier",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Storage",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Database Tier",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Exadata ¼ Rack",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Web Tier",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Application Tier",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Storage",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Database Tier",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Oracle Database Appliance",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Web Tier",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "Application Tier",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "Storage",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "Database Tier",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "Oracle Database Appliance",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

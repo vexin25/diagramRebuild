@@ -1,0 +1,87 @@
+{
+ "figure_id": "CS-A0468",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0468.png",
+ "source": {
+  "course_id": "25190",
+  "split": "val",
+  "slide": "25190_010",
+  "slide_path": "images/final_images/25190_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/25190_010_r0.png",
+  "bbox_0_1000": [
+   198,
+   208,
+   802,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "DIGITAL BUSINESS PLATFORM",
+  "center_label": "DIGITAL BUSINESS PLATFORM",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Decision logic"
+   },
+   {
+    "id": "n2",
+    "label": "Program logic"
+   },
+   {
+    "id": "n3",
+    "label": "Process logic"
+   },
+   {
+    "id": "n4",
+    "label": "Event logic"
+   },
+   {
+    "id": "n5",
+    "label": "Integration logic"
+   },
+   {
+    "id": "n6",
+    "label": "Data logic"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": ""
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

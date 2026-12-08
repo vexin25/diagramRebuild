@@ -1,0 +1,218 @@
+{
+ "figure_id": "BM-A0258",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0258.png",
+ "source": {
+  "course_id": "18957",
+  "split": "train",
+  "slide": "18957_013",
+  "slide_path": "images/final_images/18957_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18957_013_r0.png",
+  "bbox_0_1000": [
+   48,
+   131,
+   948,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "Business Intelligence Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Request & Application",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business Data Warehouse (Transactional)",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Business Application Data Warehouse (Reporting)",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Departmental Usage",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Loan System",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Credit Underwriting System",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "General Ledger System",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Loan DB",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Credit DB",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "GL DB",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Loan DW",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Credit DW",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Enterprise DW",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Accounting XLS",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Manual Interface Applied",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Credit\nAccounting\nTreasury",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "Credit\nRisk\nCompliance",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "Marketing\nSales\nAudit",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "Accounting",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

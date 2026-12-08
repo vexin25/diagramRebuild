@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0058",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0058.png",
+ "source": {
+  "course_id": "3430",
+  "split": "train",
+  "slide": "3430_168",
+  "slide_path": "images/final_images/3430_168.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/3430_168_r1.png",
+  "bbox_0_1000": [
+   95,
+   615,
+   960,
+   815
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Struct {\nint field1\ndouble field2\nabc field3\nxxxx field4\n}",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Marshalling",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "0100110110\n11001111010\n0101011111\n100111...",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "UnMarshalling",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Struct {\nint field1\ndouble field2\nabc field3\nxxxx field4\n}",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

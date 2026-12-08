@@ -1,0 +1,153 @@
+{
+ "figure_id": "BM-A0116",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0116.png",
+ "source": {
+  "course_id": "9256",
+  "split": "train",
+  "slide": "9256_017",
+  "slide_path": "images/final_images/9256_017.jpg",
+  "crop_path": "crops/business_management/flowchart/9256_017_r0.png",
+  "bbox_0_1000": [
+   100,
+   62,
+   950,
+   912
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "From Page 1",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "CLIENT MANAGER\nPresentation Review",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "CSA\nAccept Presentation",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "CONSULTANT 1\nWrite Executive Summary",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "CONSULTANT 2\nPeer Review-Presentation",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "ADMIN. ASST.\nFormat & Printing",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "CLIENT MANAGER\nProject Delivery",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "CSA\nProject Follow-Up",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "END",
+    "shape": "start_end"
+   },
+   {
+    "id": "n10",
+    "label": "STEP 6 Presentation Review\n1. Review Presentation Slides (m)\n2. Review Initial Findings (m)\n3. Send Presentation to CSA (m)",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "STEP 7 Accept Presentation\n1. Accept Presentation (m)\n2. Send Presentation to Consultant 1 (m)",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "STEP 8 Write Executive Summary\n1. Write Executive Summary (m)\n2. Write Recommendations (m)\n3. Request Additional Reports from CSA (o)\n4. Finalize Presentation Slide Deck (m)\n5. Send Presentation for Peer Review (m) (To Another Consultant)\n6. Integrate Peer Review Comments (m)\n7. Send to Admin. for Formatting & Printing (m)",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "STEP 1 Peer Review-Presentation\n1. Review Presentation (m)\n2. Send Review to Consultant 1 (m)",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "STEP 9 Format & Printing\n1. Finalize Presentation Slide Deck (m)\n2. Print & Bind Reports (o)\n3. Ship to Client (o)\n4. Give Presentation to Client Team for Delivery (o)\n5. Notify Project Team (m)",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "STEP 10 Project Delivery\n1. Coordinate Presentation to Client (m)\n2. Document Follow-Up Activities (o)\n3. Review Cost Implications (o)\n4. Notify CSA of Follow-Up Activities (o)",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "STEP 11 AM Project Follow-Up\n1. Set Project Completion Date (m)\n2. Provide Follow-Up Reports To Client (o)\n3. Add Notes to Client Folder (o)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

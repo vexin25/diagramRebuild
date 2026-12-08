@@ -1,0 +1,164 @@
+{
+ "figure_id": "BM-A0347",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0347.png",
+ "source": {
+  "course_id": "19672",
+  "split": "train",
+  "slide": "19672_015",
+  "slide_path": "images/final_images/19672_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/19672_015_r0.png",
+  "bbox_0_1000": [
+   150,
+   221,
+   858,
+   871
+  ]
+ },
+ "typeir": {
+  "title": "Oracle Analytics Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "DATA SOURCES",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SERVER",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "CLIENT",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "AX 2.5 - 2012R2 Oracle/MS SQL",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "SQL Server 2000-2012",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Analysis Services 2000-2012",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Other data sources and databases\nMY SQL\nSQL Server 2000-2012\nSAS/AD\nEXCEL/SQL\nIBM DB2\nGeneric Connections",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "XML",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Excel Flat file",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "TARGET Enterprise Edition",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Web Browser",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Desktop Application",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "iOS",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

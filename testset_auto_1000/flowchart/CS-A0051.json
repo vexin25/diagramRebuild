@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0051",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0051.png",
+ "source": {
+  "course_id": "20627",
+  "split": "train",
+  "slide": "20627_081",
+  "slide_path": "images/final_images/20627_081.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/20627_081_r0.png",
+  "bbox_0_1000": [
+   492,
+   502,
+   905,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "Figure 4-9: Flow figure to select Sample code of Webbing.",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Start",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Authentication only accesses IP contents stored in the ask only?",
+    "shape": "decision"
+   },
+   {
+    "id": "n3",
+    "label": "Authentication only accesses IP contents which are managed in-house only?",
+    "shape": "decision"
+   },
+   {
+    "id": "n4",
+    "label": "Show contents stored under assets/ and res/ in the ask",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Show contents which are managed in-house only",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Show untrusted contents (Required to take proper action)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "Yes"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "No"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "Yes"
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": "No"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 2
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

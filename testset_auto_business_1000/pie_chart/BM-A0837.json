@@ -1,0 +1,42 @@
+{
+ "figure_id": "BM-A0837",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0837.png",
+ "source": {
+  "course_id": "22268",
+  "split": "train",
+  "slide": "22268_011",
+  "slide_path": "images/final_images/22268_011.jpg",
+  "crop_path": "crops/business_management/pie_chart/22268_011_r0.png",
+  "bbox_0_1000": [
+   515,
+   228,
+   953,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "donut",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "of leading companies",
+    "value": 76
+   },
+   {
+    "label": "",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 76
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

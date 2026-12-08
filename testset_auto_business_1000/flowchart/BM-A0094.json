@@ -1,0 +1,183 @@
+{
+ "figure_id": "BM-A0094",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0094.png",
+ "source": {
+  "course_id": "23697",
+  "split": "train",
+  "slide": "23697_007",
+  "slide_path": "images/final_images/23697_007.jpg",
+  "crop_path": "crops/business_management/flowchart/23697_007_r0.png",
+  "bbox_0_1000": [
+   1,
+   128,
+   998,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Optimized scheduling of crude oil off-loading, storing, blending and charging meets pipeline feed quantity and quality specifications based on current information and very short-term anticipated requirements.",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Enables",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Speed & Flexibility\nEnables planners to quickly generate new schedules that meet production goals.",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Reduction in Variance\nMinimize deviations from quality targets. Charge the pipeline with a steady mixture of crude oil.",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Holistic View\nConsider flowrate, inventory bounds, operating practices, quality targets, energy constraints and costs, maintenance requirements",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Plan and Schedule Stability\nEnables planners to meet production goals without distressing supply, demand or production.",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Financial Benefits",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Seize Demand & Supply Opportunities",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Lower Quality Requirements for Crude Oil",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Energy Cost and Chemical Cost",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Pipeline and Storage penalties (demurrage)",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Maintenance Cost",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Distressed Sales of crude oil",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Resource Utilization Operational Efficiency",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Working Capital Reduction Lower Capital Investment",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Measured ROI Example:\n• Refinery: 100,000 bpd\n• Saving: 2.85 M$/Year\nJeff Kelly, Industrial Algorithms,\n– Hydrocarbon Processing",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n15",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

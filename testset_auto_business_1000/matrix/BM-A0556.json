@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0556",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0556.png",
+ "source": {
+  "course_id": "718",
+  "split": "test",
+  "slide": "718_048",
+  "slide_path": "images/final_images/718_048.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/718_048_r0.png",
+  "bbox_0_1000": [
+   58,
+   270,
+   942,
+   843
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "INDIRECT",
+   "high": "DIRECT"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "EXPERIENTIAL",
+   "high": "FINANCIAL"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Rewards from a coalition\n~70%\nDiscounts based on location"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Rewards from the company\n~80%\nCoupon for future purchase"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Recommendations\n~55%\nTools to manage complex decisions"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Special event invitations\n~60%\nFewer marketing messages\nExclusive customer service"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

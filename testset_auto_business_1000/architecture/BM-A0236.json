@@ -1,0 +1,135 @@
+{
+ "figure_id": "BM-A0236",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0236.png",
+ "source": {
+  "course_id": "11635",
+  "split": "train",
+  "slide": "11635_005",
+  "slide_path": "images/final_images/11635_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11635_005_r1.png",
+  "bbox_0_1000": [
+   362,
+   368,
+   965,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Current",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Target",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Commercial Hypervisor",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Traditional 3 Tier Routing & Switching",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "CLOS architecture with DC SDN",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Traditional Block and File",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Object Based",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Open Source Hypervisor",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Network Function Virtualisation",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Block, File and Object Software on Commodity Hardware",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Containers",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Integrated WAN & DC SDN/NFV",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

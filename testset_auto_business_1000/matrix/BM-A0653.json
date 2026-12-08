@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0653",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0653.png",
+ "source": {
+  "course_id": "7304",
+  "split": "train",
+  "slide": "7304_022",
+  "slide_path": "images/final_images/7304_022.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7304_022_r0.png",
+  "bbox_0_1000": [
+   538,
+   492,
+   882,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Directive behaviour",
+   "low": "Low",
+   "high": "high"
+  },
+  "y_axis": {
+   "label": "Supportive behaviour",
+   "low": "Low",
+   "high": "high"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "1 Supportin"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "2 Coachin"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "3 Delegating"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "4 Direction"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

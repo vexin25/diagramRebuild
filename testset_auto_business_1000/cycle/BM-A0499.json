@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0499",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0499.png",
+ "source": {
+  "course_id": "22385",
+  "split": "train",
+  "slide": "22385_034",
+  "slide_path": "images/final_images/22385_034.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/22385_034_r0.png",
+  "bbox_0_1000": [
+   100,
+   65,
+   680,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "TREND IMPACT",
+  "center_label": "TREND IMPACT",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "CARRIER DIFFERENTIATION"
+   },
+   {
+    "id": "n2",
+    "label": "CONSUMER EXPECTATION IS NOW"
+   },
+   {
+    "id": "n3",
+    "label": "RETAILER SEAMLESS EXPERIENCE"
+   },
+   {
+    "id": "n4",
+    "label": "OEM INCREASED PRODUCT PORTFOLIO"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

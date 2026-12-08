@@ -1,0 +1,160 @@
+{
+ "figure_id": "BM-A0248",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0248.png",
+ "source": {
+  "course_id": "4772",
+  "split": "train",
+  "slide": "4772_044",
+  "slide_path": "images/final_images/4772_044.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4772_044_r0.png",
+  "bbox_0_1000": [
+   109,
+   81,
+   872,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Your sites",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Infinity",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Google Tag Manager",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "doubleclick by Google",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Third parties",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Property 1",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Property 2",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Property 3",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Roll up",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Google BigQuery",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

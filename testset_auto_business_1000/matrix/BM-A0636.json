@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0636",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0636.png",
+ "source": {
+  "course_id": "14402",
+  "split": "train",
+  "slide": "14402_010",
+  "slide_path": "images/final_images/14402_010.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/14402_010_r0.png",
+  "bbox_0_1000": [
+   225,
+   285,
+   688,
+   845
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Adoption (% of firms)",
+   "low": "low",
+   "high": "high"
+  },
+  "y_axis": {
+   "label": "Strategic potential (e.g. for positioning, productivity, growth)",
+   "low": "low",
+   "high": "high"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Pacemaker technology\nsmall\nII."
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Key technology\nmedium\nIII."
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Emerging technology\nI."
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Basic technology\nlarge\nIV."
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

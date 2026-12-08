@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0828",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0828.png",
+ "source": {
+  "course_id": "7077",
+  "split": "train",
+  "slide": "7077_002",
+  "slide_path": "images/final_images/7077_002.jpg",
+  "crop_path": "crops/business_management/pie_chart/7077_002_r1.png",
+  "bbox_0_1000": [
+   498,
+   282,
+   945,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "Primary Target Markets",
+  "kind": "pie",
+  "unit": "",
+  "slices": [
+   {
+    "label": "Imaging",
+    "value": null
+   },
+   {
+    "label": "Automation and Quality Inspection",
+    "value": null
+   },
+   {
+    "label": "Medical",
+    "value": null
+   },
+   {
+    "label": "Defense",
+    "value": null
+   },
+   {
+    "label": "Traffic",
+    "value": null
+   },
+   {
+    "label": "Automotive",
+    "value": null
+   },
+   {
+    "label": "Security",
+    "value": null
+   },
+   {
+    "label": "Energy",
+    "value": null
+   },
+   {
+    "label": "Entertainment & Sports",
+    "value": null
+   },
+   {
+    "label": "Fundamental Research",
+    "value": null
+   },
+   {
+    "label": "Other - Visual Communication",
+    "value": null
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

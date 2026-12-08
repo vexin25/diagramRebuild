@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0649",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0649.png",
+ "source": {
+  "course_id": "16867",
+  "split": "train",
+  "slide": "16867_025",
+  "slide_path": "images/final_images/16867_025.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/16867_025_r3.png",
+  "bbox_0_1000": [
+   625,
+   648,
+   880,
+   868
+  ]
+ },
+ "typeir": {
+  "title": "People, Process, Technology Adoption",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "BUSINESS CAPABILITIES",
+   "low": "UNDISCIPLINED",
+   "high": "GOVERNED"
+  },
+  "y_axis": {
+   "label": "TECHNOLOGY ADOPTION",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "UNDISCIPLINED"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "REACTIVE"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "PROACTIVE"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "GOVERNED"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

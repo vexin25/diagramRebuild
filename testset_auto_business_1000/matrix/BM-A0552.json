@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0552",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0552.png",
+ "source": {
+  "course_id": "19442",
+  "split": "train",
+  "slide": "19442_008",
+  "slide_path": "images/final_images/19442_008.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/19442_008_r0.png",
+  "bbox_0_1000": [
+   212,
+   252,
+   788,
+   798
+  ]
+ },
+ "typeir": {
+  "title": "SWOT ANALYSIS",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "STRENGTH",
+   "high": "WEAKNESS"
+  },
+  "y_axis": {
+   "label": "INTERNAL",
+   "low": "THREAT",
+   "high": "OPPORTUNITY"
+  },
+  "row_labels": [
+   "STRENGTH",
+   "THREAT"
+  ],
+  "col_labels": [
+   "STRENGTH",
+   "WEAKNESS"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "STRENGTH"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "WEAKNESS"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "THREAT"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "OPPORTUNITY"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

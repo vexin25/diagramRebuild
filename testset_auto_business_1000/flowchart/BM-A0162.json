@@ -1,0 +1,173 @@
+{
+ "figure_id": "BM-A0162",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0162.png",
+ "source": {
+  "course_id": "8213",
+  "split": "train",
+  "slide": "8213_015",
+  "slide_path": "images/final_images/8213_015.jpg",
+  "crop_path": "crops/business_management/flowchart/8213_015_r0.png",
+  "bbox_0_1000": [
+   68,
+   268,
+   908,
+   752
+  ]
+ },
+ "typeir": {
+  "title": "Web-to-Print",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "clients",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Web site",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "eCommerce site",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Client 1 portal",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Client 2 portal",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Client n portal",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "ERP system",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Accounting system",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "print layout",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "print imposition",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "postal pre-sort",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "print production",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "packing/ inserting",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Shipping/ mailing",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

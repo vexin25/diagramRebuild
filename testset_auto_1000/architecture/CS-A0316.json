@@ -1,0 +1,190 @@
+{
+ "figure_id": "CS-A0316",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0316.png",
+ "source": {
+  "course_id": "11906",
+  "split": "train",
+  "slide": "11906_022",
+  "slide_path": "images/final_images/11906_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/11906_022_r0.png",
+  "bbox_0_1000": [
+   488,
+   213,
+   966,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "RxO QoS Policies Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "RxO QoS Policies",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Domain Participant",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Domain Participant",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Domain Id",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Publisher",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "PARTITION",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Subscriber",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "DataWriter",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "DataReader",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Topic",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "DURABILITY",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "DEST. ORDER",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "RELIABILITY",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "LATENCY BUDGET",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "DEADLINE",
+    "group": "g1"
+   },
+   {
+    "id": "n15",
+    "label": "OWENERSHIP",
+    "group": "g1"
+   },
+   {
+    "id": "n16",
+    "label": "LIVELINESS",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "joins",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "joins",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "produces-in",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "consumes-from",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "g1",
+    "label": "offered QoS",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n8",
+    "label": "requested QoS",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "writes",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "label": "reads",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "figure_id": "CS-A0926",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0926.png",
+ "source": {
+  "course_id": "10330",
+  "split": "train",
+  "slide": "10330_009",
+  "slide_path": "images/final_images/10330_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/10330_009_r0.png",
+  "bbox_0_1000": [
+   186,
+   138,
+   814,
+   925
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "2014"
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "JAN",
+      "y": 63.2
+     },
+     {
+      "x": "FEB",
+      "y": 54.6
+     },
+     {
+      "x": "MAR",
+      "y": 62.4
+     },
+     {
+      "x": "APR",
+      "y": 61.5
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

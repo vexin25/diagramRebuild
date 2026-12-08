@@ -1,0 +1,163 @@
+{
+ "figure_id": "BM-A0765",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0765.png",
+ "source": {
+  "course_id": "4157",
+  "split": "train",
+  "slide": "4157_001",
+  "slide_path": "images/final_images/4157_001.jpg",
+  "crop_path": "crops/business_management/bar_chart/4157_001_r0.png",
+  "bbox_0_1000": [
+   55,
+   280,
+   665,
+   840
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec",
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     841,
+     595,
+     728,
+     777,
+     936,
+     1161,
+     661,
+     734,
+     833,
+     728,
+     595,
+     626,
+     681
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     363,
+     668,
+     349,
+     285,
+     375,
+     358,
+     298,
+     323,
+     296,
+     250,
+     234,
+     72,
+     42
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     277,
+     301,
+     239,
+     188,
+     274,
+     228,
+     89,
+     90,
+     108,
+     131,
+     114,
+     106,
+     91
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     232,
+     219,
+     141,
+     215,
+     229,
+     223,
+     125,
+     118,
+     132,
+     183,
+     87,
+     82,
+     84
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     191,
+     161,
+     156,
+     79,
+     94,
+     81,
+     55,
+     38,
+     41,
+     45,
+     47,
+     44,
+     75
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     105,
+     29,
+     25,
+     37,
+     95,
+     66,
+     88,
+     76,
+     97,
+     119,
+     87,
+     140,
+     38
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

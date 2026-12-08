@@ -1,0 +1,208 @@
+{
+ "figure_id": "BM-A0155",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0155.png",
+ "source": {
+  "course_id": "18683",
+  "split": "train",
+  "slide": "18683_017",
+  "slide_path": "images/final_images/18683_017.jpg",
+  "crop_path": "crops/business_management/flowchart/18683_017_r0.png",
+  "bbox_0_1000": [
+   73,
+   152,
+   925,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "Systems Landscape",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Systems Landscape",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Data Collection, Reconciliation",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Consolidation, Review, Overrides",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Consensus Process",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Pre-ESOP",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "ESOP",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Manual",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Complex",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Not Scalable",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Security Risk",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Does this Give Executives an Agile Decision Making Process?",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Sales",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Marketing",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Operations",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Demand Planning, S&OP, APS Systems",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "ERP, Financial, & Transactional Systems SAP, Oracle, etc.",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "?",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n11",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "figure_id": "BM-A0364",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0364.png",
+ "source": {
+  "course_id": "24813",
+  "split": "train",
+  "slide": "24813_017",
+  "slide_path": "images/final_images/24813_017.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/24813_017_r0.png",
+  "bbox_0_1000": [
+   95,
+   215,
+   915,
+   795
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Data Sources",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Consumers",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Functional Areas",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Customers",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Loans & Leases",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Equity",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Traded",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Securitization",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Mitigants",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "DWH",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Compliance",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Finance",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Risk",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Portfolio Monitoring",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Basel II",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Risk Analytics",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Stressed Assets",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "MIS (Portfolio/Risk)",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "F&A (US GAAP/IFRS)",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Business Performance",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "Reporting (OCC, OFAC)",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "ALM",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

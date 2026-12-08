@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0610",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0610.png",
+ "source": {
+  "course_id": "21803",
+  "split": "train",
+  "slide": "21803_001",
+  "slide_path": "images/final_images/21803_001.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/21803_001_r0.png",
+  "bbox_0_1000": [
+   230,
+   192,
+   770,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Strengths\n• High penetration rate\n• Broad appeal\n• High brand value\n• Mix of brand core with fast-fashion"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Weaknesses\n• Stagnating growth in mature regions\n• Local competition in new markets\n• Retaining & attracting the right people"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Opportunities\n• Expanding product categories\n• Channel expansion\n• Expansion into emerging markets\n• Supply chain optimization"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Threats\n• Increasing raw materials prices\n• New competitors\n• Different consumer preferences"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

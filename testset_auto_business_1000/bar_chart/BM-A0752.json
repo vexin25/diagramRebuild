@@ -1,0 +1,55 @@
+{
+ "figure_id": "BM-A0752",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0752.png",
+ "source": {
+  "course_id": "16638",
+  "split": "train",
+  "slide": "16638_037",
+  "slide_path": "images/final_images/16638_037.jpg",
+  "crop_path": "crops/business_management/bar_chart/16638_037_r0.png",
+  "bbox_0_1000": [
+   91,
+   175,
+   940,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "U.S. Virtual Goods Revenue, 2008 – 2011E",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "Year",
+   "unit": "Year"
+  },
+  "value_axis": {
+   "label": "U.S. Virtual Goods Revenue ($MM)",
+   "unit": "$MM"
+  },
+  "categories": [
+   "2008",
+   "2009",
+   "2010",
+   "2011"
+  ],
+  "series": [
+   {
+    "name": "U.S. Virtual Goods Revenue",
+    "values": [
+     500,
+     1100,
+     1600,
+     2100
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

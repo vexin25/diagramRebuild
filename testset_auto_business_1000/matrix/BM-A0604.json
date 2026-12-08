@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0604",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0604.png",
+ "source": {
+  "course_id": "11864",
+  "split": "train",
+  "slide": "11864_003",
+  "slide_path": "images/final_images/11864_003.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11864_003_r0.png",
+  "bbox_0_1000": [
+   198,
+   117,
+   850,
+   986
+  ]
+ },
+ "typeir": {
+  "title": "SITUATION",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "PROCESS",
+   "low": "PROCESS",
+   "high": "SITUATION"
+  },
+  "y_axis": {
+   "label": "PEOPLE",
+   "low": "PEOPLE",
+   "high": "TASK"
+  },
+  "row_labels": [
+   "TASK",
+   "PEOPLE"
+  ],
+  "col_labels": [
+   "PROCESS",
+   "SITUATION"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Handling difficult situations Systems thinking Problem solving"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Handling people issues Co-operation Influencing"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Organising Benchmarking Managing Change"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Leadership Developing people Team building"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0681",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0681.png",
+ "source": {
+  "course_id": "21309",
+  "split": "train",
+  "slide": "21309_006",
+  "slide_path": "images/final_images/21309_006.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/21309_006_r0.png",
+  "bbox_0_1000": [
+   252,
+   552,
+   718,
+   820
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Capability\nIn-house resources in IT, event/meeting management"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Volume\nFrequency, scale and type of conferencing"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Security\nNeed for security, control"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Cost\nInvestments the enterprise is willing to make"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

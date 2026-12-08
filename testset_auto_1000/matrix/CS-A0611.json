@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0611",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0611.png",
+ "source": {
+  "course_id": "18229",
+  "split": "train",
+  "slide": "18229_019",
+  "slide_path": "images/final_images/18229_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/18229_019_r0.png",
+  "bbox_0_1000": [
+   68,
+   162,
+   820,
+   966
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "Events/Sec",
+   "low": "0",
+   "high": "10^6"
+  },
+  "y_axis": {
+   "label": "Latency",
+   "low": "< 1 ms",
+   "high": "Months"
+  },
+  "row_labels": [
+   "Months",
+   "Days",
+   "Hours",
+   "Minutes",
+   "Seconds",
+   "100 ms",
+   "< 1 ms"
+  ],
+  "col_labels": [
+   "0",
+   "10",
+   "10^2",
+   "10^3",
+   "10^4",
+   "10^5",
+   "10^6"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Big Data\nNoSQL\nRDBMS"
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "EDW\nAnalytics"
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "Operational\nAnalytics"
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": "Web Analytics"
+   },
+   {
+    "row": 6,
+    "col": 0,
+    "text": "Business\nMonitoring"
+   },
+   {
+    "row": 6,
+    "col": 3,
+    "text": "Machine\nMonitoring"
+   },
+   {
+    "row": 6,
+    "col": 5,
+    "text": "Real Time\nMonitoring"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   7,
+   7
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

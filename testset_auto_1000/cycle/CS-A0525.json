@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0525",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0525.png",
+ "source": {
+  "course_id": "7859",
+  "split": "train",
+  "slide": "7859_037",
+  "slide_path": "images/final_images/7859_037.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/7859_037_r0.png",
+  "bbox_0_1000": [
+   118,
+   232,
+   882,
+   914
+  ]
+ },
+ "typeir": {
+  "title": "CREATE A BRANCH",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1"
+   },
+   {
+    "id": "n2",
+    "label": "2"
+   },
+   {
+    "id": "n3",
+    "label": "3"
+   },
+   {
+    "id": "n4",
+    "label": "4"
+   },
+   {
+    "id": "n5",
+    "label": "5"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

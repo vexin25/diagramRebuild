@@ -1,0 +1,114 @@
+{
+ "figure_id": "BM-A0260",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0260.png",
+ "source": {
+  "course_id": "6429",
+  "split": "train",
+  "slide": "6429_022",
+  "slide_path": "images/final_images/6429_022.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/6429_022_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   998,
+   998
+  ]
+ },
+ "typeir": {
+  "title": "The next step in digital marketing!",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Touchpoints",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "PURCHASE",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "RECEIVE",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Marketing Automation",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "CMS",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "CRM",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Analytics",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Website",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Sales Team",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Shop",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Contact Center",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Social Media",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Logistics",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Social Media Monitoring",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "E-mail Marketing",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

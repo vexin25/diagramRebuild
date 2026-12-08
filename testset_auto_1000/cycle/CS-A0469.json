@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0469",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0469.png",
+ "source": {
+  "course_id": "12358",
+  "split": "train",
+  "slide": "12358_037",
+  "slide_path": "images/final_images/12358_037.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/12358_037_r1.png",
+  "bbox_0_1000": [
+   492,
+   412,
+   788,
+   812
+  ]
+ },
+ "typeir": {
+  "title": "System Development Life Cycle",
+  "center_label": "System Development Life Cycle",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1. Planning"
+   },
+   {
+    "id": "n2",
+    "label": "2. Analysis"
+   },
+   {
+    "id": "n3",
+    "label": "3. Design"
+   },
+   {
+    "id": "n4",
+    "label": "4. Implementation"
+   },
+   {
+    "id": "n5",
+    "label": "5. Operation, Support and Security"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

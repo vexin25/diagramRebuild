@@ -1,0 +1,133 @@
+{
+ "figure_id": "CS-A0132",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0132.png",
+ "source": {
+  "course_id": "7603",
+  "split": "train",
+  "slide": "7603_004",
+  "slide_path": "images/final_images/7603_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/7603_004_r0.png",
+  "bbox_0_1000": [
+   137,
+   242,
+   970,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "build prototype node",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "capacity?",
+    "shape": "decision"
+   },
+   {
+    "id": "n3",
+    "label": "ions, obs",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "SUCCESS!",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "submit server purchase order",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "approved?",
+    "shape": "decision"
+   },
+   {
+    "id": "n7",
+    "label": "beg",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "ship to datacenter, pxboot, add to inventory",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "add config to CM tool puppet",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "no"
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": "yes"
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "condition": "test"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 2
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "figure_id": "CS-A0440",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0440.png",
+ "source": {
+  "course_id": "8180",
+  "split": "train",
+  "slide": "8180_092",
+  "slide_path": "images/final_images/8180_092.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/8180_092_r1.png",
+  "bbox_0_1000": [
+   492,
+   300,
+   915,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "SMA Lifecycle",
+  "center_label": "Combined KQIs\nKQI 1\nKQI 2\nKQI 3\nDefinition\nTarget\nPeriod\nSet up the most appropriate KQIs and KPIs",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Analyze Service Scenarios"
+   },
+   {
+    "id": "n2",
+    "label": "Develop KQI formula by analyzing real world data"
+   },
+   {
+    "id": "n3",
+    "label": "Gap analysis based on Best Practice"
+   },
+   {
+    "id": "n4",
+    "label": "Define Service Model Architecture"
+   },
+   {
+    "id": "n5",
+    "label": "Analyze available Data Source"
+   },
+   {
+    "id": "n6",
+    "label": "Identify Candidate KQIs and KPIs from Best Practice"
+   },
+   {
+    "id": "n7",
+    "label": "Analyze Service Delivery Architecture"
+   },
+   {
+    "id": "n8",
+    "label": "Categorize end-user quality factors from Best Practice"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

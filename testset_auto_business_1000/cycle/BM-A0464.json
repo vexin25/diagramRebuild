@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0464",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0464.png",
+ "source": {
+  "course_id": "1343",
+  "split": "train",
+  "slide": "1343_006",
+  "slide_path": "images/final_images/1343_006.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/1343_006_r0.png",
+  "bbox_0_1000": [
+   258,
+   131,
+   706,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "at each step:\ngoals ?\npriorities ?\nimPLICATIONS ?",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Identify\nall key decision\nmakers"
+   },
+   {
+    "id": "n2",
+    "label": "Build user\nmodels"
+   },
+   {
+    "id": "n3",
+    "label": "Define rules\n& principles"
+   },
+   {
+    "id": "n4",
+    "label": "Model\noptimization\n& validation"
+   },
+   {
+    "id": "n5",
+    "label": "understand\nbusiness object"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

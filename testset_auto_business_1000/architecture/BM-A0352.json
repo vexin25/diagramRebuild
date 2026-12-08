@@ -1,0 +1,76 @@
+{
+ "figure_id": "BM-A0352",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0352.png",
+ "source": {
+  "course_id": "3962",
+  "split": "train",
+  "slide": "3962_035",
+  "slide_path": "images/final_images/3962_035.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/3962_035_r0.png",
+  "bbox_0_1000": [
+   142,
+   192,
+   885,
+   912
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "ERP",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "WMS",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Article master data\nCompanies master data\nASN or Purchase order\nGoods issue order",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Confirmation of delivery and goods issue\nQuality status change\nStock differences",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

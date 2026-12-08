@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0700",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0700.png",
+ "source": {
+  "course_id": "1917",
+  "split": "train",
+  "slide": "1917_011",
+  "slide_path": "images/final_images/1917_011.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/1917_011_r0.png",
+  "bbox_0_1000": [
+   200,
+   228,
+   800,
+   771
+  ]
+ },
+ "typeir": {
+  "title": "Marketing departments current use of data insights to achieve top priorities",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "use of data to achieve",
+   "low": "Low use of data to achieve",
+   "high": "High use of data to achieve"
+  },
+  "y_axis": {
+   "label": "Priority",
+   "low": "",
+   "high": "High Priority"
+  },
+  "row_labels": [
+   "High Priority",
+   ""
+  ],
+  "col_labels": [
+   "Low use of data to achieve",
+   "High use of data to achieve"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Improve efficiency\nCross channel integration\nCustomer loyalty\nIdentify cross-sell\nBest practices\nManage spend real-time"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Improve effectiveness"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Use big data"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Customer experience\nChannel attribution\nBig data skills"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

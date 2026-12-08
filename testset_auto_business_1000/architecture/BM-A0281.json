@@ -1,0 +1,140 @@
+{
+ "figure_id": "BM-A0281",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0281.png",
+ "source": {
+  "course_id": "1468",
+  "split": "train",
+  "slide": "1468_045",
+  "slide_path": "images/final_images/1468_045.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1468_045_r0.png",
+  "bbox_0_1000": [
+   1,
+   95,
+   996,
+   985
+  ]
+ },
+ "typeir": {
+  "title": "HR and Benefits Management System Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "BENEFIT INSURANCE CARRIER",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "BENEFITS PROVIDERS",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "EMPLOYERS",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "ZENEFITS",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "VSO, UniCARE, UnitedHealthcare, Aetna, BlueCross BlueShield, Humana, Dean Medical, EyeMed, Superior Vision, Cigna, Coast to Coast Vision, AARP, Physicians Plan, Unity",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "DOCTOR, URGENT CARE, Emergency Department 24 HOURS",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "THIRD PARTY PAYROLL COMPANY",
+    "group": "g3"
+   },
+   {
+    "id": "n4",
+    "label": "HRIS/HRMS",
+    "group": "g4"
+   },
+   {
+    "id": "n5",
+    "label": "HR Core Platform",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "HR Software (SaaS)",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "HR Services",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "HRD",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Employees",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

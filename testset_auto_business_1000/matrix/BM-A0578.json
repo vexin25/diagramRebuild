@@ -1,0 +1,210 @@
+{
+ "figure_id": "BM-A0578",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0578.png",
+ "source": {
+  "course_id": "4298",
+  "split": "train",
+  "slide": "4298_057",
+  "slide_path": "images/final_images/4298_057.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/4298_057_r0.png",
+  "bbox_0_1000": [
+   15,
+   175,
+   950,
+   940
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "The business you're in",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "The stage you're at",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Empathy",
+   "Stickiness",
+   "Virality",
+   "Revenue",
+   "Scale"
+  ],
+  "col_labels": [
+   "E-Com",
+   "SaaS",
+   "Mobile",
+   "2-Sided",
+   "Media",
+   "UGC"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 0,
+    "col": 5,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 1,
+    "col": 4,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 1,
+    "col": 5,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 2,
+    "col": 5,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 3,
+    "col": 0,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 3,
+    "col": 5,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 4,
+    "col": 0,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 4,
+    "col": 1,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 4,
+    "col": 2,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 4,
+    "col": 3,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": "One Metric That Matters."
+   },
+   {
+    "row": 4,
+    "col": 5,
+    "text": "One Metric That Matters."
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   5,
+   6
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

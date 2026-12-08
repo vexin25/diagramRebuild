@@ -1,0 +1,69 @@
+{
+ "figure_id": "CS-A0736",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0736.png",
+ "source": {
+  "course_id": "18499",
+  "split": "train",
+  "slide": "18499_033",
+  "slide_path": "images/final_images/18499_033.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/18499_033_r0.png",
+  "bbox_0_1000": [
+   176,
+   75,
+   834,
+   871
+  ]
+ },
+ "typeir": {
+  "title": "Yes to Organ Donation",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Denmark",
+   "Netherlands",
+   "United Kingdom",
+   "Germany",
+   "Austria",
+   "Belguim",
+   "France",
+   "Hungary",
+   "Poland",
+   "Portugal",
+   "Sweden"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     4.0,
+     28.0,
+     17.0,
+     12.0,
+     99.0,
+     98.0,
+     100.0,
+     100.0,
+     99.5,
+     99.5,
+     86.0
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

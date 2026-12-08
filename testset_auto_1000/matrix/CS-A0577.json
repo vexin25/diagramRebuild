@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0577",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0577.png",
+ "source": {
+  "course_id": "15673",
+  "split": "train",
+  "slide": "15673_015",
+  "slide_path": "images/final_images/15673_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/15673_015_r0.png",
+  "bbox_0_1000": [
+   5,
+   405,
+   448,
+   950
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Gecko"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "WebKit"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Trident"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Presto"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

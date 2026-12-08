@@ -1,0 +1,289 @@
+{
+ "figure_id": "CS-A0315",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0315.png",
+ "source": {
+  "course_id": "21428",
+  "split": "train",
+  "slide": "21428_025",
+  "slide_path": "images/final_images/21428_025.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/21428_025_r0.png",
+  "bbox_0_1000": [
+   1,
+   102,
+   996,
+   989
+  ]
+ },
+ "typeir": {
+  "title": "Enterprise Network Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Main Office",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Remote Office",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "WAN / Internet",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Mobile Worker",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "PC",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "IP Phone",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "PC",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "PC",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Network Storage",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "IP Video Surveillance",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Access Switch",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Core Switch",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Wireless Access Point",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Wireless IP Phone",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Security Appliance",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "Unified Communications Systems",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "Secure Router",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Secure VPN Access",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Secure VPN Access",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "IP Video Surveillance",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "Wireless Router",
+    "group": "g2"
+   },
+   {
+    "id": "n18",
+    "label": "IP Phone",
+    "group": "g2"
+   },
+   {
+    "id": "n19",
+    "label": "PC",
+    "group": "g2"
+   },
+   {
+    "id": "n20",
+    "label": "Access Switch",
+    "group": "g2"
+   },
+   {
+    "id": "n21",
+    "label": "Public hotspot",
+    "group": "g4"
+   },
+   {
+    "id": "n22",
+    "label": "PC with VPN Client",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n21",
+    "target": "n22",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,388 @@
+{
+ "figure_id": "BM-A0165",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0165.png",
+ "source": {
+  "course_id": "19792",
+  "split": "train",
+  "slide": "19792_020",
+  "slide_path": "images/final_images/19792_020.jpg",
+  "crop_path": "crops/business_management/flowchart/19792_020_r0.png",
+  "bbox_0_1000": [
+   1,
+   135,
+   998,
+   975
+  ]
+ },
+ "typeir": {
+  "title": "Customer Journey Map",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "1. Triggers",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "2. Needs/Drivers",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "3. Discovery",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "4. Consideration",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "5. Purchase",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Appliance Breakdown",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Appliance Defective",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Buying is now easier",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Moving into a new place",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Replacing purchase",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Painting your space",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Growing family needs",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Endless Day / Second Sale",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Gift Buying",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Kitchen renovation",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Need a quick replacement",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Service at POS",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "TIME / COST Saving features",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Capacity & Space",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "Ease of Ownership",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Ease of Use",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "Ease to Fit",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Multiple value of purchase",
+    "shape": "process"
+   },
+   {
+    "id": "n24",
+    "label": "Quality & Performance",
+    "shape": "process"
+   },
+   {
+    "id": "n25",
+    "label": "Stylish Design",
+    "shape": "process"
+   },
+   {
+    "id": "n26",
+    "label": "There is a need for brands to make 'Online Advisors' to answer questions - Mind (2012)",
+    "shape": "process"
+   },
+   {
+    "id": "n27",
+    "label": "Search Online",
+    "shape": "process"
+   },
+   {
+    "id": "n28",
+    "label": "Ask friend / family",
+    "shape": "process"
+   },
+   {
+    "id": "n29",
+    "label": "Magazine / Online Reviews",
+    "shape": "process"
+   },
+   {
+    "id": "n30",
+    "label": "Brand Recommended",
+    "shape": "process"
+   },
+   {
+    "id": "n31",
+    "label": "Retail Store",
+    "shape": "process"
+   },
+   {
+    "id": "n32",
+    "label": "Buy previously owned brand",
+    "shape": "process"
+   },
+   {
+    "id": "n33",
+    "label": "1 in 4 will visit retailers to receive expert advice",
+    "shape": "process"
+   },
+   {
+    "id": "n34",
+    "label": "Online Retailer",
+    "shape": "process"
+   },
+   {
+    "id": "n35",
+    "label": "Compare Models",
+    "shape": "process"
+   },
+   {
+    "id": "n36",
+    "label": "Choose Appliance",
+    "shape": "process"
+   },
+   {
+    "id": "n37",
+    "label": "Browse own website",
+    "shape": "process"
+   },
+   {
+    "id": "n38",
+    "label": "By Visitand",
+    "shape": "process"
+   },
+   {
+    "id": "n39",
+    "label": "Choose Appliance",
+    "shape": "process"
+   },
+   {
+    "id": "n40",
+    "label": "BUY Product",
+    "shape": "process"
+   },
+   {
+    "id": "n41",
+    "label": "Compare Models",
+    "shape": "process"
+   },
+   {
+    "id": "n42",
+    "label": "Choose Appliance",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n6",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n18",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n24",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n25",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n21",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n23",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n24",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n25",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n26",
+    "target": "n27",
+    "condition": ""
+   },
+   {
+    "source": "n28",
+    "target": "n30",
+    "condition": ""
+   },
+   {
+    "source": "n29",
+    "target": "n30",
+    "condition": ""
+   },
+   {
+    "source": "n30",
+    "target": "n31",
+    "condition": ""
+   },
+   {
+    "source": "n32",
+    "target": "n31",
+    "condition": ""
+   },
+   {
+    "source": "n33",
+    "target": "n31",
+    "condition": ""
+   },
+   {
+    "source": "n27",
+    "target": "n34",
+    "condition": ""
+   },
+   {
+    "source": "n34",
+    "target": "n35",
+    "condition": ""
+   },
+   {
+    "source": "n35",
+    "target": "n36",
+    "condition": ""
+   },
+   {
+    "source": "n37",
+    "target": "n38",
+    "condition": ""
+   },
+   {
+    "source": "n38",
+    "target": "n39",
+    "condition": ""
+   },
+   {
+    "source": "n31",
+    "target": "n41",
+    "condition": ""
+   },
+   {
+    "source": "n41",
+    "target": "n42",
+    "condition": ""
+   },
+   {
+    "source": "n42",
+    "target": "n40",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

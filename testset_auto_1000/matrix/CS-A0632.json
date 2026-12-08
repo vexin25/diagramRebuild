@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0632",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0632.png",
+ "source": {
+  "course_id": "13363",
+  "split": "train",
+  "slide": "13363_009",
+  "slide_path": "images/final_images/13363_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/13363_009_r0.png",
+  "bbox_0_1000": [
+   278,
+   312,
+   720,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Resources - \"A-Team\""
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Better, faster, cheaper and Smarter"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Proven experience with Kraft"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Deep Experience & intellectual assets"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

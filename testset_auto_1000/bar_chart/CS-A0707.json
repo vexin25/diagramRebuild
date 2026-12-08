@@ -1,0 +1,55 @@
+{
+ "figure_id": "CS-A0707",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0707.png",
+ "source": {
+  "course_id": "8918",
+  "split": "train",
+  "slide": "8918_003",
+  "slide_path": "images/final_images/8918_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/8918_003_r0.png",
+  "bbox_0_1000": [
+   132,
+   218,
+   828,
+   808
+  ]
+ },
+ "typeir": {
+  "title": "Release Impact Scores",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Sum of Impact Score",
+   "unit": ""
+  },
+  "categories": [
+   "13-1 2013-05-06 (Wix)",
+   "4-2 2014-04-15 (Wix)",
+   "14-7 2014-04-21 (One Click)",
+   "14-8 2014-04-28 (Wix)"
+  ],
+  "series": [
+   {
+    "name": "Total",
+    "values": [
+     458,
+     153,
+     2,
+     2
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "figure_id": "BM-A0708",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0708.png",
+ "source": {
+  "course_id": "15761",
+  "split": "train",
+  "slide": "15761_007",
+  "slide_path": "images/final_images/15761_007.jpg",
+  "crop_path": "crops/business_management/bar_chart/15761_007_r0.png",
+  "bbox_0_1000": [
+   152,
+   388,
+   765,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "Year",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Contribution (%)",
+   "unit": "%"
+  },
+  "categories": [
+   "2007",
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     16.0,
+     22.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     14.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     70.0,
+     66.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

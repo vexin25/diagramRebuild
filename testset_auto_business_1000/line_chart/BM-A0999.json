@@ -1,0 +1,108 @@
+{
+ "figure_id": "BM-A0999",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0999.png",
+ "source": {
+  "course_id": "18327",
+  "split": "train",
+  "slide": "18327_112",
+  "slide_path": "images/final_images/18327_112.jpg",
+  "crop_path": "crops/business_management/line_chart/18327_112_r0.png",
+  "bbox_0_1000": [
+   93,
+   182,
+   935,
+   902
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "time"
+  },
+  "y_axis": {
+   "label": "Per 1,000 cu. feet in 2011 dollars",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Boom",
+    "points": [
+     {
+      "x": "1985",
+      "y": 2.5
+     },
+     {
+      "x": "1990",
+      "y": 2.0
+     },
+     {
+      "x": "1995",
+      "y": 2.2
+     },
+     {
+      "x": "2000",
+      "y": 3.0
+     },
+     {
+      "x": "2005",
+      "y": 4.5
+     },
+     {
+      "x": "2010",
+      "y": 6.0
+     },
+     {
+      "x": "2015",
+      "y": 5.5
+     },
+     {
+      "x": "2020",
+      "y": 4.0
+     },
+     {
+      "x": "2025",
+      "y": 3.5
+     },
+     {
+      "x": "2030",
+      "y": 3.0
+     },
+     {
+      "x": "2035",
+      "y": 2.5
+     },
+     {
+      "x": "2040",
+      "y": 2.0
+     },
+     {
+      "x": "2045",
+      "y": 1.5
+     },
+     {
+      "x": "2050",
+      "y": 1.0
+     },
+     {
+      "x": "2055",
+      "y": 0.5
+     },
+     {
+      "x": "2060",
+      "y": 0.0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

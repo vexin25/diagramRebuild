@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0472",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0472.png",
+ "source": {
+  "course_id": "9801",
+  "split": "train",
+  "slide": "9801_010",
+  "slide_path": "images/final_images/9801_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/9801_010_r0.png",
+  "bbox_0_1000": [
+   238,
+   375,
+   745,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Gather Information"
+   },
+   {
+    "id": "n2",
+    "label": "Plan the attack"
+   },
+   {
+    "id": "n3",
+    "label": "Play the attack"
+   },
+   {
+    "id": "n4",
+    "label": "Steal DAIA"
+   },
+   {
+    "id": "n5",
+    "label": "Select Target"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

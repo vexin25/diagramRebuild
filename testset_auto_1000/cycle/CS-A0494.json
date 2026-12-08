@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0494",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0494.png",
+ "source": {
+  "course_id": "11516",
+  "split": "train",
+  "slide": "11516_035",
+  "slide_path": "images/final_images/11516_035.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/11516_035_r0.png",
+  "bbox_0_1000": [
+   258,
+   448,
+   730,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "machine learning model"
+   },
+   {
+    "id": "n2",
+    "label": "unlabeled pool U"
+   },
+   {
+    "id": "n3",
+    "label": ""
+   },
+   {
+    "id": "n4",
+    "label": "labeled training set L"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

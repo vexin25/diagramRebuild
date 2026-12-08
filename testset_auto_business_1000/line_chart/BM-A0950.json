@@ -1,0 +1,198 @@
+{
+ "figure_id": "BM-A0950",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0950.png",
+ "source": {
+  "course_id": "12023",
+  "split": "train",
+  "slide": "12023_047",
+  "slide_path": "images/final_images/12023_047.jpg",
+  "crop_path": "crops/business_management/line_chart/12023_047_r0.png",
+  "bbox_0_1000": [
+   62,
+   166,
+   958,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Number of incidents without intervention",
+    "points": [
+     {
+      "x": "Q1 2015",
+      "y": 100
+     },
+     {
+      "x": "Q2 2015",
+      "y": 100
+     },
+     {
+      "x": "Q3 2015",
+      "y": 100
+     },
+     {
+      "x": "Q4 2015",
+      "y": 100
+     },
+     {
+      "x": "Q1 2016",
+      "y": 100
+     },
+     {
+      "x": "Q2 2016",
+      "y": 100
+     },
+     {
+      "x": "Q3 2016",
+      "y": 100
+     },
+     {
+      "x": "Q4 2016",
+      "y": 100
+     },
+     {
+      "x": "Q1 2017",
+      "y": 100
+     },
+     {
+      "x": "Q2 2017",
+      "y": 100
+     },
+     {
+      "x": "Q3 2017",
+      "y": 100
+     },
+     {
+      "x": "Q4 2017",
+      "y": 100
+     }
+    ]
+   },
+   {
+    "name": "Objective 5 & 6: Digital service strategy: High customer touch at low cost to serve",
+    "points": [
+     {
+      "x": "Q1 2015",
+      "y": 100
+     },
+     {
+      "x": "Q2 2015",
+      "y": 100
+     },
+     {
+      "x": "Q3 2015",
+      "y": 100
+     },
+     {
+      "x": "Q4 2015",
+      "y": 100
+     },
+     {
+      "x": "Q1 2016",
+      "y": 100
+     },
+     {
+      "x": "Q2 2016",
+      "y": 100
+     },
+     {
+      "x": "Q3 2016",
+      "y": 100
+     },
+     {
+      "x": "Q4 2016",
+      "y": 100
+     },
+     {
+      "x": "Q1 2017",
+      "y": 100
+     },
+     {
+      "x": "Q2 2017",
+      "y": 100
+     },
+     {
+      "x": "Q3 2017",
+      "y": 100
+     },
+     {
+      "x": "Q4 2017",
+      "y": 100
+     }
+    ]
+   },
+   {
+    "name": "Higher number of high value customer interactions",
+    "points": [
+     {
+      "x": "Q1 2015",
+      "y": 100
+     },
+     {
+      "x": "Q2 2015",
+      "y": 100
+     },
+     {
+      "x": "Q3 2015",
+      "y": 100
+     },
+     {
+      "x": "Q4 2015",
+      "y": 100
+     },
+     {
+      "x": "Q1 2016",
+      "y": 100
+     },
+     {
+      "x": "Q2 2016",
+      "y": 100
+     },
+     {
+      "x": "Q3 2016",
+      "y": 100
+     },
+     {
+      "x": "Q4 2016",
+      "y": 100
+     },
+     {
+      "x": "Q1 2017",
+      "y": 100
+     },
+     {
+      "x": "Q2 2017",
+      "y": 100
+     },
+     {
+      "x": "Q3 2017",
+      "y": 100
+     },
+     {
+      "x": "Q4 2017",
+      "y": 100
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

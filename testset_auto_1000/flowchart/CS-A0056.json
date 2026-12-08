@@ -1,0 +1,108 @@
+{
+ "figure_id": "CS-A0056",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0056.png",
+ "source": {
+  "course_id": "6382",
+  "split": "train",
+  "slide": "6382_029",
+  "slide_path": "images/final_images/6382_029.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/6382_029_r0.png",
+  "bbox_0_1000": [
+   460,
+   312,
+   915,
+   812
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "SVM 'polynomial'",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Stick detection stage",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Stick resolution stage",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "SVM 'RBF'",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "SVM 'Sig'",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "SVM 'Lin'",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "RBF NN",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Classifiers Fusion",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

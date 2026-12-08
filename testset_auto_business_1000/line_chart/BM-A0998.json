@@ -1,0 +1,174 @@
+{
+ "figure_id": "BM-A0998",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0998.png",
+ "source": {
+  "course_id": "15832",
+  "split": "train",
+  "slide": "15832_012",
+  "slide_path": "images/final_images/15832_012.jpg",
+  "crop_path": "crops/business_management/line_chart/15832_012_r0.png",
+  "bbox_0_1000": [
+   125,
+   275,
+   723,
+   830
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Sales(Mio. units)",
+    "points": [
+     {
+      "x": "93",
+      "y": 3.8
+     },
+     {
+      "x": "94",
+      "y": 4.5
+     },
+     {
+      "x": "95",
+      "y": 5.2
+     },
+     {
+      "x": "96",
+      "y": 5.3
+     },
+     {
+      "x": "97",
+      "y": 5.2
+     },
+     {
+      "x": "98",
+      "y": 5.0
+     },
+     {
+      "x": "99",
+      "y": 5.1
+     },
+     {
+      "x": "00",
+      "y": 5.3
+     },
+     {
+      "x": "01",
+      "y": 5.7
+     },
+     {
+      "x": "02",
+      "y": 5.9
+     }
+    ]
+   },
+   {
+    "name": "Sales(Mio. Euro)",
+    "points": [
+     {
+      "x": "93",
+      "y": 329
+     },
+     {
+      "x": "94",
+      "y": 400
+     },
+     {
+      "x": "95",
+      "y": 450
+     },
+     {
+      "x": "96",
+      "y": 420
+     },
+     {
+      "x": "97",
+      "y": 400
+     },
+     {
+      "x": "98",
+      "y": 380
+     },
+     {
+      "x": "99",
+      "y": 360
+     },
+     {
+      "x": "00",
+      "y": 340
+     },
+     {
+      "x": "01",
+      "y": 350
+     },
+     {
+      "x": "02",
+      "y": 307
+     }
+    ]
+   },
+   {
+    "name": "Ø-price in Euro",
+    "points": [
+     {
+      "x": "93",
+      "y": 88
+     },
+     {
+      "x": "94",
+      "y": 78
+     },
+     {
+      "x": "95",
+      "y": 69
+     },
+     {
+      "x": "96",
+      "y": 65
+     },
+     {
+      "x": "97",
+      "y": 64
+     },
+     {
+      "x": "98",
+      "y": 67
+     },
+     {
+      "x": "99",
+      "y": 62
+     },
+     {
+      "x": "00",
+      "y": 58
+     },
+     {
+      "x": "01",
+      "y": 56
+     },
+     {
+      "x": "02",
+      "y": 52
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

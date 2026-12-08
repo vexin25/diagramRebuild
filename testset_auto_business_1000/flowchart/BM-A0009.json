@@ -1,0 +1,118 @@
+{
+ "figure_id": "BM-A0009",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0009.png",
+ "source": {
+  "course_id": "22594",
+  "split": "train",
+  "slide": "22594_002",
+  "slide_path": "images/final_images/22594_002.jpg",
+  "crop_path": "crops/business_management/flowchart/22594_002_r0.png",
+  "bbox_0_1000": [
+   65,
+   226,
+   950,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "Working scenarios of 3C group",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Content Creation Community (3C) Group",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "• Eastern, Southern, African\n• FOSS business practices\n• ICT-Based SMEs\n• Lessons to be learnt from\noutside Africa",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "• Negative FOSS Business\nclimate\n• Positive FOSS Business\nclimate\n• Obstacles to FOSS business",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "• FOSS Business Curriculum\n• Materials to support FOSS\nBusiness\n• Material needed to train FOSS\nentrepreneurs\n• What must I know to set up to\nFOSS business?",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Collaboratively\nProduce",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "African FOSS\nBusiness Models\nfor ICT-based\nSMEs",
+    "shape": "decision"
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Think"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "Factorise"
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": "Act"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "Is this the right model for my business?"
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "condition": "Verify Context specifics"
+   },
+   {
+    "source": "n7",
+    "target": "n3",
+    "condition": "Cross check"
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": "Reflection"
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "condition": "Refine model\nAsk questions"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 1
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

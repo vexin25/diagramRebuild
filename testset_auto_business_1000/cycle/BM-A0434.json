@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0434",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0434.png",
+ "source": {
+  "course_id": "10930",
+  "split": "train",
+  "slide": "10930_064",
+  "slide_path": "images/final_images/10930_064.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/10930_064_r0.png",
+  "bbox_0_1000": [
+   282,
+   142,
+   692,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "BRAND",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Situation Analysis"
+   },
+   {
+    "id": "n2",
+    "label": "Objectives"
+   },
+   {
+    "id": "n3",
+    "label": "Strategy"
+   },
+   {
+    "id": "n4",
+    "label": "Tactics"
+   },
+   {
+    "id": "n5",
+    "label": "Actions"
+   },
+   {
+    "id": "n6",
+    "label": "Evaluation"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

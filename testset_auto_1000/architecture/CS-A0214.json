@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0214",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0214.png",
+ "source": {
+  "course_id": "16075",
+  "split": "train",
+  "slide": "16075_027",
+  "slide_path": "images/final_images/16075_027.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/16075_027_r0.png",
+  "bbox_0_1000": [
+   0,
+   328,
+   485,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "Push Based Replication (replacing slurd)",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Master/Provider",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Replicas",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Primary directory also contains back-lap databases that replicate from the Master directory and push our changes to the replicas",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Replicas are read-only, but referrals can be handled by clients or using the chroot overlay.",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

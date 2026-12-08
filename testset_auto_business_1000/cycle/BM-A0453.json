@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0453",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0453.png",
+ "source": {
+  "course_id": "23134",
+  "split": "train",
+  "slide": "23134_004",
+  "slide_path": "images/final_images/23134_004.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/23134_004_r0.png",
+  "bbox_0_1000": [
+   333,
+   275,
+   668,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Exchanging Sharing",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Find"
+   },
+   {
+    "id": "n2",
+    "label": "Choose"
+   },
+   {
+    "id": "n3",
+    "label": "Buy"
+   },
+   {
+    "id": "n4",
+    "label": "Use"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

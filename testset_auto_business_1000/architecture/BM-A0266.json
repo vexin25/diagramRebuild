@@ -1,0 +1,97 @@
+{
+ "figure_id": "BM-A0266",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0266.png",
+ "source": {
+  "course_id": "5000",
+  "split": "train",
+  "slide": "5000_025",
+  "slide_path": "images/final_images/5000_025.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5000_025_r0.png",
+  "bbox_0_1000": [
+   265,
+   312,
+   735,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Positioning",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Content",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Activations",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Editorial themes",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Target and KPI's",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Brand",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Social Media",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Media co-labs",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "PR",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Partnerships",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Ambassadors",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Earned media",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Events",
+    "group": "g1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "figure_id": "BM-A0575",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0575.png",
+ "source": {
+  "course_id": "5782",
+  "split": "train",
+  "slide": "5782_012",
+  "slide_path": "images/final_images/5782_012.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/5782_012_r0.png",
+  "bbox_0_1000": [
+   44,
+   185,
+   930,
+   960
+  ]
+ },
+ "typeir": {
+  "title": "MVP 1 above this line",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "Decreasing priority",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "col_labels": [
+   "Search products",
+   "Compare products",
+   "Shopping cart",
+   "Create account",
+   "Pay & Ship",
+   "Order status"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Search by keyword"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "View description & photo"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Select item for purchase"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Enter shipping info"
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "Pay by credit card"
+   },
+   {
+    "row": 0,
+    "col": 5,
+    "text": "View open orders"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Filter by price"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Read product reviews"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Select multiple items for purchase"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "Update profile"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Filter by brand"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "Detailed product specs"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Remove from cart"
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "Confirm payment & shipping info"
+   },
+   {
+    "row": 3,
+    "col": 0,
+    "text": "Clear search criteria"
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "Modify item quantity"
+   },
+   {
+    "row": 4,
+    "col": 0,
+    "text": "Search by SKU"
+   },
+   {
+    "row": 4,
+    "col": 1,
+    "text": "Zoom on photos"
+   },
+   {
+    "row": 4,
+    "col": 3,
+    "text": "Facebook for login"
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": "Pay by PayPal"
+   },
+   {
+    "row": 5,
+    "col": 0,
+    "text": "Product-specific filters"
+   },
+   {
+    "row": 5,
+    "col": 1,
+    "text": "Side by side comparison"
+   },
+   {
+    "row": 5,
+    "col": 2,
+    "text": "Estimate total w/ tax shipping"
+   },
+   {
+    "row": 5,
+    "col": 3,
+    "text": "Persist payment info"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   6,
+   6
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

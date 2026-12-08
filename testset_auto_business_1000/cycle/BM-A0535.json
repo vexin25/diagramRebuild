@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0535",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0535.png",
+ "source": {
+  "course_id": "4017",
+  "split": "train",
+  "slide": "4017_007",
+  "slide_path": "images/final_images/4017_007.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/4017_007_r0.png",
+  "bbox_0_1000": [
+   582,
+   192,
+   985,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Key Skill required to become and effective supply leader",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Strategic Big Picture capabilities"
+   },
+   {
+    "id": "n2",
+    "label": "Collaboration"
+   },
+   {
+    "id": "n3",
+    "label": "Risk Management"
+   },
+   {
+    "id": "n4",
+    "label": "People Skills"
+   },
+   {
+    "id": "n5",
+    "label": "Communication skills"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

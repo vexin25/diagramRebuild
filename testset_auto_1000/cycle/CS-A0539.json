@@ -1,0 +1,64 @@
+{
+ "figure_id": "CS-A0539",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0539.png",
+ "source": {
+  "course_id": "22048",
+  "split": "train",
+  "slide": "22048_003",
+  "slide_path": "images/final_images/22048_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/22048_003_r0.png",
+  "bbox_0_1000": [
+   268,
+   275,
+   700,
+   861
+  ]
+ },
+ "typeir": {
+  "title": "mobile traffic and acceleration",
+  "center_label": "IBM DataPower Gateway",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": ""
+   },
+   {
+    "id": "n2",
+    "label": ""
+   },
+   {
+    "id": "n3",
+    "label": ""
+   },
+   {
+    "id": "n4",
+    "label": ""
+   },
+   {
+    "id": "n5",
+    "label": ""
+   },
+   {
+    "id": "n6",
+    "label": ""
+   },
+   {
+    "id": "n7",
+    "label": ""
+   },
+   {
+    "id": "n8",
+    "label": ""
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

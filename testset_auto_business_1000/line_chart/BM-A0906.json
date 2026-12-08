@@ -1,0 +1,129 @@
+{
+ "figure_id": "BM-A0906",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0906.png",
+ "source": {
+  "course_id": "2796",
+  "split": "train",
+  "slide": "2796_014",
+  "slide_path": "images/final_images/2796_014.jpg",
+  "crop_path": "crops/business_management/line_chart/2796_014_r0.png",
+  "bbox_0_1000": [
+   152,
+   392,
+   915,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "Apple's Stock",
+    "points": [
+     {
+      "x": "1997",
+      "y": 0
+     },
+     {
+      "x": "1999",
+      "y": 0
+     },
+     {
+      "x": "2001",
+      "y": 0
+     },
+     {
+      "x": "2003",
+      "y": 0
+     },
+     {
+      "x": "2005",
+      "y": 0
+     },
+     {
+      "x": "2007",
+      "y": 0
+     },
+     {
+      "x": "2009",
+      "y": 0
+     },
+     {
+      "x": "2011",
+      "y": 0
+     },
+     {
+      "x": "2013",
+      "y": 0
+     },
+     {
+      "x": "2015",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "S&P 500",
+    "points": [
+     {
+      "x": "1997",
+      "y": 0
+     },
+     {
+      "x": "1999",
+      "y": 0
+     },
+     {
+      "x": "2001",
+      "y": 0
+     },
+     {
+      "x": "2003",
+      "y": 0
+     },
+     {
+      "x": "2005",
+      "y": 0
+     },
+     {
+      "x": "2007",
+      "y": 0
+     },
+     {
+      "x": "2009",
+      "y": 0
+     },
+     {
+      "x": "2011",
+      "y": 0
+     },
+     {
+      "x": "2013",
+      "y": 0
+     },
+     {
+      "x": "2015",
+      "y": 0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

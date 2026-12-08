@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0640",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0640.png",
+ "source": {
+  "course_id": "11982",
+  "split": "train",
+  "slide": "11982_075",
+  "slide_path": "images/final_images/11982_075.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/11982_075_r0.png",
+  "bbox_0_1000": [
+   595,
+   485,
+   945,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "BCG matrix",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Market Share",
+   "low": "low",
+   "high": "high"
+  },
+  "y_axis": {
+   "label": "Market Growth",
+   "low": "low",
+   "high": "high"
+  },
+  "row_labels": [
+   "high",
+   "low"
+  ],
+  "col_labels": [
+   "high",
+   "low"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "star\ninvest"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "?\nquestion mark\nprioritize / divest"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "cash cow"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "dog\nkill"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

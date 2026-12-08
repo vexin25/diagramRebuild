@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0671",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0671.png",
+ "source": {
+  "course_id": "7977",
+  "split": "train",
+  "slide": "7977_011",
+  "slide_path": "images/final_images/7977_011.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7977_011_r0.png",
+  "bbox_0_1000": [
+   282,
+   178,
+   718,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Focused on improving information management discipline",
+   "high": "Focused on improving information's economic benefits"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Trailing Indicator",
+   "high": "Leading Indicator"
+  },
+  "row_labels": [
+   "Leading Indicator",
+   "Trailing Indicator"
+  ],
+  "col_labels": [
+   "Focused on improving information management discipline",
+   "Focused on improving information's economic benefits"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "What is your objective for valuing information?"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "What is your objective for valuing information?"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "What is your objective for valuing information?"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "What is your objective for valuing information?"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "figure_id": "BM-A0934",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0934.png",
+ "source": {
+  "course_id": "3676",
+  "split": "train",
+  "slide": "3676_033",
+  "slide_path": "images/final_images/3676_033.jpg",
+  "crop_path": "crops/business_management/line_chart/3676_033_r0.png",
+  "bbox_0_1000": [
+   62,
+   250,
+   950,
+   900
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "time"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Coffee",
+    "points": [
+     {
+      "x": "2006",
+      "y": 30
+     },
+     {
+      "x": "2007",
+      "y": 35
+     },
+     {
+      "x": "2008",
+      "y": 35
+     },
+     {
+      "x": "2009",
+      "y": 35
+     },
+     {
+      "x": "2010",
+      "y": 35
+     },
+     {
+      "x": "2011",
+      "y": 35
+     },
+     {
+      "x": "2012",
+      "y": 35
+     },
+     {
+      "x": "2013",
+      "y": 35
+     },
+     {
+      "x": "2014",
+      "y": 35
+     },
+     {
+      "x": "2015",
+      "y": 35
+     }
+    ]
+   },
+   {
+    "name": "Beer",
+    "points": [
+     {
+      "x": "2006",
+      "y": 40
+     },
+     {
+      "x": "2007",
+      "y": 45
+     },
+     {
+      "x": "2008",
+      "y": 45
+     },
+     {
+      "x": "2009",
+      "y": 45
+     },
+     {
+      "x": "2010",
+      "y": 45
+     },
+     {
+      "x": "2011",
+      "y": 45
+     },
+     {
+      "x": "2012",
+      "y": 45
+     },
+     {
+      "x": "2013",
+      "y": 45
+     },
+     {
+      "x": "2014",
+      "y": 45
+     },
+     {
+      "x": "2015",
+      "y": 45
+     }
+    ]
+   },
+   {
+    "name": "Inbound Marketing",
+    "points": [
+     {
+      "x": "2006",
+      "y": 30
+     },
+     {
+      "x": "2007",
+      "y": 35
+     },
+     {
+      "x": "2008",
+      "y": 35
+     },
+     {
+      "x": "2009",
+      "y": 35
+     },
+     {
+      "x": "2010",
+      "y": 35
+     },
+     {
+      "x": "2011",
+      "y": 35
+     },
+     {
+      "x": "2012",
+      "y": 35
+     },
+     {
+      "x": "2013",
+      "y": 35
+     },
+     {
+      "x": "2014",
+      "y": 35
+     },
+     {
+      "x": "2015",
+      "y": 35
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0580",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0580.png",
+ "source": {
+  "course_id": "12744",
+  "split": "train",
+  "slide": "12744_026",
+  "slide_path": "images/final_images/12744_026.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/12744_026_r0.png",
+  "bbox_0_1000": [
+   78,
+   352,
+   382,
+   720
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "ASSERTIVENESS",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "COMPETING"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "COLLABORATING"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "AVOIDING"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "ACCOMMODATING"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

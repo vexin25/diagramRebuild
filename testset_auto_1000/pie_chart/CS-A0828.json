@@ -1,0 +1,46 @@
+{
+ "figure_id": "CS-A0828",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0828.png",
+ "source": {
+  "course_id": "12082",
+  "split": "train",
+  "slide": "12082_008",
+  "slide_path": "images/final_images/12082_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/12082_008_r1.png",
+  "bbox_0_1000": [
+   375,
+   421,
+   488,
+   559
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "donut",
+  "unit": "",
+  "slices": [
+   {
+    "label": "POLICY",
+    "value": null
+   },
+   {
+    "label": "DATA",
+    "value": null
+   },
+   {
+    "label": "TECHNOLOGY",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0565",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0565.png",
+ "source": {
+  "course_id": "191",
+  "split": "test",
+  "slide": "191_015",
+  "slide_path": "images/final_images/191_015.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/191_015_r0.png",
+  "bbox_0_1000": [
+   258,
+   52,
+   740,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "BodyCopy\n• Interested in process\n• Tends to ask first\n• Business-like\n• Wants experience\n• Occasional analysis-paralysis\n• Very cautious"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Headline\n• Interested in results\n• Tends to act first\n• Business-like\n• Snap decisions\n• Turnaround specialist\n• Risk taker"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Logo\n• Interested in relationships\n• Tends to ask first\n• People-oriented\n• Consensus builder\n• Sensitive to political considerations\n• Very cautious"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Illustration\n• Interested in first, most, newest, best\n• Tends to act first\n• People-oriented\n• Wants to be inspired\n• Wants to inspire\n• Impulsive"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

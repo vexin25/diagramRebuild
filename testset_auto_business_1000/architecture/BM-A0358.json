@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0358",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0358.png",
+ "source": {
+  "course_id": "16199",
+  "split": "train",
+  "slide": "16199_012",
+  "slide_path": "images/final_images/16199_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/16199_012_r0.png",
+  "bbox_0_1000": [
+   255,
+   438,
+   820,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "System",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Subsystem A",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Subsystem B",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Subsystem C",
+    "group": "g1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

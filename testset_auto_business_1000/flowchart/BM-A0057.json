@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0057",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0057.png",
+ "source": {
+  "course_id": "18957",
+  "split": "train",
+  "slide": "18957_003",
+  "slide_path": "images/final_images/18957_003.jpg",
+  "crop_path": "crops/business_management/flowchart/18957_003_r0.png",
+  "bbox_0_1000": [
+   108,
+   137,
+   840,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Overlapping Transaction Systems",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Inconsistent Data Repositories",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Spreadsheets and Access Data Bases",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Internal Reports and External Disclosures that don't agree",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

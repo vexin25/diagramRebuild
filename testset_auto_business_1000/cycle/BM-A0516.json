@@ -1,0 +1,64 @@
+{
+ "figure_id": "BM-A0516",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0516.png",
+ "source": {
+  "course_id": "3565",
+  "split": "train",
+  "slide": "3565_031",
+  "slide_path": "images/final_images/3565_031.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/3565_031_r0.png",
+  "bbox_0_1000": [
+   492,
+   88,
+   998,
+   985
+  ]
+ },
+ "typeir": {
+  "title": "The Purchase Process",
+  "center_label": "The Purchase Process",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Requisition"
+   },
+   {
+    "id": "n2",
+    "label": "Approval"
+   },
+   {
+    "id": "n3",
+    "label": "PO Raising"
+   },
+   {
+    "id": "n4",
+    "label": "Receipt"
+   },
+   {
+    "id": "n5",
+    "label": "Invoice Capture"
+   },
+   {
+    "id": "n6",
+    "label": "Invoice Matching"
+   },
+   {
+    "id": "n7",
+    "label": "Exception Handling"
+   },
+   {
+    "id": "n8",
+    "label": "Reporting"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

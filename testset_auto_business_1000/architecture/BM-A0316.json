@@ -1,0 +1,274 @@
+{
+ "figure_id": "BM-A0316",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0316.png",
+ "source": {
+  "course_id": "21680",
+  "split": "train",
+  "slide": "21680_028",
+  "slide_path": "images/final_images/21680_028.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21680_028_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   998,
+   995
+  ]
+ },
+ "typeir": {
+  "title": "Experience + Technology = Success",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Interactive",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Traditional",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Web Experience",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Microsoft Commerce Server System",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Microsoft Shared Services System",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SEO",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "SEM",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Live Search",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Online Ads",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "atlas",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Blogs",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Communities",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "RSS",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Mobile",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Media",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Print",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Direct Mail",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Video",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Silverlight",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "IA",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Ad Serving (Atlas)",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Web Optimization (Website, Usability, Usability)",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "Analytics (WebTrends, Omniture, Flurry)",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Ecommerce",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "CRM",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Landing Page",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "Dynamic Content CMS",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "Email Marketing (Lead Target, Nurturing)",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "Campaign Management (Bing, Adroll)",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n22",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n24",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n17",
+    "label": "Search Optimization",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

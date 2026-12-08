@@ -1,0 +1,136 @@
+{
+ "figure_id": "BM-A0368",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0368.png",
+ "source": {
+  "course_id": "18663",
+  "split": "train",
+  "slide": "18663_015",
+  "slide_path": "images/final_images/18663_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18663_015_r0.png",
+  "bbox_0_1000": [
+   158,
+   165,
+   800,
+   961
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SAP ERP",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Data extraction Data correlation Data analyses",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "MII",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Historian I",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Historian II",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "LIMS",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Maintenance",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Home-Grown",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "MES",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Subcontr",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

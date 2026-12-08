@@ -1,0 +1,147 @@
+{
+ "figure_id": "CS-A0258",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0258.png",
+ "source": {
+  "course_id": "5414",
+  "split": "train",
+  "slide": "5414_043",
+  "slide_path": "images/final_images/5414_043.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5414_043_r0.png",
+  "bbox_0_1000": [
+   95,
+   208,
+   915,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "Framework",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Event Dispatcher\ndispatch()",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Concurrency\ndispatch()",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Acceptor\naccept()",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Protocol Handler\nopen()",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Task\naccept()\nactivate()\nenque()\ndeque()\nsvc()",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Thread-per-Connection\ndispatch()",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Thread Pool\ndispatch()",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "server->dispatch()",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "task->accept()\ntask->activate()",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "task->enque()",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "acceptor->accept()",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n8",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "server",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "task",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "acceptor",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "handler",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

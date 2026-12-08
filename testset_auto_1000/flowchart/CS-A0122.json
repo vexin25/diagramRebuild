@@ -1,0 +1,123 @@
+{
+ "figure_id": "CS-A0122",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0122.png",
+ "source": {
+  "course_id": "21386",
+  "split": "train",
+  "slide": "21386_016",
+  "slide_path": "images/final_images/21386_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/21386_016_r0.png",
+  "bbox_0_1000": [
+   645,
+   148,
+   981,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "HOW TO WRITE GOOD CODE:",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "START PROGRAM",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "DO THINGS RISKY OR DO THEM FAST?",
+    "shape": "decision"
+   },
+   {
+    "id": "n3",
+    "label": "CODE FAST",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "DOES IT WORK YET?",
+    "shape": "decision"
+   },
+   {
+    "id": "n5",
+    "label": "CODE WELL",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "ARE YOU DONE YET?",
+    "shape": "decision"
+   },
+   {
+    "id": "n7",
+    "label": "THROW IT ALL OUT AND START OVER.",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "GOOD CODE",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "FAST"
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": "RIGHT"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": "NO"
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": "ALMOST BUT ITS BECOME A MASS OF KLUDGES AND SPAGHETTI CODE"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "condition": "NO"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "NO, AND THE REQUIREMENTS HAVE CHANGED!"
+   },
+   {
+    "source": "n7",
+    "target": "n1",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 3
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

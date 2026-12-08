@@ -1,0 +1,148 @@
+{
+ "figure_id": "CS-A0198",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0198.png",
+ "source": {
+  "course_id": "9808",
+  "split": "train",
+  "slide": "9808_031",
+  "slide_path": "images/final_images/9808_031.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/9808_031_r0.png",
+  "bbox_0_1000": [
+   75,
+   180,
+   910,
+   820
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Knowledge Base",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Rule Base",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Data Base",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Fuzzification Interface",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Inference Motor",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Defuzzification Interface",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Contains Rules",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Contains Fuzzy Sets",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Transforms inputs in fuzzy values",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Process the input to generate an output",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Transforms the output in a real value",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

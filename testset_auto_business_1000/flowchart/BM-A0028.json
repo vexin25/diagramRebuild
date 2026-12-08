@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0028",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0028.png",
+ "source": {
+  "course_id": "15024",
+  "split": "train",
+  "slide": "15024_004",
+  "slide_path": "images/final_images/15024_004.jpg",
+  "crop_path": "crops/business_management/flowchart/15024_004_r0.png",
+  "bbox_0_1000": [
+   35,
+   180,
+   300,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Raw materials",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Generators",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Traders",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Transmission",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Distribution",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "End user",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

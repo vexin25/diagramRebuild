@@ -1,0 +1,61 @@
+{
+ "figure_id": "BM-A0777",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0777.png",
+ "source": {
+  "course_id": "21310",
+  "split": "train",
+  "slide": "21310_006",
+  "slide_path": "images/final_images/21310_006.jpg",
+  "crop_path": "crops/business_management/bar_chart/21310_006_r0.png",
+  "bbox_0_1000": [
+   38,
+   302,
+   562,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Services",
+   "Software",
+   "Hardware"
+  ],
+  "series": [
+   {
+    "name": "Market Growth",
+    "values": [
+     0.8,
+     5.2,
+     14.6
+    ]
+   },
+   {
+    "name": "TS Revenue Growth",
+    "values": [
+     6.2,
+     12.0,
+     19.0
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

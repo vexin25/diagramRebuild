@@ -1,0 +1,175 @@
+{
+ "figure_id": "BM-A0332",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0332.png",
+ "source": {
+  "course_id": "4772",
+  "split": "train",
+  "slide": "4772_046",
+  "slide_path": "images/final_images/4772_046.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4772_046_r0.png",
+  "bbox_0_1000": [
+   62,
+   71,
+   745,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Desktop users database",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Silverpop",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Content log (Google sheets)",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Google Tag Manage",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Google Analytics (Universal)",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "HTML Content tool (by brand)",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "HTML Search tools (by brand)",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Supermetrics",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Reporting (Google Sheets)",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Feeding spreadsheets",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Monthly reports (by brand)",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "GA Reporting-API",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "GA Reporting-API",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "GA Reporting-API",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

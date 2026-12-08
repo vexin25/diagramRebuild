@@ -1,0 +1,200 @@
+{
+ "figure_id": "BM-A0337",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0337.png",
+ "source": {
+  "course_id": "9169",
+  "split": "train",
+  "slide": "9169_011",
+  "slide_path": "images/final_images/9169_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/9169_011_r0.png",
+  "bbox_0_1000": [
+   1,
+   231,
+   996,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "SMART CITY",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SMART HOSPITAL",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "SMART HIGHWAY",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "SMART FACTORY",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Cloud and Services Platform",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Integrated Operations Center",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Stadium",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Smart Grid",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Connected Ambulances",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Intelligent Medical Devices",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Intelligent Digital Signage",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Hospital Optimization",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Comms Network Optimization",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Home Energy Management",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Traffic Flow Optimization",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Automated Car System",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Connected Traffic Cameras",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Factory Optimization",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "Logistics Optimization",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

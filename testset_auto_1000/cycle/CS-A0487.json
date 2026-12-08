@@ -1,0 +1,60 @@
+{
+ "figure_id": "CS-A0487",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0487.png",
+ "source": {
+  "course_id": "2151",
+  "split": "train",
+  "slide": "2151_003",
+  "slide_path": "images/final_images/2151_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/2151_003_r0.png",
+  "bbox_0_1000": [
+   206,
+   175,
+   792,
+   953
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "LARGE CLIENT",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "BUILD THE SOLUTION"
+   },
+   {
+    "id": "n2",
+    "label": "TEST & SHOW THE CLIENT"
+   },
+   {
+    "id": "n3",
+    "label": "WAIT! LET'S ADD NEW SCOPE"
+   },
+   {
+    "id": "n4",
+    "label": "NO"
+   },
+   {
+    "id": "n5",
+    "label": "YES. WE KNOW WHO YOU ARE. OK. WE'RE ON IT."
+   },
+   {
+    "id": "n6",
+    "label": "RECIEVE THE REQUIREMENTS"
+   },
+   {
+    "id": "n7",
+    "label": "DESIGN THE SOLUTION"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

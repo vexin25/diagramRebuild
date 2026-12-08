@@ -1,0 +1,44 @@
+{
+ "figure_id": "CS-A0558",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0558.png",
+ "source": {
+  "course_id": "23736",
+  "split": "train",
+  "slide": "23736_010",
+  "slide_path": "images/final_images/23736_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/23736_010_r0.png",
+  "bbox_0_1000": [
+   158,
+   258,
+   818,
+   710
+  ]
+ },
+ "typeir": {
+  "title": "Phase 3 True Commitment",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Create value and content"
+   },
+   {
+    "id": "n2",
+    "label": "Involve others"
+   },
+   {
+    "id": "n3",
+    "label": "Stay active and loyal"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0514",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0514.png",
+ "source": {
+  "course_id": "20087",
+  "split": "train",
+  "slide": "20087_041",
+  "slide_path": "images/final_images/20087_041.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/20087_041_r0.png",
+  "bbox_0_1000": [
+   95,
+   148,
+   942,
+   771
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Conservation"
+   },
+   {
+    "id": "n2",
+    "label": "Release"
+   },
+   {
+    "id": "n3",
+    "label": "Exploitation"
+   },
+   {
+    "id": "n4",
+    "label": "Reorganization"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

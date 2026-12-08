@@ -1,0 +1,178 @@
+{
+ "figure_id": "BM-A0033",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0033.png",
+ "source": {
+  "course_id": "3210",
+  "split": "train",
+  "slide": "3210_044",
+  "slide_path": "images/final_images/3210_044.jpg",
+  "crop_path": "crops/business_management/flowchart/3210_044_r0.png",
+  "bbox_0_1000": [
+   65,
+   142,
+   905,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "Stage 6 – Managerial Analysis",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "6.1 Update Schedule Progress",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "6.2 Integrate All Schedule data and assess issues",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "6.3 Identify top SV to PD and PM",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "6.4 PD Identify the Schedule Variance for options",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "6.5 Provide options for costs time and do nothing",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "6.6 Provide options for cost time and do nothing",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "6.7 Identify top CV to PD and PM",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "6.8 PD Identify the Cost Variances for options",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "6.10 Produce EV reports",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "6.11 Review options in meeting",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "6.12 Confirm the decision from the option analysis",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "6.13 Capture actions and minutes",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "6.14 Implement the decisions",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "6.6 FM Agree Action",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

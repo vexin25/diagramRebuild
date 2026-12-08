@@ -1,0 +1,67 @@
+{
+ "figure_id": "CS-A0374",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0374.png",
+ "source": {
+  "course_id": "11723",
+  "split": "train",
+  "slide": "11723_011",
+  "slide_path": "images/final_images/11723_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/11723_011_r1.png",
+  "bbox_0_1000": [
+   570,
+   308,
+   905,
+   595
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "App",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Aggregation",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Serv",
+    "group": "n3"
+   },
+   {
+    "id": "n5",
+    "label": "Serv",
+    "group": "n3"
+   },
+   {
+    "id": "n6",
+    "label": "Serv",
+    "group": "n3"
+   },
+   {
+    "id": "n7",
+    "label": "Serv",
+    "group": "n3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

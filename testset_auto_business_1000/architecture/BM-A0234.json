@@ -1,0 +1,87 @@
+{
+ "figure_id": "BM-A0234",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0234.png",
+ "source": {
+  "course_id": "21153",
+  "split": "train",
+  "slide": "21153_014",
+  "slide_path": "images/final_images/21153_014.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21153_014_r0.png",
+  "bbox_0_1000": [
+   83,
+   321,
+   428,
+   613
+  ]
+ },
+ "typeir": {
+  "title": "Verifier",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Verifier",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "Test Data Mg",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "Test Suit",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Test Case",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Test Result",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Simulation Driver",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Web Simulation Driver",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "Adapter Simulation Driver",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "Script Template Mg",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "Report Mg",
+    "group": "n1"
+   },
+   {
+    "id": "n11",
+    "label": "Test Data Repository",
+    "group": "n1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

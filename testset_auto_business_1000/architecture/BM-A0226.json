@@ -1,0 +1,182 @@
+{
+ "figure_id": "BM-A0226",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0226.png",
+ "source": {
+  "course_id": "13767",
+  "split": "train",
+  "slide": "13767_012",
+  "slide_path": "images/final_images/13767_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/13767_012_r0.png",
+  "bbox_0_1000": [
+   1,
+   202,
+   996,
+   981
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "BRANDWARE",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SAP EEC 6.0",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Scanner(s)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Input Directory",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Verifier (Thick Client)",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "WebDesk Web Client",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Visibility Web Client",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Verifier Server(s)",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Webflow Server",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Visibility Server",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Database Server (inc image archiving in table used for Brandware Visibility)",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "SAP EEC 6.0",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Validation Data (eg. SAP data extracts (eg. Vendor Master via ABAF4 report))",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n8",
+    "label": "Data validation (eg. RAPL PO, GFTOFA1)",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

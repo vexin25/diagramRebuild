@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0664",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0664.png",
+ "source": {
+  "course_id": "15744",
+  "split": "train",
+  "slide": "15744_002",
+  "slide_path": "images/final_images/15744_002.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/15744_002_r0.png",
+  "bbox_0_1000": [
+   52,
+   200,
+   948,
+   940
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Strengths\n> Excellent Brand/Well known hospital\n> Productive recruiting team using good traditional sources\n> Good usage of Associates to do the back end of hiring so recruiters are free to recruit.\n> Commitment to $$ for sourcing"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Weaknesses\n> High volumes of candidates\n> Outdated Process Maps and little documentation on processes; not following them anyway\n> Lots of \"rework\" throughout process due to mistakes\n> No passive recruiting methods other than attending conferences(branding)"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Opportunities\n> Increase passive recruiting – eliminate agency fees at all levels and introduce different sourcing tools for recruiters\n> Evaluate process flow and eliminate waste; introduce many sourcing ideas including social media."
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Threats\n> Time for recruiters to incorporate new changes and adapt to change (can't change too many things at once)\n> Newbie coming in trying to change everything and then they revolt. ☺"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

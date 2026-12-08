@@ -1,0 +1,67 @@
+{
+ "figure_id": "BM-A0768",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0768.png",
+ "source": {
+  "course_id": "11154",
+  "split": "train",
+  "slide": "11154_005",
+  "slide_path": "images/final_images/11154_005.jpg",
+  "crop_path": "crops/business_management/bar_chart/11154_005_r1.png",
+  "bbox_0_1000": [
+   515,
+   302,
+   888,
+   620
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Orlando - MCO",
+   "Birmingham - BHM",
+   "San Diego - SAN",
+   "Huntsville - HSV",
+   "West Palm Beach - ...",
+   "Miami - MIA",
+   "Louisville - SDF",
+   "Fort Myers - RSW",
+   "Reno - RNO",
+   "Santa Barbara - SBA"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     51,
+     59,
+     60,
+     62,
+     62,
+     69,
+     73,
+     86,
+     103,
+     145
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

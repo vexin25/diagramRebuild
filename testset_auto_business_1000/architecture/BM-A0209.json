@@ -1,0 +1,156 @@
+{
+ "figure_id": "BM-A0209",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0209.png",
+ "source": {
+  "course_id": "9012",
+  "split": "train",
+  "slide": "9012_008",
+  "slide_path": "images/final_images/9012_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/9012_008_r0.png",
+  "bbox_0_1000": [
+   73,
+   242,
+   915,
+   923
+  ]
+ },
+ "typeir": {
+  "title": "optima hub",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "optima hub",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "MediaAttribution",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "datacollector",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "supertag",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Web Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "App Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Call Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Social Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Speed Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Error Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Display Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Affiliate Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "dataexchange",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "supertag",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "SingleView",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

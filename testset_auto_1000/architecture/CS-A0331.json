@@ -1,0 +1,155 @@
+{
+ "figure_id": "CS-A0331",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0331.png",
+ "source": {
+  "course_id": "13376",
+  "split": "train",
+  "slide": "13376_013",
+  "slide_path": "images/final_images/13376_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13376_013_r0.png",
+  "bbox_0_1000": [
+   100,
+   248,
+   900,
+   548
+  ]
+ },
+ "typeir": {
+  "title": "Traffic Flow",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "100.0.0.0/24 100.1.0.0/24 ...",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "110.0.0.0/24 110.1.0.0/24 110.2.0.0/24 ...",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "CE1",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "PE1",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "PE2",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "RR",
+    "group": "n3"
+   },
+   {
+    "id": "n8",
+    "label": "PE3",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "PE4",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "CE2",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

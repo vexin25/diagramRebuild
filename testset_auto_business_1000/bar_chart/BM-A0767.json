@@ -1,0 +1,109 @@
+{
+ "figure_id": "BM-A0767",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0767.png",
+ "source": {
+  "course_id": "14846",
+  "split": "train",
+  "slide": "14846_050",
+  "slide_path": "images/final_images/14846_050.jpg",
+  "crop_path": "crops/business_management/bar_chart/14846_050_r0.png",
+  "bbox_0_1000": [
+   128,
+   268,
+   820,
+   735
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "0-10% sales increase",
+   "10-25% sales increase",
+   "Over 25% sales increase"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     34,
+     50,
+     16
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     22,
+     61,
+     18
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     18,
+     47,
+     35
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     33,
+     53,
+     33
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     20,
+     33,
+     20
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     0,
+     60,
+     25
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     0,
+     75,
+     50
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     null,
+     50,
+     48
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

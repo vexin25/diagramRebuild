@@ -1,0 +1,222 @@
+{
+ "figure_id": "CS-A0233",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0233.png",
+ "source": {
+  "course_id": "3259",
+  "split": "train",
+  "slide": "3259_015",
+  "slide_path": "images/final_images/3259_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/3259_015_r0.png",
+  "bbox_0_1000": [
+   78,
+   38,
+   920,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "Nuxeo 5: the most complete open source ECM solution",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Global services",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Collaboration/GED",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Consultation",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Content repository",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Services",
+    "parent": "g2"
+   },
+   {
+    "id": "g6",
+    "label": "Content production",
+    "parent": "g2"
+   },
+   {
+    "id": "g7",
+    "label": "Services",
+    "parent": "g3"
+   },
+   {
+    "id": "g8",
+    "label": "Publication",
+    "parent": "g3"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Search",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Records Management",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Reporting",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Directory Management",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "BPM",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Notifications",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Dashboard",
+    "group": "g5"
+   },
+   {
+    "id": "n8",
+    "label": "Relations",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "Lifecycle",
+    "group": "g5"
+   },
+   {
+    "id": "n10",
+    "label": "Versioning",
+    "group": "g5"
+   },
+   {
+    "id": "n11",
+    "label": "Comments",
+    "group": "g5"
+   },
+   {
+    "id": "n12",
+    "label": "Transformation",
+    "group": "g5"
+   },
+   {
+    "id": "n13",
+    "label": "Collaborative & private workspaces",
+    "group": "g6"
+   },
+   {
+    "id": "n14",
+    "label": "Forums",
+    "group": "g7"
+   },
+   {
+    "id": "n15",
+    "label": "Synchronization",
+    "group": "g7"
+   },
+   {
+    "id": "n16",
+    "label": "Newsletter",
+    "group": "g7"
+   },
+   {
+    "id": "n17",
+    "label": "Polls",
+    "group": "g7"
+   },
+   {
+    "id": "n18",
+    "label": "Publication spaces",
+    "group": "g8"
+   },
+   {
+    "id": "n19",
+    "label": "File Plan",
+    "group": "g8"
+   },
+   {
+    "id": "n20",
+    "label": "XML DB",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "JSR170 (ex: JackRabbit)",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "SQL DB",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "LDAP Directory",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "SQL Directory",
+    "group": ""
+   },
+   {
+    "id": "n25",
+    "label": "Access right management",
+    "group": ""
+   },
+   {
+    "id": "n26",
+    "label": "Portal/JSR 168",
+    "group": ""
+   },
+   {
+    "id": "n27",
+    "label": "ESB Interface",
+    "group": ""
+   },
+   {
+    "id": "n28",
+    "label": "ERP/CRM",
+    "group": ""
+   },
+   {
+    "id": "n29",
+    "label": "Business Intelligence",
+    "group": ""
+   },
+   {
+    "id": "n30",
+    "label": "External applications",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

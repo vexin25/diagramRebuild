@@ -1,0 +1,462 @@
+{
+ "figure_id": "CS-A0349",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0349.png",
+ "source": {
+  "course_id": "6275",
+  "split": "train",
+  "slide": "6275_030",
+  "slide_path": "images/final_images/6275_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6275_030_r0.png",
+  "bbox_0_1000": [
+   75,
+   248,
+   942,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "System Architecture Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "CoreLink CCN-504 Cache Coherent Network",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "NIC-400 Network Interconnect",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Virtualized Interrupts",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Heterogeneous processors – CPU, GPU, DSP and accelerators",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Up to 4 cores per cluster",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Up to 4 cluster clusters",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Integrated L3 cache",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Dual channel DDR3/4 x72",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Interrupt Control",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Quad Cortex-A15",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Quad Cortex-A15",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Quad Cortex-A15",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Quad Cortex-A15",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "L2 cache",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "L2 cache",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "L2 cache",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "L2 cache",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "10-40 GBE",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "PCIe",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "DSP",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Uniform System memory",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "Up to 18 AMBA interfaces for I/O coherent accelerators and I/O",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "CoreLink CCN-504 Cache Coherent Network",
+    "group": "g1"
+   },
+   {
+    "id": "n22",
+    "label": "0-16MB L3 cache",
+    "group": "g1"
+   },
+   {
+    "id": "n23",
+    "label": "Snoop Filter",
+    "group": "g1"
+   },
+   {
+    "id": "n24",
+    "label": "CoreLink DMC-520",
+    "group": ""
+   },
+   {
+    "id": "n25",
+    "label": "CoreLink DMC-520",
+    "group": ""
+   },
+   {
+    "id": "n26",
+    "label": "x2 DDR4-3200",
+    "group": ""
+   },
+   {
+    "id": "n27",
+    "label": "x2 DDR4-3200",
+    "group": ""
+   },
+   {
+    "id": "n28",
+    "label": "NIC-400 Network Interconnect",
+    "group": "g2"
+   },
+   {
+    "id": "n29",
+    "label": "Flash",
+    "group": ""
+   },
+   {
+    "id": "n30",
+    "label": "GPIO",
+    "group": ""
+   },
+   {
+    "id": "n31",
+    "label": "Peripheral address space",
+    "group": ""
+   },
+   {
+    "id": "n32",
+    "label": "I/O Virtualization with System MMU",
+    "group": ""
+   },
+   {
+    "id": "n33",
+    "label": "NIC-400",
+    "group": ""
+   },
+   {
+    "id": "n34",
+    "label": "USB",
+    "group": ""
+   },
+   {
+    "id": "n35",
+    "label": "SATA",
+    "group": ""
+   },
+   {
+    "id": "n36",
+    "label": "Crypto",
+    "group": ""
+   },
+   {
+    "id": "n37",
+    "label": "DP1",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n22",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n24",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n25",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n32",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n32",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n32",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n19",
+    "target": "n33",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n20",
+    "target": "n33",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n21",
+    "target": "n22",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n21",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n24",
+    "target": "n26",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n28",
+    "target": "n29",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n28",
+    "target": "n30",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n29",
+    "target": "n31",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n30",
+    "target": "n31",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n32",
+    "target": "n33",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n33",
+    "target": "n34",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n33",
+    "target": "n35",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n33",
+    "target": "n36",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n33",
+    "target": "n37",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

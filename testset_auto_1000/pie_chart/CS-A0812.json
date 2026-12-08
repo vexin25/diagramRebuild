@@ -1,0 +1,66 @@
+{
+ "figure_id": "CS-A0812",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0812.png",
+ "source": {
+  "course_id": "9410",
+  "split": "train",
+  "slide": "9410_066",
+  "slide_path": "images/final_images/9410_066.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/9410_066_r0.png",
+  "bbox_0_1000": [
+   103,
+   622,
+   502,
+   872
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "NREN + another body",
+    "value": 4
+   },
+   {
+    "label": "Individual institutions",
+    "value": 13
+   },
+   {
+    "label": "Unknown or no answer",
+    "value": 13
+   },
+   {
+    "label": "Other body",
+    "value": 8
+   },
+   {
+    "label": "Mixed institutions, not the NREN",
+    "value": 2
+   },
+   {
+    "label": "NREN",
+    "value": 30
+   },
+   {
+    "label": "Mac-NREN + other bodies",
+    "value": 29
+   },
+   {
+    "label": "Mac-NREN + individual institutions",
+    "value": 4
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 103
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

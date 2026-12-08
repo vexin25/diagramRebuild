@@ -1,0 +1,142 @@
+{
+ "figure_id": "CS-A0223",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0223.png",
+ "source": {
+  "course_id": "14744",
+  "split": "train",
+  "slide": "14744_571",
+  "slide_path": "images/final_images/14744_571.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/14744_571_r0.png",
+  "bbox_0_1000": [
+   195,
+   275,
+   800,
+   685
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "System bus",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "CPU",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Memory",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Serial interface",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Video drive circuitry",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Local display memory",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Serial interface",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Monitor",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Keyboard",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "RS-232 serial ASCII characters",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "Video out",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "label": "Parallel ASCII characters",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

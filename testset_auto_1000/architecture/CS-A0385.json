@@ -1,0 +1,119 @@
+{
+ "figure_id": "CS-A0385",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0385.png",
+ "source": {
+  "course_id": "19744",
+  "split": "train",
+  "slide": "19744_027",
+  "slide_path": "images/final_images/19744_027.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/19744_027_r0.png",
+  "bbox_0_1000": [
+   28,
+   362,
+   956,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "InnoDB Buffer Pool",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "InnoDB Data File, InnoDB Log File",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "c1",
+    "label": "diary_id",
+    "group": "g1"
+   },
+   {
+    "id": "c2",
+    "label": "user_id",
+    "group": "g1"
+   },
+   {
+    "id": "c3",
+    "label": "post_date",
+    "group": "g1"
+   },
+   {
+    "id": "c4",
+    "label": "title",
+    "group": "g1"
+   },
+   {
+    "id": "c5",
+    "label": "diary_id",
+    "group": "g1"
+   },
+   {
+    "id": "c6",
+    "label": "user_id",
+    "group": "g1"
+   },
+   {
+    "id": "c7",
+    "label": "post_date",
+    "group": "g1"
+   },
+   {
+    "id": "c8",
+    "label": "title",
+    "group": "g1"
+   },
+   {
+    "id": "c9",
+    "label": "diary_id",
+    "group": "g1"
+   },
+   {
+    "id": "c10",
+    "label": "user_id",
+    "group": "g1"
+   },
+   {
+    "id": "c11",
+    "label": "post_date",
+    "group": "g1"
+   },
+   {
+    "id": "c12",
+    "label": "title",
+    "group": "g1"
+   },
+   {
+    "id": "c13",
+    "label": "body",
+    "group": "g1"
+   },
+   {
+    "id": "c14",
+    "label": "body",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

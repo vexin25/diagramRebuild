@@ -1,0 +1,137 @@
+{
+ "figure_id": "BM-A0312",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0312.png",
+ "source": {
+  "course_id": "10259",
+  "split": "train",
+  "slide": "10259_005",
+  "slide_path": "images/final_images/10259_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/10259_005_r0.png",
+  "bbox_0_1000": [
+   125,
+   382,
+   875,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Integration",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Transaction Processing Systems",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Finance",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Marketing",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Human Resources Management",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Accounting",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Production/Operations Management",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Government",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Management, Engineering, E-Commerce, Others",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Compliance",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

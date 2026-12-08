@@ -1,0 +1,136 @@
+{
+ "figure_id": "BM-A0335",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0335.png",
+ "source": {
+  "course_id": "14810",
+  "split": "train",
+  "slide": "14810_004",
+  "slide_path": "images/final_images/14810_004.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/14810_004_r0.png",
+  "bbox_0_1000": [
+   44,
+   292,
+   925,
+   792
+  ]
+ },
+ "typeir": {
+  "title": "EasyV System Architecture",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "EasyV-Retail",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "EasyV-Kiosk",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "EasyV-Mobile",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "EasyV-Internet",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "EasyV-MobilePOS",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "emboss",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Card Acquirers",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Mobile E-Top-Ups",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Gift cards",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Bill payments",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

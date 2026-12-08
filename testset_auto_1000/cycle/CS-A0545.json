@@ -1,0 +1,50 @@
+{
+ "figure_id": "CS-A0545",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0545.png",
+ "source": {
+  "course_id": "10385",
+  "split": "train",
+  "slide": "10385_034",
+  "slide_path": "images/final_images/10385_034.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/10385_034_r0.png",
+  "bbox_0_1000": [
+   192,
+   252,
+   800,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Working Directory"
+   },
+   {
+    "id": "n2",
+    "label": "Index"
+   },
+   {
+    "id": "n3",
+    "label": "Repo"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "Reset HEAD"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

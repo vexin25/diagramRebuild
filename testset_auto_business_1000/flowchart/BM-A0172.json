@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0172",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0172.png",
+ "source": {
+  "course_id": "14412",
+  "split": "train",
+  "slide": "14412_034",
+  "slide_path": "images/final_images/14412_034.jpg",
+  "crop_path": "crops/business_management/flowchart/14412_034_r0.png",
+  "bbox_0_1000": [
+   63,
+   112,
+   892,
+   954
+  ]
+ },
+ "typeir": {
+  "title": "Signup Process",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "HOME PAGE",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "STEP ONE",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "STEP TWO",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "STEP THREE",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "DASHBOARD",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "TOOLS",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

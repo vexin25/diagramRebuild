@@ -1,0 +1,136 @@
+{
+ "figure_id": "CS-A0352",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0352.png",
+ "source": {
+  "course_id": "22750",
+  "split": "train",
+  "slide": "22750_013",
+  "slide_path": "images/final_images/22750_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22750_013_r0.png",
+  "bbox_0_1000": [
+   71,
+   368,
+   895,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "CPU",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Chipset",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Memory",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "PCI Controller",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "USB Host Controller",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "USB Coffee Machine",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Network Card",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Sound Card",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "PCI Bridge",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "PCI Wifi",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "System Bus",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Memory Bus",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "PCI Bus",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "USB Bus",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "PCI Bus",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "PCI Bus",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "PCI Bus",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "PCI Bus",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

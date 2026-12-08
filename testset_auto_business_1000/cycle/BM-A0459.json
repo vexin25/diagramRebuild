@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0459",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0459.png",
+ "source": {
+  "course_id": "24064",
+  "split": "train",
+  "slide": "24064_023",
+  "slide_path": "images/final_images/24064_023.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/24064_023_r0.png",
+  "bbox_0_1000": [
+   200,
+   180,
+   780,
+   860
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Consumer Needs"
+   },
+   {
+    "id": "n2",
+    "label": "Product Design"
+   },
+   {
+    "id": "n3",
+    "label": "Product Development"
+   },
+   {
+    "id": "n4",
+    "label": "Vendor Compliance"
+   },
+   {
+    "id": "n5",
+    "label": "Raw Material Sourcing"
+   },
+   {
+    "id": "n6",
+    "label": "Factory Sourcing"
+   },
+   {
+    "id": "n7",
+    "label": "Manufacturing Control"
+   },
+   {
+    "id": "n8",
+    "label": "Shipping Control"
+   },
+   {
+    "id": "n9",
+    "label": "Forwarder Consolidation"
+   },
+   {
+    "id": "n10",
+    "label": "Customs Clearance"
+   },
+   {
+    "id": "n11",
+    "label": "Local Forwarding Consolidation"
+   },
+   {
+    "id": "n12",
+    "label": "Wholesaler"
+   },
+   {
+    "id": "n13",
+    "label": "Retailer"
+   },
+   {
+    "id": "n14",
+    "label": "Consumer"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

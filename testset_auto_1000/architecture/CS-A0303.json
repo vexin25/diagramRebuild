@@ -1,0 +1,125 @@
+{
+ "figure_id": "CS-A0303",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0303.png",
+ "source": {
+  "course_id": "24895",
+  "split": "train",
+  "slide": "24895_004",
+  "slide_path": "images/final_images/24895_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24895_004_r0.png",
+  "bbox_0_1000": [
+   214,
+   432,
+   775,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "ISSUERS",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "DISPLAYERS",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n3",
+    "label": "AUTHENTICATION / CLAIM MAKING",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "USER HUB",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "BACKPACK / DATA\nWALLET\nbadges\nportfolio\ncomments",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Site",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Peer",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "Course\nOrg.",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "User",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "Site",
+    "group": "n2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "API\nMeta\ndata\nSpec",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "Badges",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "label": "API\nMeta\ndata\nSpec",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "label": "Badges",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

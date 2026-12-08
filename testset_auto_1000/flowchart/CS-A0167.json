@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0167",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0167.png",
+ "source": {
+  "course_id": "2941",
+  "split": "train",
+  "slide": "2941_002",
+  "slide_path": "images/final_images/2941_002.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/2941_002_r0.png",
+  "bbox_0_1000": [
+   35,
+   262,
+   975,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "PSTN\nAnalog\nISDN\nGSM\nCopper\nPBX\nLAN Data\nProprietary /inflexible\nSoftware\nMultiple Systems",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Present Scenario\nChanges from\nCountry to Country",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Cloud: Access,\nStorage, Security\nWireless: LTE/4G,\nMIMO,\nFiber: GPON\nNetwork Security: UTM\nVoIP, SBC, Transcoding\nOpen Source &\nPortable Applications\nConvergence",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Product Development",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Product Integration",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

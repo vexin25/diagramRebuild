@@ -1,0 +1,248 @@
+{
+ "figure_id": "BM-A0107",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0107.png",
+ "source": {
+  "course_id": "4348",
+  "split": "train",
+  "slide": "4348_014",
+  "slide_path": "images/final_images/4348_014.jpg",
+  "crop_path": "crops/business_management/flowchart/4348_014_r0.png",
+  "bbox_0_1000": [
+   107,
+   142,
+   626,
+   978
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Placing an order",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "New order",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Placing an order and registering the payment",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "The process of order integration",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Customer's order",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Order verification",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Stock level",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Updating stock level",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "E-mail/sms notifications",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Updating order status e.g. being executed",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "The process of integrating order update",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Order confirmed",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Confirming the order",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "The process of order picking",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Order delivery",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Order completed",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Order execution",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "E-mail/sms notifications",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Updating order status e.g. completed",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "The process of integrating order update",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Commercial document",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "Generating the commercial document",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n22",
+    "condition": ""
+   },
+   {
+    "source": "n22",
+    "target": "n21",
+    "condition": ""
+   },
+   {
+    "source": "n21",
+    "target": "n20",
+    "condition": ""
+   },
+   {
+    "source": "n20",
+    "target": "n19",
+    "condition": ""
+   },
+   {
+    "source": "n19",
+    "target": "n18",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

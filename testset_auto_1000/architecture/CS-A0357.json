@@ -1,0 +1,70 @@
+{
+ "figure_id": "CS-A0357",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0357.png",
+ "source": {
+  "course_id": "1309",
+  "split": "train",
+  "slide": "1309_009",
+  "slide_path": "images/final_images/1309_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/1309_009_r0.png",
+  "bbox_0_1000": [
+   255,
+   233,
+   744,
+   894
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "UX\n(SmartPhone, Web)\n(and other clients)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Cloud services\n(Storage, Analytics)",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Gateways\n(gets devices onto the Internet)",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Devices\n(sensors & actuators\nin the real world)",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "figure_id": "CS-A0407",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0407.png",
+ "source": {
+  "course_id": "22750",
+  "split": "train",
+  "slide": "22750_044",
+  "slide_path": "images/final_images/22750_044.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22750_044_r1.png",
+  "bbox_0_1000": [
+   568,
+   242,
+   875,
+   818
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Dingo",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "request1",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "request2",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "irq",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "evt3",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "evt2",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "evt1",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "driver",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

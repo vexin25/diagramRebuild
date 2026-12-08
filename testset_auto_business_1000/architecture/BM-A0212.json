@@ -1,0 +1,225 @@
+{
+ "figure_id": "BM-A0212",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0212.png",
+ "source": {
+  "course_id": "21556",
+  "split": "train",
+  "slide": "21556_015",
+  "slide_path": "images/final_images/21556_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21556_015_r0.png",
+  "bbox_0_1000": [
+   73,
+   155,
+   930,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "The System",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Gate / Card System",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Truck with ID card",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Gate",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Card Reader",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Antenna",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Input: Identify the truck arrival Gives Time Arrival ( TA )",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Truck with Radio Identification",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Input: Identify the truck Gives Estimated Time of Arrival ( ETA )",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "User Terminals",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Input: Truck in position / Not in position Door Open / Closed Shelter On / Off Usage / Error Signal",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "System",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Gate screen Info: Local house nr.... Go to Parking Contact Transport Leader",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Control Box",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Dock Leveller",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Shelter",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "ID Panel",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Dock Terminal Info: Incoming Trucks Programmed time of Arrival ( PTA ) Estimated time of Arrival ( ETA ) Time of Arrival ( TA ) Outgoing truck: Planed time of processing Destination",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "User Terminals Info: Incoming Trucks PTA, ETA, TA Outgoing truck: Planed time of processing Destination Manual Input",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

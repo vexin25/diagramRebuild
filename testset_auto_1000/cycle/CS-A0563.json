@@ -1,0 +1,44 @@
+{
+ "figure_id": "CS-A0563",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0563.png",
+ "source": {
+  "course_id": "823",
+  "split": "val",
+  "slide": "823_053",
+  "slide_path": "images/final_images/823_053.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/823_053_r0.png",
+  "bbox_0_1000": [
+   270,
+   338,
+   442,
+   592
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "VMI"
+   },
+   {
+    "id": "n2",
+    "label": "VMI"
+   },
+   {
+    "id": "n3",
+    "label": "SLA"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

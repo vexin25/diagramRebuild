@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0050",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0050.png",
+ "source": {
+  "course_id": "1362",
+  "split": "train",
+  "slide": "1362_005",
+  "slide_path": "images/final_images/1362_005.jpg",
+  "crop_path": "crops/business_management/flowchart/1362_005_r0.png",
+  "bbox_0_1000": [
+   93,
+   250,
+   863,
+   475
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "As Is State A",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Phase 1",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Phase 2",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Phase 3",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Phase 4",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "To Be State B",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

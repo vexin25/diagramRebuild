@@ -1,0 +1,357 @@
+{
+ "figure_id": "BM-A0308",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0308.png",
+ "source": {
+  "course_id": "24989",
+  "split": "train",
+  "slide": "24989_015",
+  "slide_path": "images/final_images/24989_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/24989_015_r0.png",
+  "bbox_0_1000": [
+   72,
+   231,
+   922,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "Service Architecture Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Identity Management",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Service Management",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Personalization and Interaction",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Customer Management",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Service Integration",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Common Services",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "ID Management",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Access Management",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Open SSO",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Auditing Services",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Encryption Services",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Directory Services",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Security Information",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "VMware",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Content Management",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Drupal",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Personalization",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Drupal",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Collaboration",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Search",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Google",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Marketing",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "ELOQUA",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "Customer Transaction Management",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "Base Warehouse",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "kognitio",
+    "group": "g4"
+   },
+   {
+    "id": "n21",
+    "label": "Customer Transactions",
+    "group": "g4"
+   },
+   {
+    "id": "n22",
+    "label": "Webanalytics",
+    "group": "g4"
+   },
+   {
+    "id": "n23",
+    "label": "OMNITURE",
+    "group": "g4"
+   },
+   {
+    "id": "n24",
+    "label": "ETL",
+    "group": "g5"
+   },
+   {
+    "id": "n25",
+    "label": "Interface Adapters",
+    "group": "g5"
+   },
+   {
+    "id": "n26",
+    "label": "Payment Subscribers",
+    "group": "g5"
+   },
+   {
+    "id": "n27",
+    "label": "Payment Messaging",
+    "group": "g5"
+   },
+   {
+    "id": "n28",
+    "label": "File Transfer Management",
+    "group": "g5"
+   },
+   {
+    "id": "n29",
+    "label": "Window Translation Transformation",
+    "group": "g5"
+   },
+   {
+    "id": "n30",
+    "label": "Master Data Management",
+    "group": "g5"
+   },
+   {
+    "id": "n31",
+    "label": "Business Rules",
+    "group": "g5"
+   },
+   {
+    "id": "n32",
+    "label": "Process Orchestration",
+    "group": "g5"
+   },
+   {
+    "id": "n33",
+    "label": "Business Activity Management",
+    "group": "g5"
+   },
+   {
+    "id": "n34",
+    "label": "Cordys",
+    "group": "g5"
+   },
+   {
+    "id": "n35",
+    "label": "Traffic Management",
+    "group": "g5"
+   },
+   {
+    "id": "n36",
+    "label": "Zeus",
+    "group": "g5"
+   },
+   {
+    "id": "n37",
+    "label": "Mail & Parcel Services",
+    "group": "g6"
+   },
+   {
+    "id": "n38",
+    "label": "Information Aggregation",
+    "group": "g6"
+   },
+   {
+    "id": "n39",
+    "label": "Supply Chain Services",
+    "group": "g6"
+   },
+   {
+    "id": "n40",
+    "label": "Insurance Services",
+    "group": "g6"
+   },
+   {
+    "id": "n41",
+    "label": "Financial Services",
+    "group": "g6"
+   },
+   {
+    "id": "n42",
+    "label": "eRetail",
+    "group": "g6"
+   },
+   {
+    "id": "n43",
+    "label": "Venda",
+    "group": "g6"
+   },
+   {
+    "id": "n44",
+    "label": "Document Management",
+    "group": "g6"
+   },
+   {
+    "id": "n45",
+    "label": "Government Services",
+    "group": "g6"
+   },
+   {
+    "id": "n46",
+    "label": "Credit Checking & Address Validation",
+    "group": "g7"
+   },
+   {
+    "id": "n47",
+    "label": "Experian",
+    "group": "g7"
+   },
+   {
+    "id": "n48",
+    "label": "Configurable Pricing",
+    "group": "g7"
+   },
+   {
+    "id": "n49",
+    "label": "Common Shipping Basket & Payments",
+    "group": "g7"
+   },
+   {
+    "id": "n50",
+    "label": "Venda",
+    "group": "g7"
+   },
+   {
+    "id": "n51",
+    "label": "Anti-fraud",
+    "group": "g7"
+   },
+   {
+    "id": "n52",
+    "label": "Experian",
+    "group": "g7"
+   },
+   {
+    "id": "n53",
+    "label": "Cart Management",
+    "group": "g2"
+   },
+   {
+    "id": "n54",
+    "label": "Pricing",
+    "group": "g2"
+   },
+   {
+    "id": "n55",
+    "label": "Service Catalog",
+    "group": "g2"
+   },
+   {
+    "id": "n56",
+    "label": "Service Contract",
+    "group": "g2"
+   },
+   {
+    "id": "n57",
+    "label": "topaz",
+    "group": "g2"
+   },
+   {
+    "id": "n58",
+    "label": "Archiving",
+    "group": "g2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

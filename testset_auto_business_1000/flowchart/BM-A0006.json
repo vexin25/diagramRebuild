@@ -1,0 +1,63 @@
+{
+ "figure_id": "BM-A0006",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0006.png",
+ "source": {
+  "course_id": "3952",
+  "split": "train",
+  "slide": "3952_005",
+  "slide_path": "images/final_images/3952_005.jpg",
+  "crop_path": "crops/business_management/flowchart/3952_005_r0.png",
+  "bbox_0_1000": [
+   88,
+   182,
+   748,
+   468
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Operators scan documents remotely",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Data is captured, checked or completeness, and send to verification",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Data is exported to an ECM system, database, etc.",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Scanned documents"
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": "Data"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

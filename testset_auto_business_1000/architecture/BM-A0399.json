@@ -1,0 +1,118 @@
+{
+ "figure_id": "BM-A0399",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0399.png",
+ "source": {
+  "course_id": "14932",
+  "split": "train",
+  "slide": "14932_005",
+  "slide_path": "images/final_images/14932_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/14932_005_r0.png",
+  "bbox_0_1000": [
+   15,
+   270,
+   985,
+   980
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "GPS Satellite",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "GPS Signal",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Fleet Drivers",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "NexTraq Dispatch",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Wireless Networks",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "NexTraq Servers",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Internet",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Fleet Owners/Managers",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "NexTraq GPS Fleet Management Application",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "NexTraq Mobile",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

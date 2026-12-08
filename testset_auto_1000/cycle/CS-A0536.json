@@ -1,0 +1,44 @@
+{
+ "figure_id": "CS-A0536",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0536.png",
+ "source": {
+  "course_id": "24217",
+  "split": "train",
+  "slide": "24217_020",
+  "slide_path": "images/final_images/24217_020.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/24217_020_r0.png",
+  "bbox_0_1000": [
+   387,
+   152,
+   778,
+   656
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Regex\nBayesian\nalgorithms"
+   },
+   {
+    "id": "n2",
+    "label": "Classify by\nKeyword\nPairs\nRegular Expressions\nBoolean"
+   },
+   {
+    "id": "n3",
+    "label": "Distance\nFunctions\nFuzzy\nMatching"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

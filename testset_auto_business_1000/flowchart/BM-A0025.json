@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0025",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0025.png",
+ "source": {
+  "course_id": "6128",
+  "split": "train",
+  "slide": "6128_011",
+  "slide_path": "images/final_images/6128_011.jpg",
+  "crop_path": "crops/business_management/flowchart/6128_011_r0.png",
+  "bbox_0_1000": [
+   70,
+   226,
+   945,
+   281
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Explore",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Buy",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Start-Up",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Get Support",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Use & Pay",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Renewor Leave",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

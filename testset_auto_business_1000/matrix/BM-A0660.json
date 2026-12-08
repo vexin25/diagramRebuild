@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0660",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0660.png",
+ "source": {
+  "course_id": "15785",
+  "split": "train",
+  "slide": "15785_005",
+  "slide_path": "images/final_images/15785_005.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/15785_005_r0.png",
+  "bbox_0_1000": [
+   172,
+   192,
+   740,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Choice/Convenience",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Quality",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "High",
+   "Low"
+  ],
+  "col_labels": [
+   "Low",
+   "High"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "3D TV\nBlu-ray"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "HD\nHD On Demand"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Analog Broad cast TV\nColor Cinema & Sound"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Mobile TV\nVOD\nVHS"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

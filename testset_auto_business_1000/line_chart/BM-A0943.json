@@ -1,0 +1,114 @@
+{
+ "figure_id": "BM-A0943",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0943.png",
+ "source": {
+  "course_id": "17300",
+  "split": "train",
+  "slide": "17300_008",
+  "slide_path": "images/final_images/17300_008.jpg",
+  "crop_path": "crops/business_management/line_chart/17300_008_r0.png",
+  "bbox_0_1000": [
+   35,
+   270,
+   970,
+   780
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "WEEKLY ENGAGEMENT RATE",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "4TH NOVEMBER",
+      "y": 2.0
+     },
+     {
+      "x": "11TH NOVEMBER",
+      "y": 1.9
+     },
+     {
+      "x": "18TH NOVEMBER",
+      "y": 1.95
+     },
+     {
+      "x": "25TH NOVEMBER",
+      "y": 1.75
+     },
+     {
+      "x": "2ND DECEMBER",
+      "y": 1.8
+     }
+    ]
+   },
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "4TH NOVEMBER",
+      "y": 1.05
+     },
+     {
+      "x": "11TH NOVEMBER",
+      "y": 1.2
+     },
+     {
+      "x": "18TH NOVEMBER",
+      "y": 1.0
+     },
+     {
+      "x": "25TH NOVEMBER",
+      "y": 1.1
+     },
+     {
+      "x": "2ND DECEMBER",
+      "y": 1.4
+     }
+    ]
+   },
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "4TH NOVEMBER",
+      "y": 0.75
+     },
+     {
+      "x": "11TH NOVEMBER",
+      "y": 0.7
+     },
+     {
+      "x": "18TH NOVEMBER",
+      "y": 0.8
+     },
+     {
+      "x": "25TH NOVEMBER",
+      "y": 1.2
+     },
+     {
+      "x": "2ND DECEMBER",
+      "y": 1.25
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

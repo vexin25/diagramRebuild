@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0566",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0566.png",
+ "source": {
+  "course_id": "16994",
+  "split": "train",
+  "slide": "16994_005",
+  "slide_path": "images/final_images/16994_005.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/16994_005_r0.png",
+  "bbox_0_1000": [
+   283,
+   208,
+   802,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Performance Assessment"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Baseline vs Actual Energy Data"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Explore avenues for further energy saving/ optimization"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Forecasting Models/ Normalization"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0555",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0555.png",
+ "source": {
+  "course_id": "10267",
+  "split": "train",
+  "slide": "10267_016",
+  "slide_path": "images/final_images/10267_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/10267_016_r0.png",
+  "bbox_0_1000": [
+   75,
+   25,
+   945,
+   975
+  ]
+ },
+ "typeir": {
+  "title": "Ecosystem of Configurations",
+  "center_label": "Versioned Software Artifact",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "QA"
+   },
+   {
+    "id": "n2",
+    "label": "Dev 1"
+   },
+   {
+    "id": "n3",
+    "label": "Dev 2"
+   },
+   {
+    "id": "n4",
+    "label": "Req Eng"
+   },
+   {
+    "id": "n5",
+    "label": "Ops 2"
+   },
+   {
+    "id": "n6",
+    "label": "Ops 1"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

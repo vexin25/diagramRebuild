@@ -1,0 +1,112 @@
+{
+ "figure_id": "BM-A0336",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0336.png",
+ "source": {
+  "course_id": "18161",
+  "split": "train",
+  "slide": "18161_007",
+  "slide_path": "images/final_images/18161_007.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18161_007_r0.png",
+  "bbox_0_1000": [
+   295,
+   175,
+   750,
+   660
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Sales & Operations Planning",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Demand",
+    "parent": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "Supply",
+    "parent": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Fulfillment",
+    "parent": "n1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n5",
+    "label": "Analytics",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Demand Sensing",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "Demand Forecasting",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "Supply Planning",
+    "group": "n3"
+   },
+   {
+    "id": "n9",
+    "label": "Fast Planning/MRP",
+    "group": "n3"
+   },
+   {
+    "id": "n10",
+    "label": "Production Planning",
+    "group": "n4"
+   },
+   {
+    "id": "n11",
+    "label": "Factory Scheduling",
+    "group": "n4"
+   },
+   {
+    "id": "n12",
+    "label": "Order Management",
+    "group": "n4"
+   },
+   {
+    "id": "n13",
+    "label": "WSE",
+    "group": "n4"
+   },
+   {
+    "id": "n14",
+    "label": "Trans.",
+    "group": "n4"
+   },
+   {
+    "id": "n15",
+    "label": "Inventory Management & Optimization",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Network Optimization",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

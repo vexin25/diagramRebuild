@@ -1,0 +1,113 @@
+{
+ "figure_id": "BM-A0988",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0988.png",
+ "source": {
+  "course_id": "10803",
+  "split": "train",
+  "slide": "10803_032",
+  "slide_path": "images/final_images/10803_032.jpg",
+  "crop_path": "crops/business_management/line_chart/10803_032_r0.png",
+  "bbox_0_1000": [
+   163,
+   312,
+   805,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "MONTH",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "NEW SALES",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "NEW SALES / MONTH",
+    "points": [
+     {
+      "x": "P1",
+      "y": 10
+     },
+     {
+      "x": "P2",
+      "y": 5
+     },
+     {
+      "x": "P3",
+      "y": 12
+     },
+     {
+      "x": "P4",
+      "y": 2
+     },
+     {
+      "x": "P5",
+      "y": 15
+     },
+     {
+      "x": "P6",
+      "y": 8
+     },
+     {
+      "x": "P7",
+      "y": 18
+     },
+     {
+      "x": "P8",
+      "y": 10
+     }
+    ]
+   },
+   {
+    "name": "TARGET/MONTH",
+    "points": [
+     {
+      "x": "P1",
+      "y": 10
+     },
+     {
+      "x": "P2",
+      "y": 10.5
+     },
+     {
+      "x": "P3",
+      "y": 11
+     },
+     {
+      "x": "P4",
+      "y": 11.5
+     },
+     {
+      "x": "P5",
+      "y": 12
+     },
+     {
+      "x": "P6",
+      "y": 12.5
+     },
+     {
+      "x": "P7",
+      "y": 13
+     },
+     {
+      "x": "P8",
+      "y": 13.5
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

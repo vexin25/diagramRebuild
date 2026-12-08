@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0132",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0132.png",
+ "source": {
+  "course_id": "3962",
+  "split": "train",
+  "slide": "3962_020",
+  "slide_path": "images/final_images/3962_020.jpg",
+  "crop_path": "crops/business_management/flowchart/3962_020_r0.png",
+  "bbox_0_1000": [
+   35,
+   71,
+   975,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Definition of picking type",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Determination of articles needed to be picked",
+    "shape": "start_end"
+   },
+   {
+    "id": "n3",
+    "label": "SEARCHING FOR ARTICLES IN THE WAREHOUSE",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Algorithms for picking lists creation",
+    "shape": "start_end"
+   },
+   {
+    "id": "n5",
+    "label": "PLAN FOR ALLOCATION ON GOODS ON DESTINATION LOAD UNITS",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Algorithms and strategies for planning of picking lists",
+    "shape": "start_end"
+   },
+   {
+    "id": "n7",
+    "label": "SEARCHING FOR ARTICLES IN THE WAREHOUSE",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "GENERATION OF TRANSPORTATION TASKS",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "EXECUTION OF TRANSPORTATION TASKS FOR FULL AN D PICKED LOAD UNITS",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "PICKED LOAD UNITS",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

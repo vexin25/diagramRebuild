@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0143",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0143.png",
+ "source": {
+  "course_id": "9214",
+  "split": "train",
+  "slide": "9214_035",
+  "slide_path": "images/final_images/9214_035.jpg",
+  "crop_path": "crops/business_management/flowchart/9214_035_r0.png",
+  "bbox_0_1000": [
+   28,
+   302,
+   953,
+   816
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Draft Contract",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Negotiate Contract",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Approval / Signatures",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Storage / Repository",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Manage Compliance",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Admin / Optimize",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Contract Creation",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Contract Visibility / Repository",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Contract Execution and Compliance",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

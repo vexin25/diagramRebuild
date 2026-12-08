@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0533",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0533.png",
+ "source": {
+  "course_id": "2171",
+  "split": "train",
+  "slide": "2171_066",
+  "slide_path": "images/final_images/2171_066.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/2171_066_r0.png",
+  "bbox_0_1000": [
+   528,
+   202,
+   998,
+   768
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "What's Going On?"
+   },
+   {
+    "id": "n2",
+    "label": "What's Success?"
+   },
+   {
+    "id": "n3",
+    "label": "What's the Question?"
+   },
+   {
+    "id": "n4",
+    "label": "Generate Answers"
+   },
+   {
+    "id": "n5",
+    "label": "Forge the Solution"
+   },
+   {
+    "id": "n6",
+    "label": "Align Resources"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

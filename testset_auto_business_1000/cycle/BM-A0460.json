@@ -1,0 +1,70 @@
+{
+ "figure_id": "BM-A0460",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0460.png",
+ "source": {
+  "course_id": "17283",
+  "split": "train",
+  "slide": "17283_007",
+  "slide_path": "images/final_images/17283_007.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/17283_007_r0.png",
+  "bbox_0_1000": [
+   250,
+   220,
+   750,
+   880
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Compliance"
+   },
+   {
+    "id": "n2",
+    "label": "Customs"
+   },
+   {
+    "id": "n3",
+    "label": "Local Taxes"
+   },
+   {
+    "id": "n4",
+    "label": "Transfer pricing"
+   },
+   {
+    "id": "n5",
+    "label": "Training and consultancy"
+   },
+   {
+    "id": "n6",
+    "label": "Fixed Asset Management"
+   },
+   {
+    "id": "n7",
+    "label": "VAT Track"
+   },
+   {
+    "id": "n8",
+    "label": "Optimization of foreign and local VAT"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n8",
+    "target": "n1",
+    "label": "Business travel and e-commerce"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

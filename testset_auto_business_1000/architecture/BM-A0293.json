@@ -1,0 +1,122 @@
+{
+ "figure_id": "BM-A0293",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0293.png",
+ "source": {
+  "course_id": "17341",
+  "split": "train",
+  "slide": "17341_012",
+  "slide_path": "images/final_images/17341_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17341_012_r0.png",
+  "bbox_0_1000": [
+   115,
+   282,
+   862,
+   778
+  ]
+ },
+ "typeir": {
+  "title": "Infrastructure",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Infrastructure",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Facility",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "Converged infrastructure",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Virtualisation",
+    "parent": "g2"
+   },
+   {
+    "id": "g5",
+    "label": "Operations",
+    "parent": "g2"
+   },
+   {
+    "id": "g6",
+    "label": "Internet, enterprise network",
+    "parent": "g1"
+   },
+   {
+    "id": "g7",
+    "label": "Cloud services",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Compute",
+    "group": "g3"
+   },
+   {
+    "id": "n2",
+    "label": "Storage",
+    "group": "g3"
+   },
+   {
+    "id": "n3",
+    "label": "Network",
+    "group": "g3"
+   },
+   {
+    "id": "n4",
+    "label": "Security",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Workloads, applications, storage",
+    "group": "g6"
+   },
+   {
+    "id": "n6",
+    "label": "Global cloud data centre",
+    "group": "g7"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "g6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g6",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g7",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "g7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

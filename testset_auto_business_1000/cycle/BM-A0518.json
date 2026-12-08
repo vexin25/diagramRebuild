@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0518",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0518.png",
+ "source": {
+  "course_id": "5782",
+  "split": "train",
+  "slide": "5782_014",
+  "slide_path": "images/final_images/5782_014.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/5782_014_r0.png",
+  "bbox_0_1000": [
+   276,
+   288,
+   675,
+   796
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Minimize time thru the loop",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Learn"
+   },
+   {
+    "id": "n2",
+    "label": "Build"
+   },
+   {
+    "id": "n3",
+    "label": "Measure"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

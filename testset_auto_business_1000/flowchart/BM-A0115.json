@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0115",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0115.png",
+ "source": {
+  "course_id": "12719",
+  "split": "train",
+  "slide": "12719_011",
+  "slide_path": "images/final_images/12719_011.jpg",
+  "crop_path": "crops/business_management/flowchart/12719_011_r0.png",
+  "bbox_0_1000": [
+   140,
+   528,
+   820,
+   853
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Customer Design",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Design Service",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Product Engineering\nProduction window analysis\nDevice/circuit simulation\nStatistical analysis\nElectrical FA\nPhysical FA",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Wafer Manufacturing",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "CP Test",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Packaging",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Final Test",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

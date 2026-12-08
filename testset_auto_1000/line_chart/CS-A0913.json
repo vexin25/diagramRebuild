@@ -1,0 +1,64 @@
+{
+ "figure_id": "CS-A0913",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0913.png",
+ "source": {
+  "course_id": "2347",
+  "split": "train",
+  "slide": "2347_008",
+  "slide_path": "images/final_images/2347_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/2347_008_r1.png",
+  "bbox_0_1000": [
+   442,
+   552,
+   968,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "Total new disk (TB) since 1995",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "TB"
+  },
+  "series": [
+   {
+    "name": "Total new disk (TB) since 1995",
+    "points": [
+     {
+      "x": "1995",
+      "y": 0
+     },
+     {
+      "x": "1996",
+      "y": 300000
+     },
+     {
+      "x": "1997",
+      "y": 800000
+     },
+     {
+      "x": "1998",
+      "y": 1700000
+     },
+     {
+      "x": "1999",
+      "y": 3400000
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

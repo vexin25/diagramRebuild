@@ -1,0 +1,96 @@
+{
+ "figure_id": "BM-A0503",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0503.png",
+ "source": {
+  "course_id": "9436",
+  "split": "train",
+  "slide": "9436_040",
+  "slide_path": "images/final_images/9436_040.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/9436_040_r0.png",
+  "bbox_0_1000": [
+   118,
+   132,
+   882,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "The 360° Campaign.",
+  "center_label": "The 360° Campaign.",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Produce a TV spot"
+   },
+   {
+    "id": "n2",
+    "label": "Brief 360° campaign."
+   },
+   {
+    "id": "n3",
+    "label": "Concept a TV spot"
+   },
+   {
+    "id": "n4",
+    "label": "Concept an event"
+   },
+   {
+    "id": "n5",
+    "label": "Concept a mobile app"
+   },
+   {
+    "id": "n6",
+    "label": "Concept a radio spot"
+   },
+   {
+    "id": "n7",
+    "label": "Concept a viral ad"
+   },
+   {
+    "id": "n8",
+    "label": "Concept a documentary"
+   },
+   {
+    "id": "n9",
+    "label": "Concept a pop store"
+   },
+   {
+    "id": "n10",
+    "label": "Concept an augmented reality app"
+   },
+   {
+    "id": "n11",
+    "label": "Concept a social network"
+   },
+   {
+    "id": "n12",
+    "label": "Concept a web page"
+   },
+   {
+    "id": "n13",
+    "label": "Concept a billboard"
+   },
+   {
+    "id": "n14",
+    "label": "Concept a TV show"
+   },
+   {
+    "id": "n15",
+    "label": "Concept a dance move"
+   },
+   {
+    "id": "n16",
+    "label": "Present to client"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

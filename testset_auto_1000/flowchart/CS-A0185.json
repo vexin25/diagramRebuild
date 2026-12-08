@@ -1,0 +1,138 @@
+{
+ "figure_id": "CS-A0185",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0185.png",
+ "source": {
+  "course_id": "4834",
+  "split": "train",
+  "slide": "4834_043",
+  "slide_path": "images/final_images/4834_043.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/4834_043_r0.png",
+  "bbox_0_1000": [
+   334,
+   6,
+   736,
+   982
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Activity Model",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Event Generator",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Event Stream",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Simulation Runner",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Setup Data",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "System Outputs",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Test Record",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "System Under Test",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Validations",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Test Report",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

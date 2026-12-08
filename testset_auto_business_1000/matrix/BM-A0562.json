@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0562",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0562.png",
+ "source": {
+  "course_id": "24064",
+  "split": "train",
+  "slide": "24064_021",
+  "slide_path": "images/final_images/24064_021.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24064_021_r0.png",
+  "bbox_0_1000": [
+   315,
+   42,
+   970,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Fit with Organization's Processes",
+   "low": "Good (sustaining innovation)",
+   "high": "Poor (disruptive innovation)"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Good",
+   "high": "Poor"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "B\nUse a heavyweight team within the existing organization."
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "C\nUse a heavyweight team in a separate spinout organization."
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "A\nUse a lightweight or functional team within the existing organization."
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "D\nDevelopment may occur in-house through a heavyweight team, but commercialization almost always requires a spinout."
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0231",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0231.png",
+ "source": {
+  "course_id": "9641",
+  "split": "train",
+  "slide": "9641_011",
+  "slide_path": "images/final_images/9641_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/9641_011_r0.png",
+  "bbox_0_1000": [
+   78,
+   242,
+   850,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "Cloud Services Architecture",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Google Apps (Word, Excel, PowerPoint)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Adobe Photo Editor",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Disk Drive",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "CRM",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Collaboration",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Single log",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Laptop",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

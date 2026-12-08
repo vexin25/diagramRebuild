@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0080",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0080.png",
+ "source": {
+  "course_id": "2366",
+  "split": "train",
+  "slide": "2366_003",
+  "slide_path": "images/final_images/2366_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/2366_003_r0.png",
+  "bbox_0_1000": [
+   557,
+   298,
+   932,
+   912
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Step 1\nChoose one of the templates and create a community.",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Step 2\nInvite users to your community",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Step 3\nHire professional community manager",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

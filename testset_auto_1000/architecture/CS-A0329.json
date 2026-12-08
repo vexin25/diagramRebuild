@@ -1,0 +1,147 @@
+{
+ "figure_id": "CS-A0329",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0329.png",
+ "source": {
+  "course_id": "5165",
+  "split": "train",
+  "slide": "5165_005",
+  "slide_path": "images/final_images/5165_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5165_005_r0.png",
+  "bbox_0_1000": [
+   137,
+   168,
+   788,
+   868
+  ]
+ },
+ "typeir": {
+  "title": "Converged Communications",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Industry-specific Processes Services",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Common Business Processes Services",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Communications Applications Services",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Infrastructure Access Services",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Networks",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "End User",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Real-Time Collaboration Services",
+    "group": "g3"
+   },
+   {
+    "id": "n2",
+    "label": "Asynchronous Collaboration Services",
+    "group": "g3"
+   },
+   {
+    "id": "n3",
+    "label": "User Management Services",
+    "group": "g3"
+   },
+   {
+    "id": "n4",
+    "label": "Data Management Services",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "Contact Center Infrastructure Services",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Voice Services",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Federation Services",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Speech Services",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Content Dist Services",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "Application Support Services",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "Video Services",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "Audio Services",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "Presence Services",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "Session Services",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "Infrastructure Support Services",
+    "group": "g4"
+   },
+   {
+    "id": "n16",
+    "label": "Private",
+    "group": "g5"
+   },
+   {
+    "id": "n17",
+    "label": "Public",
+    "group": "g5"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

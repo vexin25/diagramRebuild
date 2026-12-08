@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0425",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0425.png",
+ "source": {
+  "course_id": "9608",
+  "split": "train",
+  "slide": "9608_014",
+  "slide_path": "images/final_images/9608_014.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/9608_014_r0.png",
+  "bbox_0_1000": [
+   226,
+   198,
+   775,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "Continuous Integration",
+  "center_label": "Continuous Integration",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "source control"
+   },
+   {
+    "id": "n2",
+    "label": "build"
+   },
+   {
+    "id": "n3",
+    "label": "test"
+   },
+   {
+    "id": "n4",
+    "label": "develop"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

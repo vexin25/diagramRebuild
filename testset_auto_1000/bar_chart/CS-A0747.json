@@ -1,0 +1,77 @@
+{
+ "figure_id": "CS-A0747",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0747.png",
+ "source": {
+  "course_id": "9100",
+  "split": "train",
+  "slide": "9100_028",
+  "slide_path": "images/final_images/9100_028.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/9100_028_r0.png",
+  "bbox_0_1000": [
+   73,
+   312,
+   968,
+   958
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Chrome 38.0.2125 (1)",
+   "Firefox 33.0 (2)",
+   "Firefox 35.0 (1)",
+   "IE 8.0 (1)",
+   "Safari 8.0 (2)"
+  ],
+  "series": [
+   {
+    "name": "cloneNode",
+    "values": [
+     450,
+     1200,
+     700,
+     20,
+     720
+    ]
+   },
+   {
+    "name": "createElement",
+    "values": [
+     300,
+     700,
+     300,
+     10,
+     720
+    ]
+   },
+   {
+    "name": "innerHTML",
+    "values": [
+     500,
+     700,
+     620,
+     20,
+     720
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

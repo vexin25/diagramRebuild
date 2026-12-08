@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0627",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0627.png",
+ "source": {
+  "course_id": "4019",
+  "split": "train",
+  "slide": "4019_021",
+  "slide_path": "images/final_images/4019_021.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/4019_021_r0.png",
+  "bbox_0_1000": [
+   250,
+   201,
+   715,
+   856
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Level of Distribution",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "Level of Complexity",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "HEAT CLINIC\nhttp://goo.gl/qdPoYQj"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "http://goo.gl/9PnaxEj\niv"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "TICKET MONSTER\nhttp://goo.gl/qdDkWej\nDVDStore"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "NETFLIX OSS\nhttp://goo.gl/qdPoY4k"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

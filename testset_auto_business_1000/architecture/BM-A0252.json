@@ -1,0 +1,140 @@
+{
+ "figure_id": "BM-A0252",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0252.png",
+ "source": {
+  "course_id": "17521",
+  "split": "train",
+  "slide": "17521_006",
+  "slide_path": "images/final_images/17521_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17521_006_r0.png",
+  "bbox_0_1000": [
+   172,
+   221,
+   840,
+   989
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Location 1",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Location 2",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Location N",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "mynextep.net",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Online & Mobile Ordering",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

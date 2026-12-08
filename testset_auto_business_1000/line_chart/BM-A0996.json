@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0996",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0996.png",
+ "source": {
+  "course_id": "12042",
+  "split": "train",
+  "slide": "12042_009",
+  "slide_path": "images/final_images/12042_009.jpg",
+  "crop_path": "crops/business_management/line_chart/12042_009_r0.png",
+  "bbox_0_1000": [
+   58,
+   262,
+   468,
+   852
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Fiscal Year",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Royalty ($ millions)",
+   "unit": "millions of dollars"
+  },
+  "series": [
+   {
+    "name": "Royalty",
+    "points": [
+     {
+      "x": "FY69-70",
+      "y": 0.5
+     },
+     {
+      "x": "FY76-77",
+      "y": 0.5
+     },
+     {
+      "x": "FY83-84",
+      "y": 2
+     },
+     {
+      "x": "FY90-91",
+      "y": 15
+     },
+     {
+      "x": "FY97-98",
+      "y": 40
+     },
+     {
+      "x": "FY04-05",
+      "y": 65
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

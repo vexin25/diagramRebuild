@@ -1,0 +1,81 @@
+{
+ "figure_id": "BM-A0240",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0240.png",
+ "source": {
+  "course_id": "2150",
+  "split": "train",
+  "slide": "2150_010",
+  "slide_path": "images/final_images/2150_010.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/2150_010_r0.png",
+  "bbox_0_1000": [
+   22,
+   320,
+   358,
+   690
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "HR & General support",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "IT",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Finance",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Processing",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Product management",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Marketing",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Sales & Distribution",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Underwriting",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Call Centre",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Claims",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

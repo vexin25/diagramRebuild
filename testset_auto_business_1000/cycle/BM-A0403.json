@@ -1,0 +1,55 @@
+{
+ "figure_id": "BM-A0403",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0403.png",
+ "source": {
+  "course_id": "14918",
+  "split": "train",
+  "slide": "14918_010",
+  "slide_path": "images/final_images/14918_010.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/14918_010_r0.png",
+  "bbox_0_1000": [
+   310,
+   280,
+   700,
+   660
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "STAFF",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "STUDENTS"
+   },
+   {
+    "id": "n2",
+    "label": "COMMUNITY"
+   },
+   {
+    "id": "n3",
+    "label": "ALUMNI"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

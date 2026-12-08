@@ -1,0 +1,183 @@
+{
+ "figure_id": "CS-A0075",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0075.png",
+ "source": {
+  "course_id": "10186",
+  "split": "train",
+  "slide": "10186_029",
+  "slide_path": "images/final_images/10186_029.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/10186_029_r0.png",
+  "bbox_0_1000": [
+   22,
+   382,
+   978,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Training",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Requirements",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Design",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Implementation",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Verification",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Release",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Response",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Core Security Training",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Establish Security Requirements",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Create Quality Gates / Bug Bars",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Security & Privacy Risk Assessment",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Establish Design Requirements",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Analyze Attack Surface",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Threat Modeling",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Use Approved Tools",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Deprecate Unsafe Functions",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Static Analysis",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Dynamic Analysis",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Fuzz Testing",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "Attack Surface Review",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Incident Response Plan",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "Final Security Review",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Release Archive",
+    "shape": "process"
+   },
+   {
+    "id": "n24",
+    "label": "Execute Incident Response Plan",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

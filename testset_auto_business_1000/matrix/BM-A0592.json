@@ -1,0 +1,160 @@
+{
+ "figure_id": "BM-A0592",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0592.png",
+ "source": {
+  "course_id": "12626",
+  "split": "train",
+  "slide": "12626_017",
+  "slide_path": "images/final_images/12626_017.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/12626_017_r0.png",
+  "bbox_0_1000": [
+   82,
+   233,
+   926,
+   815
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Trusted Partner",
+   "Strategic Contributor",
+   "Solutions Consultant",
+   "Preferred Supplier",
+   "Approved Vendor",
+   ""
+  ],
+  "col_labels": [
+   "",
+   "Random Process",
+   "Tribal Wisdom Process",
+   "Formal Process",
+   "Dynamic Process"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Successful Years"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Successful Years"
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "Successful Years"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "Successful Years"
+   },
+   {
+    "row": 1,
+    "col": 4,
+    "text": "Successful Years"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": ""
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "Challenging Months"
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "Challenging Months"
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "Sleepless Nights"
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "Sleepless Nights"
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "Challenging Months"
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "Challenging Months"
+   },
+   {
+    "row": 4,
+    "col": 1,
+    "text": "Sleepless Nights"
+   },
+   {
+    "row": 4,
+    "col": 2,
+    "text": "Sleepless Nights"
+   },
+   {
+    "row": 4,
+    "col": 3,
+    "text": "Challenging Months"
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   6,
+   5
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

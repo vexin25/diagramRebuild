@@ -1,0 +1,42 @@
+{
+ "figure_id": "BM-A0886",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0886.png",
+ "source": {
+  "course_id": "6516",
+  "split": "train",
+  "slide": "6516_028",
+  "slide_path": "images/final_images/6516_028.jpg",
+  "crop_path": "crops/business_management/pie_chart/6516_028_r0.png",
+  "bbox_0_1000": [
+   250,
+   330,
+   465,
+   680
+  ]
+ },
+ "typeir": {
+  "title": "Gender",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Female",
+    "value": 48
+   },
+   {
+    "label": "Male",
+    "value": 52
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

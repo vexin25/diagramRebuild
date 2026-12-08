@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0482",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0482.png",
+ "source": {
+  "course_id": "10780",
+  "split": "train",
+  "slide": "10780_010",
+  "slide_path": "images/final_images/10780_010.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/10780_010_r0.png",
+  "bbox_0_1000": [
+   1,
+   151,
+   602,
+   971
+  ]
+ },
+ "typeir": {
+  "title": "BEHAVIORAL TARGETING",
+  "center_label": "MEASURE",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "I use my loyalty card"
+   },
+   {
+    "id": "n2",
+    "label": "I browse one of the websites of the retailer that tags me with a cookie."
+   },
+   {
+    "id": "n3",
+    "label": "This cookie is targeted on ad-exchanges..."
+   },
+   {
+    "id": "n4",
+    "label": "with an ad chosen based on my offline purchases"
+   },
+   {
+    "id": "n5",
+    "label": "...which may impact my next purchase"
+   },
+   {
+    "id": "n6",
+    "label": "I purchase babyfood at my local supermarket"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

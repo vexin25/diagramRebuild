@@ -1,0 +1,180 @@
+{
+ "figure_id": "BM-A0239",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0239.png",
+ "source": {
+  "course_id": "15091",
+  "split": "train",
+  "slide": "15091_008",
+  "slide_path": "images/final_images/15091_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/15091_008_r0.png",
+  "bbox_0_1000": [
+   63,
+   215,
+   935,
+   943
+  ]
+ },
+ "typeir": {
+  "title": "Workflow Management System Architecture",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Automated Personnel System",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Intranet Interface\nAppId / UserId / Pswd",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Automated Training System",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "User Profiles",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Tracking Library",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Workflow Management System",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "DBMS Library",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Documentation Library",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Log",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Assign",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Track",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Measure",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Analyze",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Report",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

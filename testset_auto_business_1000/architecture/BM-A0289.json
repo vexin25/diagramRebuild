@@ -1,0 +1,212 @@
+{
+ "figure_id": "BM-A0289",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0289.png",
+ "source": {
+  "course_id": "23633",
+  "split": "train",
+  "slide": "23633_044",
+  "slide_path": "images/final_images/23633_044.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/23633_044_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   998,
+   995
+  ]
+ },
+ "typeir": {
+  "title": "Global Sector",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "BG/ SBU",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Global Sector",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "I AG",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "ESG",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "ECG",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "NCG",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "ACG",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "AC-DMS",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "SAG",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "AOnline",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "D&C Channel",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Automation KA (VM)",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Emb'core",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Gaming",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Intelligent System",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Network & Communication",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "Digital Healthcare",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "Digital Logistic",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "Smarter Digital Signage",
+    "group": "g2"
+   },
+   {
+    "id": "n18",
+    "label": "ANA",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Asla",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "ATW",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Inter.",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "AEU",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "ACN",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "figure_id": "CS-A0195",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0195.png",
+ "source": {
+  "course_id": "12254",
+  "split": "train",
+  "slide": "12254_005",
+  "slide_path": "images/final_images/12254_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/12254_005_r0.png",
+  "bbox_0_1000": [
+   313,
+   152,
+   623,
+   926
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Chef Client Starts",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Build Node",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Register with Chef Server",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Authenticate Node",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Synchronize Cookbooks",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Load Libraries",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Load Providers",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Load Resources",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Load Recipes",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Load Definitions",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Load Attributes",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Save Node",
+    "shape": "data"
+   },
+   {
+    "id": "n13",
+    "label": "Converge",
+    "shape": "data"
+   },
+   {
+    "id": "n14",
+    "label": "Save Node",
+    "shape": "data"
+   },
+   {
+    "id": "n15",
+    "label": "Run Notification Handlers",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Chef Client Ends",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

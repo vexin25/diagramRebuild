@@ -1,0 +1,100 @@
+{
+ "figure_id": "BM-A0326",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0326.png",
+ "source": {
+  "course_id": "7991",
+  "split": "train",
+  "slide": "7991_006",
+  "slide_path": "images/final_images/7991_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/7991_006_r0.png",
+  "bbox_0_1000": [
+   10,
+   200,
+   970,
+   860
+  ]
+ },
+ "typeir": {
+  "title": "Enterprise Architecture Layers",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Business Architecture",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Data Architecture",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Technology Architecture",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "The enterprise",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Information strategy planning (world view)",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "A business area",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Business area analysis (domain view)",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Information system",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Business system design (element view)",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Construction & integration (detailed view)",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Software engineer",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

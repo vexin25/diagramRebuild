@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0496",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0496.png",
+ "source": {
+  "course_id": "19378",
+  "split": "train",
+  "slide": "19378_015",
+  "slide_path": "images/final_images/19378_015.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/19378_015_r0.png",
+  "bbox_0_1000": [
+   258,
+   242,
+   742,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Step 1\nUser subscribes\nto HealthVine"
+   },
+   {
+    "id": "n2",
+    "label": "Step 2\nHealthVine\nstores\nprescriptions on\nmobile/website"
+   },
+   {
+    "id": "n3",
+    "label": "Step 3\nPrescription can\nbe retrieved\nwith an SMS\ncode"
+   },
+   {
+    "id": "n4",
+    "label": "Step 4\nSpecial\nDiscounts at\ncertain\nestablishments"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

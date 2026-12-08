@@ -1,0 +1,67 @@
+{
+ "figure_id": "BM-A0705",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0705.png",
+ "source": {
+  "course_id": "6299",
+  "split": "train",
+  "slide": "6299_015",
+  "slide_path": "images/final_images/6299_015.jpg",
+  "crop_path": "crops/business_management/bar_chart/6299_015_r0.png",
+  "bbox_0_1000": [
+   138,
+   172,
+   895,
+   882
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "BBC Sport",
+   "Sky Sports Media",
+   "Telegraph Sport",
+   "Perform Sports",
+   "Mail Online - Sport",
+   "Guardian Sport",
+   "Yahoo Sports",
+   "ESPN",
+   "FIFA.COM",
+   "Mirror Online - Sport"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     12628,
+     7226,
+     5308,
+     5076,
+     4794,
+     4628,
+     4356,
+     4245,
+     3382,
+     2910
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

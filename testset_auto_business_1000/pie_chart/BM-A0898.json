@@ -1,0 +1,54 @@
+{
+ "figure_id": "BM-A0898",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0898.png",
+ "source": {
+  "course_id": "2252",
+  "split": "train",
+  "slide": "2252_002",
+  "slide_path": "images/final_images/2252_002.jpg",
+  "crop_path": "crops/business_management/pie_chart/2252_002_r1.png",
+  "bbox_0_1000": [
+   352,
+   478,
+   612,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "2014 Revenue by geography",
+  "kind": "donut",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Asia-Pacific",
+    "value": 3
+   },
+   {
+    "label": "North America",
+    "value": 80
+   },
+   {
+    "label": "Latin America",
+    "value": 5
+   },
+   {
+    "label": "EMEA",
+    "value": 10
+   },
+   {
+    "label": "Africa",
+    "value": 2
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

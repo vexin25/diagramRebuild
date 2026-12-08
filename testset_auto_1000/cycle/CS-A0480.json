@@ -1,0 +1,64 @@
+{
+ "figure_id": "CS-A0480",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0480.png",
+ "source": {
+  "course_id": "19208",
+  "split": "train",
+  "slide": "19208_005",
+  "slide_path": "images/final_images/19208_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/19208_005_r0.png",
+  "bbox_0_1000": [
+   118,
+   428,
+   882,
+   675
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Collaboratively build a consumable solution in an evolutionary manner",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Get going in right direction"
+   },
+   {
+    "id": "n2",
+    "label": "\"To do\""
+   },
+   {
+    "id": "n3",
+    "label": "Release Solution"
+   },
+   {
+    "id": "n4",
+    "label": "Operate & Support"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Roadmaps"
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Envision"
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "label": "Change Request"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

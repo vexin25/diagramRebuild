@@ -1,0 +1,231 @@
+{
+ "figure_id": "BM-A0303",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0303.png",
+ "source": {
+  "course_id": "8621",
+  "split": "train",
+  "slide": "8621_035",
+  "slide_path": "images/final_images/8621_035.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8621_035_r0.png",
+  "bbox_0_1000": [
+   1,
+   62,
+   998,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "Data integration architecture – Data models",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Data Sources",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Data Warehouse Environment",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Business Applications",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Metadata Repository",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Metadata (Business, Technical, Operational) & Security / Access Control (eTrust)",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Pharmacy Data",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Medical Claims",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "HIPAA/UB92",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Master Reference Data",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Collection/Standardization",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Consolidation / Aggregated Layer",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Integrated Repository",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "QC",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Quality Control (QC)",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Pharma Data Mart",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "ETL Engine",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "IHR Data Mart",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Client Profile",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "ETL",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "ETL",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "ETL",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "ETL",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "ETL",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

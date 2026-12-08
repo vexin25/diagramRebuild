@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0571",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0571.png",
+ "source": {
+  "course_id": "11916",
+  "split": "train",
+  "slide": "11916_013",
+  "slide_path": "images/final_images/11916_013.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11916_013_r0.png",
+  "bbox_0_1000": [
+   120,
+   70,
+   860,
+   930
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "COMPLEX\nPROBE\nSENSE\nRESPOND"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "COMPLICATED\nSENSE\nANALYZE\nRESPOND"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "CHAOS\nACT\nSENSE\nRESPOND"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "OBVIOUS\nSENSE\nCATEGORIZE\nRESPOND"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

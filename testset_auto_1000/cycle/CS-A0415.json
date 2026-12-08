@@ -1,0 +1,64 @@
+{
+ "figure_id": "CS-A0415",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0415.png",
+ "source": {
+  "course_id": "10057",
+  "split": "train",
+  "slide": "10057_019",
+  "slide_path": "images/final_images/10057_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/10057_019_r0.png",
+  "bbox_0_1000": [
+   278,
+   135,
+   723,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "SAS BUSINESS SOLUTIONS",
+  "center_label": "HIGH PERFORMANCE ANALYTICS\nBUSINESS INTELLIGENCE",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "IDENTIFY /\nFORMULATE\nPROBLEM"
+   },
+   {
+    "id": "n2",
+    "label": "DATA\nPREPARATION"
+   },
+   {
+    "id": "n3",
+    "label": "DATA\nEXPLORATION"
+   },
+   {
+    "id": "n4",
+    "label": "TRANSFORM\n& SELECT"
+   },
+   {
+    "id": "n5",
+    "label": "BUILD\nMODEL"
+   },
+   {
+    "id": "n6",
+    "label": "VALIDATE\nMODEL"
+   },
+   {
+    "id": "n7",
+    "label": "DEPLOY\nMODEL"
+   },
+   {
+    "id": "n8",
+    "label": "EVALUATE/\nMONITOR\nRESULTS"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

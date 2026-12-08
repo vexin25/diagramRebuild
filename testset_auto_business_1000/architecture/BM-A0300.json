@@ -1,0 +1,106 @@
+{
+ "figure_id": "BM-A0300",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0300.png",
+ "source": {
+  "course_id": "23493",
+  "split": "train",
+  "slide": "23493_005",
+  "slide_path": "images/final_images/23493_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/23493_005_r1.png",
+  "bbox_0_1000": [
+   578,
+   175,
+   938,
+   675
+  ]
+ },
+ "typeir": {
+  "title": "Today",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Solution Design & Delivery System Integrator",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "MSFT",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "VMW",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "SAP",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "ORCL",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "IBM",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "HP",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "CSCO",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Public Cloud",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Biz Units",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Managed",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n8",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

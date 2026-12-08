@@ -1,0 +1,163 @@
+{
+ "figure_id": "CS-A0378",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0378.png",
+ "source": {
+  "course_id": "10991",
+  "split": "train",
+  "slide": "10991_008",
+  "slide_path": "images/final_images/10991_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/10991_008_r2.png",
+  "bbox_0_1000": [
+   545,
+   151,
+   688,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Token-buffers + state objects",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "cmd bundle",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "DrawCall (surface / tID)",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "DrawCall (surface / tID)",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "vertexes & buffer / tID",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Uniform Block",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Texture Fetch",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Image Load/Store",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Atomic Counter",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Shader Storage",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "FBO resources (textures / RB)",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Tr. readback buffer",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

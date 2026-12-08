@@ -1,0 +1,223 @@
+{
+ "figure_id": "BM-A0171",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0171.png",
+ "source": {
+  "course_id": "10907",
+  "split": "train",
+  "slide": "10907_030",
+  "slide_path": "images/final_images/10907_030.jpg",
+  "crop_path": "crops/business_management/flowchart/10907_030_r0.png",
+  "bbox_0_1000": [
+   122,
+   182,
+   750,
+   475
+  ]
+ },
+ "typeir": {
+  "title": "HBO Content Distribution Flow",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "CLOUD ACCOUNT",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "MOBILE",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "TABLET",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "LAPTOP & DESKTOP",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "CONSUMER BEGINS",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "SMART TV",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "TABLET",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "LAPTOP & DESKTOP",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "MOBILE",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Watch - Schedule - Share - Aggregate - Account",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "HBO",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "TV",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "WEARABLES",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "GAMING",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "PERIPHERAL",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "BEACON",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "PEOPLE",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "TABLET",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "DOWNLOAD"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": "STREAM"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": "CONTENT PARTNERS"
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n18",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

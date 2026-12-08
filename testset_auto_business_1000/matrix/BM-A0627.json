@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0627",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0627.png",
+ "source": {
+  "course_id": "23182",
+  "split": "train",
+  "slide": "23182_017",
+  "slide_path": "images/final_images/23182_017.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/23182_017_r0.png",
+  "bbox_0_1000": [
+   120,
+   307,
+   845,
+   938
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Profitability",
+   "low": "Low",
+   "high": "Hig"
+  },
+  "y_axis": {
+   "label": "Loyalty",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Develop"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Retain"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Maintain/Drop"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Nurture"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

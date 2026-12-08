@@ -1,0 +1,213 @@
+{
+ "figure_id": "BM-A0253",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0253.png",
+ "source": {
+  "course_id": "21151",
+  "split": "train",
+  "slide": "21151_044",
+  "slide_path": "images/final_images/21151_044.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21151_044_r0.png",
+  "bbox_0_1000": [
+   20,
+   188,
+   980,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "The New Enterprise",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Cloud platforms",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SaaS",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Social",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Mobility & devices",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "The New Enterprise",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Packaged apps",
+    "parent": "g5"
+   },
+   {
+    "id": "g7",
+    "label": "Databases",
+    "parent": "g5"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "IBM",
+    "group": "g6"
+   },
+   {
+    "id": "n2",
+    "label": "Microsoft",
+    "group": "g6"
+   },
+   {
+    "id": "n3",
+    "label": "ORACLE",
+    "group": "g6"
+   },
+   {
+    "id": "n4",
+    "label": "SAP",
+    "group": "g6"
+   },
+   {
+    "id": "n5",
+    "label": "Windows Azure",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "amazon web services",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Joyent",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "openstack",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "CINCUR",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Marketo",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "NETSUITE",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "SuccessFactors",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "box",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Magento",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "Taleo X",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "workday",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "Google+",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "facebook",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "twitter",
+    "group": "g3"
+   },
+   {
+    "id": "n20",
+    "label": "Linked In",
+    "group": "g3"
+   },
+   {
+    "id": "n21",
+    "label": "Yammer",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "Customers / Partners / Suppliers",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "Lock",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n23",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

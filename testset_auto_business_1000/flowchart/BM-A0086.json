@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0086",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0086.png",
+ "source": {
+  "course_id": "24341",
+  "split": "train",
+  "slide": "24341_056",
+  "slide_path": "images/final_images/24341_056.jpg",
+  "crop_path": "crops/business_management/flowchart/24341_056_r1.png",
+  "bbox_0_1000": [
+   505,
+   315,
+   945,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "For each P/P/A, the maximum points for the schedule delivery = 20",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "To determine the score of delay incurred by a team or operating unit, the ∑ of P/P/A ratings for implementation schedule should be averaged",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Deviation: planned schedule of implementation compared to actual date",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

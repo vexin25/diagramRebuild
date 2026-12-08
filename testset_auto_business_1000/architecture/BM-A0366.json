@@ -1,0 +1,221 @@
+{
+ "figure_id": "BM-A0366",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0366.png",
+ "source": {
+  "course_id": "14076",
+  "split": "train",
+  "slide": "14076_005",
+  "slide_path": "images/final_images/14076_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/14076_005_r0.png",
+  "bbox_0_1000": [
+   83,
+   275,
+   948,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "SAP BusinessObjects Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Data Sources",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Analytic Capabilities",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Services and Best Practices",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SAP",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Other Application Data Sources",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Social Media Content",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Unstructured Content",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "OLAP Servers, Data Warehouses & Marts",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "SAP Sourcing",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "SAP SRM",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "SAP Business Suite",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "SAP BusinessObjects Spend Performance Management",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "SAP BusinessObjects",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Supply Chain Performance Management",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "SAP BusinessObjects Data Enrichment and Classification",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Industry & LOB Analytic Applications",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Enterprise Performance Management",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Governance Risk and Compliance",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Business Intelligence",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Enterprise Information Management",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "Data Warehouse Management",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "SAP BusinessObjects Risk Management",
+    "group": "g3"
+   },
+   {
+    "id": "n20",
+    "label": "Mobile",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Browsers",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "On Demand",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "Dashboard/ Report",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "MS Office",
+    "group": ""
+   },
+   {
+    "id": "n25",
+    "label": "Enterprise Portal",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n24",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n25",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "figure_id": "CS-A0548",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0548.png",
+ "source": {
+  "course_id": "20005",
+  "split": "train",
+  "slide": "20005_053",
+  "slide_path": "images/final_images/20005_053.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/20005_053_r0.png",
+  "bbox_0_1000": [
+   68,
+   107,
+   932,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Metadata & Data Storage",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Metadata Creation"
+   },
+   {
+    "id": "n2",
+    "label": "Metadata Structuring"
+   },
+   {
+    "id": "n3",
+    "label": "Data Creation"
+   },
+   {
+    "id": "n4",
+    "label": "Data Utilization"
+   },
+   {
+    "id": "n5",
+    "label": "Data Manipulation"
+   },
+   {
+    "id": "n6",
+    "label": "Data Assessment"
+   },
+   {
+    "id": "n7",
+    "label": "Data Refinement"
+   },
+   {
+    "id": "n8",
+    "label": "Metadata Refinement"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "data architecture"
+   },
+   {
+    "source": "n8",
+    "target": "n1",
+    "label": "architecture refinements"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "data architecture and data models"
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "facts & meanings"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "shared data"
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "updated data"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "data performance metadata"
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "corrected data"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

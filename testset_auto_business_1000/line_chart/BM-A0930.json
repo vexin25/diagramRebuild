@@ -1,0 +1,280 @@
+{
+ "figure_id": "BM-A0930",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0930.png",
+ "source": {
+  "course_id": "10672",
+  "split": "train",
+  "slide": "10672_022",
+  "slide_path": "images/final_images/10672_022.jpg",
+  "crop_path": "crops/business_management/line_chart/10672_022_r0.png",
+  "bbox_0_1000": [
+   183,
+   568,
+   818,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Visits",
+   "unit": "count"
+  },
+  "series": [
+   {
+    "name": "Visits",
+    "points": [
+     {
+      "x": "Feb 1",
+      "y": 40
+     },
+     {
+      "x": "Feb 2",
+      "y": 50
+     },
+     {
+      "x": "Feb 3",
+      "y": 60
+     },
+     {
+      "x": "Feb 4",
+      "y": 70
+     },
+     {
+      "x": "Feb 5",
+      "y": 60
+     },
+     {
+      "x": "Feb 6",
+      "y": 50
+     },
+     {
+      "x": "Feb 7",
+      "y": 40
+     },
+     {
+      "x": "Feb 8",
+      "y": 50
+     },
+     {
+      "x": "Feb 9",
+      "y": 60
+     },
+     {
+      "x": "Feb 10",
+      "y": 70
+     },
+     {
+      "x": "Feb 11",
+      "y": 60
+     },
+     {
+      "x": "Feb 12",
+      "y": 50
+     },
+     {
+      "x": "Feb 13",
+      "y": 40
+     },
+     {
+      "x": "Feb 14",
+      "y": 50
+     },
+     {
+      "x": "Feb 15",
+      "y": 60
+     },
+     {
+      "x": "Feb 16",
+      "y": 50
+     },
+     {
+      "x": "Feb 17",
+      "y": 40
+     },
+     {
+      "x": "Feb 18",
+      "y": 50
+     },
+     {
+      "x": "Feb 19",
+      "y": 60
+     },
+     {
+      "x": "Feb 20",
+      "y": 50
+     },
+     {
+      "x": "Feb 21",
+      "y": 40
+     },
+     {
+      "x": "Feb 22",
+      "y": 50
+     },
+     {
+      "x": "Feb 23",
+      "y": 60
+     },
+     {
+      "x": "Feb 24",
+      "y": 50
+     },
+     {
+      "x": "Feb 25",
+      "y": 40
+     },
+     {
+      "x": "Feb 26",
+      "y": 50
+     },
+     {
+      "x": "Feb 27",
+      "y": 60
+     },
+     {
+      "x": "Feb 28",
+      "y": 50
+     },
+     {
+      "x": "Mar 1",
+      "y": 60
+     },
+     {
+      "x": "Mar 2",
+      "y": 70
+     },
+     {
+      "x": "Mar 3",
+      "y": 80
+     },
+     {
+      "x": "Mar 4",
+      "y": 90
+     },
+     {
+      "x": "Mar 5",
+      "y": 100
+     },
+     {
+      "x": "Mar 6",
+      "y": 110
+     },
+     {
+      "x": "Mar 7",
+      "y": 120
+     },
+     {
+      "x": "Mar 8",
+      "y": 130
+     },
+     {
+      "x": "Mar 9",
+      "y": 140
+     },
+     {
+      "x": "Mar 10",
+      "y": 150
+     },
+     {
+      "x": "Mar 11",
+      "y": 160
+     },
+     {
+      "x": "Mar 12",
+      "y": 170
+     },
+     {
+      "x": "Mar 13",
+      "y": 180
+     },
+     {
+      "x": "Mar 14",
+      "y": 190
+     },
+     {
+      "x": "Mar 15",
+      "y": 200
+     },
+     {
+      "x": "Mar 16",
+      "y": 190
+     },
+     {
+      "x": "Mar 17",
+      "y": 180
+     },
+     {
+      "x": "Mar 18",
+      "y": 170
+     },
+     {
+      "x": "Mar 19",
+      "y": 160
+     },
+     {
+      "x": "Mar 20",
+      "y": 150
+     },
+     {
+      "x": "Mar 21",
+      "y": 140
+     },
+     {
+      "x": "Mar 22",
+      "y": 130
+     },
+     {
+      "x": "Mar 23",
+      "y": 120
+     },
+     {
+      "x": "Mar 24",
+      "y": 110
+     },
+     {
+      "x": "Mar 25",
+      "y": 100
+     },
+     {
+      "x": "Mar 26",
+      "y": 90
+     },
+     {
+      "x": "Mar 27",
+      "y": 80
+     },
+     {
+      "x": "Mar 28",
+      "y": 70
+     },
+     {
+      "x": "Mar 29",
+      "y": 60
+     },
+     {
+      "x": "Mar 30",
+      "y": 50
+     },
+     {
+      "x": "Mar 31",
+      "y": 40
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "figure_id": "BM-A0393",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0393.png",
+ "source": {
+  "course_id": "6410",
+  "split": "train",
+  "slide": "6410_003",
+  "slide_path": "images/final_images/6410_003.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/6410_003_r0.png",
+  "bbox_0_1000": [
+   10,
+   150,
+   990,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "Amadeus Rail Sales Platform",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Indirect Sales",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Direct Sales",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Amadeus Rail Sales Platform",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Offer Management",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Services",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Air-Rail Display",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Rail Display",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Rail Web Services",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "e-Travel Mgmt.",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Station",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Website",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Mobile",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Onboard",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Customer Profiles",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Shopping",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Booking",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Ticketing",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Payment",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "After sales",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Reporting",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Settlement",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Schedules",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "Inventory",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "Seats",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "Fares & Pricing",
+    "group": "g4"
+   },
+   {
+    "id": "n21",
+    "label": "Hosting",
+    "group": "g5"
+   },
+   {
+    "id": "n22",
+    "label": "Services",
+    "group": "g5"
+   },
+   {
+    "id": "n23",
+    "label": "BI",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g5",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

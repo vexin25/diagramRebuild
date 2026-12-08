@@ -1,0 +1,61 @@
+{
+ "figure_id": "CS-A0777",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0777.png",
+ "source": {
+  "course_id": "18904",
+  "split": "train",
+  "slide": "18904_050",
+  "slide_path": "images/final_images/18904_050.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/18904_050_r2.png",
+  "bbox_0_1000": [
+   608,
+   720,
+   973,
+   938
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "Behavioral Pattern",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Number of Users",
+   "unit": ""
+  },
+  "categories": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     null,
+     1000,
+     8000,
+     2000,
+     4000,
+     null,
+     null
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0138",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0138.png",
+ "source": {
+  "course_id": "4366",
+  "split": "train",
+  "slide": "4366_006",
+  "slide_path": "images/final_images/4366_006.jpg",
+  "crop_path": "crops/business_management/flowchart/4366_006_r1.png",
+  "bbox_0_1000": [
+   32,
+   821,
+   535,
+   968
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Prepare",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Explore",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Report",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Share",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

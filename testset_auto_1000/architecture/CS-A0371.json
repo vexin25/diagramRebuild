@@ -1,0 +1,80 @@
+{
+ "figure_id": "CS-A0371",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0371.png",
+ "source": {
+  "course_id": "18744",
+  "split": "train",
+  "slide": "18744_035",
+  "slide_path": "images/final_images/18744_035.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/18744_035_r0.png",
+  "bbox_0_1000": [
+   78,
+   333,
+   815,
+   790
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Console",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Analytics Data Import Scheduler (Node.js)",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Web",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Analytics REST API (Node.js)",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Web",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Dashboard (Node.js)",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

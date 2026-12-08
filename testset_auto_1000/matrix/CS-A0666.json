@@ -1,0 +1,100 @@
+{
+ "figure_id": "CS-A0666",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0666.png",
+ "source": {
+  "course_id": "25288",
+  "split": "val",
+  "slide": "25288_009",
+  "slide_path": "images/final_images/25288_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/25288_009_r0.png",
+  "bbox_0_1000": [
+   275,
+   248,
+   810,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "Data Velocity vs Data Variety",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Data Variety",
+   "low": "Structured",
+   "high": "Unstructured"
+  },
+  "y_axis": {
+   "label": "Data Velocity",
+   "low": "Batch",
+   "high": "Real time"
+  },
+  "row_labels": [
+   "Real time",
+   "Data Velocity",
+   "Batch"
+  ],
+  "col_labels": [
+   "Structured",
+   "Semi-structured",
+   "Unstructured"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Credit & Market Risk in Banks"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Fraud Detection (Credit Card) & Financial Crimes (AML) in Banks (including Social Network Analysis)"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Event-based Marketing in Financial Services and Telecoms"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Predictive Maintenance in Aerospace"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Social Media Sentiment Analysis"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Disease Analysis on Electronic Health Records"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Traditional Data Warehousing"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "Text Mining"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Video Surveillance/Analysis"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

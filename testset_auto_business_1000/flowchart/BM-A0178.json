@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0178",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0178.png",
+ "source": {
+  "course_id": "15359",
+  "split": "train",
+  "slide": "15359_009",
+  "slide_path": "images/final_images/15359_009.jpg",
+  "crop_path": "crops/business_management/flowchart/15359_009_r0.png",
+  "bbox_0_1000": [
+   62,
+   250,
+   900,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "Vendor Master Process",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Vendor Master Process\nSupplier Self Service",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Electronic Invoicing / EDI\nWorkflow",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Supplier\nPerformance\nManagement",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Contract\nCompliance\nManagement",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Dynamic\nDiscounting",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Enables\naccurate PO\nRTV, on-time\npayments,\nreduced cycle\ntimes, end-user\nsatisfaction"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Detailed\ntransactional\ninformation"
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": "Supplier\nprofile\ninformation"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "Electronic\nPO's /\nInvoices\nenable\ncontract\ncompliance"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "Reduced\ncycle time\nto take\nadvantage\nof\ndiscounts"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "Payments\naccording to\ncontract"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

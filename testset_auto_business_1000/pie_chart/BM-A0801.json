@@ -1,0 +1,66 @@
+{
+ "figure_id": "BM-A0801",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0801.png",
+ "source": {
+  "course_id": "4472",
+  "split": "train",
+  "slide": "4472_008",
+  "slide_path": "images/final_images/4472_008.jpg",
+  "crop_path": "crops/business_management/pie_chart/4472_008_r1.png",
+  "bbox_0_1000": [
+   718,
+   275,
+   958,
+   765
+  ]
+ },
+ "typeir": {
+  "title": "Market Share",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "n1",
+    "value": 44
+   },
+   {
+    "label": "n2",
+    "value": 33
+   },
+   {
+    "label": "n3",
+    "value": 7
+   },
+   {
+    "label": "n4",
+    "value": 7
+   },
+   {
+    "label": "n5",
+    "value": 5
+   },
+   {
+    "label": "n6",
+    "value": 2
+   },
+   {
+    "label": "n7",
+    "value": 1
+   },
+   {
+    "label": "n8",
+    "value": 0.2
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 99.2
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

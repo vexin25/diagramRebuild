@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0649",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0649.png",
+ "source": {
+  "course_id": "24980",
+  "split": "train",
+  "slide": "24980_040",
+  "slide_path": "images/final_images/24980_040.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/24980_040_r0.png",
+  "bbox_0_1000": [
+   243,
+   321,
+   733,
+   784
+  ]
+ },
+ "typeir": {
+  "title": "FLYNN'S CLASSIFICATION",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Data",
+   "low": "Single",
+   "high": "Multiple"
+  },
+  "y_axis": {
+   "label": "Instruction",
+   "low": "Single",
+   "high": "Multiple"
+  },
+  "row_labels": [
+   "Single",
+   "Multiple"
+  ],
+  "col_labels": [
+   "Single",
+   "Multiple"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "SISD"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "SIMD"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "MISD"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "MIMD"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

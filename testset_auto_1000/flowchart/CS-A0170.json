@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0170",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0170.png",
+ "source": {
+  "course_id": "15465",
+  "split": "train",
+  "slide": "15465_004",
+  "slide_path": "images/final_images/15465_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/15465_004_r0.png",
+  "bbox_0_1000": [
+   73,
+   275,
+   945,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "data",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "Target data",
+    "shape": "connector"
+   },
+   {
+    "id": "n3",
+    "label": "Processed data",
+    "shape": "connector"
+   },
+   {
+    "id": "n4",
+    "label": "Patterns",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "Knowledge",
+    "shape": "connector"
+   },
+   {
+    "id": "n6",
+    "label": "The input consists of examples featured by different characteristics",
+    "shape": "connector"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

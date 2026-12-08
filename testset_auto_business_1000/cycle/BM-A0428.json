@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0428",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0428.png",
+ "source": {
+  "course_id": "14885",
+  "split": "train",
+  "slide": "14885_016",
+  "slide_path": "images/final_images/14885_016.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/14885_016_r0.png",
+  "bbox_0_1000": [
+   528,
+   285,
+   978,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "Broadband Market",
+  "center_label": "Broadband Market",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Infrastructure expansion and sharing"
+   },
+   {
+    "id": "n2",
+    "label": "Influence of undersea cables"
+   },
+   {
+    "id": "n3",
+    "label": "Spectrum allocation"
+   },
+   {
+    "id": "n4",
+    "label": "Effective customer segmentation crucial"
+   },
+   {
+    "id": "n5",
+    "label": "Managed services pushes broadband market"
+   },
+   {
+    "id": "n6",
+    "label": "Further consolidation expected"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

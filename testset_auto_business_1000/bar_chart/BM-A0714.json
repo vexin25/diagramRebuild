@@ -1,0 +1,70 @@
+{
+ "figure_id": "BM-A0714",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0714.png",
+ "source": {
+  "course_id": "21937",
+  "split": "train",
+  "slide": "21937_135",
+  "slide_path": "images/final_images/21937_135.jpg",
+  "crop_path": "crops/business_management/bar_chart/21937_135_r0.png",
+  "bbox_0_1000": [
+   148,
+   212,
+   930,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "AL NETWORK",
+   "FACEBOOK",
+   "TWITTER",
+   "GOOGLE+",
+   "LINKEDIN",
+   "INSTAGRAM"
+  ],
+  "series": [
+   {
+    "name": "OWN AN ACCOUNT",
+    "values": [
+     96,
+     92,
+     54,
+     45,
+     36,
+     25
+    ]
+   },
+   {
+    "name": "USED IN THE PAST MONTH",
+    "values": [
+     68,
+     59,
+     19,
+     18,
+     13,
+     12
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

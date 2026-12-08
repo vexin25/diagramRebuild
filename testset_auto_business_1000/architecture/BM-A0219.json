@@ -1,0 +1,122 @@
+{
+ "figure_id": "BM-A0219",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0219.png",
+ "source": {
+  "course_id": "6272",
+  "split": "train",
+  "slide": "6272_013",
+  "slide_path": "images/final_images/6272_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/6272_013_r0.png",
+  "bbox_0_1000": [
+   95,
+   207,
+   915,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "BPM Applications Layer",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Analytical Applications Layer",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Extra-Accounting cost-allocation Applications Layer",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Dimensions Repository",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "KPI Repository",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "What-if",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Budget",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Cross-Functional Data Mart",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "HR Data Mart",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Teaching&Students Data Mart",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Research&Project Data Mart",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Accounting Data Mart",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Metadata & Driver Repository",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Operational Data Store",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "HR&ABC Allocation",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Taxes Allocation",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Full cost Allocation",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Indirect Cost Allocation",
+    "group": "g3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

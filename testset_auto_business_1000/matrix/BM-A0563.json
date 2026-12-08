@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0563",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0563.png",
+ "source": {
+  "course_id": "7221",
+  "split": "train",
+  "slide": "7221_040",
+  "slide_path": "images/final_images/7221_040.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7221_040_r0.png",
+  "bbox_0_1000": [
+   20,
+   205,
+   985,
+   995
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Reckless",
+   "high": "Prudent"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Inadvertent",
+   "high": "Deliberated"
+  },
+  "row_labels": [
+   "Deliberated",
+   "Inadvertent"
+  ],
+  "col_labels": [
+   "Reckless",
+   "Prudent"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "We don't have time for design"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "We must ship now and deal with consequences"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "What's layering?"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Now we know how we should have done it (mistakes) - happens even with good teams."
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

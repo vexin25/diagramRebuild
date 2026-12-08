@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0620",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0620.png",
+ "source": {
+  "course_id": "90",
+  "split": "test",
+  "slide": "90_026",
+  "slide_path": "images/final_images/90_026.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/90_026_r0.png",
+  "bbox_0_1000": [
+   22,
+   215,
+   976,
+   898
+  ]
+ },
+ "typeir": {
+  "title": "COMPLEMENTORS",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "VALUE (EXPERIENCE)",
+   "low": "PAIN (Disadvantages)",
+   "high": "DELIGHT (Advantages)"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "SUPPLIERS",
+   "high": "CUSTOMERS"
+  },
+  "row_labels": [
+   "SUPPLIERS",
+   "CUSTOMERS"
+  ],
+  "col_labels": [
+   "PRODUCT SPACE (Unknown; Known)",
+   "MARKET SPACE (Unknown; Known)"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Product's Functionality"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Product's Delight (Benefit)\nQuality\nPerformance\nBrand\nCustomization\n\nProduct's Pain (Cost)\nCost (Size)\nComplexity\nInaccessibility\nTime (Delay)"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Customer's Delight\n\nCustomer's Goal/Job To Get Done\n\nCustomer's Pain"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

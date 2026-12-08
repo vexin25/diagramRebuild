@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0653",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0653.png",
+ "source": {
+  "course_id": "7429",
+  "split": "train",
+  "slide": "7429_003",
+  "slide_path": "images/final_images/7429_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/7429_003_r0.png",
+  "bbox_0_1000": [
+   252,
+   245,
+   732,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Ease of Embedding",
+   "low": "Legacy Tools",
+   "high": "Simplistic Solutions"
+  },
+  "y_axis": {
+   "label": "Performance and Features",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "Complex Systems",
+   "Embeddable Power"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Traditional BI"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "JReport"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Open Source"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

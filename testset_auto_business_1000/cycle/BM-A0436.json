@@ -1,0 +1,54 @@
+{
+ "figure_id": "BM-A0436",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0436.png",
+ "source": {
+  "course_id": "20699",
+  "split": "train",
+  "slide": "20699_007",
+  "slide_path": "images/final_images/20699_007.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/20699_007_r0.png",
+  "bbox_0_1000": [
+   128,
+   422,
+   868,
+   998
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Loyalty Loop",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Active Evaluation"
+   },
+   {
+    "id": "n2",
+    "label": "Final Purchase"
+   },
+   {
+    "id": "n3",
+    "label": "post-Purchase Experience"
+   },
+   {
+    "id": "n4",
+    "label": "Initial Consideration Set"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

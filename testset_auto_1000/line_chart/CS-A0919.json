@@ -1,0 +1,100 @@
+{
+ "figure_id": "CS-A0919",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0919.png",
+ "source": {
+  "course_id": "6533",
+  "split": "train",
+  "slide": "6533_012",
+  "slide_path": "images/final_images/6533_012.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/6533_012_r0.png",
+  "bbox_0_1000": [
+   115,
+   278,
+   800,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Speedup",
+   "unit": "x"
+  },
+  "series": [
+   {
+    "name": "1440 query seq, 200 length",
+    "points": [
+     {
+      "x": "2x6",
+      "y": 16.5
+     },
+     {
+      "x": "2x32",
+      "y": 22.2
+     },
+     {
+      "x": "1x16_10128",
+      "y": 10.5
+     },
+     {
+      "x": "1x32_10240",
+      "y": 11.5
+     },
+     {
+      "x": "1x32_10244",
+      "y": 11.5
+     },
+     {
+      "x": "1x16_20128",
+      "y": 19.0
+     },
+     {
+      "x": "1x32_20240",
+      "y": 20.8
+     },
+     {
+      "x": "1x32_20244",
+      "y": 22.2
+     },
+     {
+      "x": "1x16_30128",
+      "y": 25.5
+     },
+     {
+      "x": "1x32_30240",
+      "y": 32.5
+     },
+     {
+      "x": "1x32_30244",
+      "y": 25.5
+     },
+     {
+      "x": "1x16_40128",
+      "y": 33.8
+     },
+     {
+      "x": "1x32_40240",
+      "y": 32.2
+     },
+     {
+      "x": "1x32_40244",
+      "y": 32.0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

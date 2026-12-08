@@ -1,0 +1,540 @@
+{
+ "figure_id": "CS-A0350",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0350.png",
+ "source": {
+  "course_id": "6162",
+  "split": "train",
+  "slide": "6162_106",
+  "slide_path": "images/final_images/6162_106.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6162_106_r0.png",
+  "bbox_0_1000": [
+   1,
+   202,
+   998,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "GloMON Documentation",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "3",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "5 minute datafiles",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Document radius.conf",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Document argus.conf",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "rstatmon",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Radius",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Argus 1 (Chicago)",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "ns tool",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Argus 2 (Seattle)",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Update Process (every 5 minutes)",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "GloMON Documentation",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "MaxMind GeoIP Database",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "ScienceRegistry",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "MySQL Database",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Domain Tables",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Domains",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Domains MetaData",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Domains Traffic Summary Tables",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "IP Tables",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "IPsText",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "IPAssign",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "IP Assignment Process (mapping IPs to Domains)",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "MySQL Flow Tables",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "FlowToday",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "Monthly Flow Tables",
+    "group": ""
+   },
+   {
+    "id": "n25",
+    "label": "Support Tables",
+    "group": ""
+   },
+   {
+    "id": "n26",
+    "label": "ASnums",
+    "group": ""
+   },
+   {
+    "id": "n27",
+    "label": "CountryCodes",
+    "group": ""
+   },
+   {
+    "id": "n28",
+    "label": "Colors",
+    "group": ""
+   },
+   {
+    "id": "n29",
+    "label": "Etc.",
+    "group": ""
+   },
+   {
+    "id": "n30",
+    "label": "MySQL Summary Tables",
+    "group": ""
+   },
+   {
+    "id": "n31",
+    "label": "Domains (institutions)",
+    "group": ""
+   },
+   {
+    "id": "n32",
+    "label": "Countries",
+    "group": ""
+   },
+   {
+    "id": "n33",
+    "label": "ASnums",
+    "group": ""
+   },
+   {
+    "id": "n34",
+    "label": "Daily Tables",
+    "group": ""
+   },
+   {
+    "id": "n35",
+    "label": "Summarize by Year + All",
+    "group": ""
+   },
+   {
+    "id": "n36",
+    "label": "Monthly Tables",
+    "group": ""
+   },
+   {
+    "id": "n37",
+    "label": "Summarize by All",
+    "group": ""
+   },
+   {
+    "id": "n38",
+    "label": "Master MySQL Database",
+    "group": "g1"
+   },
+   {
+    "id": "n39",
+    "label": "Animals do 3 things: 1) feed (consume live data) 2) groom (trim/update data) 3) talk (e.g., report)",
+    "group": "g1"
+   },
+   {
+    "id": "n40",
+    "label": "Barn",
+    "group": "g1"
+   },
+   {
+    "id": "n41",
+    "label": "Animals (use SQLite databases)",
+    "group": "g1"
+   },
+   {
+    "id": "n42",
+    "label": "Cheese",
+    "group": "g1"
+   },
+   {
+    "id": "n43",
+    "label": "Farmer",
+    "group": "g1"
+   },
+   {
+    "id": "n44",
+    "label": "Visualization and Analysis Engine (Farm)",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n22",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n30",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n44",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n20",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n22",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n22",
+    "target": "n24",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n22",
+    "target": "n25",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n26",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n28",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n29",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n30",
+    "target": "n31",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n30",
+    "target": "n32",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n30",
+    "target": "n33",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n31",
+    "target": "n34",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n31",
+    "target": "n36",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n34",
+    "target": "n35",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n36",
+    "target": "n37",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n38",
+    "target": "n40",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n38",
+    "target": "n41",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n39",
+    "target": "n41",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n40",
+    "target": "n41",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n41",
+    "target": "n42",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n41",
+    "target": "n43",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n43",
+    "target": "n44",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n44",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n41",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

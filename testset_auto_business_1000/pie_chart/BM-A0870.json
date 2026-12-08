@@ -1,0 +1,50 @@
+{
+ "figure_id": "BM-A0870",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0870.png",
+ "source": {
+  "course_id": "2416",
+  "split": "train",
+  "slide": "2416_103",
+  "slide_path": "images/final_images/2416_103.jpg",
+  "crop_path": "crops/business_management/pie_chart/2416_103_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   1000,
+   998
+  ]
+ },
+ "typeir": {
+  "title": "Debian developers reside in rich countries",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Others",
+    "value": 9
+   },
+   {
+    "label": "Asia & Oceania",
+    "value": 7
+   },
+   {
+    "label": "North America",
+    "value": 38
+   },
+   {
+    "label": "United Europe",
+    "value": 41
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 95
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

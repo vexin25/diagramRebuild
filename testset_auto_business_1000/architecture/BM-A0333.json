@@ -1,0 +1,57 @@
+{
+ "figure_id": "BM-A0333",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0333.png",
+ "source": {
+  "course_id": "20464",
+  "split": "train",
+  "slide": "20464_024",
+  "slide_path": "images/final_images/20464_024.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/20464_024_r0.png",
+  "bbox_0_1000": [
+   98,
+   218,
+   898,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "ENVIRONMENT (AWFUL FINAL RESULT/VISION/GOAL/FAILURE CRITERIA)",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "SYSTEM (Chain & Hierarchy of Jobs To Get Done)",
+    "parent": "n1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n3",
+    "label": "INPUT (Ideas/ Resources)",
+    "group": "n2"
+   },
+   {
+    "id": "n4",
+    "label": "PROCESSOR (Tool/Org.; Functionality)",
+    "group": "n2"
+   },
+   {
+    "id": "n5",
+    "label": "OUTPUT (Trade-off/ Experience)",
+    "group": "n2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

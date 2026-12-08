@@ -1,0 +1,213 @@
+{
+ "figure_id": "BM-A0286",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0286.png",
+ "source": {
+  "course_id": "11007",
+  "split": "train",
+  "slide": "11007_013",
+  "slide_path": "images/final_images/11007_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11007_013_r0.png",
+  "bbox_0_1000": [
+   26,
+   183,
+   975,
+   961
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Android Client",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "iPhone Client",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "WinPhone client",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Driver Android",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "iPhone Driver",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Latest",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Latest -1",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Latest -n",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Outdated",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Latest",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Latest -1",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Latest -n",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Outdated",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Latest (Web)",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Outdated",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Latest",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "Latest -1",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "Latest -n",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "Outdated",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "Latest",
+    "group": "g5"
+   },
+   {
+    "id": "n16",
+    "label": "Latest -1",
+    "group": "g5"
+   },
+   {
+    "id": "n17",
+    "label": "Latest -n",
+    "group": "g5"
+   },
+   {
+    "id": "n18",
+    "label": "Outdated",
+    "group": "g5"
+   },
+   {
+    "id": "n19",
+    "label": "Server backend + databases",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "Countries",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Estonia",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "Latvia",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "Lithuania",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "Georgia",
+    "group": ""
+   },
+   {
+    "id": "n25",
+    "label": "Finland",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g5",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

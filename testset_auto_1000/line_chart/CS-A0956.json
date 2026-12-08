@@ -1,0 +1,137 @@
+{
+ "figure_id": "CS-A0956",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0956.png",
+ "source": {
+  "course_id": "9673",
+  "split": "train",
+  "slide": "9673_033",
+  "slide_path": "images/final_images/9673_033.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/9673_033_r0.png",
+  "bbox_0_1000": [
+   38,
+   85,
+   975,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Time Offset (0-10 minute)",
+   "unit": "",
+   "scale": "numeric"
+  },
+  "y_axis": {
+   "label": "Latency (milliseconds)",
+   "unit": "milliseconds"
+  },
+  "series": [
+   {
+    "name": "HDD",
+    "points": [
+     {
+      "x": "0",
+      "y": 8300
+     },
+     {
+      "x": "1",
+      "y": 8400
+     },
+     {
+      "x": "2",
+      "y": 8300
+     },
+     {
+      "x": "3",
+      "y": 8400
+     },
+     {
+      "x": "4",
+      "y": 8300
+     },
+     {
+      "x": "5",
+      "y": 8300
+     },
+     {
+      "x": "6",
+      "y": 8300
+     },
+     {
+      "x": "7",
+      "y": 8300
+     },
+     {
+      "x": "8",
+      "y": 8300
+     },
+     {
+      "x": "9",
+      "y": 8300
+     },
+     {
+      "x": "10",
+      "y": 8300
+     }
+    ]
+   },
+   {
+    "name": "SSD",
+    "points": [
+     {
+      "x": "0",
+      "y": 100
+     },
+     {
+      "x": "1",
+      "y": 100
+     },
+     {
+      "x": "2",
+      "y": 100
+     },
+     {
+      "x": "3",
+      "y": 100
+     },
+     {
+      "x": "4",
+      "y": 100
+     },
+     {
+      "x": "5",
+      "y": 100
+     },
+     {
+      "x": "6",
+      "y": 100
+     },
+     {
+      "x": "7",
+      "y": 100
+     },
+     {
+      "x": "8",
+      "y": 100
+     },
+     {
+      "x": "9",
+      "y": 100
+     },
+     {
+      "x": "10",
+      "y": 100
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

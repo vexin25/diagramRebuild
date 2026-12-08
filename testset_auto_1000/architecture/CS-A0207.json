@@ -1,0 +1,103 @@
+{
+ "figure_id": "CS-A0207",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0207.png",
+ "source": {
+  "course_id": "6117",
+  "split": "train",
+  "slide": "6117_028",
+  "slide_path": "images/final_images/6117_028.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6117_028_r0.png",
+  "bbox_0_1000": [
+   75,
+   412,
+   968,
+   975
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Specific test solution interface",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Specific test solution interface",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Specific test solution interface",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Unified Test Solution Service Interface",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Specific Mobile App test interface",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Specific Mobile App test interface",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Specific Mobile App test interface",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

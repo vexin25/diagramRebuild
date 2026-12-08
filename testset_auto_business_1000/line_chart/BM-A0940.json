@@ -1,0 +1,65 @@
+{
+ "figure_id": "BM-A0940",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0940.png",
+ "source": {
+  "course_id": "24831",
+  "split": "train",
+  "slide": "24831_011",
+  "slide_path": "images/final_images/24831_011.jpg",
+  "crop_path": "crops/business_management/line_chart/24831_011_r2.png",
+  "bbox_0_1000": [
+   18,
+   608,
+   448,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "0,1,2,3,4,5,6"
+  },
+  "series": [
+   {
+    "name": "Series 1",
+    "points": [
+     {
+      "x": "2009",
+      "y": 4.8
+     },
+     {
+      "x": "2010",
+      "y": 5.8
+     }
+    ]
+   },
+   {
+    "name": "Series 2",
+    "points": [
+     {
+      "x": "2009",
+      "y": 4.2
+     },
+     {
+      "x": "2010",
+      "y": 5.5
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

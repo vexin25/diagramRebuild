@@ -1,0 +1,233 @@
+{
+ "figure_id": "BM-A0959",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0959.png",
+ "source": {
+  "course_id": "24858",
+  "split": "train",
+  "slide": "24858_004",
+  "slide_path": "images/final_images/24858_004.jpg",
+  "crop_path": "crops/business_management/line_chart/24858_004_r0.png",
+  "bbox_0_1000": [
+   158,
+   288,
+   770,
+   802
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "Web 20",
+    "points": [
+     {
+      "x": "Jan-06",
+      "y": 5.0
+     },
+     {
+      "x": "Feb-06",
+      "y": 7.0
+     },
+     {
+      "x": "Mar-06",
+      "y": 2.0
+     },
+     {
+      "x": "Apr-06",
+      "y": 5.0
+     },
+     {
+      "x": "May-06",
+      "y": 3.0
+     },
+     {
+      "x": "Jun-06",
+      "y": 5.0
+     },
+     {
+      "x": "Jul-06",
+      "y": 2.0
+     },
+     {
+      "x": "Aug-06",
+      "y": -5.0
+     },
+     {
+      "x": "Sep-06",
+      "y": -15.0
+     },
+     {
+      "x": "Oct-06",
+      "y": -10.0
+     },
+     {
+      "x": "Nov-06",
+      "y": -5.0
+     },
+     {
+      "x": "Dec-06",
+      "y": 0.0
+     },
+     {
+      "x": "Jan-07",
+      "y": 5.0
+     },
+     {
+      "x": "Feb-07",
+      "y": 10.0
+     },
+     {
+      "x": "Mar-07",
+      "y": 15.0
+     },
+     {
+      "x": "Apr-07",
+      "y": 10.0
+     },
+     {
+      "x": "May-07",
+      "y": 15.0
+     },
+     {
+      "x": "Jun-07",
+      "y": 20.0
+     },
+     {
+      "x": "Jul-07",
+      "y": 25.0
+     },
+     {
+      "x": "Aug-07",
+      "y": 20.0
+     },
+     {
+      "x": "Sep-07",
+      "y": 25.0
+     },
+     {
+      "x": "Oct-07",
+      "y": 30.0
+     },
+     {
+      "x": "Nov-07",
+      "y": 45.0
+     }
+    ]
+   },
+   {
+    "name": "Nasdaq",
+    "points": [
+     {
+      "x": "Jan-06",
+      "y": 5.0
+     },
+     {
+      "x": "Feb-06",
+      "y": 7.0
+     },
+     {
+      "x": "Mar-06",
+      "y": 2.0
+     },
+     {
+      "x": "Apr-06",
+      "y": 5.0
+     },
+     {
+      "x": "May-06",
+      "y": 3.0
+     },
+     {
+      "x": "Jun-06",
+      "y": 5.0
+     },
+     {
+      "x": "Jul-06",
+      "y": 2.0
+     },
+     {
+      "x": "Aug-06",
+      "y": -5.0
+     },
+     {
+      "x": "Sep-06",
+      "y": -15.0
+     },
+     {
+      "x": "Oct-06",
+      "y": -10.0
+     },
+     {
+      "x": "Nov-06",
+      "y": -5.0
+     },
+     {
+      "x": "Dec-06",
+      "y": 0.0
+     },
+     {
+      "x": "Jan-07",
+      "y": 5.0
+     },
+     {
+      "x": "Feb-07",
+      "y": 10.0
+     },
+     {
+      "x": "Mar-07",
+      "y": 15.0
+     },
+     {
+      "x": "Apr-07",
+      "y": 10.0
+     },
+     {
+      "x": "May-07",
+      "y": 15.0
+     },
+     {
+      "x": "Jun-07",
+      "y": 20.0
+     },
+     {
+      "x": "Jul-07",
+      "y": 25.0
+     },
+     {
+      "x": "Aug-07",
+      "y": 20.0
+     },
+     {
+      "x": "Sep-07",
+      "y": 25.0
+     },
+     {
+      "x": "Oct-07",
+      "y": 30.0
+     },
+     {
+      "x": "Nov-07",
+      "y": 45.0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

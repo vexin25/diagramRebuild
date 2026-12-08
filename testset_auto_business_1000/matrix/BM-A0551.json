@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0551",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0551.png",
+ "source": {
+  "course_id": "16728",
+  "split": "train",
+  "slide": "16728_032",
+  "slide_path": "images/final_images/16728_032.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/16728_032_r1.png",
+  "bbox_0_1000": [
+   210,
+   165,
+   740,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "STATE & NATIONAL CLIMATE POLICY",
+   "low": "regressive",
+   "high": "progressive"
+  },
+  "y_axis": {
+   "label": "EV TECHNOLOGY",
+   "low": "low",
+   "high": "high"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "“Clean cars in a dirty world”"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "“The road to 350: clean and quiet”"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "“Exit here for a dirty future”"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "“Forget electric, how about hydrogen?”"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

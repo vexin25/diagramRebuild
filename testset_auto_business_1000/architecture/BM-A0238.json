@@ -1,0 +1,153 @@
+{
+ "figure_id": "BM-A0238",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0238.png",
+ "source": {
+  "course_id": "8350",
+  "split": "train",
+  "slide": "8350_028",
+  "slide_path": "images/final_images/8350_028.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8350_028_r0.png",
+  "bbox_0_1000": [
+   448,
+   238,
+   958,
+   828
+  ]
+ },
+ "typeir": {
+  "title": "COMPLETE 360° VIEW OF MASTER DATA",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "COMPLETE 360° VIEW OF MASTER DATA",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "MASTER DATA",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "ETL SERVER",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "ORACLE",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "SAP",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "SIEBEL",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Existing Master Data Hub",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Source System 1",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Source System 2",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Dashboard",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Report",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n8",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

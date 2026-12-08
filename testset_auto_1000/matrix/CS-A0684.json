@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0684",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0684.png",
+ "source": {
+  "course_id": "19439",
+  "split": "train",
+  "slide": "19439_076",
+  "slide_path": "images/final_images/19439_076.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/19439_076_r3.png",
+  "bbox_0_1000": [
+   185,
+   555,
+   460,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Low Volume",
+   "high": "High Volume"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Growth",
+   "high": "High Growth"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "1 QUESTION MARK product(s) exhibit greater than average growth but lower than average share within the Laptops range."
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "1 STAR product(s) exhibit greater than average growth and greater than average share within the Laptops range."
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "3 DOG product(s) exhibit lower than average growth and lower than average share within the Laptops range."
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "4 CASH COW product(s) exhibit lower than average growth but greater than average share within the Laptops range."
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0484",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0484.png",
+ "source": {
+  "course_id": "14596",
+  "split": "train",
+  "slide": "14596_056",
+  "slide_path": "images/final_images/14596_056.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/14596_056_r1.png",
+  "bbox_0_1000": [
+   380,
+   568,
+   670,
+   813
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Learning by doing"
+   },
+   {
+    "id": "n2",
+    "label": "Tacit Knowledge"
+   },
+   {
+    "id": "n3",
+    "label": "Learning by sharing"
+   },
+   {
+    "id": "n4",
+    "label": "Explicit Knowledge"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

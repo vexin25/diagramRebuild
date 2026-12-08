@@ -1,0 +1,117 @@
+{
+ "figure_id": "BM-A0942",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0942.png",
+ "source": {
+  "course_id": "1917",
+  "split": "train",
+  "slide": "1917_008",
+  "slide_path": "images/final_images/1917_008.jpg",
+  "crop_path": "crops/business_management/line_chart/1917_008_r0.png",
+  "bbox_0_1000": [
+   158,
+   218,
+   668,
+   821
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "NUMBER OF DEVICES IN USE (IN MILLIONS)",
+   "unit": "millions"
+  },
+  "series": [
+   {
+    "name": "WEARABLES",
+    "points": [
+     {
+      "x": "2004",
+      "y": 0
+     },
+     {
+      "x": "2013",
+      "y": 100
+     }
+    ]
+   },
+   {
+    "name": "SMART TVs",
+    "points": [
+     {
+      "x": "2004",
+      "y": 0
+     },
+     {
+      "x": "2013",
+      "y": 200
+     }
+    ]
+   },
+   {
+    "name": "THE INTERNET OF THINGS",
+    "points": [
+     {
+      "x": "2004",
+      "y": 0
+     },
+     {
+      "x": "2013",
+      "y": 500
+     }
+    ]
+   },
+   {
+    "name": "TABLETS",
+    "points": [
+     {
+      "x": "2004",
+      "y": 0
+     },
+     {
+      "x": "2013",
+      "y": 800
+     }
+    ]
+   },
+   {
+    "name": "SMARTPHONES",
+    "points": [
+     {
+      "x": "2004",
+      "y": 0
+     },
+     {
+      "x": "2013",
+      "y": 1200
+     }
+    ]
+   },
+   {
+    "name": "PERSONAL COMPUTERS",
+    "points": [
+     {
+      "x": "2004",
+      "y": 1000
+     },
+     {
+      "x": "2013",
+      "y": 1500
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0557",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0557.png",
+ "source": {
+  "course_id": "2699",
+  "split": "train",
+  "slide": "2699_048",
+  "slide_path": "images/final_images/2699_048.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2699_048_r0.png",
+  "bbox_0_1000": [
+   57,
+   202,
+   943,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Present",
+   "high": "Future"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Pain (-)",
+   "high": "Delight (+)"
+  },
+  "row_labels": [
+   "Delight (+)",
+   "Pain (-)"
+  ],
+  "col_labels": [
+   "Present",
+   "Future"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Present Delight (+)"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Future Delight (+)"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Present Pain (-)"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Future Pain (-)"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

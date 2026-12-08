@@ -1,0 +1,92 @@
+{
+ "figure_id": "CS-A0909",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0909.png",
+ "source": {
+  "course_id": "16800",
+  "split": "train",
+  "slide": "16800_032",
+  "slide_path": "images/final_images/16800_032.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/16800_032_r0.png",
+  "bbox_0_1000": [
+   215,
+   238,
+   783,
+   552
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "time"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "stats.activity.aggregate.complete",
+    "points": [
+     {
+      "x": "13:00",
+      "y": 22
+     },
+     {
+      "x": "15:00",
+      "y": 22
+     },
+     {
+      "x": "17:00",
+      "y": 22
+     },
+     {
+      "x": "19:00",
+      "y": 21
+     },
+     {
+      "x": "21:00",
+      "y": 21
+     },
+     {
+      "x": "23:00",
+      "y": 19
+     },
+     {
+      "x": "01:00",
+      "y": 14
+     },
+     {
+      "x": "03:00",
+      "y": 8
+     },
+     {
+      "x": "05:00",
+      "y": 6
+     },
+     {
+      "x": "07:00",
+      "y": 7
+     },
+     {
+      "x": "09:00",
+      "y": 13
+     },
+     {
+      "x": "11:00",
+      "y": 23
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

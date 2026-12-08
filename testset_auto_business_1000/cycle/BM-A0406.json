@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0406",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0406.png",
+ "source": {
+  "course_id": "8177",
+  "split": "train",
+  "slide": "8177_096",
+  "slide_path": "images/final_images/8177_096.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/8177_096_r0.png",
+  "bbox_0_1000": [
+   187,
+   203,
+   815,
+   789
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "REVIEWS",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "UNCUTTERING"
+   },
+   {
+    "id": "n2",
+    "label": "PURPOSE"
+   },
+   {
+    "id": "n3",
+    "label": "EFFICIENCY"
+   },
+   {
+    "id": "n4",
+    "label": "CAPTURE"
+   },
+   {
+    "id": "n5",
+    "label": "PROCES"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

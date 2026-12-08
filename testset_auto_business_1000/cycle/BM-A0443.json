@@ -1,0 +1,54 @@
+{
+ "figure_id": "BM-A0443",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0443.png",
+ "source": {
+  "course_id": "25084",
+  "split": "val",
+  "slide": "25084_006",
+  "slide_path": "images/final_images/25084_006.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/25084_006_r1.png",
+  "bbox_0_1000": [
+   526,
+   285,
+   966,
+   725
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "V. B Players",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "I. A Players"
+   },
+   {
+    "id": "n2",
+    "label": "II. A-Players"
+   },
+   {
+    "id": "n3",
+    "label": "III. Decreased Market Value"
+   },
+   {
+    "id": "n4",
+    "label": "IV. Reputation for \"Place to die\""
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "Averts A players and attracts B players"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

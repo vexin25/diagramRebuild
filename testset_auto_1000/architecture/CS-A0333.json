@@ -1,0 +1,217 @@
+{
+ "figure_id": "CS-A0333",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0333.png",
+ "source": {
+  "course_id": "13631",
+  "split": "train",
+  "slide": "13631_018",
+  "slide_path": "images/final_images/13631_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13631_018_r0.png",
+  "bbox_0_1000": [
+   237,
+   262,
+   810,
+   871
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "AB400",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "ETHERNET",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "SERVER",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "TT539M",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "TT5405TG2",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Badge RFID",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "CRYPTON",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "TT5405TG2",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Badge RFID",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "CRYPTON",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "CRYPTON",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "IF540TG2",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Badge RFID",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "SWIPE",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "PRESENZE",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "IF540TG2",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Badge RFID",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "CRYPTON",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "WIENA",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

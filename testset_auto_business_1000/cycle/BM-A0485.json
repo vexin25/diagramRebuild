@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0485",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0485.png",
+ "source": {
+  "course_id": "10449",
+  "split": "train",
+  "slide": "10449_014",
+  "slide_path": "images/final_images/10449_014.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/10449_014_r1.png",
+  "bbox_0_1000": [
+   265,
+   510,
+   725,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "AFTER",
+  "center_label": "Release Time Frame",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Cycle"
+   },
+   {
+    "id": "n2",
+    "label": "Cycle"
+   },
+   {
+    "id": "n3",
+    "label": "Cycle"
+   },
+   {
+    "id": "n4",
+    "label": "Cycle"
+   },
+   {
+    "id": "n5",
+    "label": "Cycle"
+   },
+   {
+    "id": "n6",
+    "label": "Cycle"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

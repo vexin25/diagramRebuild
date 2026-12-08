@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0063",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0063.png",
+ "source": {
+  "course_id": "7326",
+  "split": "train",
+  "slide": "7326_017",
+  "slide_path": "images/final_images/7326_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/7326_017_r0.png",
+  "bbox_0_1000": [
+   33,
+   170,
+   880,
+   940
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Charter documents",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Natural language processing",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Analysed individual documents",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Data mining",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Analysed integrated documents",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "ChartEx workbench",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

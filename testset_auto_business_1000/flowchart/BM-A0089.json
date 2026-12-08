@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0089",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0089.png",
+ "source": {
+  "course_id": "24914",
+  "split": "train",
+  "slide": "24914_025",
+  "slide_path": "images/final_images/24914_025.jpg",
+  "crop_path": "crops/business_management/flowchart/24914_025_r0.png",
+  "bbox_0_1000": [
+   25,
+   178,
+   645,
+   898
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Data collection",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Business requirements and design constraints",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Planning inventory levels",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Finished product stock",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Components stock",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Define the operational principles",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Evaluate equipment types",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Prepare layouts",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "High-level procedures",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Evaluate design flexibility and calculate equipment quantities",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Evaluate and finalize the preferred design",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

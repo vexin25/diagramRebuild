@@ -1,0 +1,205 @@
+{
+ "figure_id": "CS-A0314",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0314.png",
+ "source": {
+  "course_id": "7240",
+  "split": "train",
+  "slide": "7240_010",
+  "slide_path": "images/final_images/7240_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7240_010_r0.png",
+  "bbox_0_1000": [
+   20,
+   378,
+   990,
+   985
+  ]
+ },
+ "typeir": {
+  "title": "System Architecture Diagram",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "CDN",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "DNS Round Robin",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Proxy Cluster",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Upload Cluster",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "API Cluster",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "WWW Cluster",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "IMG Cluster",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Search Cluster",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Redis Cluster",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "ElastiCache",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "RDS Master",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "RDS Read Failover",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "S3",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

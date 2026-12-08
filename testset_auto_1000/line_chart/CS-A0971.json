@@ -1,0 +1,84 @@
+{
+ "figure_id": "CS-A0971",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0971.png",
+ "source": {
+  "course_id": "5410",
+  "split": "train",
+  "slide": "5410_025",
+  "slide_path": "images/final_images/5410_025.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/5410_025_r0.png",
+  "bbox_0_1000": [
+   188,
+   268,
+   833,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Data Points",
+    "points": [
+     {
+      "x": "0.003913879",
+      "y": 0.003913879
+     },
+     {
+      "x": "0.003910065",
+      "y": 0.003910065
+     },
+     {
+      "x": "0.003906250",
+      "y": 0.00390625
+     },
+     {
+      "x": "0.003902435",
+      "y": 0.003902435
+     },
+     {
+      "x": "0.003898621",
+      "y": 0.003898621
+     },
+     {
+      "x": "0.003894806",
+      "y": 0.003894806
+     },
+     {
+      "x": "0.003890991",
+      "y": 0.003890991
+     },
+     {
+      "x": "0.003887177",
+      "y": 0.003887177
+     },
+     {
+      "x": "0.003883362",
+      "y": 0.003883362
+     },
+     {
+      "x": "0.003879547",
+      "y": 0.003879547
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

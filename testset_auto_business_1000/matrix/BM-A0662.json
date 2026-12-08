@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0662",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0662.png",
+ "source": {
+  "course_id": "2030",
+  "split": "train",
+  "slide": "2030_015",
+  "slide_path": "images/final_images/2030_015.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2030_015_r0.png",
+  "bbox_0_1000": [
+   253,
+   231,
+   787,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Interest / Impact",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Power / Influence",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Keep Satisfied\nBusiness Owner"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Manage Closely\nManager\nTeam Leader"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Monitor\nCustomers\nRest of Business"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Keep Informed\nExisting Staff\nNew Starter"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0422",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0422.png",
+ "source": {
+  "course_id": "8918",
+  "split": "train",
+  "slide": "8918_017",
+  "slide_path": "images/final_images/8918_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/8918_017_r1.png",
+  "bbox_0_1000": [
+   500,
+   368,
+   890,
+   488
+  ]
+ },
+ "typeir": {
+  "title": "My Release",
+  "center_label": "28 Weeks/14 Iterations",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": ""
+   },
+   {
+    "id": "n2",
+    "label": ""
+   },
+   {
+    "id": "n3",
+    "label": ""
+   },
+   {
+    "id": "n4",
+    "label": ""
+   },
+   {
+    "id": "n5",
+    "label": ""
+   },
+   {
+    "id": "n6",
+    "label": ""
+   },
+   {
+    "id": "n7",
+    "label": ""
+   },
+   {
+    "id": "n8",
+    "label": ""
+   },
+   {
+    "id": "n9",
+    "label": ""
+   },
+   {
+    "id": "n10",
+    "label": ""
+   },
+   {
+    "id": "n11",
+    "label": ""
+   },
+   {
+    "id": "n12",
+    "label": ""
+   },
+   {
+    "id": "n13",
+    "label": ""
+   },
+   {
+    "id": "n14",
+    "label": ""
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

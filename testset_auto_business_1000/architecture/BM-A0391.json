@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0391",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0391.png",
+ "source": {
+  "course_id": "8213",
+  "split": "train",
+  "slide": "8213_017",
+  "slide_path": "images/final_images/8213_017.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8213_017_r0.png",
+  "bbox_0_1000": [
+   92,
+   258,
+   900,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "Application Programming Interface (Web Services)",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "user interface",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "core",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "production interface",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "database",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n1",
+    "label": "jump-in",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n2",
+    "label": "inbound",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n3",
+    "label": "outbound",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0418",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0418.png",
+ "source": {
+  "course_id": "6655",
+  "split": "train",
+  "slide": "6655_002",
+  "slide_path": "images/final_images/6655_002.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/6655_002_r0.png",
+  "bbox_0_1000": [
+   278,
+   231,
+   685,
+   755
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Customer",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Detection"
+   },
+   {
+    "id": "n2",
+    "label": "Access"
+   },
+   {
+    "id": "n3",
+    "label": "Analysis & Assessment"
+   },
+   {
+    "id": "n4",
+    "label": "Dissemination"
+   },
+   {
+    "id": "n5",
+    "label": "Action"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

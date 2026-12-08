@@ -1,0 +1,146 @@
+{
+ "figure_id": "BM-A0371",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0371.png",
+ "source": {
+  "course_id": "10323",
+  "split": "train",
+  "slide": "10323_013",
+  "slide_path": "images/final_images/10323_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/10323_013_r0.png",
+  "bbox_0_1000": [
+   78,
+   302,
+   942,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "ECOMMERCE/CMS",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SAILTHRU",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "WEBSITE/SOCIAL",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "MARKETING CHANNELS",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "PURCHASES",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "PRODUCT",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "INVENTORY",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "RETURNS",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "CONTENT",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "mongoDB",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "INTERESTS",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "BASKETS",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "SEARCHES",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "LOCATIONS",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "DEVICES",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "EMAIL",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "PUSH NOTIFICATION",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "SMS",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "DESKTOP/MOBILE RECOMMENDATIONS",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "realtime",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "g2",
+    "label": "realtime",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g4",
+    "label": "realtime",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

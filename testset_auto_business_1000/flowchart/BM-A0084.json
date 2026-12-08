@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0084",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0084.png",
+ "source": {
+  "course_id": "20893",
+  "split": "train",
+  "slide": "20893_030",
+  "slide_path": "images/final_images/20893_030.jpg",
+  "crop_path": "crops/business_management/flowchart/20893_030_r0.png",
+  "bbox_0_1000": [
+   10,
+   71,
+   988,
+   968
+  ]
+ },
+ "typeir": {
+  "title": "COTTON CHAIN",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Raw Materials\n\n• Agricultural raw materials such as cocoa are sourced from suppliers into safe and value-added food products for consumers.\n\n• High environmental standards have to be met by suppliers and cocoa farmers.",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Manufacturing\n\n• 'Manufacturing' encompasses all the processes that are necessary to transform perishable raw materials into safe, shelf-stable, value-added food products for consumers.\n\n• Efficient technologies and applying best practices are used to improve environmental impacts.",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Packaging\n\n• Packaging is essential to reducing food waste by protecting products during transportation and storage.\n\n• It is also vital for food safety, freshness and providing consumers with nutritional and portion guidance at the point of purchase.",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Transport & Distribution\n\n• Products are delivered via a network of road, rail and sea to an increasingly urbanised population.\n\n• On a daily basis, large consignments are transported to customers from factories and distribution centres, delivering the products in highest quality and on time from the factory to the consumer.",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Promoting Sustainable Consumption\n\n• The desire to create a more sustainable world requires under standing, collaboration and action at many levels by governments, companies, brands and consumers.\n\n• This drive also comes from consumers themselves, who want to understand the environmental impacts of their choices.",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Wastes & Recovery\n\n• Waste has consequences beyond the loss of valuable products.\n\n• If waste increases, then scarce resources such as water, energy and land generate additional costs for treatment.\n\n• Reverse logistics.",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

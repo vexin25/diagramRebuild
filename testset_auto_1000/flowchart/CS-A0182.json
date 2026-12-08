@@ -1,0 +1,168 @@
+{
+ "figure_id": "CS-A0182",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0182.png",
+ "source": {
+  "course_id": "12610",
+  "split": "train",
+  "slide": "12610_036",
+  "slide_path": "images/final_images/12610_036.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/12610_036_r0.png",
+  "bbox_0_1000": [
+   100,
+   172,
+   920,
+   887
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Desktop UC1",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Search For Student",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Search For Semesters",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Student Profile UC 8A",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Add Seminar UC 27",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Drop Seminar UC 28",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Request Transcript UC 17",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Accept Button",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Face Summary UC 2",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Professor Information UC 26",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Seminar Details UC 30",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Transcript Display UC 18",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Mailing Address UC 7",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Click Search Icon"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "Schedule Icon"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "Click Icon"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "Add Seminar Button"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "Drop Seminar Button"
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": "Transcript Button"
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": "Accept Button"
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "condition": "Click Info Button"
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "condition": "Details Button"
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "condition": "Display Button"
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "condition": "Mail Button"
+   },
+   {
+    "source": "n12",
+    "target": "n1",
+    "condition": "Back Button"
+   },
+   {
+    "source": "n13",
+    "target": "n1",
+    "condition": "Back Button"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

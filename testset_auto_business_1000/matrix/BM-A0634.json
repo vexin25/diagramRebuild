@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0634",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0634.png",
+ "source": {
+  "course_id": "25263",
+  "split": "val",
+  "slide": "25263_020",
+  "slide_path": "images/final_images/25263_020.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/25263_020_r0.png",
+  "bbox_0_1000": [
+   142,
+   217,
+   881,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Avoid Negative Emotions",
+   "high": "Achieve Positive Emotions"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Contempt, Depreciation, Ignorance",
+   "high": "Lack of power, Los of control"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "Avoid Negative Emotions",
+   "Achieve Positive Emotions"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Lack of power\nLos of control"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Power\nControl\nInfluence\nFreedom\nSelf-determination"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Contempt\nDepreciation\nIgnorance"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Recognition\nAppreciation\nStatus\nImage"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

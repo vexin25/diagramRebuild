@@ -1,0 +1,122 @@
+{
+ "figure_id": "CS-A0323",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0323.png",
+ "source": {
+  "course_id": "12018",
+  "split": "train",
+  "slide": "12018_003",
+  "slide_path": "images/final_images/12018_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12018_003_r0.png",
+  "bbox_0_1000": [
+   78,
+   278,
+   920,
+   812
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Client",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Browser",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "Rich UI Execution Environment",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Server",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Presentation Logic",
+    "group": "g3"
+   },
+   {
+    "id": "n2",
+    "label": "Presentation Logic",
+    "group": "g3"
+   },
+   {
+    "id": "n3",
+    "label": "Rich UI Engine",
+    "group": "g3"
+   },
+   {
+    "id": "n4",
+    "label": "HTML Engine",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Business Logic",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Presentation Logic",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Presentation Logic",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Business Logic",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Business Logic",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "Business Logic",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "Data",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "Data",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "Data",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "Data",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

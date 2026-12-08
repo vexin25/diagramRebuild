@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0015",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0015.png",
+ "source": {
+  "course_id": "1332",
+  "split": "train",
+  "slide": "1332_015",
+  "slide_path": "images/final_images/1332_015.jpg",
+  "crop_path": "crops/business_management/flowchart/1332_015_r0.png",
+  "bbox_0_1000": [
+   28,
+   275,
+   985,
+   475
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Project-setup",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Definition",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Execution 1",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Execution 2",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Validation",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

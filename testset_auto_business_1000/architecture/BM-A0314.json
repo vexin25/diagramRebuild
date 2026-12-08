@@ -1,0 +1,230 @@
+{
+ "figure_id": "BM-A0314",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0314.png",
+ "source": {
+  "course_id": "4508",
+  "split": "train",
+  "slide": "4508_033",
+  "slide_path": "images/final_images/4508_033.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4508_033_r0.png",
+  "bbox_0_1000": [
+   14,
+   142,
+   985,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "Programmatic Advertising Ecosystem",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "DATA",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "METRICS",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "REAL TIME BIDDING",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "BUYING SOLUTIONS",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "ADVERTISING INVESTMENT",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "AUDIENCE",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SOCIAL DATA TOOLS",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "DATA SUPPLIERS",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "DPM (Management Platform)",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "DATA EXCHANGES",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Audience Metrics",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Web Analytics",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Post Evaluation (ad effectiveness)",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "ADVERTISER",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "MEDIA AGENCY",
+    "group": "g5"
+   },
+   {
+    "id": "n10",
+    "label": "AD SERVER",
+    "group": "g5"
+   },
+   {
+    "id": "n11",
+    "label": "TRADING DESK",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "DSP",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "AD EXCHANGE",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "SSP",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "AD SERVER",
+    "group": "g6"
+   },
+   {
+    "id": "n16",
+    "label": "PUBLISHER",
+    "group": "g6"
+   },
+   {
+    "id": "n17",
+    "label": "AFFILIATE NETWORK",
+    "group": "g6"
+   },
+   {
+    "id": "n18",
+    "label": "SALES HOUSE",
+    "group": "g6"
+   },
+   {
+    "id": "n19",
+    "label": "AD. NETWORK",
+    "group": "g6"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

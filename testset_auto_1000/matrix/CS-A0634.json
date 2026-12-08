@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0634",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0634.png",
+ "source": {
+  "course_id": "19474",
+  "split": "train",
+  "slide": "19474_039",
+  "slide_path": "images/final_images/19474_039.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/19474_039_r0.png",
+  "bbox_0_1000": [
+   38,
+   118,
+   952,
+   961
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Degree of Social Connectivity",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Degree of Information Connectivity",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Web 3.0\nSemantic Web\nof knowledge"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Web x.0\nSemantic Web\nof intelligence"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Web 1.0\nWeb of\ninformation"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Web 2.0\nWeb of people &\nsocial information"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

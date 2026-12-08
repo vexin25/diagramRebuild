@@ -1,0 +1,279 @@
+{
+ "figure_id": "BM-A0388",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0388.png",
+ "source": {
+  "course_id": "21680",
+  "split": "train",
+  "slide": "21680_032",
+  "slide_path": "images/final_images/21680_032.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21680_032_r0.png",
+  "bbox_0_1000": [
+   38,
+   148,
+   970,
+   586
+  ]
+ },
+ "typeir": {
+  "title": "CRM Architecture Diagram",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Microsoft adCenter",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Microsoft Office SharePoint Server 2007",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "atlas",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Microsoft Dynamics",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "CRM - Customer Service",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Supply Chain",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Point of Sale",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "ERP",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "COMPETITOR",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "VISIBLE",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "ExactTarget",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "ELOQUA",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Interwoven Optimost",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "WebTrends",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Windows Live",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Community Server",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Windows Mobile",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "XBOX LIVE",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "msn",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "Silverlight",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Commerce Server 2007",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "CRM",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "Experience Inputs",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

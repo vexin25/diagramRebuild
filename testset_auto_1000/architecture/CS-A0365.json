@@ -1,0 +1,67 @@
+{
+ "figure_id": "CS-A0365",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0365.png",
+ "source": {
+  "course_id": "22281",
+  "split": "train",
+  "slide": "22281_025",
+  "slide_path": "images/final_images/22281_025.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22281_025_r0.png",
+  "bbox_0_1000": [
+   98,
+   462,
+   362,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "ALU",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "ALU",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "ALU",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "ALU",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "CACHE",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "MEMORY",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

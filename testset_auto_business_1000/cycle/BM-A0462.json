@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0462",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0462.png",
+ "source": {
+  "course_id": "24",
+  "split": "test",
+  "slide": "24_009",
+  "slide_path": "images/final_images/24_009.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/24_009_r2.png",
+  "bbox_0_1000": [
+   202,
+   681,
+   328,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "IDEATE"
+   },
+   {
+    "id": "n2",
+    "label": "BUILD"
+   },
+   {
+    "id": "n3",
+    "label": "PROTOTYPE"
+   },
+   {
+    "id": "n4",
+    "label": "EVALUATE"
+   },
+   {
+    "id": "n5",
+    "label": "LEARN"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

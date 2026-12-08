@@ -1,0 +1,79 @@
+{
+ "figure_id": "CS-A0797",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0797.png",
+ "source": {
+  "course_id": "23789",
+  "split": "train",
+  "slide": "23789_024",
+  "slide_path": "images/final_images/23789_024.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/23789_024_r3.png",
+  "bbox_0_1000": [
+   505,
+   518,
+   768,
+   718
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "number of participants",
+   "unit": ""
+  },
+  "categories": [
+   "implement",
+   "explain"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     1,
+     0.5
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     4,
+     3
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     3,
+     5
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     20,
+     15
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     13,
+     18
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

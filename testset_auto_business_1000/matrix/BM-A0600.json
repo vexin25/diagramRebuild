@@ -1,0 +1,95 @@
+{
+ "figure_id": "BM-A0600",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0600.png",
+ "source": {
+  "course_id": "10486",
+  "split": "train",
+  "slide": "10486_015",
+  "slide_path": "images/final_images/10486_015.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/10486_015_r0.png",
+  "bbox_0_1000": [
+   28,
+   195,
+   998,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Bob the Builder",
+   "Andreas"
+  ],
+  "col_labels": [
+   "To do",
+   "Doing",
+   "Reviewing",
+   "Done"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Find moderators\nFind speakers\nDescribe sessions\nSchedule sessions"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Build venue\nTranslate texts"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Find moderators\nFind speakers\nDescribe sessions\nSchedule sessions\nDesign venue\nDesign catalogue\nTranslate texts\nSet up website"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Describe sessions\nDescribe catalogue\nTranslate texts\nSet up website"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Evaluate project\nHelp"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "Find moderators\nFind speakers\nDescribe sessions\nSchedule sessions\nDesign venue\nDesign catalogue\nTranslate texts\nSet up website"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   4
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

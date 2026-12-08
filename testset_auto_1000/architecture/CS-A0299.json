@@ -1,0 +1,143 @@
+{
+ "figure_id": "CS-A0299",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0299.png",
+ "source": {
+  "course_id": "8864",
+  "split": "train",
+  "slide": "8864_014",
+  "slide_path": "images/final_images/8864_014.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/8864_014_r0.png",
+  "bbox_0_1000": [
+   1,
+   100,
+   998,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "Node.js Server",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Node.js Server",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "POSIX Async Threads",
+    "parent": "n1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n3",
+    "label": "Event Loop",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Single Thread",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Request",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Request",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Requests",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Requests",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Non-blocking IO",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Database",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "Delegate",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

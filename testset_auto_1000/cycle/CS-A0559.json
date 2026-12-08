@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0559",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0559.png",
+ "source": {
+  "course_id": "23457",
+  "split": "train",
+  "slide": "23457_005",
+  "slide_path": "images/final_images/23457_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/23457_005_r0.png",
+  "bbox_0_1000": [
+   214,
+   162,
+   768,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Business\nContinuity"
+   },
+   {
+    "id": "n2",
+    "label": "Disaster\nRecovery"
+   },
+   {
+    "id": "n3",
+    "label": "Operational\nRecovery"
+   },
+   {
+    "id": "n4",
+    "label": "High\nAvailability"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "figure_id": "CS-A0154",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0154.png",
+ "source": {
+  "course_id": "1152",
+  "split": "train",
+  "slide": "1152_016",
+  "slide_path": "images/final_images/1152_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/1152_016_r1.png",
+  "bbox_0_1000": [
+   585,
+   232,
+   950,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Start Request",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "APC hook",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Opcode Cache",
+    "shape": "data"
+   },
+   {
+    "id": "n4",
+    "label": "Compilation: Convert PHP source into opcodes",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "APC hook",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Execute opcodes",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "End Request",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Miss"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": "Store"
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": "Hit Fetch Opcodes"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "figure_id": "CS-A0367",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0367.png",
+ "source": {
+  "course_id": "7459",
+  "split": "train",
+  "slide": "7459_006",
+  "slide_path": "images/final_images/7459_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7459_006_r0.png",
+  "bbox_0_1000": [
+   403,
+   305,
+   798,
+   670
+  ]
+ },
+ "typeir": {
+  "title": "Trusted, Multi-tenant Infrastructure",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Trusted, Multi-tenant Infrastructure",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Sales",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Service",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Marketing",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Work",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Chatter",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Force.com",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Heroku",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Data.com",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Database.com",
+    "group": "g1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

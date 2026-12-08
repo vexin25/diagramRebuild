@@ -1,0 +1,174 @@
+{
+ "figure_id": "BM-A0270",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0270.png",
+ "source": {
+  "course_id": "1311",
+  "split": "train",
+  "slide": "1311_011",
+  "slide_path": "images/final_images/1311_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1311_011_r0.png",
+  "bbox_0_1000": [
+   142,
+   208,
+   905,
+   792
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Intact ERP",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Salesforce CRM",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Customer Account (copy)",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Sales Order Summary (copy)",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Sales Order \"Products\"",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Product Master",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Price Lists",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "AR Invoice Summary",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "AR Invoice \"Products\"",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Customer Accounts",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Opportunity \"Summary\"",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "#1 Enter an Account",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "#2 Enter an Opportunity",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "#3 Enter the Sales Order",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "#4 Print the Order Form",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n10",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0102",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0102.png",
+ "source": {
+  "course_id": "14312",
+  "split": "train",
+  "slide": "14312_486",
+  "slide_path": "images/final_images/14312_486.jpg",
+  "crop_path": "crops/business_management/flowchart/14312_486_r0.png",
+  "bbox_0_1000": [
+   35,
+   175,
+   965,
+   285
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Product Conception",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Product Development",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Product Launch",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Product Sustaining",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

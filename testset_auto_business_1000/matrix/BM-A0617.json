@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0617",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0617.png",
+ "source": {
+  "course_id": "509",
+  "split": "test",
+  "slide": "509_006",
+  "slide_path": "images/final_images/509_006.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/509_006_r0.png",
+  "bbox_0_1000": [
+   178,
+   207,
+   830,
+   861
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Value Chain Capabilities",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Global Value Chain Complexity",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "High",
+   "Low"
+  ],
+  "col_labels": [
+   "Low",
+   "High"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Q3\n37%\n17% more profitable"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Complexity Masters\n7%\n73% more profitable"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Q1\n49%\n100% = base"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Q2\n7%\n19% more profitable"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

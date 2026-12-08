@@ -1,0 +1,148 @@
+{
+ "figure_id": "CS-A0088",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0088.png",
+ "source": {
+  "course_id": "1553",
+  "split": "train",
+  "slide": "1553_011",
+  "slide_path": "images/final_images/1553_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/1553_011_r0.png",
+  "bbox_0_1000": [
+   255,
+   213,
+   750,
+   348
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "What happens when you click this button?",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "a tag",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "resolve url",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "server setup",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "HTTP",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "controller",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "model",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "javascript event",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "IP",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "processes",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "routes",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "view",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

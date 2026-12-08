@@ -1,0 +1,253 @@
+{
+ "figure_id": "BM-A0127",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0127.png",
+ "source": {
+  "course_id": "15091",
+  "split": "train",
+  "slide": "15091_003",
+  "slide_path": "images/final_images/15091_003.jpg",
+  "crop_path": "crops/business_management/flowchart/15091_003_r0.png",
+  "bbox_0_1000": [
+   122,
+   252,
+   878,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Development",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "End-User Request for New Product Or Service",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Online User Files",
+    "shape": "data"
+   },
+   {
+    "id": "n4",
+    "label": "BKP",
+    "shape": "data"
+   },
+   {
+    "id": "n5",
+    "label": "Testing",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Unit end System Testing",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Quality Assurance",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Naming, Documents, and Placement",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Production Acceptance",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Security, Vital Records, Back-up, Recovery, Audit.",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Online User Files",
+    "shape": "data"
+   },
+   {
+    "id": "n12",
+    "label": "BKP",
+    "shape": "data"
+   },
+   {
+    "id": "n13",
+    "label": "Maintenance",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Enhance And Repair",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Release And Version Control",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Change Management",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Production",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Security, Vital Records, Back-up, Recovery, Audit.",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "BKP",
+    "shape": "data"
+   },
+   {
+    "id": "n20",
+    "label": "On-line Data Files",
+    "shape": "data"
+   },
+   {
+    "id": "n21",
+    "label": "End-User Location",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "Company or",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Business Recovery Facility",
+    "shape": "process"
+   },
+   {
+    "id": "n24",
+    "label": "Disaster Recovery Facility",
+    "shape": "process"
+   },
+   {
+    "id": "n25",
+    "label": "Off-Site Vault",
+    "shape": "process"
+   },
+   {
+    "id": "n26",
+    "label": "Vendor Site",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n18",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n20",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n25",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n21",
+    "target": "n2",
+    "condition": "New"
+   },
+   {
+    "source": "n21",
+    "target": "n14",
+    "condition": "Update"
+   },
+   {
+    "source": "n21",
+    "target": "n23",
+    "condition": "Recovery"
+   },
+   {
+    "source": "n23",
+    "target": "n24",
+    "condition": ""
+   },
+   {
+    "source": "n24",
+    "target": "n25",
+    "condition": "Real-Time"
+   },
+   {
+    "source": "n25",
+    "target": "n24",
+    "condition": "Periodic"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

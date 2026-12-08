@@ -1,0 +1,93 @@
+{
+ "figure_id": "BM-A0054",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0054.png",
+ "source": {
+  "course_id": "6790",
+  "split": "train",
+  "slide": "6790_013",
+  "slide_path": "images/final_images/6790_013.jpg",
+  "crop_path": "crops/business_management/flowchart/6790_013_r0.png",
+  "bbox_0_1000": [
+   78,
+   95,
+   920,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Blog (Pre)",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "Primary (webinar)",
+    "shape": "connector"
+   },
+   {
+    "id": "n3",
+    "label": "SlideShare",
+    "shape": "connector"
+   },
+   {
+    "id": "n4",
+    "label": "YouTube",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "Blog (Post)",
+    "shape": "connector"
+   },
+   {
+    "id": "n6",
+    "label": "Hand-out (for Sales)",
+    "shape": "connector"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

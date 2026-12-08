@@ -1,0 +1,218 @@
+{
+ "figure_id": "BM-A0216",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0216.png",
+ "source": {
+  "course_id": "16391",
+  "split": "train",
+  "slide": "16391_012",
+  "slide_path": "images/final_images/16391_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/16391_012_r0.png",
+  "bbox_0_1000": [
+   138,
+   226,
+   878,
+   867
+  ]
+ },
+ "typeir": {
+  "title": "Business Architecture Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Business",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business Processes",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Composite Business Applications",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Pre-built Industry Accelerators",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Business Event Processing",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Modeling & Simulation",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Collaboration",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Business Activity Monitoring",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Process Execution",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Registry Repository",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Content",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Channels",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Roles",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "ESB",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "SOA",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "On-premises",
+    "group": "g1"
+   },
+   {
+    "id": "n15",
+    "label": "Outsourced",
+    "group": "g1"
+   },
+   {
+    "id": "n16",
+    "label": "Partners",
+    "group": "g1"
+   },
+   {
+    "id": "n17",
+    "label": "IT",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "figure_id": "BM-A0307",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0307.png",
+ "source": {
+  "course_id": "5132",
+  "split": "train",
+  "slide": "5132_002",
+  "slide_path": "images/final_images/5132_002.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5132_002_r0.png",
+  "bbox_0_1000": [
+   67,
+   168,
+   988,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "WMS",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "WMS",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "TMS",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "YMS",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "MES",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "TRANSPORT",
+    "group": "g3"
+   },
+   {
+    "id": "n2",
+    "label": "WAREHOUSING\nraw materials\ncomponents\npackagings",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "MANUFACTURING\nplanning\nexecution",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "WAREHOUSING\nfinal goods",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "PLANT SURROUNDINGS",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "PLANT SURROUNDINGS",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "PLANT SURROUNDINGS",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g3",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

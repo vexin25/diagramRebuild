@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0622",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0622.png",
+ "source": {
+  "course_id": "5435",
+  "split": "train",
+  "slide": "5435_012",
+  "slide_path": "images/final_images/5435_012.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/5435_012_r0.png",
+  "bbox_0_1000": [
+   187,
+   102,
+   812,
+   898
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Negative",
+   "high": "Positive"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Arousal",
+   "high": "High Arousal"
+  },
+  "row_labels": [
+   "High Arousal",
+   "Low Arousal"
+  ],
+  "col_labels": [
+   "Negative",
+   "Positive"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "High Negative Affect\nJittery\nNervous"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "High Positive Affect\nPeppy\nEnthusiastic"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Low Negative Affect\nSluggish\nTired"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Low Positive Affect\nContent\nCalm"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

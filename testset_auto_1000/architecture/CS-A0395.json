@@ -1,0 +1,308 @@
+{
+ "figure_id": "CS-A0395",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0395.png",
+ "source": {
+  "course_id": "13278",
+  "split": "train",
+  "slide": "13278_026",
+  "slide_path": "images/final_images/13278_026.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13278_026_r0.png",
+  "bbox_0_1000": [
+   148,
+   252,
+   852,
+   951
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Python Interpreter",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Prolog",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Scheme",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "JavaScript",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Other interpreters...",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Type and Flow Analysis",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Specialize for object oriented environment",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Specialize for low-level environment",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "CLI backend",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "JVM backend",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "JS backend",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "C backend",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "LLVM backend",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "pypy.net",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "js.net",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "JPyPy",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "pypy-c",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "scheme-c",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "...llvm",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "prolog.net",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "js-jvm",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "prolog-js",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "prolog-c",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "pypy-llvm",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n24",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

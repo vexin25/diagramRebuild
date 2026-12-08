@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0622",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0622.png",
+ "source": {
+  "course_id": "13803",
+  "split": "train",
+  "slide": "13803_008",
+  "slide_path": "images/final_images/13803_008.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/13803_008_r0.png",
+  "bbox_0_1000": [
+   105,
+   182,
+   925,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "BLUE OCEAN ACTIONS: Template for Organizing Responses to Questions for Creating Uncontested Customer Experiences PRODUCT/SERVICE/FACILITY: BLUE OCEAN-BUSINESS MODEL",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "A1) SATISFIERS (+) Core strengths/features/requirements Action: Raise * Differentiation/Novelty/Uniqueness * Visuals * Accessibility (24x7) * Integration/Connection/Collaboration"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "A2) DELIGHTERS (+) Breakthrough opportunities/features Action: Create * Value/Functionality: Visual (Phone) App for Blue Ocean Map and Business Models * Versatility: Private and Public Projects; NGO"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "B1) DISSATISFIERS (-) Basic weaknesses/features/needs Action: Reduce * Complexity/Information Overload * Time for Reading"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "B2) WASTERS (-) 'Threats' or overshot or wasteful features Action: Eliminate * Price"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

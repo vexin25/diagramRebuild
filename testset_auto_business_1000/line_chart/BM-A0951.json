@@ -1,0 +1,116 @@
+{
+ "figure_id": "BM-A0951",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0951.png",
+ "source": {
+  "course_id": "2841",
+  "split": "train",
+  "slide": "2841_017",
+  "slide_path": "images/final_images/2841_017.jpg",
+  "crop_path": "crops/business_management/line_chart/2841_017_r0.png",
+  "bbox_0_1000": [
+   55,
+   242,
+   930,
+   821
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "0-100"
+  },
+  "series": [
+   {
+    "name": "Sales Performance",
+    "points": [
+     {
+      "x": "1",
+      "y": 56
+     },
+     {
+      "x": "2",
+      "y": 60
+     },
+     {
+      "x": "3",
+      "y": 69
+     },
+     {
+      "x": "4",
+      "y": 80
+     },
+     {
+      "x": "5",
+      "y": 87
+     },
+     {
+      "x": "6",
+      "y": 80
+     },
+     {
+      "x": "7",
+      "y": 75
+     },
+     {
+      "x": "8",
+      "y": 65
+     },
+     {
+      "x": "9",
+      "y": 63
+     },
+     {
+      "x": "10",
+      "y": 68
+     },
+     {
+      "x": "11",
+      "y": 74
+     },
+     {
+      "x": "12",
+      "y": 79
+     },
+     {
+      "x": "13",
+      "y": 74
+     },
+     {
+      "x": "14",
+      "y": 74
+     },
+     {
+      "x": "15",
+      "y": 75
+     },
+     {
+      "x": "16",
+      "y": 76
+     },
+     {
+      "x": "17",
+      "y": 78
+     },
+     {
+      "x": "18",
+      "y": 81
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

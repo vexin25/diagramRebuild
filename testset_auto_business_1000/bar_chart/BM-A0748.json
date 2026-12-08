@@ -1,0 +1,82 @@
+{
+ "figure_id": "BM-A0748",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0748.png",
+ "source": {
+  "course_id": "447",
+  "split": "test",
+  "slide": "447_009",
+  "slide_path": "images/final_images/447_009.jpg",
+  "crop_path": "crops/business_management/bar_chart/447_009_r0.png",
+  "bbox_0_1000": [
+   192,
+   265,
+   853,
+   700
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "中国",
+   "美国",
+   "日本",
+   "德国",
+   "韩国",
+   "印度",
+   "英国",
+   "法国",
+   "俄罗斯",
+   "巴西"
+  ],
+  "series": [
+   {
+    "name": "2013",
+    "values": [
+     169.6,
+     141.5,
+     113.7,
+     123.9,
+     101.5,
+     65.1,
+     53.8,
+     77.5,
+     20,
+     29.1
+    ]
+   },
+   {
+    "name": "2018",
+    "values": [
+     259.1,
+     244.1,
+     116.3,
+     161.1,
+     150,
+     89.4,
+     30.8,
+     41.1,
+     25.2,
+     10.4
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

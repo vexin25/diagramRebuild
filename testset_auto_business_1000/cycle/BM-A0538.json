@@ -1,0 +1,64 @@
+{
+ "figure_id": "BM-A0538",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0538.png",
+ "source": {
+  "course_id": "285",
+  "split": "test",
+  "slide": "285_016",
+  "slide_path": "images/final_images/285_016.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/285_016_r3.png",
+  "bbox_0_1000": [
+   715,
+   285,
+   958,
+   715
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "managed services"
+   },
+   {
+    "id": "n2",
+    "label": "collaborative integration point"
+   },
+   {
+    "id": "n3",
+    "label": "Model Collaborate Reuse/Reapply"
+   },
+   {
+    "id": "n4",
+    "label": "Implement Deploy Test"
+   },
+   {
+    "id": "n5",
+    "label": "integration framework"
+   },
+   {
+    "id": "n6",
+    "label": "integration dashboard"
+   },
+   {
+    "id": "n7",
+    "label": "Operate Monitor Find"
+   },
+   {
+    "id": "n8",
+    "label": "Measure Alert Act"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

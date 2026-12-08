@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0541",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0541.png",
+ "source": {
+  "course_id": "6008",
+  "split": "train",
+  "slide": "6008_023",
+  "slide_path": "images/final_images/6008_023.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/6008_023_r0.png",
+  "bbox_0_1000": [
+   182,
+   192,
+   788,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Networks Science in Real World",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Structural Analysis of Complex Networks"
+   },
+   {
+    "id": "n2",
+    "label": "Dynamics on Complex Networks"
+   },
+   {
+    "id": "n3",
+    "label": "Co-evolution of dynamics, network and individual behavior"
+   },
+   {
+    "id": "n4",
+    "label": "Measurement and Inference"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

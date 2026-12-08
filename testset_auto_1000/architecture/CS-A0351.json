@@ -1,0 +1,217 @@
+{
+ "figure_id": "CS-A0351",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0351.png",
+ "source": {
+  "course_id": "19260",
+  "split": "train",
+  "slide": "19260_023",
+  "slide_path": "images/final_images/19260_023.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/19260_023_r0.png",
+  "bbox_0_1000": [
+   78,
+   297,
+   920,
+   845
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Data Enricher",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Web interface",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Gateway",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Point to Point Channel",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "WIBB_NEW_ORDER",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Message Translator",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Call Center",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Channel Adapter",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Point-to-Point Channel",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "CO_NEW_ORDER",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Message Translator",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Inbound Fax",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Channel Adapter",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Point-to-Point Channel",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "FAX_NEW_ORDER",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Message Translator",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Add Order ID",
+    "group": "g1"
+   },
+   {
+    "id": "n17",
+    "label": "Point-to-Point Channel",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "NEW_ORDER",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "New Order Message",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0438",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0438.png",
+ "source": {
+  "course_id": "17918",
+  "split": "train",
+  "slide": "17918_030",
+  "slide_path": "images/final_images/17918_030.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/17918_030_r0.png",
+  "bbox_0_1000": [
+   258,
+   215,
+   640,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "BrownFinn's Approach",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1. Discovery"
+   },
+   {
+    "id": "n2",
+    "label": "2. Strategy and Prioritization"
+   },
+   {
+    "id": "n3",
+    "label": "3. Define Content"
+   },
+   {
+    "id": "n4",
+    "label": "4. Develop Content"
+   },
+   {
+    "id": "n5",
+    "label": "5. Production"
+   },
+   {
+    "id": "n6",
+    "label": "6. Launch"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

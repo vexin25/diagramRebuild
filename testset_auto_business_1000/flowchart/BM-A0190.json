@@ -1,0 +1,133 @@
+{
+ "figure_id": "BM-A0190",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0190.png",
+ "source": {
+  "course_id": "17022",
+  "split": "train",
+  "slide": "17022_020",
+  "slide_path": "images/final_images/17022_020.jpg",
+  "crop_path": "crops/business_management/flowchart/17022_020_r0.png",
+  "bbox_0_1000": [
+   1,
+   217,
+   1000,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "Leontite Production Process Flowchart",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Crushing & Washing",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Fluid Bed Calcination",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Leach Tank",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Pre-Concentration",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "SOP Crystallization",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Leontite Crystallization",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Drying Sizing Granulation",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Granular SOP",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Standard SOP",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Soluble SOP",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Crushed & Washed Ore"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Calcined Ore"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Leach Brine"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "Concentrated Brine"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "SOP Mother Liquor"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "SOP Crystals"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "condition": "Leontite Crystals"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

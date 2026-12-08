@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0677",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0677.png",
+ "source": {
+  "course_id": "22351",
+  "split": "train",
+  "slide": "22351_018",
+  "slide_path": "images/final_images/22351_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/22351_018_r0.png",
+  "bbox_0_1000": [
+   118,
+   200,
+   868,
+   890
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "IT-Led",
+   "high": "Business-Led"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Tactical",
+   "high": "Strategic"
+  },
+  "row_labels": [
+   "Strategic",
+   "Tactical"
+  ],
+  "col_labels": [
+   "IT-Led",
+   "Business-Led"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Consolidation\nVirtualization\nIT-as-a-Service"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Agility and Growth\nReduce Cost\nMobility and SaaS"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Flexible\nInfrastructure\nReduce Complexity\nAvoid Procurement\nDelays"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Reduce Risk\nSpeed Delivery of\nGrowth Projects\nReduce Cost"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

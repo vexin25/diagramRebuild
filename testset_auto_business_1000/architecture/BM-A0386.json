@@ -1,0 +1,130 @@
+{
+ "figure_id": "BM-A0386",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0386.png",
+ "source": {
+  "course_id": "13556",
+  "split": "train",
+  "slide": "13556_018",
+  "slide_path": "images/final_images/13556_018.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/13556_018_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   1000,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "SWITCH",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "T2 WEBSITES",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "FLIGHT WEB SERVICES",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "AVAILABILITY CACHE",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "FLIGHT BOOKING",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "PI INFOSOFT",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "GDS/CONTENT HUBS",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "API.PRAKRITI.IN",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "HOTEL WEB SERVICES",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "HOTEL BOOKING",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "PI Infosoft",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

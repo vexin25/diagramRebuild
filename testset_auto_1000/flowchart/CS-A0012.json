@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0012",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0012.png",
+ "source": {
+  "course_id": "8550",
+  "split": "train",
+  "slide": "8550_030",
+  "slide_path": "images/final_images/8550_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/8550_030_r0.png",
+  "bbox_0_1000": [
+   110,
+   202,
+   890,
+   755
+  ]
+ },
+ "typeir": {
+  "title": "Voting Process Flowchart",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Voting Cabins",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Ballot Box",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Security Seal",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Voting Ink",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "SCRS",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Supervisor Smart Card (SSC)",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Ballot Stamp",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Voters' List",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

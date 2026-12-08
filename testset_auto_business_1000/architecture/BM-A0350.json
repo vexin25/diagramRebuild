@@ -1,0 +1,93 @@
+{
+ "figure_id": "BM-A0350",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0350.png",
+ "source": {
+  "course_id": "14156",
+  "split": "train",
+  "slide": "14156_013",
+  "slide_path": "images/final_images/14156_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/14156_013_r0.png",
+  "bbox_0_1000": [
+   88,
+   347,
+   430,
+   706
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Corp DW",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "ERP",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "CRM",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "MRP",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "SFA",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Reports",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

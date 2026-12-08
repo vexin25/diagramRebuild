@@ -1,0 +1,122 @@
+{
+ "figure_id": "CS-A0219",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0219.png",
+ "source": {
+  "course_id": "3430",
+  "split": "train",
+  "slide": "3430_080",
+  "slide_path": "images/final_images/3430_080.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/3430_080_r0.png",
+  "bbox_0_1000": [
+   148,
+   168,
+   898,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Left Node",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Right Node",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Object API",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Operating System",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Hardware",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Network",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Application",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Object API",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Operating System",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Hardware",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Network",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Middleware",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n11",
+    "target": "n2",
+    "label": "Framework",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n7",
+    "label": "Framework",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

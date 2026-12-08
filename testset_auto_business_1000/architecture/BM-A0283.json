@@ -1,0 +1,132 @@
+{
+ "figure_id": "BM-A0283",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0283.png",
+ "source": {
+  "course_id": "17773",
+  "split": "train",
+  "slide": "17773_011",
+  "slide_path": "images/final_images/17773_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17773_011_r0.png",
+  "bbox_0_1000": [
+   292,
+   220,
+   978,
+   868
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Tags",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Readers",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "MiddleWare",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Business logic & applications",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Profiles",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Machines",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "People/Cards/Items",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Artifacts",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Cold chain",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Documents",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Transport",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Cloths",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Portal reader",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Mobile reader",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Tunnel",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Printer",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Centralize RFID data",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "ERP",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "LIMS",
+    "group": "g4"
+   },
+   {
+    "id": "n16",
+    "label": "CRM",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "figure_id": "CS-A0320",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0320.png",
+ "source": {
+  "course_id": "21154",
+  "split": "train",
+  "slide": "21154_005",
+  "slide_path": "images/final_images/21154_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/21154_005_r0.png",
+  "bbox_0_1000": [
+   265,
+   235,
+   978,
+   728
+  ]
+ },
+ "typeir": {
+  "title": "Management",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "WAN",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Wired and Wireless LAN",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Core",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Unified Access",
+    "parent": "g2"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "MPLS WAN & LAN (5620 SAM)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Network Infrastructure (OmniVista)",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Advanced Policy & BYOD Services (ClearPass)",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Service Level (Vital Suite)",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "IP Address Management (VitalIP)",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "MPLS Service Router",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "7750 SR",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Branch Routers",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "OA5800 ESR",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "OA5700 ESR",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "VPN Client",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "VIA",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "OS10K",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "OS6900",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "OS9000E",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "OA4x04, OA4x50",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "OS6800E / OS6855",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "OS6450",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "OS6250",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "IAP, AP, RAP",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

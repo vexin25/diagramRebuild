@@ -1,0 +1,174 @@
+{
+ "figure_id": "CS-A0931",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0931.png",
+ "source": {
+  "course_id": "20768",
+  "split": "train",
+  "slide": "20768_007",
+  "slide_path": "images/final_images/20768_007.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/20768_007_r1.png",
+  "bbox_0_1000": [
+   10,
+   535,
+   842,
+   968
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Time (ms)",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Utilization (%)",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "Av.Throughput",
+    "points": [
+     {
+      "x": "10",
+      "y": 80
+     },
+     {
+      "x": "20",
+      "y": 80
+     },
+     {
+      "x": "30",
+      "y": 80
+     },
+     {
+      "x": "40",
+      "y": 80
+     },
+     {
+      "x": "50",
+      "y": 80
+     },
+     {
+      "x": "60",
+      "y": 80
+     },
+     {
+      "x": "70",
+      "y": 80
+     },
+     {
+      "x": "80",
+      "y": 80
+     },
+     {
+      "x": "90",
+      "y": 80
+     },
+     {
+      "x": "100",
+      "y": 80
+     }
+    ]
+   },
+   {
+    "name": "Buffer Usage",
+    "points": [
+     {
+      "x": "10",
+      "y": 100
+     },
+     {
+      "x": "20",
+      "y": 100
+     },
+     {
+      "x": "30",
+      "y": 80
+     },
+     {
+      "x": "40",
+      "y": 40
+     },
+     {
+      "x": "50",
+      "y": 100
+     },
+     {
+      "x": "60",
+      "y": 100
+     },
+     {
+      "x": "70",
+      "y": 40
+     },
+     {
+      "x": "80",
+      "y": 80
+     },
+     {
+      "x": "90",
+      "y": 100
+     },
+     {
+      "x": "100",
+      "y": 80
+     }
+    ]
+   },
+   {
+    "name": "Current Throughput",
+    "points": [
+     {
+      "x": "10",
+      "y": 160
+     },
+     {
+      "x": "20",
+      "y": 160
+     },
+     {
+      "x": "30",
+      "y": 40
+     },
+     {
+      "x": "40",
+      "y": 20
+     },
+     {
+      "x": "50",
+      "y": 160
+     },
+     {
+      "x": "60",
+      "y": 160
+     },
+     {
+      "x": "70",
+      "y": 20
+     },
+     {
+      "x": "80",
+      "y": 40
+     },
+     {
+      "x": "90",
+      "y": 160
+     },
+     {
+      "x": "100",
+      "y": 160
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

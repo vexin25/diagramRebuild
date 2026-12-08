@@ -1,0 +1,91 @@
+{
+ "figure_id": "CS-A0275",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0275.png",
+ "source": {
+  "course_id": "22048",
+  "split": "train",
+  "slide": "22048_063",
+  "slide_path": "images/final_images/22048_063.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22048_063_r0.png",
+  "bbox_0_1000": [
+   107,
+   508,
+   910,
+   938
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "DataPower",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "MQ Server",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "IMS",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Client",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "MQ",
+    "group": "n2"
+   },
+   {
+    "id": "n6",
+    "label": "Bridg",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "OTA",
+    "group": "n3"
+   },
+   {
+    "id": "n8",
+    "label": "IMS Application",
+    "group": "n3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "SOAP / REST",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "CCB / MQ",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

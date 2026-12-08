@@ -1,0 +1,157 @@
+{
+ "figure_id": "BM-A0370",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0370.png",
+ "source": {
+  "course_id": "13998",
+  "split": "train",
+  "slide": "13998_011",
+  "slide_path": "images/final_images/13998_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/13998_011_r0.png",
+  "bbox_0_1000": [
+   88,
+   158,
+   670,
+   938
+  ]
+ },
+ "typeir": {
+  "title": "Specialization Portfolio",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Architecture",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Technology",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Unified Communications",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Security",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Entry",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Express",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Advanced",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "Master",
+    "parent": ""
+   },
+   {
+    "id": "g9",
+    "label": "Global Commerce",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Collaboration Architecture",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Data Center Architecture",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Borderless Network Architecture",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Unified Computing",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Unified Fabric",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Unified Communications",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Wireless LAN",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Security",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Routing & Switching",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Data Center Storage Networking",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Data Center Networking Infrastructure",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Small Business",
+    "group": "g5"
+   },
+   {
+    "id": "n13",
+    "label": "Small Business Foundation",
+    "group": "g5"
+   },
+   {
+    "id": "n14",
+    "label": "Unified Communications",
+    "group": "g6"
+   },
+   {
+    "id": "n15",
+    "label": "Foundation",
+    "group": "g6"
+   },
+   {
+    "id": "n16",
+    "label": "Integrated Architectures Specialization (IAS)",
+    "group": "g9"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

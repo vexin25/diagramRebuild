@@ -1,0 +1,92 @@
+{
+ "figure_id": "BM-A0353",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0353.png",
+ "source": {
+  "course_id": "10899",
+  "split": "train",
+  "slide": "10899_032",
+  "slide_path": "images/final_images/10899_032.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/10899_032_r0.png",
+  "bbox_0_1000": [
+   565,
+   170,
+   940,
+   860
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Initiative",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "User",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Data",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Platform",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Executive Steering",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Program Performance",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Business Enablement",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Access Administration",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Data Governance & Quality",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Architecture, Modeling & Metadata",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Capability Management",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Configuration Management",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

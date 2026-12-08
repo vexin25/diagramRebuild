@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0645",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0645.png",
+ "source": {
+  "course_id": "4808",
+  "split": "train",
+  "slide": "4808_028",
+  "slide_path": "images/final_images/4808_028.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/4808_028_r0.png",
+  "bbox_0_1000": [
+   38,
+   152,
+   962,
+   951
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Low Conversions",
+   "high": "High Conversions"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Traffic",
+   "high": "High Traffic"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Increase Conversions\nBy A/B Testing"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Do a Happy Dance\nBut Watch it Closely"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Get More Traffic\nSo You Can Start A/B Testing"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Get More Traffic\nSo You Can Do a Happy Dance"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "figure_id": "BM-A0267",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0267.png",
+ "source": {
+  "course_id": "17341",
+  "split": "train",
+  "slide": "17341_013",
+  "slide_path": "images/final_images/17341_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17341_013_r0.png",
+  "bbox_0_1000": [
+   92,
+   272,
+   928,
+   625
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Enterprise WAN",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Data Centre(s)",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Guest",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Headquarters",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Branch",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Mobile",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Workload A",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Workload B",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Workload C",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Internet",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Cloud Provider",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Cloud Provider",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0551",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0551.png",
+ "source": {
+  "course_id": "11573",
+  "split": "train",
+  "slide": "11573_008",
+  "slide_path": "images/final_images/11573_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/11573_008_r0.png",
+  "bbox_0_1000": [
+   28,
+   181,
+   915,
+   951
+  ]
+ },
+ "typeir": {
+  "title": "Security",
+  "center_label": "The result of processes",
+  "direction": "counterclockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Threat and attack scenario analysis\nSecurity objectives and measurement"
+   },
+   {
+    "id": "n2",
+    "label": "Security hardware & software architecture expertise"
+   },
+   {
+    "id": "n3",
+    "label": "Secured design and development environments"
+   },
+   {
+    "id": "n4",
+    "label": "Security Lab for security penetration testing"
+   },
+   {
+    "id": "n5",
+    "label": "Large portfolio of security controller products"
+   },
+   {
+    "id": "n6",
+    "label": "Security-certified production\nSecured personalization"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

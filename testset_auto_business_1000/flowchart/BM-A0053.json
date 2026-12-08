@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0053",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0053.png",
+ "source": {
+  "course_id": "3434",
+  "split": "train",
+  "slide": "3434_045",
+  "slide_path": "images/final_images/3434_045.jpg",
+  "crop_path": "crops/business_management/flowchart/3434_045_r0.png",
+  "bbox_0_1000": [
+   1,
+   10,
+   998,
+   988
+  ]
+ },
+ "typeir": {
+  "title": "Red Bull Social Thinking Forward: Pathway",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Conscious Community",
+    "shape": "other"
+   },
+   {
+    "id": "n2",
+    "label": "What are the social truths are driving this trend?\n\nWe like to be seen as doing something good.\nIn a western society we're not driven by things as much as self actualisation. We're shooting up MCHON.",
+    "shape": "other"
+   },
+   {
+    "id": "n3",
+    "label": "Who is nailing this trend?\n\nPatagonia\nAn Ex-PE&G\nWater Bottle you can post back.",
+    "shape": "other"
+   },
+   {
+    "id": "n4",
+    "label": "Why is this trend emerging now?\n\nLong term shifts\nAs a society we are understanding the effects of our actions on poorer countries down the supply chain.\n\nShort term triggers",
+    "shape": "other"
+   },
+   {
+    "id": "n5",
+    "label": "What is the audience expecting as a result of this trend?",
+    "shape": "other"
+   },
+   {
+    "id": "n6",
+    "label": "Which customer groups could you apply this trend to?",
+    "shape": "other"
+   },
+   {
+    "id": "n7",
+    "label": "Social Thinking Innovation",
+    "shape": "other"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

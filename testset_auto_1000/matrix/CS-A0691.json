@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0691",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0691.png",
+ "source": {
+  "course_id": "17529",
+  "split": "train",
+  "slide": "17529_016",
+  "slide_path": "images/final_images/17529_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/17529_016_r0.png",
+  "bbox_0_1000": [
+   0,
+   0,
+   1000,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Thinking\nHow do you represent your thinking?"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Composing\nWhat tools and techniques do you use while writing?"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "How do you improve your writing and correct errors?\nEditing"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "How do you go from a finished draft to a finished assignment?\nFinishing"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "figure_id": "BM-A0318",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0318.png",
+ "source": {
+  "course_id": "4574",
+  "split": "train",
+  "slide": "4574_005",
+  "slide_path": "images/final_images/4574_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4574_005_r0.png",
+  "bbox_0_1000": [
+   88,
+   188,
+   872,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "Google Local Business Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Location Mgmt",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Ad Monetization",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Applications",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Content",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Platforms",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Google latitude",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Advertising/Marketing",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "admob",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "AdWords/Adsense",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Google Boost",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Local Business Center",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Analytics",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Adsense",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Boost",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Navigation",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Google Maps & Navigation",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Soc. Nets",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "orkut",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Local Search",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Google Local",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Commerce",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Google Checkout",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "Millions of affiliate apps",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "Google Maps",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "Google Base",
+    "group": "g4"
+   },
+   {
+    "id": "n21",
+    "label": "Traffic Data",
+    "group": "g4"
+   },
+   {
+    "id": "n22",
+    "label": "Crawled Web Content",
+    "group": "g4"
+   },
+   {
+    "id": "n23",
+    "label": "Search Results",
+    "group": "g4"
+   },
+   {
+    "id": "n24",
+    "label": "Google Places",
+    "group": "g4"
+   },
+   {
+    "id": "n25",
+    "label": "Google Base",
+    "group": "g4"
+   },
+   {
+    "id": "n26",
+    "label": "Maps/Routes",
+    "group": "g5"
+   },
+   {
+    "id": "n27",
+    "label": "Google Maps Icon",
+    "group": "g5"
+   },
+   {
+    "id": "n28",
+    "label": "and/or",
+    "group": "g5"
+   },
+   {
+    "id": "n29",
+    "label": "Places",
+    "group": "g5"
+   },
+   {
+    "id": "n30",
+    "label": "Places Icon",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g5",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

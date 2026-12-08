@@ -1,0 +1,122 @@
+{
+ "figure_id": "CS-A0354",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0354.png",
+ "source": {
+  "course_id": "12634",
+  "split": "train",
+  "slide": "12634_004",
+  "slide_path": "images/final_images/12634_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12634_004_r0.png",
+  "bbox_0_1000": [
+   288,
+   107,
+   678,
+   548
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Business Unit",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Business Unit",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Business Unit",
+    "parent": ""
+   },
+   {
+    "id": "n4",
+    "label": "Business Unit",
+    "parent": ""
+   },
+   {
+    "id": "n5",
+    "label": "Shared IT Servs",
+    "parent": ""
+   },
+   {
+    "id": "n6",
+    "label": "Business Unit",
+    "parent": ""
+   },
+   {
+    "id": "n7",
+    "label": "Business Unit",
+    "parent": ""
+   },
+   {
+    "id": "n8",
+    "label": "Business Unit",
+    "parent": ""
+   },
+   {
+    "id": "n9",
+    "label": "Business Unit",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n10",
+    "label": "Compute Resources",
+    "group": "n1"
+   },
+   {
+    "id": "n11",
+    "label": "Compute Resources",
+    "group": "n2"
+   },
+   {
+    "id": "n12",
+    "label": "Compute Resources",
+    "group": "n3"
+   },
+   {
+    "id": "n13",
+    "label": "Compute Resources",
+    "group": "n4"
+   },
+   {
+    "id": "n14",
+    "label": "Compute Resources",
+    "group": "n5"
+   },
+   {
+    "id": "n15",
+    "label": "Compute Resources",
+    "group": "n6"
+   },
+   {
+    "id": "n16",
+    "label": "Compute Resources",
+    "group": "n7"
+   },
+   {
+    "id": "n17",
+    "label": "Compute Resources",
+    "group": "n8"
+   },
+   {
+    "id": "n18",
+    "label": "Compute Resources",
+    "group": "n9"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

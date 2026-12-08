@@ -1,0 +1,215 @@
+{
+ "figure_id": "BM-A0322",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0322.png",
+ "source": {
+  "course_id": "21151",
+  "split": "train",
+  "slide": "21151_047",
+  "slide_path": "images/final_images/21151_047.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21151_047_r0.png",
+  "bbox_0_1000": [
+   1,
+   155,
+   998,
+   978
+  ]
+ },
+ "typeir": {
+  "title": "AnyPoint Integration Platform Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Cloud platforms",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SaaS",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Social",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Mobility & devices",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "AnyPoint Integration on Platform",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "AnyPoint Service Registry",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Customers / Partners / Suppliers",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "A Pikt",
+    "group": "g5"
+   },
+   {
+    "id": "n3",
+    "label": "AnyPoint API Manager",
+    "group": "g5"
+   },
+   {
+    "id": "n4",
+    "label": "API Hub",
+    "group": "g5"
+   },
+   {
+    "id": "n5",
+    "label": "Mule Studio",
+    "group": "g5"
+   },
+   {
+    "id": "n6",
+    "label": "CloudHub",
+    "group": "g5"
+   },
+   {
+    "id": "n7",
+    "label": "Mule ESB",
+    "group": "g5"
+   },
+   {
+    "id": "n8",
+    "label": "Insight",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "Enterprise Manager",
+    "group": "g5"
+   },
+   {
+    "id": "n10",
+    "label": "SAP",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "ORACLE",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "IBM",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Custom apps",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Database",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "JMS",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "File",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g5",
+    "target": "g6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g6",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g6",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g6",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g6",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g6",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g6",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g6",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

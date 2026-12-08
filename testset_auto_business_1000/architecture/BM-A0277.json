@@ -1,0 +1,248 @@
+{
+ "figure_id": "BM-A0277",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0277.png",
+ "source": {
+  "course_id": "4508",
+  "split": "train",
+  "slide": "4508_002",
+  "slide_path": "images/final_images/4508_002.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4508_002_r0.png",
+  "bbox_0_1000": [
+   1,
+   152,
+   998,
+   905
+  ]
+ },
+ "typeir": {
+  "title": "Programmatic Advertising Ecosystem",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "DATA",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "METRICS",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "ADVERTISING INVESTMENT",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "AUDIENCE",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SOCIAL DATA TOOLS",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "DATA SUPPLIERS",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "DPM (Data Management Platform)",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "DATA EXCHANGES",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "REAL TIME BIDDING",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "AD EXCHANGE",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "TRADING DESK",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "DSP",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "SSP",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "BUYING SOLUTIONS",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "AD SERVER",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "ADVERTISER",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "MEDIA AGENCY",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "AD SERVER",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "PUBLISHER",
+    "group": "g4"
+   },
+   {
+    "id": "n16",
+    "label": "AFFILIATE NETWORK",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "SALES HOUSE",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "AD. NETWORK",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "Audience Metrics",
+    "group": "g2"
+   },
+   {
+    "id": "n20",
+    "label": "Web Analytics",
+    "group": "g2"
+   },
+   {
+    "id": "n21",
+    "label": "Post Evaluation (ad effectiveness)",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n13",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

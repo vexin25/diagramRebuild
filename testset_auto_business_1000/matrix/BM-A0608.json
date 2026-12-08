@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0608",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0608.png",
+ "source": {
+  "course_id": "24064",
+  "split": "train",
+  "slide": "24064_047",
+  "slide_path": "images/final_images/24064_047.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24064_047_r0.png",
+  "bbox_0_1000": [
+   43,
+   28,
+   985,
+   962
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "degree of controlling detail",
+   "low": "Low degree of controlling detail",
+   "high": "High degree of controlling detail"
+  },
+  "y_axis": {
+   "label": "controlling layers",
+   "low": "Few controlling layers",
+   "high": "Many controlling layers"
+  },
+  "row_labels": [
+   "Many controlling layers",
+   "Few controlling layers"
+  ],
+  "col_labels": [
+   "Low degree of controlling detail",
+   "High degree of controlling detail"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Unmature Bureaucracy"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Mature Bureaucracy"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Market"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Self control"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

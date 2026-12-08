@@ -1,0 +1,66 @@
+{
+ "figure_id": "BM-A0997",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0997.png",
+ "source": {
+  "course_id": "23629",
+  "split": "train",
+  "slide": "23629_030",
+  "slide_path": "images/final_images/23629_030.jpg",
+  "crop_path": "crops/business_management/line_chart/23629_030_r1.png",
+  "bbox_0_1000": [
+   483,
+   502,
+   855,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "Ethylene Production Cost Curve",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Cost of Ethylene Production",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Middle East Ethylene Crackers",
+    "points": [
+     {
+      "x": "Middle East Ethylene Crackers",
+      "y": 3.6
+     }
+    ]
+   },
+   {
+    "name": "N. America Ethylene Crackers",
+    "points": [
+     {
+      "x": "N. America Ethylene Crackers",
+      "y": 10.15
+     }
+    ]
+   },
+   {
+    "name": "Global Naphtha Cracking",
+    "points": [
+     {
+      "x": "Global Naphtha Cracking",
+      "y": 40.6
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

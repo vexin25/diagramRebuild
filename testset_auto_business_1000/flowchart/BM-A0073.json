@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0073",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0073.png",
+ "source": {
+  "course_id": "7008",
+  "split": "train",
+  "slide": "7008_012",
+  "slide_path": "images/final_images/7008_012.jpg",
+  "crop_path": "crops/business_management/flowchart/7008_012_r0.png",
+  "bbox_0_1000": [
+   38,
+   252,
+   552,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "1\nUNDERSTAND\nCUSTOMER REAL\nDEMAND..",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "2\nTRANSLATE\nDEMAND IN\nSUSTAINABLE\nLEAN RHYTHM",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "3\nRIGHTSIZING\nOF PROJECT\nTEAM",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "CLIENT",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "VPL",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "1",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "5",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "1",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

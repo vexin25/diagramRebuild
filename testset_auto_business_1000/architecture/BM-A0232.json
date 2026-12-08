@@ -1,0 +1,82 @@
+{
+ "figure_id": "BM-A0232",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0232.png",
+ "source": {
+  "course_id": "14546",
+  "split": "train",
+  "slide": "14546_012",
+  "slide_path": "images/final_images/14546_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/14546_012_r0.png",
+  "bbox_0_1000": [
+   148,
+   202,
+   848,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "Online Community Platforms",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Online Community Platforms",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Social Analytics",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Consumer Apps",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Collab",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "CRM",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Content Apps",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Facebook\nLinkedIn\nMySpace\nTwitter\nGoogle Apps",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "SocialText\nLotus Connections\nSharepoint\nJive\nGoogle Apps",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Concurse\nUserVoice\nOracle Sales Prospector\nBright Idea\nOmniture",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Google Apps\nCisco Eos\nReality Digital\nMyLife\nOneRiot\nWink",
+    "group": "g2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0199",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0199.png",
+ "source": {
+  "course_id": "6104",
+  "split": "train",
+  "slide": "6104_015",
+  "slide_path": "images/final_images/6104_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/6104_015_r0.png",
+  "bbox_0_1000": [
+   25,
+   142,
+   992,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "/com.osvr.Multiserver/ParameterData/tracker/9",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "/com.osvr.Multiserver/ParameterData/semantic/la.ft",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "/com.osvr.Multiserver/OneEuroFilter/tracker/9",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "/com.osvr.Multiserver/OneEuroFilter/semantic/la.ft",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "/na/hands/la.ft",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "World Interaction",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

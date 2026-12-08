@@ -1,0 +1,142 @@
+{
+ "figure_id": "CS-A0244",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0244.png",
+ "source": {
+  "course_id": "13361",
+  "split": "train",
+  "slide": "13361_003",
+  "slide_path": "images/final_images/13361_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13361_003_r0.png",
+  "bbox_0_1000": [
+   638,
+   222,
+   900,
+   645
+  ]
+ },
+ "typeir": {
+  "title": "z/Vm/Mode LPAR",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "z/Vm/Mode LPAR",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "z/VM 5.4",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "LUW",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Application",
+    "parent": "g3"
+   },
+   {
+    "id": "g5",
+    "label": "Application",
+    "parent": "g3"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application",
+    "group": "g4"
+   },
+   {
+    "id": "n2",
+    "label": "z/VM Supervision",
+    "group": "g3"
+   },
+   {
+    "id": "n3",
+    "label": "Application",
+    "group": "g5"
+   },
+   {
+    "id": "n4",
+    "label": "LPP Daemon",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "Kernel",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "TCP/IP Stack",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

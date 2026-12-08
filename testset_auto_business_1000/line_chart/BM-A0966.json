@@ -1,0 +1,155 @@
+{
+ "figure_id": "BM-A0966",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0966.png",
+ "source": {
+  "course_id": "15988",
+  "split": "train",
+  "slide": "15988_012",
+  "slide_path": "images/final_images/15988_012.jpg",
+  "crop_path": "crops/business_management/line_chart/15988_012_r0.png",
+  "bbox_0_1000": [
+   33,
+   378,
+   488,
+   720
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "Series 1",
+    "points": [
+     {
+      "x": "2007",
+      "y": 135.0
+     },
+     {
+      "x": "2008",
+      "y": 85.0
+     },
+     {
+      "x": "2009",
+      "y": 90.0
+     },
+     {
+      "x": "2010",
+      "y": 95.0
+     },
+     {
+      "x": "2011",
+      "y": 80.0
+     },
+     {
+      "x": "1H'12",
+      "y": 45.0
+     }
+    ]
+   },
+   {
+    "name": "Series 2",
+    "points": [
+     {
+      "x": "2007",
+      "y": 55.0
+     },
+     {
+      "x": "2008",
+      "y": 65.0
+     },
+     {
+      "x": "2009",
+      "y": 45.0
+     },
+     {
+      "x": "2010",
+      "y": 65.0
+     },
+     {
+      "x": "2011",
+      "y": 65.0
+     },
+     {
+      "x": "1H'12",
+      "y": 45.0
+     }
+    ]
+   },
+   {
+    "name": "Series 3",
+    "points": [
+     {
+      "x": "2007",
+      "y": 35.0
+     },
+     {
+      "x": "2008",
+      "y": 40.0
+     },
+     {
+      "x": "2009",
+      "y": 45.0
+     },
+     {
+      "x": "2010",
+      "y": 55.0
+     },
+     {
+      "x": "2011",
+      "y": 40.0
+     },
+     {
+      "x": "1H'12",
+      "y": 45.0
+     }
+    ]
+   },
+   {
+    "name": "Series 4",
+    "points": [
+     {
+      "x": "2007",
+      "y": 55.0
+     },
+     {
+      "x": "2008",
+      "y": 35.0
+     },
+     {
+      "x": "2009",
+      "y": 45.0
+     },
+     {
+      "x": "2010",
+      "y": 55.0
+     },
+     {
+      "x": "2011",
+      "y": 50.0
+     },
+     {
+      "x": "1H'12",
+      "y": 40.0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

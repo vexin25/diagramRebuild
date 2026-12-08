@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0047",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0047.png",
+ "source": {
+  "course_id": "20306",
+  "split": "train",
+  "slide": "20306_018",
+  "slide_path": "images/final_images/20306_018.jpg",
+  "crop_path": "crops/business_management/flowchart/20306_018_r0.png",
+  "bbox_0_1000": [
+   125,
+   545,
+   810,
+   945
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "CITY PHYSICIANS (GPs or specialists)",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "SAME INSTITUTION, OTHER WARDS",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "OTHER INSTITUTIONS",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "ONCOLOGISTS or CANCER SPECIALISTS",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "A AMBULATORY CHEMOTHERAPIES",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "HOSPITALIZATIONS",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": "40%"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "30%"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "30%"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "40%"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "60%"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

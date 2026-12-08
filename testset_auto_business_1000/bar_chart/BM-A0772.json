@@ -1,0 +1,63 @@
+{
+ "figure_id": "BM-A0772",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0772.png",
+ "source": {
+  "course_id": "24039",
+  "split": "train",
+  "slide": "24039_054",
+  "slide_path": "images/final_images/24039_054.jpg",
+  "crop_path": "crops/business_management/bar_chart/24039_054_r0.png",
+  "bbox_0_1000": [
+   518,
+   342,
+   930,
+   752
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "Companies",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Revenue (%)",
+   "unit": "%"
+  },
+  "categories": [
+   "NetMotion Wireless",
+   "Cisco",
+   "Columbitech",
+   "SmithMicro Software",
+   "IM",
+   "Radio IP",
+   "Birdstep Technology",
+   "Others"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     15.5,
+     15.3,
+     5.7,
+     6.7,
+     5.7,
+     4.7,
+     2.7,
+     40.7
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

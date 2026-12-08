@@ -1,0 +1,108 @@
+{
+ "figure_id": "BM-A0026",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0026.png",
+ "source": {
+  "course_id": "10596",
+  "split": "train",
+  "slide": "10596_084",
+  "slide_path": "images/final_images/10596_084.jpg",
+  "crop_path": "crops/business_management/flowchart/10596_084_r0.png",
+  "bbox_0_1000": [
+   10,
+   10,
+   990,
+   400
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "User Stories",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Architectural Spike",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Release Planning",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Spike",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "ITERATION",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Acceptance Tests",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Small Releases",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

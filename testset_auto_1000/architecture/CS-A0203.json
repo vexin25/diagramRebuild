@@ -1,0 +1,103 @@
+{
+ "figure_id": "CS-A0203",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0203.png",
+ "source": {
+  "course_id": "16849",
+  "split": "train",
+  "slide": "16849_003",
+  "slide_path": "images/final_images/16849_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/16849_003_r0.png",
+  "bbox_0_1000": [
+   22,
+   192,
+   470,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "Network Functions Virtualisation Approach",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Software Functions / COTS Servers",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Standard Switches",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "VNF",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "VNF",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "VNF",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "VNF",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "A",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "B",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

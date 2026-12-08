@@ -1,0 +1,83 @@
+{
+ "figure_id": "BM-A0059",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0059.png",
+ "source": {
+  "course_id": "16319",
+  "split": "train",
+  "slide": "16319_004",
+  "slide_path": "images/final_images/16319_004.jpg",
+  "crop_path": "crops/business_management/flowchart/16319_004_r0.png",
+  "bbox_0_1000": [
+   185,
+   420,
+   820,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "Optimized For Accounting Optimized For Reporting",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "ACCOUNTING DATABASE",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "S. ANALYSIS REPORTS BY FUNCTION",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "PIC Register\nInvoice Register\nAged Receivables\nInventory Listing\nCheck Register\nOther Standard Reports...",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "DATA WAREHOUSE",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "DECISION SUPPORT REPORTING",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Key Performance Indicator Reports\nPro-Forma Income Reports\nClient Reporting\nVendor History Reporting\nSales and Marketing Reports\nOther Standard and Ad Hoc Reports...",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

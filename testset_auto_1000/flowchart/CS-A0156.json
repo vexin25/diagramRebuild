@@ -1,0 +1,63 @@
+{
+ "figure_id": "CS-A0156",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0156.png",
+ "source": {
+  "course_id": "8231",
+  "split": "train",
+  "slide": "8231_014",
+  "slide_path": "images/final_images/8231_014.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/8231_014_r0.png",
+  "bbox_0_1000": [
+   42,
+   208,
+   975,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "DEVELOPMENT\nOther dev apps\nApp1\nJohn's dev ver\nAgile Development",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "DEVELOPMENT\nOther dev apps\nApp1\nMary's dev ver",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "QA\nOther QA apps\nApp1\nQA version\nQA",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "PRODUCTION\nOther Prod apps\nApp1\nProduction version\nProduction",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

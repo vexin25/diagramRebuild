@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0588",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0588.png",
+ "source": {
+  "course_id": "6630",
+  "split": "train",
+  "slide": "6630_006",
+  "slide_path": "images/final_images/6630_006.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/6630_006_r0.png",
+  "bbox_0_1000": [
+   287,
+   265,
+   718,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "friction",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Investment",
+   "high": "Variable Reward"
+  },
+  "y_axis": {
+   "label": "Trigger",
+   "low": "Internal",
+   "high": "External"
+  },
+  "row_labels": [
+   "External",
+   "Internal"
+  ],
+  "col_labels": [
+   "Investment",
+   "Variable Reward"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "💡"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "🚧"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "🔒"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "🎁"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

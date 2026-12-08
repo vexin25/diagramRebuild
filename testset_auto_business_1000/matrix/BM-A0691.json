@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0691",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0691.png",
+ "source": {
+  "course_id": "15832",
+  "split": "train",
+  "slide": "15832_036",
+  "slide_path": "images/final_images/15832_036.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/15832_036_r0.png",
+  "bbox_0_1000": [
+   236,
+   362,
+   762,
+   688
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Eliminate\n• technology talk"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Create\n• easy of use\n• fun\n• inspiring people"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Reduce\n• performance\n• heavy duty\n• men, muscle & sweat"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Raise\n• price\n• home decoration"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

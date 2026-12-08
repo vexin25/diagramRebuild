@@ -1,0 +1,64 @@
+{
+ "figure_id": "BM-A0978",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0978.png",
+ "source": {
+  "course_id": "15920",
+  "split": "train",
+  "slide": "15920_008",
+  "slide_path": "images/final_images/15920_008.jpg",
+  "crop_path": "crops/business_management/line_chart/15920_008_r0.png",
+  "bbox_0_1000": [
+   95,
+   253,
+   544,
+   738
+  ]
+ },
+ "typeir": {
+  "title": "AT&T Wireless OIBDA Service Margin",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "1Q08",
+      "y": 41.7
+     },
+     {
+      "x": "2Q08",
+      "y": 41.2
+     },
+     {
+      "x": "3Q08",
+      "y": 33.5
+     },
+     {
+      "x": "4Q08",
+      "y": 35.8
+     },
+     {
+      "x": "1Q09",
+      "y": 40.9
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "figure_id": "BM-A0246",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0246.png",
+ "source": {
+  "course_id": "12312",
+  "split": "train",
+  "slide": "12312_018",
+  "slide_path": "images/final_images/12312_018.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/12312_018_r0.png",
+  "bbox_0_1000": [
+   52,
+   267,
+   942,
+   832
+  ]
+ },
+ "typeir": {
+  "title": "Azure Services Platform",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Azure Services Platform",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "Windows Live",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Office Live",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Exchange Online",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "SharePoint Online",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Microsoft Dynamics CRM Online",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Live Services",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": ".NET Services",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "SQL Services",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "SharePoint Services",
+    "group": "n1"
+   },
+   {
+    "id": "n11",
+    "label": "Microsoft Dynamics CRM Services",
+    "group": "n1"
+   },
+   {
+    "id": "n12",
+    "label": "Windows Azure",
+    "group": "n1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

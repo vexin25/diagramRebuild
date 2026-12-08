@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0127",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0127.png",
+ "source": {
+  "course_id": "8180",
+  "split": "train",
+  "slide": "8180_058",
+  "slide_path": "images/final_images/8180_058.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/8180_058_r0.png",
+  "bbox_0_1000": [
+   100,
+   438,
+   900,
+   538
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Vulnerability",
+    "shape": "other"
+   },
+   {
+    "id": "n2",
+    "label": "Exploit",
+    "shape": "other"
+   },
+   {
+    "id": "n3",
+    "label": "Remediation",
+    "shape": "other"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "PREDICTION / PREVENTION PHASE"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "REACTION / REMEDIATION PHASE"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

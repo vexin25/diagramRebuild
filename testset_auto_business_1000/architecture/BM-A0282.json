@@ -1,0 +1,280 @@
+{
+ "figure_id": "BM-A0282",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0282.png",
+ "source": {
+  "course_id": "11635",
+  "split": "train",
+  "slide": "11635_006",
+  "slide_path": "images/final_images/11635_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11635_006_r0.png",
+  "bbox_0_1000": [
+   18,
+   185,
+   982,
+   951
+  ]
+ },
+ "typeir": {
+  "title": "Colt OSS Architecture Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Colt OSS",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Customer",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Colt Node",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "L2/L3 Packet",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "DWDM Optical",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Colt Data Centre",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Public Cloud",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "INTERNET",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Cyan Blueplanet (device manager)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "WAN SDN Controller",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Existing EMS",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "NFV Orchestrator",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "DC SDN Controller",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "VMware OpenStack",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Public Cloud Controller",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "L2",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "X-Fabric",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Virtual L3 CPE",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "DC Fabric",
+    "group": "g6"
+   },
+   {
+    "id": "n12",
+    "label": "Windows Azure",
+    "group": "g7"
+   },
+   {
+    "id": "n13",
+    "label": "amazon",
+    "group": "g7"
+   },
+   {
+    "id": "n14",
+    "label": "Current",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "New",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g5",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "g7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g5",
+    "target": "g8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g7",
+    "target": "g8",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

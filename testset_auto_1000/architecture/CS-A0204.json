@@ -1,0 +1,86 @@
+{
+ "figure_id": "CS-A0204",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0204.png",
+ "source": {
+  "course_id": "14894",
+  "split": "train",
+  "slide": "14894_013",
+  "slide_path": "images/final_images/14894_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/14894_013_r0.png",
+  "bbox_0_1000": [
+   31,
+   213,
+   868,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Lin ID Access Manager",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Lin ID Content Manager",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Lin ID Sync Manager",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Lin ID Accounting Manager",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Lin ID Federation Manager",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Administrators",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

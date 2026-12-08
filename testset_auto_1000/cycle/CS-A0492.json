@@ -1,0 +1,50 @@
+{
+ "figure_id": "CS-A0492",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0492.png",
+ "source": {
+  "course_id": "10734",
+  "split": "train",
+  "slide": "10734_017",
+  "slide_path": "images/final_images/10734_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/10734_017_r0.png",
+  "bbox_0_1000": [
+   268,
+   142,
+   815,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "BDD",
+  "center_label": "TDD",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Write a failing test"
+   },
+   {
+    "id": "n2",
+    "label": "Make the test pass"
+   },
+   {
+    "id": "n3",
+    "label": "Refactor"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "failing test"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "figure_id": "CS-A0582",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0582.png",
+ "source": {
+  "course_id": "24660",
+  "split": "train",
+  "slide": "24660_048",
+  "slide_path": "images/final_images/24660_048.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/24660_048_r0.png",
+  "bbox_0_1000": [
+   75,
+   252,
+   925,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Global Level 1",
+   "Component Level 2",
+   "Category Level 3",
+   "Article Level 4"
+  ],
+  "col_labels": [
+   "",
+   "Super User",
+   "Administrator",
+   "Manager",
+   "PUBLIC",
+   "Registered",
+   "Author",
+   "Editor",
+   "Publisher"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 1,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "+ (green cross)"
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "(white circle)"
+   },
+   {
+    "row": 0,
+    "col": 5,
+    "text": "(white circle)"
+   },
+   {
+    "row": 0,
+    "col": 6,
+    "text": "(white circle)"
+   },
+   {
+    "row": 0,
+    "col": 7,
+    "text": "(white circle)"
+   },
+   {
+    "row": 0,
+    "col": 8,
+    "text": "(white circle)"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 1,
+    "col": 4,
+    "text": "(white circle)"
+   },
+   {
+    "row": 1,
+    "col": 5,
+    "text": "(white circle)"
+   },
+   {
+    "row": 1,
+    "col": 6,
+    "text": "+ (green cross)"
+   },
+   {
+    "row": 1,
+    "col": 7,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 1,
+    "col": 8,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "(white circle)"
+   },
+   {
+    "row": 2,
+    "col": 5,
+    "text": "(white circle)"
+   },
+   {
+    "row": 2,
+    "col": 6,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 2,
+    "col": 7,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 2,
+    "col": 8,
+    "text": "+ (green circle)"
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "(dashed circle)"
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "(dashed circle)"
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "(dashed circle)"
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "(dashed circle)"
+   },
+   {
+    "row": 3,
+    "col": 5,
+    "text": "(dashed circle)"
+   },
+   {
+    "row": 3,
+    "col": 6,
+    "text": "(dashed circle)"
+   },
+   {
+    "row": 3,
+    "col": 7,
+    "text": "(dashed circle)"
+   },
+   {
+    "row": 3,
+    "col": 8,
+    "text": "(dashed circle)"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   4,
+   9
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

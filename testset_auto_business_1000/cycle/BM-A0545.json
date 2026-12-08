@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0545",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0545.png",
+ "source": {
+  "course_id": "25178",
+  "split": "val",
+  "slide": "25178_009",
+  "slide_path": "images/final_images/25178_009.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/25178_009_r0.png",
+  "bbox_0_1000": [
+   175,
+   265,
+   825,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "TQM Model",
+  "center_label": "TQM Model",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Customer Focus"
+   },
+   {
+    "id": "n2",
+    "label": "Planning Process"
+   },
+   {
+    "id": "n3",
+    "label": "Process Management"
+   },
+   {
+    "id": "n4",
+    "label": "Process Improvement"
+   },
+   {
+    "id": "n5",
+    "label": "Total Participation"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "figure_id": "BM-A0780",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0780.png",
+ "source": {
+  "course_id": "15553",
+  "split": "train",
+  "slide": "15553_013",
+  "slide_path": "images/final_images/15553_013.jpg",
+  "crop_path": "crops/business_management/bar_chart/15553_013_r0.png",
+  "bbox_0_1000": [
+   107,
+   192,
+   883,
+   692
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "OTA market share >40%",
+   "OTA market share 30-40%",
+   "OTA market share 20-30%",
+   "OTA market share 10-20%",
+   "OTA market share <10%"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     13.5,
+     15.5,
+     21.5,
+     24.0,
+     25.5
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

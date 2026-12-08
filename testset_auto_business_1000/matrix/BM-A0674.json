@@ -1,0 +1,86 @@
+{
+ "figure_id": "BM-A0674",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0674.png",
+ "source": {
+  "course_id": "11576",
+  "split": "train",
+  "slide": "11576_051",
+  "slide_path": "images/final_images/11576_051.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11576_051_r0.png",
+  "bbox_0_1000": [
+   0,
+   15,
+   1000,
+   987
+  ]
+ },
+ "typeir": {
+  "title": "Decision-Making Styles Matrix",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "SELECT FEATURES",
+   "CREATE SCHEDULE",
+   "SELECT TEAM",
+   "MANAGE VENDORS",
+   "DOCUMENT STANDARDS"
+  ],
+  "col_labels": [
+   "1\nTELL\nI WILL TELL THEM",
+   "2\nSELL\nI WILL TRY AND SELL IT TO THEM",
+   "3\nCONSULT\nI WILL CONSULT AND DECIDE",
+   "4\nAGREE\nWE WILL AGREE TOGETHER",
+   "5\nADVISE\nI WILL ADVISE BUT THEY DECIDE",
+   "6\nINQUIRE\nI WILL INQUIRE AFTER THEY DECIDE",
+   "7\nDELEGATE\nI WILL FULLY DELEGATE"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 4,
+    "text": "👤"
+   },
+   {
+    "row": 1,
+    "col": 5,
+    "text": "👥"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "👥"
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "👥"
+   },
+   {
+    "row": 4,
+    "col": 6,
+    "text": "👤"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   5,
+   7
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

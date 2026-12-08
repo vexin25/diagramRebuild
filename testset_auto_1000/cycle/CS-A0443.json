@@ -1,0 +1,60 @@
+{
+ "figure_id": "CS-A0443",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0443.png",
+ "source": {
+  "course_id": "17162",
+  "split": "train",
+  "slide": "17162_002",
+  "slide_path": "images/final_images/17162_002.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/17162_002_r0.png",
+  "bbox_0_1000": [
+   285,
+   260,
+   715,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "Key levers",
+  "center_label": "Key levers",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Flexible"
+   },
+   {
+    "id": "n2",
+    "label": "Adaptive"
+   },
+   {
+    "id": "n3",
+    "label": "Customizable"
+   },
+   {
+    "id": "n4",
+    "label": "Efficient"
+   },
+   {
+    "id": "n5",
+    "label": "Productive"
+   },
+   {
+    "id": "n6",
+    "label": "Quality"
+   },
+   {
+    "id": "n7",
+    "label": "Complexity"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

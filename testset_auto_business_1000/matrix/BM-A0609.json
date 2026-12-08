@@ -1,0 +1,85 @@
+{
+ "figure_id": "BM-A0609",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0609.png",
+ "source": {
+  "course_id": "90",
+  "split": "test",
+  "slide": "90_020",
+  "slide_path": "images/final_images/90_020.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/90_020_r0.png",
+  "bbox_0_1000": [
+   68,
+   262,
+   920,
+   857
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "SOLUTION SPACE (Unknown; Known)",
+   "PROBLEM SPACE (Unknown; Known)"
+  ],
+  "col_labels": [
+   "R: Reflections (Insights; Lessons Learned)",
+   "H: Hypotheses (Assumptions; Predictions; Model)",
+   "O: Observations (Visual; Auditory; Kinesthetic; Olfactory; Gustatory)",
+   "Project Info Non-/Customer (Goal/Constraints) Unit of Analysis Failure Criteria (Stopping Rule)"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "R: Reflections (Insights; Lessons Learned)"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "H: Hypotheses (Assumptions; Predictions; Model)"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "O: Observations (Visual; Auditory; Kinesthetic; Olfactory; Gustatory)"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Project Info Non-/Customer (Goal/Constraints) Unit of Analysis Failure Criteria (Stopping Rule)"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "E: Experiments (Tests; Results)"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "T: Thoughts (Causal Factors)"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   4
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

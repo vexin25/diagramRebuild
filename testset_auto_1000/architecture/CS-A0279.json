@@ -1,0 +1,207 @@
+{
+ "figure_id": "CS-A0279",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0279.png",
+ "source": {
+  "course_id": "3901",
+  "split": "train",
+  "slide": "3901_030",
+  "slide_path": "images/final_images/3901_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/3901_030_r0.png",
+  "bbox_0_1000": [
+   48,
+   238,
+   903,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "cpu_group",
+    "label": "CPU",
+    "parent": ""
+   },
+   {
+    "id": "eth0_group",
+    "label": "eth0",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "cpu_0",
+    "label": "0",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_1",
+    "label": "1",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_2",
+    "label": "2",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_3",
+    "label": "3",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_4",
+    "label": "4",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_5",
+    "label": "5",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_6",
+    "label": "6",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_7",
+    "label": "7",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_8",
+    "label": "8",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_9",
+    "label": "9",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_10",
+    "label": "10",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_11",
+    "label": "11",
+    "group": "cpu_group"
+   },
+   {
+    "id": "cpu_12",
+    "label": "12",
+    "group": "cpu_group"
+   },
+   {
+    "id": "q0",
+    "label": "Q0",
+    "group": "eth0_group"
+   },
+   {
+    "id": "q1",
+    "label": "Q1",
+    "group": "eth0_group"
+   },
+   {
+    "id": "q2",
+    "label": "Q2",
+    "group": "eth0_group"
+   },
+   {
+    "id": "q3",
+    "label": "Q3",
+    "group": "eth0_group"
+   },
+   {
+    "id": "q4",
+    "label": "Q4",
+    "group": "eth0_group"
+   },
+   {
+    "id": "q5",
+    "label": "Q5",
+    "group": "eth0_group"
+   },
+   {
+    "id": "q6",
+    "label": "Q6",
+    "group": "eth0_group"
+   },
+   {
+    "id": "q7",
+    "label": "Q7",
+    "group": "eth0_group"
+   },
+   {
+    "id": "network",
+    "label": "Network",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "q0",
+    "target": "cpu_0",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "q1",
+    "target": "cpu_1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "q2",
+    "target": "cpu_2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "q3",
+    "target": "cpu_3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "q4",
+    "target": "cpu_4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "q5",
+    "target": "cpu_5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "q6",
+    "target": "cpu_6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "q7",
+    "target": "cpu_7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "network",
+    "target": "eth0_group",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "figure_id": "CS-A0039",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0039.png",
+ "source": {
+  "course_id": "10968",
+  "split": "train",
+  "slide": "10968_078",
+  "slide_path": "images/final_images/10968_078.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/10968_078_r0.png",
+  "bbox_0_1000": [
+   73,
+   412,
+   925,
+   612
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "SQL Query",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "DataFrame",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Unresolved Logical Plan",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Catalog",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Logical Plan",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Optimized Logical Plan",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Physical Plans",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Cost Model",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Selected Physical Plan",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "RDDs",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

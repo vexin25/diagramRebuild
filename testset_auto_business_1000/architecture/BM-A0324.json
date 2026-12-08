@@ -1,0 +1,200 @@
+{
+ "figure_id": "BM-A0324",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0324.png",
+ "source": {
+  "course_id": "5598",
+  "split": "train",
+  "slide": "5598_008",
+  "slide_path": "images/final_images/5598_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5598_008_r0.png",
+  "bbox_0_1000": [
+   28,
+   148,
+   826,
+   951
+  ]
+ },
+ "typeir": {
+  "title": "Enterprise Applications and Services - Systems of Record",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Channels & Media",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Partners",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "External Developers",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Service Bus & Integration",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Mobile Applications",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Web Site and Content Management",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Api Management",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Security",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Data Capture",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Customer-Oriented API",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Analytics",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Enterprise Data Hub",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Enterprise Applications and Services - Systems of Record",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

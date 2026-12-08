@@ -1,0 +1,92 @@
+{
+ "figure_id": "CS-A0277",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0277.png",
+ "source": {
+  "course_id": "3551",
+  "split": "train",
+  "slide": "3551_021",
+  "slide_path": "images/final_images/3551_021.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/3551_021_r0.png",
+  "bbox_0_1000": [
+   68,
+   57,
+   785,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "MySQL to HDFS Integration: Hadoop Applier",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "MySQL Server",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "MySQL Binlog",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Hadoop Applier",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Hadoop Eco-System",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Datafile in HDFS",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Hive",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Fetch Real Time Data",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Row Data",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "Write inserts in real time",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "Populates Hive tables",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

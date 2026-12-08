@@ -1,0 +1,96 @@
+{
+ "figure_id": "CS-A0227",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0227.png",
+ "source": {
+  "course_id": "207",
+  "split": "test",
+  "slide": "207_009",
+  "slide_path": "images/final_images/207_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/207_009_r0.png",
+  "bbox_0_1000": [
+   594,
+   242,
+   962,
+   798
+  ]
+ },
+ "typeir": {
+  "title": "DB2",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "DB2",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "VM",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "DB",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "HADR",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "VM",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "DB",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

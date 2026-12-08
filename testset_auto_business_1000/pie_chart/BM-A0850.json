@@ -1,0 +1,46 @@
+{
+ "figure_id": "BM-A0850",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0850.png",
+ "source": {
+  "course_id": "21310",
+  "split": "train",
+  "slide": "21310_004",
+  "slide_path": "images/final_images/21310_004.jpg",
+  "crop_path": "crops/business_management/pie_chart/21310_004_r0.png",
+  "bbox_0_1000": [
+   78,
+   228,
+   448,
+   725
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Asia",
+    "value": 5
+   },
+   {
+    "label": "Americas",
+    "value": 68
+   },
+   {
+    "label": "EMEA",
+    "value": 27
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

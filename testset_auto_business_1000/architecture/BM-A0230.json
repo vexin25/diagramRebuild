@@ -1,0 +1,143 @@
+{
+ "figure_id": "BM-A0230",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0230.png",
+ "source": {
+  "course_id": "11598",
+  "split": "train",
+  "slide": "11598_029",
+  "slide_path": "images/final_images/11598_029.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11598_029_r0.png",
+  "bbox_0_1000": [
+   48,
+   227,
+   915,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "Financial Management Solution",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Financial Management Process",
+    "parent": "g2"
+   },
+   {
+    "id": "g2",
+    "label": "Financial Management Solution",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Demand Management",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Capacity Management",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Portfolio Management",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Configuration Management",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Asset Management",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Budgets\n• Cost Center\n• Service\n• Portfolio",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Forecast\n• Cost Center\n• Service\n• Portfolio",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Value\n• Cost Center\n• Service\n• Portfolio",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Revenue & Expenses\n• Cost Pools\n• Cost Center\n• Category\n• Object Code\n• Service\n• Portfolio",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Cost Management\nCost Drivers\nAllocation to Service\nPrepare Chargeback Invoice",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Asset Costs\n• HW, SW,\nSupplies\n• Contracts\nBy Cost Center\n• Asset\nService",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "Visibility\n• Dimensions Drill\nDown\n• Dashboards\n• Green IT",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "Analysis\n• Variance\n• Time\n• Measure\n• Scenario",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "Reporting\n• Standard\n• Custom",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

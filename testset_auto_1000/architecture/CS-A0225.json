@@ -1,0 +1,71 @@
+{
+ "figure_id": "CS-A0225",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0225.png",
+ "source": {
+  "course_id": "1794",
+  "split": "train",
+  "slide": "1794_015",
+  "slide_path": "images/final_images/1794_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/1794_015_r0.png",
+  "bbox_0_1000": [
+   163,
+   298,
+   845,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Member Graph",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "LEO",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Lucene",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "DB",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "RPC",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "Connection / Profile Updates",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

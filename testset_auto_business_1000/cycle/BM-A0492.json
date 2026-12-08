@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0492",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0492.png",
+ "source": {
+  "course_id": "7192",
+  "split": "train",
+  "slide": "7192_005",
+  "slide_path": "images/final_images/7192_005.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/7192_005_r0.png",
+  "bbox_0_1000": [
+   168,
+   260,
+   858,
+   545
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "BETTER OR MORE PRODUCTIVITY / SERVICE"
+   },
+   {
+    "id": "n2",
+    "label": "NEW PRODUCT DEVELOPMENT"
+   },
+   {
+    "id": "n3",
+    "label": "REDUCE ORGANIZATION COSTS"
+   },
+   {
+    "id": "n4",
+    "label": "INCREASE REVENUE"
+   },
+   {
+    "id": "n5",
+    "label": "IMPROVE BUSINESS PROCESSES"
+   },
+   {
+    "id": "n6",
+    "label": "CUSTOMER ENGAGEMENT"
+   },
+   {
+    "id": "n7",
+    "label": "INCREASE ORGANIZATION'S AGILITY"
+   },
+   {
+    "id": "n8",
+    "label": "RISK, SECURITY & COMPLIANCE"
+   },
+   {
+    "id": "n9",
+    "label": "INTERNATIONALIZATION"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

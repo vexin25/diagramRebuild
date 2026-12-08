@@ -1,0 +1,86 @@
+{
+ "figure_id": "CS-A0839",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0839.png",
+ "source": {
+  "course_id": "11997",
+  "split": "train",
+  "slide": "11997_003",
+  "slide_path": "images/final_images/11997_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/11997_003_r2.png",
+  "bbox_0_1000": [
+   515,
+   617,
+   998,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "",
+  "slices": [
+   {
+    "label": "Kids",
+    "value": null
+   },
+   {
+    "label": "Beauty",
+    "value": null
+   },
+   {
+    "label": "Immigration",
+    "value": null
+   },
+   {
+    "label": "SocialLife",
+    "value": null
+   },
+   {
+    "label": "Shopping",
+    "value": null
+   },
+   {
+    "label": "Collection",
+    "value": null
+   },
+   {
+    "label": "Other",
+    "value": null
+   },
+   {
+    "label": "Money",
+    "value": null
+   },
+   {
+    "label": "Cars",
+    "value": null
+   },
+   {
+    "label": "Pets",
+    "value": null
+   },
+   {
+    "label": "Food",
+    "value": null
+   },
+   {
+    "label": "Travel",
+    "value": null
+   },
+   {
+    "label": "Housing",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

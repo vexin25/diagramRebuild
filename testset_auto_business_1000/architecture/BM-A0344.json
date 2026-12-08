@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0344",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0344.png",
+ "source": {
+  "course_id": "4277",
+  "split": "train",
+  "slide": "4277_020",
+  "slide_path": "images/final_images/4277_020.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4277_020_r0.png",
+  "bbox_0_1000": [
+   148,
+   226,
+   840,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Customer Lifetime value",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Online Transactions",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "CRM DATA",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Offline DATA",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Customer Status",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Offline Events",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

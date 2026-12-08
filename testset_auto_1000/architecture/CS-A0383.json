@@ -1,0 +1,108 @@
+{
+ "figure_id": "CS-A0383",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0383.png",
+ "source": {
+  "course_id": "12459",
+  "split": "train",
+  "slide": "12459_018",
+  "slide_path": "images/final_images/12459_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12459_018_r0.png",
+  "bbox_0_1000": [
+   145,
+   231,
+   875,
+   836
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Beagleboard xM System",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "PandaBoard System",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Beagleboard xM TI OMAP3",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "ChromiumOS Android AIOs",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "PandaBoard TI OMAP4",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Ubuntu",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "AIOs",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "ChromiumOS",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Android",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "figure_id": "CS-A0814",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0814.png",
+ "source": {
+  "course_id": "24005",
+  "split": "train",
+  "slide": "24005_131",
+  "slide_path": "images/final_images/24005_131.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/24005_131_r1.png",
+  "bbox_0_1000": [
+   558,
+   152,
+   932,
+   658
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "donut",
+  "unit": "",
+  "slices": [
+   {
+    "label": "Alarm 1",
+    "value": null
+   },
+   {
+    "label": "Alarm 2",
+    "value": null
+   },
+   {
+    "label": "Alarm 3",
+    "value": null
+   },
+   {
+    "label": "Alarm 4",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

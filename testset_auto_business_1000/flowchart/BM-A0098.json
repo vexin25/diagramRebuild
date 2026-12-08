@@ -1,0 +1,138 @@
+{
+ "figure_id": "BM-A0098",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0098.png",
+ "source": {
+  "course_id": "24813",
+  "split": "train",
+  "slide": "24813_015",
+  "slide_path": "images/final_images/24813_015.jpg",
+  "crop_path": "crops/business_management/flowchart/24813_015_r0.png",
+  "bbox_0_1000": [
+   18,
+   195,
+   982,
+   905
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Risk Control",
+    "shape": "data"
+   },
+   {
+    "id": "n2",
+    "label": "Risk Policy",
+    "shape": "data"
+   },
+   {
+    "id": "n3",
+    "label": "Business Units",
+    "shape": "data"
+   },
+   {
+    "id": "n4",
+    "label": "Access",
+    "shape": "data"
+   },
+   {
+    "id": "n5",
+    "label": "Risk Identification",
+    "shape": "data"
+   },
+   {
+    "id": "n6",
+    "label": "Risk Assessment",
+    "shape": "data"
+   },
+   {
+    "id": "n7",
+    "label": "Risk Quantification",
+    "shape": "data"
+   },
+   {
+    "id": "n8",
+    "label": "Capital Planning & Projection",
+    "shape": "data"
+   },
+   {
+    "id": "n9",
+    "label": "Risk Monitoring & Control",
+    "shape": "data"
+   },
+   {
+    "id": "n10",
+    "label": "BI/Reporting",
+    "shape": "data"
+   },
+   {
+    "id": "n11",
+    "label": "Disclosures & Reports",
+    "shape": "data"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

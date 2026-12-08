@@ -1,0 +1,97 @@
+{
+ "figure_id": "BM-A0202",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0202.png",
+ "source": {
+  "course_id": "19886",
+  "split": "train",
+  "slide": "19886_018",
+  "slide_path": "images/final_images/19886_018.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/19886_018_r3.png",
+  "bbox_0_1000": [
+   38,
+   192,
+   693,
+   966
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "External Application",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Web UI",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "cortex",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Model",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "View",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Controller",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "View",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Controller",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "View",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Controller",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Business Logic",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Business Logic",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Data Model",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

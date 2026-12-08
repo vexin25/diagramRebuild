@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0474",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0474.png",
+ "source": {
+  "course_id": "9474",
+  "split": "train",
+  "slide": "9474_043",
+  "slide_path": "images/final_images/9474_043.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/9474_043_r0.png",
+  "bbox_0_1000": [
+   45,
+   105,
+   590,
+   788
+  ]
+ },
+ "typeir": {
+  "title": "Cycle of Escalating Risk",
+  "center_label": "Cycle of Escalating Risk",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Ignore Risk"
+   },
+   {
+    "id": "n2",
+    "label": "Increase Risk & Impact of Extra Work"
+   },
+   {
+    "id": "n3",
+    "label": "More Frequent Bugs and Higher Task Effort"
+   },
+   {
+    "id": "n4",
+    "label": "Time Pressure"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

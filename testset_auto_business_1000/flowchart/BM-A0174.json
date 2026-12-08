@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0174",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0174.png",
+ "source": {
+  "course_id": "24539",
+  "split": "train",
+  "slide": "24539_002",
+  "slide_path": "images/final_images/24539_002.jpg",
+  "crop_path": "crops/business_management/flowchart/24539_002_r0.png",
+  "bbox_0_1000": [
+   275,
+   238,
+   500,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "The Value-Based Decision Analysis Process",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Formula",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "This stage employs HVP, Value-Based Decision Analysis Process to develop commercialization strategies for the new business idea, plan these strategies to minimize execution risk and quantify the commercial value of the strategies.",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Step 1. Strategy Development",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Step 2. Strategy Planning",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Step 3. Quantity Value",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

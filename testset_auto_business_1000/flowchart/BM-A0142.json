@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0142",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0142.png",
+ "source": {
+  "course_id": "3111",
+  "split": "train",
+  "slide": "3111_012",
+  "slide_path": "images/final_images/3111_012.jpg",
+  "crop_path": "crops/business_management/flowchart/3111_012_r1.png",
+  "bbox_0_1000": [
+   88,
+   252,
+   228,
+   638
+  ]
+ },
+ "typeir": {
+  "title": "THE JCR PROCESS",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "JOURNAL EVALUATION",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "METRICS CALCULATION",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "DATA UPLOADING",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "CITED AND CITING DATA UNIFICATION",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0036",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0036.png",
+ "source": {
+  "course_id": "15289",
+  "split": "train",
+  "slide": "15289_008",
+  "slide_path": "images/final_images/15289_008.jpg",
+  "crop_path": "crops/business_management/flowchart/15289_008_r0.png",
+  "bbox_0_1000": [
+   418,
+   282,
+   888,
+   792
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Start",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Do I want to do this?",
+    "shape": "decision"
+   },
+   {
+    "id": "n3",
+    "label": "Don't Do It",
+    "shape": "start_end"
+   },
+   {
+    "id": "n4",
+    "label": "Will it likely end in disaster?",
+    "shape": "decision"
+   },
+   {
+    "id": "n5",
+    "label": "Will it make a good story anyway?",
+    "shape": "decision"
+   },
+   {
+    "id": "n6",
+    "label": "Do It",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "NO"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "YES"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "NO"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "YES"
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": "NO"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "YES"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 3
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

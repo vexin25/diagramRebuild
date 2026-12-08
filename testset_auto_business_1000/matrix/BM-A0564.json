@@ -1,0 +1,100 @@
+{
+ "figure_id": "BM-A0564",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0564.png",
+ "source": {
+  "course_id": "22620",
+  "split": "train",
+  "slide": "22620_007",
+  "slide_path": "images/final_images/22620_007.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/22620_007_r0.png",
+  "bbox_0_1000": [
+   217,
+   292,
+   892,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Blue Ocean Profit Model"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Sweet Spot Profit Model Nescafe Dolce Gusto"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Luxury Spot (\"Differentiation\") Profit Model Nespresso"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Disruption Spot/Lean (\"Low Cost\") Profit Model NESCAFE"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": ""
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

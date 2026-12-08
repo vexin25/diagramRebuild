@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0534",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0534.png",
+ "source": {
+  "course_id": "5741",
+  "split": "train",
+  "slide": "5741_168",
+  "slide_path": "images/final_images/5741_168.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/5741_168_r1.png",
+  "bbox_0_1000": [
+   683,
+   312,
+   978,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "CUSTOMER SATISFACTION",
+  "center_label": "Network",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Plan"
+   },
+   {
+    "id": "n2",
+    "label": "Deliver"
+   },
+   {
+    "id": "n3",
+    "label": "Build"
+   },
+   {
+    "id": "n4",
+    "label": "Operate"
+   },
+   {
+    "id": "n5",
+    "label": "Maintain"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

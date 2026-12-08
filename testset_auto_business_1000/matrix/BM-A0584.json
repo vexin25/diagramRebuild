@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0584",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0584.png",
+ "source": {
+  "course_id": "24883",
+  "split": "train",
+  "slide": "24883_007",
+  "slide_path": "images/final_images/24883_007.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24883_007_r0.png",
+  "bbox_0_1000": [
+   12,
+   62,
+   986,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Strengths\n• Strength 1\n• Strength 2"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Weaknesses\n• Weakness 1"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Opportunities\n• Opportunity 1\n• Opportunity 2"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Threats\n• Threat 1\n• Threat 2"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "figure_id": "BM-A0091",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0091.png",
+ "source": {
+  "course_id": "24914",
+  "split": "train",
+  "slide": "24914_007",
+  "slide_path": "images/final_images/24914_007.jpg",
+  "crop_path": "crops/business_management/flowchart/24914_007_r0.png",
+  "bbox_0_1000": [
+   48,
+   157,
+   650,
+   742
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Receiving",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Cross-docking",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Shipping",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Information",
+    "shape": "data"
+   },
+   {
+    "id": "n5",
+    "label": "Storage",
+    "shape": "data"
+   },
+   {
+    "id": "n6",
+    "label": "Transfer or putaway",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Inspection",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Order picking or order selection",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Sorting and packing",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

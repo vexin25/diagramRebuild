@@ -1,0 +1,168 @@
+{
+ "figure_id": "BM-A0134",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0134.png",
+ "source": {
+  "course_id": "23402",
+  "split": "train",
+  "slide": "23402_041",
+  "slide_path": "images/final_images/23402_041.jpg",
+  "crop_path": "crops/business_management/flowchart/23402_041_r0.png",
+  "bbox_0_1000": [
+   52,
+   35,
+   946,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "3-ACT BUSINESS MODEL",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "3-ACT BUSINESS MODEL",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "VALUE CREATION MODEL",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "VALUE PROPOSITION MODEL",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "PROFIT MODEL",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Inputs/Partners\nWhat material, information, and capital are needed prior to launching product?\nWhat partners/ alliances are needed?",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Internal Resources\nWho are team members?\nWhat hard assets (equip-ment/infra) will be needed prior to launching product?\nWhat technology is needed?",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Processes/Activities\nWhat are development activities that must be completed prior to launching product/service/tool?",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Product/Value Proposition\nWhat product/service/tool will customer use and/or buy?\nWhy will customer buy product/service/tool?",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Channels & Relationships\nHow will product/service/tool be delivered to customer?\nWhat sort of relationship will business have with customer?\nHow will customer be engaged, acquired, and retained?",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Customer/job-To-Get-Done\nWhat customer will use and/or buy product/service/tool?\nWhat job is customer trying to get done? What are obstacles?\nWhat is customer pain?\nWhat is customer delight?",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Cost (Pain)\nAt what price will customer buy product/service/tool?\nWhat will customer expend in buying product?\nWhat is customer acqu. cost?\nWhat is annual total cost?",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Revenue (Delight)\nHow soon will customer buy?\nHow many and often will customer buy?\nHow will customer pay?\nWhat will be annual total revenue?",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "PROFIT (VALUE)\nWhat will be the annual profit margin?\nWhat will be the annual profit?",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n13",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

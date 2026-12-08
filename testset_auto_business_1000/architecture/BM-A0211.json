@@ -1,0 +1,192 @@
+{
+ "figure_id": "BM-A0211",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0211.png",
+ "source": {
+  "course_id": "12364",
+  "split": "train",
+  "slide": "12364_006",
+  "slide_path": "images/final_images/12364_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/12364_006_r0.png",
+  "bbox_0_1000": [
+   108,
+   285,
+   905,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "MDS-MPL End-to-End Content Services Platform",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Print Manufacturing",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Website Services",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Creative Services",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Premedia & New Media",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Application & Solution Development",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Integrating System & Process",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Cost Containment",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Print Services",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Website Services",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Creative Services",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Content Production",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Process Outsourcing",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Custom Development",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Integration Services",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "MDS-MPL End-to-End Content Services Platform",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

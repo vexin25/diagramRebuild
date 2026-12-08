@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0131",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0131.png",
+ "source": {
+  "course_id": "21717",
+  "split": "train",
+  "slide": "21717_043",
+  "slide_path": "images/final_images/21717_043.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/21717_043_r1.png",
+  "bbox_0_1000": [
+   100,
+   500,
+   910,
+   860
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "query",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Page Categories",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Page Content",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "67 kdd-categories",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "synonym-based classifier"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "statistical classifiers"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0491",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0491.png",
+ "source": {
+  "course_id": "1549",
+  "split": "train",
+  "slide": "1549_029",
+  "slide_path": "images/final_images/1549_029.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/1549_029_r0.png",
+  "bbox_0_1000": [
+   52,
+   230,
+   425,
+   768
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Vison"
+   },
+   {
+    "id": "n2",
+    "label": "Team"
+   },
+   {
+    "id": "n3",
+    "label": "Product"
+   },
+   {
+    "id": "n4",
+    "label": "Market"
+   },
+   {
+    "id": "n5",
+    "label": "Business"
+   },
+   {
+    "id": "n6",
+    "label": "Culture"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

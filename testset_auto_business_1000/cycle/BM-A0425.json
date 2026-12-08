@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0425",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0425.png",
+ "source": {
+  "course_id": "14246",
+  "split": "train",
+  "slide": "14246_010",
+  "slide_path": "images/final_images/14246_010.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/14246_010_r2.png",
+  "bbox_0_1000": [
+   525,
+   273,
+   915,
+   798
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Brand Effect",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Lift against target"
+   },
+   {
+    "id": "n2",
+    "label": "Equity Impact"
+   },
+   {
+    "id": "n3",
+    "label": "TV"
+   },
+   {
+    "id": "n4",
+    "label": "Creative Strengths"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

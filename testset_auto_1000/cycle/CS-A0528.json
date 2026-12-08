@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0528",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0528.png",
+ "source": {
+  "course_id": "24467",
+  "split": "train",
+  "slide": "24467_030",
+  "slide_path": "images/final_images/24467_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/24467_030_r0.png",
+  "bbox_0_1000": [
+   52,
+   105,
+   930,
+   575
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Smart Economy"
+   },
+   {
+    "id": "n2",
+    "label": "Smart Mobility"
+   },
+   {
+    "id": "n3",
+    "label": "Smart Environment"
+   },
+   {
+    "id": "n4",
+    "label": "Smart People"
+   },
+   {
+    "id": "n5",
+    "label": "Smart Living"
+   },
+   {
+    "id": "n6",
+    "label": "Smart Governance"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0002",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0002.png",
+ "source": {
+  "course_id": "1138",
+  "split": "train",
+  "slide": "1138_066",
+  "slide_path": "images/final_images/1138_066.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/1138_066_r0.png",
+  "bbox_0_1000": [
+   198,
+   131,
+   700,
+   626
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "working hours per week",
+    "shape": "decision"
+   },
+   {
+    "id": "n2",
+    "label": "1 bad\n1 good",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "health plan contribution",
+    "shape": "decision"
+   },
+   {
+    "id": "n4",
+    "label": "4 bad\n2 good",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "1 bad\n1 good",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "4 bad\n2 good",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "<= 36"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "> 36"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "none"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "half"
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": "full"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 2
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

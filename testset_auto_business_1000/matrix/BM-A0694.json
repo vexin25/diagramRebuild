@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0694",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0694.png",
+ "source": {
+  "course_id": "22768",
+  "split": "train",
+  "slide": "22768_004",
+  "slide_path": "images/final_images/22768_004.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/22768_004_r0.png",
+  "bbox_0_1000": [
+   48,
+   235,
+   950,
+   935
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Core Targets\n• Young Adults / Older Teens\n• Experienced Gamers\n• Male"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Secondary Targets\n• Younger Market\n• Family\n• Movie Fans (Blu-ray)"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Satellite Targets\n• Females"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Purchasing Advisors\n• Games, Software\n• Graphics and high quality gaming\n• Blogs, Reviews, Articles"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

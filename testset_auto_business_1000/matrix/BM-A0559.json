@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0559",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0559.png",
+ "source": {
+  "course_id": "14064",
+  "split": "train",
+  "slide": "14064_035",
+  "slide_path": "images/final_images/14064_035.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/14064_035_r0.png",
+  "bbox_0_1000": [
+   130,
+   283,
+   893,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Factory",
+   "high": "Support"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Strategic\nService oriented\nCosts important but\nsecondary to delivery"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "High potential\nInnovative\nGive it a try\nBe prepared to cut"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "High quality\nReliable\nDisciplined operation\nTightly managed\nFactory"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Get the job done\nReliable\nMinimise cost\nSupport"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

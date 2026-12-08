@@ -1,0 +1,177 @@
+{
+ "figure_id": "BM-A0952",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0952.png",
+ "source": {
+  "course_id": "13801",
+  "split": "train",
+  "slide": "13801_012",
+  "slide_path": "images/final_images/13801_012.jpg",
+  "crop_path": "crops/business_management/line_chart/13801_012_r0.png",
+  "bbox_0_1000": [
+   18,
+   262,
+   943,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "20 15 10 5 0"
+  },
+  "series": [
+   {
+    "name": "blue",
+    "points": [
+     {
+      "x": "0",
+      "y": 3.5
+     },
+     {
+      "x": "1",
+      "y": 5.5
+     },
+     {
+      "x": "2",
+      "y": 6.0
+     },
+     {
+      "x": "3",
+      "y": 6.0
+     },
+     {
+      "x": "4",
+      "y": 7.0
+     },
+     {
+      "x": "5",
+      "y": 9.0
+     },
+     {
+      "x": "6",
+      "y": 8.5
+     },
+     {
+      "x": "7",
+      "y": 9.5
+     },
+     {
+      "x": "8",
+      "y": 10.5
+     },
+     {
+      "x": "9",
+      "y": 12.0
+     },
+     {
+      "x": "10",
+      "y": 13.5
+     },
+     {
+      "x": "11",
+      "y": 15.0
+     },
+     {
+      "x": "12",
+      "y": 16.0
+     },
+     {
+      "x": "13",
+      "y": 17.0
+     },
+     {
+      "x": "14",
+      "y": 18.0
+     },
+     {
+      "x": "15",
+      "y": 19.0
+     }
+    ]
+   },
+   {
+    "name": "red",
+    "points": [
+     {
+      "x": "0",
+      "y": 1.5
+     },
+     {
+      "x": "1",
+      "y": 1.5
+     },
+     {
+      "x": "2",
+      "y": 1.5
+     },
+     {
+      "x": "3",
+      "y": 1.5
+     },
+     {
+      "x": "4",
+      "y": 1.5
+     },
+     {
+      "x": "5",
+      "y": 1.5
+     },
+     {
+      "x": "6",
+      "y": 1.0
+     },
+     {
+      "x": "7",
+      "y": 1.0
+     },
+     {
+      "x": "8",
+      "y": 1.0
+     },
+     {
+      "x": "9",
+      "y": 1.0
+     },
+     {
+      "x": "10",
+      "y": 1.0
+     },
+     {
+      "x": "11",
+      "y": 1.0
+     },
+     {
+      "x": "12",
+      "y": 1.0
+     },
+     {
+      "x": "13",
+      "y": 1.0
+     },
+     {
+      "x": "14",
+      "y": 1.0
+     },
+     {
+      "x": "15",
+      "y": 1.5
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

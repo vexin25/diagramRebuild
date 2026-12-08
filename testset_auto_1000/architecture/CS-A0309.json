@@ -1,0 +1,95 @@
+{
+ "figure_id": "CS-A0309",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0309.png",
+ "source": {
+  "course_id": "16356",
+  "split": "train",
+  "slide": "16356_010",
+  "slide_path": "images/final_images/16356_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/16356_010_r0.png",
+  "bbox_0_1000": [
+   122,
+   217,
+   895,
+   726
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Oracle VM Server Pool",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Oracle VM Servers",
+    "parent": "n1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n3",
+    "label": "Oracle VM Manager",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Physical Server: \n- Enterprise Linux\n- Windows",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "VM\nORACLE\nVM",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "VM",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "VM",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "VM",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "VM",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "NAS, SAN, iSCSI",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "Conversion to Oracle VM",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

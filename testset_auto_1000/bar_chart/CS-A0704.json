@@ -1,0 +1,163 @@
+{
+ "figure_id": "CS-A0704",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0704.png",
+ "source": {
+  "course_id": "9254",
+  "split": "train",
+  "slide": "9254_009",
+  "slide_path": "images/final_images/9254_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/9254_009_r0.png",
+  "bbox_0_1000": [
+   228,
+   348,
+   765,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "1995",
+   "1996",
+   "1997",
+   "1998",
+   "1999",
+   "2000",
+   "2001",
+   "2002",
+   "2003",
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2010"
+  ],
+  "series": [
+   {
+    "name": "Desktops",
+    "values": [
+     50,
+     60,
+     70,
+     80,
+     100,
+     110,
+     105,
+     105,
+     115,
+     130,
+     145,
+     145,
+     155,
+     150,
+     135,
+     145
+    ]
+   },
+   {
+    "name": "Notebooks",
+    "values": [
+     10,
+     10,
+     10,
+     15,
+     15,
+     25,
+     25,
+     25,
+     35,
+     30,
+     60,
+     110,
+     110,
+     120,
+     160,
+     170
+    ]
+   },
+   {
+    "name": "Netbooks",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     15,
+     25,
+     30
+    ]
+   },
+   {
+    "name": "Tablets",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     15
+    ]
+   },
+   {
+    "name": "Smartphones",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     10,
+     25,
+     50,
+     80,
+     120,
+     170,
+     180,
+     300
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

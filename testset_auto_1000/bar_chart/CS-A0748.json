@@ -1,0 +1,152 @@
+{
+ "figure_id": "CS-A0748",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0748.png",
+ "source": {
+  "course_id": "9410",
+  "split": "train",
+  "slide": "9410_032",
+  "slide_path": "images/final_images/9410_032.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/9410_032_r0.png",
+  "bbox_0_1000": [
+   97,
+   222,
+   478,
+   561
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Argentina",
+   "Australia",
+   "Bosnia-Herzegovina",
+   "Brazil",
+   "Canada",
+   "China",
+   "Hong Kong",
+   "Korea",
+   "Lebanon",
+   "Malaysia",
+   "New Zealand",
+   "Norway",
+   "Russian Federation",
+   "Saudi Arabia",
+   "Serbia",
+   "South Africa",
+   "Taiwan",
+   "USA"
+  ],
+  "series": [
+   {
+    "name": ">= 40 Gb/s, < 100 Gb/s",
+    "values": [
+     2,
+     4,
+     null,
+     null,
+     null,
+     null,
+     null,
+     4,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": ">= 10 Gb/s, < 40 Gb/s",
+    "values": [
+     null,
+     null,
+     null,
+     3,
+     3,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     3,
+     3,
+     3,
+     3,
+     3,
+     null
+    ]
+   },
+   {
+    "name": ">= 1 Gb/s, < 10 Gb/s",
+    "values": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     null
+    ]
+   },
+   {
+    "name": "< 1 Gb/s",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

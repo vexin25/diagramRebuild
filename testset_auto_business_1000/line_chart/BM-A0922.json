@@ -1,0 +1,102 @@
+{
+ "figure_id": "BM-A0922",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0922.png",
+ "source": {
+  "course_id": "25249",
+  "split": "val",
+  "slide": "25249_033",
+  "slide_path": "images/final_images/25249_033.jpg",
+  "crop_path": "crops/business_management/line_chart/25249_033_r0.png",
+  "bbox_0_1000": [
+   42,
+   342,
+   715,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Releases",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Days",
+   "unit": "Days"
+  },
+  "series": [
+   {
+    "name": "Series 1",
+    "points": [
+     {
+      "x": "12A",
+      "y": 47
+     },
+     {
+      "x": "13A",
+      "y": 48
+     },
+     {
+      "x": "13AFD1",
+      "y": 49
+     },
+     {
+      "x": "13AFD1 MP",
+      "y": 51
+     }
+    ]
+   },
+   {
+    "name": "Series 2",
+    "points": [
+     {
+      "x": "12A",
+      "y": 43
+     },
+     {
+      "x": "13A",
+      "y": 36
+     },
+     {
+      "x": "13AFD1",
+      "y": 33
+     },
+     {
+      "x": "13AFD1 MP",
+      "y": 30
+     }
+    ]
+   },
+   {
+    "name": "Series 3",
+    "points": [
+     {
+      "x": "12A",
+      "y": 51
+     },
+     {
+      "x": "13A",
+      "y": 31
+     },
+     {
+      "x": "13AFD1",
+      "y": 28
+     },
+     {
+      "x": "13AFD1 MP",
+      "y": 25
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

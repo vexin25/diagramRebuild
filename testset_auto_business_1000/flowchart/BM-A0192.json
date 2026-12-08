@@ -1,0 +1,83 @@
+{
+ "figure_id": "BM-A0192",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0192.png",
+ "source": {
+  "course_id": "1816",
+  "split": "train",
+  "slide": "1816_003",
+  "slide_path": "images/final_images/1816_003.jpg",
+  "crop_path": "crops/business_management/flowchart/1816_003_r0.png",
+  "bbox_0_1000": [
+   33,
+   368,
+   960,
+   785
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "MANUFACTURER\n40%",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "WHOLESALER\n30%",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "RETAILER\n30%",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "CONSUMER",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "INDEPENDENT BUSINESS\nOWNERS",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

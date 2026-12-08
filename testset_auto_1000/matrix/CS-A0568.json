@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0568",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0568.png",
+ "source": {
+  "course_id": "4918",
+  "split": "train",
+  "slide": "4918_011",
+  "slide_path": "images/final_images/4918_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/4918_011_r0.png",
+  "bbox_0_1000": [
+   0,
+   0,
+   1000,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Unconcerned users didn't care\nHappy to disclose data to third parties\nLittle bit uncomfortable granting account info to social networks"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Conservatives really care\nDon't want anyone to have anything for any reason"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Fencesitters seemed ambivalent\nDidn't actively like or dislike anything\nUser fatigue?"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Advanced users are concerned but pragmatic\nOkay giving social networks info\nOkay giving coarse information"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

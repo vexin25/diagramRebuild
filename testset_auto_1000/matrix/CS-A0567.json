@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0567",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0567.png",
+ "source": {
+  "course_id": "16920",
+  "split": "train",
+  "slide": "16920_018",
+  "slide_path": "images/final_images/16920_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/16920_018_r0.png",
+  "bbox_0_1000": [
+   85,
+   241,
+   592,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Strategy",
+   "low": "Weak",
+   "high": "Strong"
+  },
+  "y_axis": {
+   "label": "Current offering",
+   "low": "Weak",
+   "high": "Strong"
+  },
+  "row_labels": [
+   "Strong",
+   "Weak"
+  ],
+  "col_labels": [
+   "Weak",
+   "Strong"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Risky Bets Contenders"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Strong Performers Leaders MapR Technologies Hortonworks Cloudera IBM AWS Teradata Pivotal Software Intel 3 Microsoft"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Market presence"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

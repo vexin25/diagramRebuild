@@ -1,0 +1,92 @@
+{
+ "figure_id": "CS-A0292",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0292.png",
+ "source": {
+  "course_id": "1975",
+  "split": "train",
+  "slide": "1975_028",
+  "slide_path": "images/final_images/1975_028.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/1975_028_r0.png",
+  "bbox_0_1000": [
+   25,
+   127,
+   990,
+   638
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Utility local Area Network",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Neighborhood Area network (NAN)",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Home Area Network (HAN)",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Utility local Area Network",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Substation Network",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Neighborhood Area network (NAN)",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Field Area Network (FAN)",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Distribution substation network",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Home Area Network (HAN)",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Business Area Network (BAN)",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Industrial Area Network (IAN)",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Renewable Microgrid",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0113",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0113.png",
+ "source": {
+  "course_id": "4369",
+  "split": "train",
+  "slide": "4369_059",
+  "slide_path": "images/final_images/4369_059.jpg",
+  "crop_path": "crops/business_management/flowchart/4369_059_r0.png",
+  "bbox_0_1000": [
+   68,
+   265,
+   920,
+   855
+  ]
+ },
+ "typeir": {
+  "title": "OPERATING MODEL",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Suppliers/Input (Key Partners)",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Processing (Key Activities)",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Output (Product/Service)",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Customer/Client (Goal/Constraints)",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Resources (Key Resources)",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Retailers (Channels/Rel.)",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Supplier/ Input",
+    "shape": "data"
+   },
+   {
+    "id": "n8",
+    "label": "Customer",
+    "shape": "data"
+   },
+   {
+    "id": "n9",
+    "label": "PROFIT MODEL (VALUE/Margin)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "Processing"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "Cost Model (Pain)"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

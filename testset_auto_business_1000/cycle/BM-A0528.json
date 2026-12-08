@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0528",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0528.png",
+ "source": {
+  "course_id": "19315",
+  "split": "train",
+  "slide": "19315_006",
+  "slide_path": "images/final_images/19315_006.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/19315_006_r1.png",
+  "bbox_0_1000": [
+   550,
+   500,
+   900,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Manufacturers talking to the product about the customer",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": ""
+   },
+   {
+    "id": "n2",
+    "label": ""
+   },
+   {
+    "id": "n3",
+    "label": ""
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

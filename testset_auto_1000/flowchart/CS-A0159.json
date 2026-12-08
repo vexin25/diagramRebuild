@@ -1,0 +1,63 @@
+{
+ "figure_id": "CS-A0159",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0159.png",
+ "source": {
+  "course_id": "8627",
+  "split": "train",
+  "slide": "8627_033",
+  "slide_path": "images/final_images/8627_033.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/8627_033_r0.png",
+  "bbox_0_1000": [
+   20,
+   50,
+   935,
+   560
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Portal",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "WISB\n(what it should be)\n{A, x, A->x, ...}",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "WIRI\n(what it really is)\n{A1, ...}",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Controller",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "3. Update catalog"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "4. Generate new blueprint for A"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0501",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0501.png",
+ "source": {
+  "course_id": "11715",
+  "split": "train",
+  "slide": "11715_012",
+  "slide_path": "images/final_images/11715_012.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11715_012_r0.png",
+  "bbox_0_1000": [
+   575,
+   248,
+   910,
+   706
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Establishing the ISMS (Plan)"
+   },
+   {
+    "id": "n2",
+    "label": "Implementing and operating the ISMS (Do)"
+   },
+   {
+    "id": "n3",
+    "label": "Monitoring and reviewing the ISMS (Check)"
+   },
+   {
+    "id": "n4",
+    "label": "Maintaining and improving the ISMS (Act)"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

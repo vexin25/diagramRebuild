@@ -1,0 +1,186 @@
+{
+ "figure_id": "BM-A0311",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0311.png",
+ "source": {
+  "course_id": "11262",
+  "split": "train",
+  "slide": "11262_020",
+  "slide_path": "images/final_images/11262_020.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11262_020_r2.png",
+  "bbox_0_1000": [
+   10,
+   451,
+   991,
+   982
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "All Data",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Real-time Data Processing & Analytics",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Information Integration & Governance",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "New/Enhanced Applications",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Systems Security Storage",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Transaction and application data",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Machine, sensor data",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Enterprise content",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Image, geospatial, video",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Social data",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Third-party data",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Operational data",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Landing, Exploration and Archive data",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Deep Analytics data",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "EDW and data mart",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "What is happening? Discovery and exploration",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "What action should I take? Decision management",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "What did I learn? What's new? Cognitive",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Why did it happen? Reporting and analysis",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "What could happen? Predictive analytics and modeling",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Customer experience",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "New business models",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "Financial performance",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "Risk, fraud",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "Operations,",
+    "group": "g4"
+   },
+   {
+    "id": "n21",
+    "label": "Improve IT economics",
+    "group": "g4"
+   },
+   {
+    "id": "n22",
+    "label": "On premise, in the cloud, as a service",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

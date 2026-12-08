@@ -1,0 +1,84 @@
+{
+ "figure_id": "BM-A0274",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0274.png",
+ "source": {
+  "course_id": "20826",
+  "split": "train",
+  "slide": "20826_088",
+  "slide_path": "images/final_images/20826_088.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/20826_088_r0.png",
+  "bbox_0_1000": [
+   55,
+   348,
+   532,
+   795
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Software Systems",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "Your Visitors",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "SEO'd Website",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Your Content",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "SocMed Marketing Tools",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "SEO/ PPC Tools",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "CRM",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "Marketing Automation Software",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "Reputation/Visitor/Prospect/Client Database",
+    "group": "n1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

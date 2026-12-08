@@ -1,0 +1,96 @@
+{
+ "figure_id": "BM-A0970",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0970.png",
+ "source": {
+  "course_id": "439",
+  "split": "train",
+  "slide": "439_046",
+  "slide_path": "images/final_images/439_046.jpg",
+  "crop_path": "crops/business_management/line_chart/439_046_r0.png",
+  "bbox_0_1000": [
+   248,
+   248,
+   908,
+   428
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "GMT",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "00:00",
+      "y": 0.45
+     },
+     {
+      "x": "02:00",
+      "y": 0.75
+     },
+     {
+      "x": "04:00",
+      "y": 0.78
+     },
+     {
+      "x": "06:00",
+      "y": 0.65
+     },
+     {
+      "x": "08:00",
+      "y": 0.55
+     },
+     {
+      "x": "10:00",
+      "y": 0.5
+     },
+     {
+      "x": "12:00",
+      "y": 0.6
+     },
+     {
+      "x": "14:00",
+      "y": 0.2
+     },
+     {
+      "x": "16:00",
+      "y": 0.18
+     },
+     {
+      "x": "18:00",
+      "y": 0.2
+     },
+     {
+      "x": "20:00",
+      "y": 0.22
+     },
+     {
+      "x": "22:00",
+      "y": 0.3
+     },
+     {
+      "x": "24:00",
+      "y": 0.4
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0602",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0602.png",
+ "source": {
+  "course_id": "10194",
+  "split": "train",
+  "slide": "10194_004",
+  "slide_path": "images/final_images/10194_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/10194_004_r0.png",
+  "bbox_0_1000": [
+   608,
+   275,
+   985,
+   890
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Needs Fixes",
+   "high": "Working Fine"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Room for Improvement",
+   "high": "Good Quality"
+  },
+  "row_labels": [
+   "Good Quality",
+   "Room for Improvement"
+  ],
+  "col_labels": [
+   "Needs Fixes",
+   "Working Fine"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Code Quality & Performance\nAsset Management\nSecurity"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Content Management\nDevice & Browser Support"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Usability\nSearch Engine Optimisation"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Following Standards & Best Practices\nMulti-language Support"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

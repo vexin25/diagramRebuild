@@ -1,0 +1,137 @@
+{
+ "figure_id": "BM-A0990",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0990.png",
+ "source": {
+  "course_id": "828",
+  "split": "val",
+  "slide": "828_031",
+  "slide_path": "images/final_images/828_031.jpg",
+  "crop_path": "crops/business_management/line_chart/828_031_r0.png",
+  "bbox_0_1000": [
+   122,
+   271,
+   876,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "$, %"
+  },
+  "series": [
+   {
+    "name": "Series 1",
+    "points": [
+     {
+      "x": "2012 1Q",
+      "y": 0.69
+     },
+     {
+      "x": "2012 2Q",
+      "y": 0.7
+     },
+     {
+      "x": "2012 3Q",
+      "y": 0.66
+     },
+     {
+      "x": "2012 4Q",
+      "y": 0.69
+     },
+     {
+      "x": "2013 1Q",
+      "y": 0.69
+     },
+     {
+      "x": "2013 2Q",
+      "y": 0.7
+     },
+     {
+      "x": "2013 3Q",
+      "y": 0.72
+     },
+     {
+      "x": "2013 4Q",
+      "y": 0.74
+     },
+     {
+      "x": "2014 1Q",
+      "y": 0.72
+     },
+     {
+      "x": "2014 2Q",
+      "y": 0.73
+     },
+     {
+      "x": "2014 3Q",
+      "y": 0.71
+     }
+    ]
+   },
+   {
+    "name": "Series 2",
+    "points": [
+     {
+      "x": "2012 1Q",
+      "y": 0.68
+     },
+     {
+      "x": "2012 2Q",
+      "y": 0.65
+     },
+     {
+      "x": "2012 3Q",
+      "y": 0.66
+     },
+     {
+      "x": "2012 4Q",
+      "y": 0.71
+     },
+     {
+      "x": "2013 1Q",
+      "y": 0.69
+     },
+     {
+      "x": "2013 2Q",
+      "y": 0.65
+     },
+     {
+      "x": "2013 3Q",
+      "y": 0.64
+     },
+     {
+      "x": "2013 4Q",
+      "y": 0.67
+     },
+     {
+      "x": "2014 1Q",
+      "y": 0.62
+     },
+     {
+      "x": "2014 2Q",
+      "y": 0.64
+     },
+     {
+      "x": "2014 3Q",
+      "y": 0.66
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "figure_id": "BM-A0585",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0585.png",
+ "source": {
+  "course_id": "6713",
+  "split": "train",
+  "slide": "6713_455",
+  "slide_path": "images/final_images/6713_455.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/6713_455_r0.png",
+  "bbox_0_1000": [
+   316,
+   285,
+   720,
+   768
+  ]
+ },
+ "typeir": {
+  "title": "Quantitative Risk Analysis Matrix",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "Consequences",
+   "low": "Insignificant",
+   "high": "Severe"
+  },
+  "y_axis": {
+   "label": "Likelihood",
+   "low": "Rare",
+   "high": "Almost certain"
+  },
+  "row_labels": [
+   "Almost certain",
+   "Likely",
+   "Possible",
+   "Unlikely",
+   "Rare"
+  ],
+  "col_labels": [
+   "Insignificant",
+   "Minor",
+   "Moderate",
+   "Major",
+   "Severe"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "M"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "H"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "H"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "E"
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "E"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "M"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "M"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "H"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "H"
+   },
+   {
+    "row": 1,
+    "col": 4,
+    "text": "E"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "L"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "M"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "M"
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "H"
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "E"
+   },
+   {
+    "row": 3,
+    "col": 0,
+    "text": "L"
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "M"
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "M"
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "M"
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "H"
+   },
+   {
+    "row": 4,
+    "col": 0,
+    "text": "L"
+   },
+   {
+    "row": 4,
+    "col": 1,
+    "text": "L"
+   },
+   {
+    "row": 4,
+    "col": 2,
+    "text": "M"
+   },
+   {
+    "row": 4,
+    "col": 3,
+    "text": "M"
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": "H"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   5,
+   5
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "figure_id": "CS-A0344",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0344.png",
+ "source": {
+  "course_id": "7129",
+  "split": "train",
+  "slide": "7129_069",
+  "slide_path": "images/final_images/7129_069.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7129_069_r0.png",
+  "bbox_0_1000": [
+   102,
+   120,
+   898,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "Data Warehouse Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Applications",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Data Marts",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Raw Detailed Data",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "App",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "App",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "App",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "App",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Operational Reports (per App)",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Integration & Transformation",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Reference Data",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Historical Reference Data",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "DM",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "DM",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "DM",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "DW",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Op DM",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "ODS",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Operational Reports (Integrated)",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Analysis*",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "Exploratory Analysis*",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Operational Analysis",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

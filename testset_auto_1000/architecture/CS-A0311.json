@@ -1,0 +1,157 @@
+{
+ "figure_id": "CS-A0311",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0311.png",
+ "source": {
+  "course_id": "6029",
+  "split": "train",
+  "slide": "6029_007",
+  "slide_path": "images/final_images/6029_007.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6029_007_r0.png",
+  "bbox_0_1000": [
+   38,
+   168,
+   935,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Dashboard",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Network",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Block Storage",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Compute",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Image",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Object Storage",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Identity",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "Provides UI for",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "Provides UI for",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "Provides UI for",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "label": "Provides UI for",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "Provides UI for",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "Provide network connectivity for",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "Provides volumes for",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "Stores images in",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "Stores disk files in",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "label": "Provides Auth for",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n3",
+    "label": "Provides Auth for",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "label": "Provides Auth for",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "label": "Provides Auth for",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "Provides Auth for",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n1",
+    "label": "Provides Auth for",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -84,7 +84,8 @@ def encode(path, max_side=1024):
 
 def make_model(num_ctx=8192):
     from langchain_ollama import ChatOllama
-    return ChatOllama(model=MODEL, base_url=BASE_URL, temperature=0, format=SCHEMA, reasoning=False, num_ctx=num_ctx)
+    return ChatOllama(model=MODEL, base_url=BASE_URL, temperature=0, format=SCHEMA, reasoning=False, num_ctx=num_ctx,
+                      num_predict=2048)  # cap output: without it a looping generation never ends
 
 
 def analyze(model, path):
@@ -146,4 +147,5 @@ def verify(model_v, img):
 
 def make_verifier(num_ctx=8192):  # same num_ctx as detector, else Ollama reloads the model
     from langchain_ollama import ChatOllama
-    return ChatOllama(model=MODEL, base_url=BASE_URL, temperature=0, format=VERIFY_SCHEMA, reasoning=False, num_ctx=num_ctx)
+    return ChatOllama(model=MODEL, base_url=BASE_URL, temperature=0, format=VERIFY_SCHEMA, reasoning=False, num_ctx=num_ctx,
+                      num_predict=2048)  # cap output: without it a looping generation never ends

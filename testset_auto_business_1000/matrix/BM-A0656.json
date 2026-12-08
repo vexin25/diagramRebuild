@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0656",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0656.png",
+ "source": {
+  "course_id": "3953",
+  "split": "train",
+  "slide": "3953_040",
+  "slide_path": "images/final_images/3953_040.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/3953_040_r0.png",
+  "bbox_0_1000": [
+   288,
+   202,
+   755,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "One-to-One"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Content"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "One-to-Many"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

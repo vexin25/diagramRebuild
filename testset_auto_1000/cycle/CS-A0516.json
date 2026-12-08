@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0516",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0516.png",
+ "source": {
+  "course_id": "11305",
+  "split": "train",
+  "slide": "11305_098",
+  "slide_path": "images/final_images/11305_098.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/11305_098_r1.png",
+  "bbox_0_1000": [
+   590,
+   295,
+   870,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "How Banks (still) make credit decisions",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Credit bureau updates information"
+   },
+   {
+    "id": "n2",
+    "label": "Credit Bureau shares historic information"
+   },
+   {
+    "id": "n3",
+    "label": "Bank makes decision"
+   },
+   {
+    "id": "n4",
+    "label": "Bank reports bad /good (rare) cases to credit bureau"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

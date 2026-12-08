@@ -1,0 +1,121 @@
+{
+ "figure_id": "CS-A0795",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0795.png",
+ "source": {
+  "course_id": "17606",
+  "split": "train",
+  "slide": "17606_117",
+  "slide_path": "images/final_images/17606_117.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/17606_117_r0.png",
+  "bbox_0_1000": [
+   1,
+   272,
+   995,
+   902
+  ]
+ },
+ "typeir": {
+  "title": "Compare Confidence Scores (normalized) by Votes",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "up/downvotes (u, d)",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "score",
+   "unit": ""
+  },
+  "categories": [
+   "(1, 0)",
+   "(10, 5)",
+   "(40, 20)",
+   "(100, 40)",
+   "(300, 120)",
+   "(300, 200)",
+   "(300, 250)",
+   "(300, 300)",
+   "(300, 450)"
+  ],
+  "series": [
+   {
+    "name": "p-n",
+    "values": [
+     0.45,
+     0.47,
+     0.52,
+     0.64,
+     1.0,
+     0.76,
+     0.61,
+     0.45,
+     0.4
+    ]
+   },
+   {
+    "name": "p/T",
+    "values": [
+     1.0,
+     0.67,
+     0.67,
+     0.72,
+     0.72,
+     0.6,
+     0.55,
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "name": "imdb",
+    "values": [
+     0.46,
+     0.5,
+     0.57,
+     0.65,
+     0.69,
+     0.59,
+     0.54,
+     0.49,
+     0.4
+    ]
+   },
+   {
+    "name": "reddit",
+    "values": [
+     0.3,
+     0.72,
+     0.79,
+     0.84,
+     0.85,
+     0.77,
+     0.74,
+     0.71,
+     0.63
+    ]
+   },
+   {
+    "name": "reddit2",
+    "values": [
+     0.27,
+     0.45,
+     0.56,
+     0.65,
+     0.68,
+     0.56,
+     0.52,
+     0.47,
+     0.37
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

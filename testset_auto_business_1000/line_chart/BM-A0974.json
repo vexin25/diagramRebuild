@@ -1,0 +1,96 @@
+{
+ "figure_id": "BM-A0974",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0974.png",
+ "source": {
+  "course_id": "5614",
+  "split": "train",
+  "slide": "5614_018",
+  "slide_path": "images/final_images/5614_018.jpg",
+  "crop_path": "crops/business_management/line_chart/5614_018_r1.png",
+  "bbox_0_1000": [
+   125,
+   540,
+   875,
+   780
+  ]
+ },
+ "typeir": {
+  "title": "Missed Flash",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Missed Flash",
+    "points": [
+     {
+      "x": "Oct 2013",
+      "y": 20
+     },
+     {
+      "x": "Nov 2013",
+      "y": 25
+     },
+     {
+      "x": "Dec 2013",
+      "y": 30
+     },
+     {
+      "x": "Jan 2014",
+      "y": 40
+     },
+     {
+      "x": "Feb 2014",
+      "y": 30
+     },
+     {
+      "x": "Mar 2014",
+      "y": 25
+     },
+     {
+      "x": "Apr 2014",
+      "y": 28
+     },
+     {
+      "x": "May 2014",
+      "y": 40
+     },
+     {
+      "x": "Jun 2014",
+      "y": 35
+     },
+     {
+      "x": "Jul 2014",
+      "y": 60
+     },
+     {
+      "x": "Aug 2014",
+      "y": 45
+     },
+     {
+      "x": "Sep 2014",
+      "y": 45
+     },
+     {
+      "x": "Oct 2014",
+      "y": 50
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

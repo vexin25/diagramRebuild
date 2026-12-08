@@ -1,0 +1,117 @@
+{
+ "figure_id": "BM-A0321",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0321.png",
+ "source": {
+  "course_id": "17656",
+  "split": "train",
+  "slide": "17656_010",
+  "slide_path": "images/final_images/17656_010.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17656_010_r0.png",
+  "bbox_0_1000": [
+   368,
+   142,
+   976,
+   856
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "CLOUD MARKETPLACE CONSUMPTION PORTAL",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SERVICE DELIVERY AND SUPPLY CHAIN MANAGEMENT",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "IT Architect",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "IT Admin",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "IT Executive",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "BU Developer",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Screen",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Compare",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Design",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Order",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Govern",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Manage",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Provider Management",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Marketplace Management",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Billing Management",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "User Management",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "Broker Operations Group",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

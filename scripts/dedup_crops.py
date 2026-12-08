@@ -13,6 +13,7 @@ Output: index/figures_<slug>_dedup.csv
 Representative per group = largest crop area (later build steps of an animation usually contain the most content).
 """
 import argparse, collections, csv, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -21,8 +22,17 @@ MAX_DIST = 15  # of 256 bits
 ADJ_PAGES = 3
 
 
-def dhash(path):
-    im = Image.open(path).convert("L").resize((17, 16), Image.LANCZOS)
+def load(r):
+    """crop file, or (if it was deleted) the same crop cut from the slide in memory"""
+    p = os.path.join(ROOT, r["crop_path"])
+    if os.path.exists(p):
+        return Image.open(p)
+    from vlm_regions import crop
+    return crop(os.path.join(ROOT, r["slide_path"]), [int(r[k]) for k in ["bbox_x1", "bbox_y1", "bbox_x2", "bbox_y2"]])
+
+
+def dhash(im):
+    im = im.convert("L").resize((17, 16), Image.LANCZOS)
     px = list(im.getdata())
     v = 0
     for r in range(16):
@@ -35,9 +45,9 @@ def main(slug):
     src = os.path.join(IDX, f"figures_{slug}_regions.csv")
     rows = [r for r in csv.DictReader(open(src, encoding="utf-8-sig")) if r["status"] == "kept"]
     for i, r in enumerate(rows):
-        p = os.path.join(ROOT, r["crop_path"])
-        r["hash"] = dhash(p)
-        w, h = Image.open(p).size
+        im = load(r)
+        r["hash"] = dhash(im)
+        w, h = im.size
         r["aspect"] = w / h; r["px_area"] = w * h
         if i % 5000 == 0:
             print(f"hashed {i}/{len(rows)}", file=sys.stderr)

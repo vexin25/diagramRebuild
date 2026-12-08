@@ -1,0 +1,431 @@
+{
+ "figure_id": "BM-A0378",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0378.png",
+ "source": {
+  "course_id": "10346",
+  "split": "train",
+  "slide": "10346_008",
+  "slide_path": "images/final_images/10346_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/10346_008_r0.png",
+  "bbox_0_1000": [
+   48,
+   48,
+   952,
+   865
+  ]
+ },
+ "typeir": {
+  "title": "Digital Ocean Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Digital Ocean",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "misc",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "redis",
+    "parent": "g1"
+   },
+   {
+    "id": "g4",
+    "label": "postgres",
+    "parent": "g1"
+   },
+   {
+    "id": "g5",
+    "label": "API Backend",
+    "parent": "g1"
+   },
+   {
+    "id": "g6",
+    "label": "web",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Google Apps",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Google Analytics",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "rollbar",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "MaxMind",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "New Relic",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Stripe",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "BitBucket",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Ruby Workers",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "bq",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "JRuby Workers",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Redis Slave",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "PostgreSQL Replica",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Admin Backend",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Redis",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "postgreSQL",
+    "group": "g4"
+   },
+   {
+    "id": "n16",
+    "label": "API Backend",
+    "group": "g5"
+   },
+   {
+    "id": "n17",
+    "label": "MC*",
+    "group": "g5"
+   },
+   {
+    "id": "n18",
+    "label": "MC*",
+    "group": "g5"
+   },
+   {
+    "id": "n19",
+    "label": "API Backend",
+    "group": "g5"
+   },
+   {
+    "id": "n20",
+    "label": "FrontEnd Webserver",
+    "group": "g6"
+   },
+   {
+    "id": "n21",
+    "label": "API Webserver",
+    "group": "g6"
+   },
+   {
+    "id": "n22",
+    "label": "Admin Webserver",
+    "group": "g6"
+   },
+   {
+    "id": "n23",
+    "label": "Google BigQuery",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "Pivotal Tracker",
+    "group": ""
+   },
+   {
+    "id": "n25",
+    "label": "Wordpress",
+    "group": ""
+   },
+   {
+    "id": "n26",
+    "label": "Mailchimp",
+    "group": ""
+   },
+   {
+    "id": "n27",
+    "label": "Mandrill",
+    "group": ""
+   },
+   {
+    "id": "n28",
+    "label": "Amazon S3 / Glacier",
+    "group": ""
+   },
+   {
+    "id": "n29",
+    "label": "Pingdom",
+    "group": ""
+   },
+   {
+    "id": "n30",
+    "label": "goDaddy",
+    "group": ""
+   },
+   {
+    "id": "n31",
+    "label": "NameCheap",
+    "group": ""
+   },
+   {
+    "id": "n32",
+    "label": "monit",
+    "group": ""
+   },
+   {
+    "id": "n33",
+    "label": "munin",
+    "group": ""
+   },
+   {
+    "id": "n34",
+    "label": "ansible",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n22",
+    "target": "n29",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n34",
+    "target": "n27",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n34",
+    "target": "n28",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

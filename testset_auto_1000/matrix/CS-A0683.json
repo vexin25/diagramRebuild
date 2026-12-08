@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0683",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0683.png",
+ "source": {
+  "course_id": "8407",
+  "split": "train",
+  "slide": "8407_013",
+  "slide_path": "images/final_images/8407_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/8407_013_r1.png",
+  "bbox_0_1000": [
+   538,
+   254,
+   864,
+   650
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Improve",
+   "Reflect"
+  ],
+  "col_labels": [
+   "Experiment",
+   "Trust"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Create new knowledge and skills\n\nImprove\n\n2\n\nExperiment\n\n1\n\nWhat can I learn in my current role?"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "What can I learn from others?\n\nTrust\n\n3\n\nCollaborate\n\n4\n\nWhat can I learn by collaborating with others?"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "What can I learn from my mistakes?\n\nReflect\n\n5\n\nImprove\n\n6\n\nWhat can I learn from my successes?"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "What can I learn from my failures?\n\nDeliver\n\n7\n\nWhat can I learn from my successes?\n\n8\n\nWhat can I learn from my failures?"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

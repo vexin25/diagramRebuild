@@ -1,0 +1,63 @@
+{
+ "figure_id": "BM-A0176",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0176.png",
+ "source": {
+  "course_id": "3251",
+  "split": "train",
+  "slide": "3251_020",
+  "slide_path": "images/final_images/3251_020.jpg",
+  "crop_path": "crops/business_management/flowchart/3251_020_r0.png",
+  "bbox_0_1000": [
+   35,
+   342,
+   908,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Company #1\nJan-Sept 2014",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Exits\nNov. 2014",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Company #2\nJan-June 2015",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "NewCo",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": "Later learned"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

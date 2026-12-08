@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0663",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0663.png",
+ "source": {
+  "course_id": "14096",
+  "split": "train",
+  "slide": "14096_055",
+  "slide_path": "images/final_images/14096_055.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/14096_055_r0.png",
+  "bbox_0_1000": [
+   210,
+   240,
+   820,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Emotional learning",
+   "low": "Intellectual learning",
+   "high": "Emotional learning"
+  },
+  "y_axis": {
+   "label": "High involvement",
+   "low": "",
+   "high": "High involvement"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "II\nLearn\nFeel\nDo"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "I\nFeel\nLearn\nDo"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "III\nDo\nLearn\nFeel"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "IV\nDo\nFeel\nLearn"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

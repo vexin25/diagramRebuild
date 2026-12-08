@@ -1,0 +1,198 @@
+{
+ "figure_id": "BM-A0012",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0012.png",
+ "source": {
+  "course_id": "11392",
+  "split": "train",
+  "slide": "11392_016",
+  "slide_path": "images/final_images/11392_016.jpg",
+  "crop_path": "crops/business_management/flowchart/11392_016_r0.png",
+  "bbox_0_1000": [
+   15,
+   168,
+   985,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "Project Initiation to Monitor & Refine",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Project Initiation",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Assess & Align",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Strategize & Plan",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Implement",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Operationalize",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Extend",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Monitor & Refine",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Meet with Program/Project Manager, and lay out CM Approach for the Program/Project",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Planning for Change",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Information Gathering and Analysis\nStakeholder Analysis/Loss Analysis\nChange Readiness Assessment\nLeadership Alignment\n\nSponsorship Development: Assessment and Road Map\nDetailed Change Planning\nCommunication Plan",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "****Communication Launch",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Managing Change",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Implementation Checklist\nMore Leadership Alignment\nMetrics and measurement\nOrg Impact Analysis: structure, jobs, training, policies",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "****Collect, Analyze and Report on Feedback",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Implementing/ Sustaining Change",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Organizational Alignment Action Plan\nChange Integration Checklist\nTransitioning to the Business",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "****Lessons Learned Assessment",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "figure_id": "CS-A0467",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0467.png",
+ "source": {
+  "course_id": "18786",
+  "split": "train",
+  "slide": "18786_005",
+  "slide_path": "images/final_images/18786_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/18786_005_r0.png",
+  "bbox_0_1000": [
+   398,
+   322,
+   905,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "Agile Development",
+  "center_label": "Agile Development",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Develop Functionality N"
+   },
+   {
+    "id": "n2",
+    "label": "Integrate and Test"
+   },
+   {
+    "id": "n3",
+    "label": "Demo Release"
+   },
+   {
+    "id": "n4",
+    "label": "Client's Feedback"
+   },
+   {
+    "id": "n5",
+    "label": "Make Changes"
+   },
+   {
+    "id": "n6",
+    "label": "System Testing"
+   },
+   {
+    "id": "n7",
+    "label": "All Functionalities Complete?"
+   },
+   {
+    "id": "n8",
+    "label": "Develop Functionality 1"
+   },
+   {
+    "id": "n9",
+    "label": "Integrate and Test"
+   },
+   {
+    "id": "n10",
+    "label": "Develop Functionality 2"
+   },
+   {
+    "id": "n11",
+    "label": "Integrate and Test"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "Yes"
+   },
+   {
+    "source": "n7",
+    "target": "n1",
+    "label": "No"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

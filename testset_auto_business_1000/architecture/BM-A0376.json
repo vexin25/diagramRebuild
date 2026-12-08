@@ -1,0 +1,59 @@
+{
+ "figure_id": "BM-A0376",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0376.png",
+ "source": {
+  "course_id": "21416",
+  "split": "train",
+  "slide": "21416_006",
+  "slide_path": "images/final_images/21416_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21416_006_r0.png",
+  "bbox_0_1000": [
+   48,
+   628,
+   488,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Multiple channels",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Application server farm",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Customer database",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

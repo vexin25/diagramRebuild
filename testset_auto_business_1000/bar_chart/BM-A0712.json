@@ -1,0 +1,57 @@
+{
+ "figure_id": "BM-A0712",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0712.png",
+ "source": {
+  "course_id": "13133",
+  "split": "train",
+  "slide": "13133_002",
+  "slide_path": "images/final_images/13133_002.jpg",
+  "crop_path": "crops/business_management/bar_chart/13133_002_r0.png",
+  "bbox_0_1000": [
+   262,
+   333,
+   915,
+   578
+  ]
+ },
+ "typeir": {
+  "title": "LinkedIn by Education Level",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Some High School",
+   "High School Diploma",
+   "Some College",
+   "Bachelors Degree",
+   "Graduate Degree"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     4,
+     10,
+     34,
+     38,
+     14
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "figure_id": "BM-A0096",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0096.png",
+ "source": {
+  "course_id": "23886",
+  "split": "train",
+  "slide": "23886_024",
+  "slide_path": "images/final_images/23886_024.jpg",
+  "crop_path": "crops/business_management/flowchart/23886_024_r0.png",
+  "bbox_0_1000": [
+   25,
+   285,
+   975,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "Marketing Process Flow",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "PRE-CLICK MARKETING",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Targeted Traffic to Website",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Optimize Traffic Results",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "geotargeting",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "ongoing optimization",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "keywords",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "bid management",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "budget control",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "POST-CLICK MARKETING",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Convert Traffic with Powerful Tools for ROI Visibility",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "call tracking",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "lead capture forms",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "sales tracking",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "DATABASE INTEGRATION",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Add Converted Leads to Database",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "analysis",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "MARKETING DATABASE",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "offline marketing",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n18",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n17",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

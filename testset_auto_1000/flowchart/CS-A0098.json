@@ -1,0 +1,148 @@
+{
+ "figure_id": "CS-A0098",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0098.png",
+ "source": {
+  "course_id": "23767",
+  "split": "train",
+  "slide": "23767_131",
+  "slide_path": "images/final_images/23767_131.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/23767_131_r0.png",
+  "bbox_0_1000": [
+   142,
+   183,
+   872,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Start",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Input coefficients a,b,c",
+    "shape": "decision"
+   },
+   {
+    "id": "n3",
+    "label": "Computes discriminant\nDelta = b * b - 4 * a * c",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Discriminant Sign",
+    "shape": "decision"
+   },
+   {
+    "id": "n5",
+    "label": "Computes roots",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Computes double root",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Computes Complex roots",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "print roots",
+    "shape": "decision"
+   },
+   {
+    "id": "n9",
+    "label": "print root",
+    "shape": "decision"
+   },
+   {
+    "id": "n10",
+    "label": "print roots",
+    "shape": "decision"
+   },
+   {
+    "id": "n11",
+    "label": "End",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "> 0"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "= 0"
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": "< 0"
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 5
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

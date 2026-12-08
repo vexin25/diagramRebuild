@@ -1,0 +1,131 @@
+{
+ "figure_id": "BM-A0359",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0359.png",
+ "source": {
+  "course_id": "21761",
+  "split": "train",
+  "slide": "21761_013",
+  "slide_path": "images/final_images/21761_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21761_013_r5.png",
+  "bbox_0_1000": [
+   385,
+   708,
+   905,
+   911
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Common Integration Standards Escaping the 'spider web (finally)'",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Technology Backplane",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

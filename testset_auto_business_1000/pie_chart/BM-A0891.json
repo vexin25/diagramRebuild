@@ -1,0 +1,62 @@
+{
+ "figure_id": "BM-A0891",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0891.png",
+ "source": {
+  "course_id": "17652",
+  "split": "train",
+  "slide": "17652_009",
+  "slide_path": "images/final_images/17652_009.jpg",
+  "crop_path": "crops/business_management/pie_chart/17652_009_r1.png",
+  "bbox_0_1000": [
+   470,
+   565,
+   878,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "How much are consumers willing to pay for a wireless charger?",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "$30-$40",
+    "value": 21
+   },
+   {
+    "label": "$40-$50",
+    "value": 30
+   },
+   {
+    "label": "$50-$75",
+    "value": 22
+   },
+   {
+    "label": "$75+",
+    "value": 12
+   },
+   {
+    "label": "$10-$20",
+    "value": 6
+   },
+   {
+    "label": "$20-$30",
+    "value": 8
+   },
+   {
+    "label": "$30-$40",
+    "value": 1
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

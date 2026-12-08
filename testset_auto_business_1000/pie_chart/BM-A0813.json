@@ -1,0 +1,46 @@
+{
+ "figure_id": "BM-A0813",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0813.png",
+ "source": {
+  "course_id": "4121",
+  "split": "train",
+  "slide": "4121_024",
+  "slide_path": "images/final_images/4121_024.jpg",
+  "crop_path": "crops/business_management/pie_chart/4121_024_r0.png",
+  "bbox_0_1000": [
+   122,
+   268,
+   473,
+   731
+  ]
+ },
+ "typeir": {
+  "title": "NOT THAT",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "OF TWEETS ARE WORTH READING",
+    "value": 36
+   },
+   {
+    "label": "OF TWEETS ARE JUST OK",
+    "value": 39
+   },
+   {
+    "label": "OF TWEETS ARE NOT WORTH READING",
+    "value": 25
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

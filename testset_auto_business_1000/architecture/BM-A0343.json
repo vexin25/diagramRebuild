@@ -1,0 +1,167 @@
+{
+ "figure_id": "BM-A0343",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0343.png",
+ "source": {
+  "course_id": "19900",
+  "split": "train",
+  "slide": "19900_008",
+  "slide_path": "images/final_images/19900_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/19900_008_r0.png",
+  "bbox_0_1000": [
+   588,
+   345,
+   935,
+   658
+  ]
+ },
+ "typeir": {
+  "title": "Home Area Network",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Home Area Network",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Smart Meter",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Smart Meter Gateway (SMGW)",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Utility Control Center",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Internet Backbone",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Home Area Network",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Ethernet",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "WiFi",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "ZigBee",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Power Line",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "BPL/DSL",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Proprietary",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Short-Range",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Smart Meter",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Smart Meter Gateway (SMGW)",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Homeenergy Gateway",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Collector",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Ethernet",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Consumption Statistics",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Control",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Utility Control Center",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "Internet Backbone",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

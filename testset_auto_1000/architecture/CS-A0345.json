@@ -1,0 +1,185 @@
+{
+ "figure_id": "CS-A0345",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0345.png",
+ "source": {
+  "course_id": "21723",
+  "split": "train",
+  "slide": "21723_028",
+  "slide_path": "images/final_images/21723_028.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/21723_028_r0.png",
+  "bbox_0_1000": [
+   78,
+   248,
+   915,
+   612
+  ]
+ },
+ "typeir": {
+  "title": "Social Data Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "social usage analysis",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "social data",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SOCIAL INTERFACES & APPLICATIONS",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "SEMANTIC SOCIAL NETWORK ANALYSIS",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "SOCIAL TAGGING ANALYSIS",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "SPARQL + EXTENSIONS",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "SOCIAL NETWORK ANALYSIS ONTOLOGY",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "SOCIAL TAGGING ANALYSIS ONTOLOGY",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "DOMAIN ONTOLOGIES",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "FOAF, RELATIONSHIP, SIOC, DC, SKOS, SCOT, DOAP, MOAT",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "RDF/S, OWL",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "WRAPPERS & WEB 2.0 APIS",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "RDFa",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "XML",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "µFORMATS",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "GRDDL",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n10",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

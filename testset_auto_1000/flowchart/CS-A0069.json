@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0069",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0069.png",
+ "source": {
+  "course_id": "3719",
+  "split": "train",
+  "slide": "3719_010",
+  "slide_path": "images/final_images/3719_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/3719_010_r0.png",
+  "bbox_0_1000": [
+   42,
+   107,
+   703,
+   715
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Producer\nDeveloper of open source\nsoftware",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "AppHub.Directory\nOpen interoperability framework:\nTaxonomy for open source assets",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "AppHub.Factory\nPackaging\nversioning\npublishing",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Provider\nIaaS Cloud Provider",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Describe and\nclassify"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "Upload or\nlink"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

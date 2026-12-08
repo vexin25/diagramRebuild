@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0776",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0776.png",
+ "source": {
+  "course_id": "23128",
+  "split": "train",
+  "slide": "23128_010",
+  "slide_path": "images/final_images/23128_010.jpg",
+  "crop_path": "crops/business_management/bar_chart/23128_010_r0.png",
+  "bbox_0_1000": [
+   0,
+   392,
+   998,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Consumer Goods",
+   "Education",
+   "Energy and Utilities",
+   "Entertainment, Media and Publishing",
+   "Financial Services",
+   "Government/Public Sector",
+   "Healthcare Services",
+   "IT and Technology",
+   "Manufacturing",
+   "Professional Services",
+   "Telecommunications/Communications",
+   "Other"
+  ],
+  "series": [
+   {
+    "name": "2011",
+    "values": [
+     18,
+     24,
+     7,
+     38,
+     10,
+     15,
+     14,
+     31,
+     9,
+     20,
+     24,
+     15
+    ]
+   },
+   {
+    "name": "2012",
+    "values": [
+     40,
+     38,
+     28,
+     61,
+     26,
+     25,
+     27,
+     54,
+     19,
+     37,
+     47,
+     26
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0706",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0706.png",
+ "source": {
+  "course_id": "8100",
+  "split": "train",
+  "slide": "8100_007",
+  "slide_path": "images/final_images/8100_007.jpg",
+  "crop_path": "crops/business_management/bar_chart/8100_007_r2.png",
+  "bbox_0_1000": [
+   740,
+   362,
+   955,
+   622
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "YTD 2014",
+   "YTD 2015"
+  ],
+  "series": [
+   {
+    "name": "Series 1",
+    "values": [
+     5624,
+     8916
+    ]
+   },
+   {
+    "name": "Series 2",
+    "values": [
+     8393,
+     4982
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

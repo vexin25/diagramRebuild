@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0076",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0076.png",
+ "source": {
+  "course_id": "25231",
+  "split": "val",
+  "slide": "25231_001",
+  "slide_path": "images/final_images/25231_001.jpg",
+  "crop_path": "crops/business_management/flowchart/25231_001_r0.png",
+  "bbox_0_1000": [
+   125,
+   278,
+   865,
+   581
+  ]
+ },
+ "typeir": {
+  "title": "Traditional Strategic Analysis Process",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Identify Potential Courses of Action",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Gather Data Related to Each Prospective Course of Action",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Analyze the Data",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Select a Specific Course of Action",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Process Goal: Find the One Best Way",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

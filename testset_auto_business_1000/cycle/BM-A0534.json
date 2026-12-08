@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0534",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0534.png",
+ "source": {
+  "course_id": "18284",
+  "split": "train",
+  "slide": "18284_010",
+  "slide_path": "images/final_images/18284_010.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/18284_010_r1.png",
+  "bbox_0_1000": [
+   448,
+   568,
+   700,
+   890
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Agree"
+   },
+   {
+    "id": "n2",
+    "label": "Debate"
+   },
+   {
+    "id": "n3",
+    "label": "Challenge"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

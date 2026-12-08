@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0144",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0144.png",
+ "source": {
+  "course_id": "12377",
+  "split": "train",
+  "slide": "12377_014",
+  "slide_path": "images/final_images/12377_014.jpg",
+  "crop_path": "crops/business_management/flowchart/12377_014_r0.png",
+  "bbox_0_1000": [
+   226,
+   325,
+   852,
+   815
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Customer",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Own sales force",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Outside distributor",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Inside or Outside service specialists",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Supplier",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": "Demand generation"
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": "Physical distribution"
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "condition": "After-sales service"
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

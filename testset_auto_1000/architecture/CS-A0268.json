@@ -1,0 +1,203 @@
+{
+ "figure_id": "CS-A0268",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0268.png",
+ "source": {
+  "course_id": "10057",
+  "split": "train",
+  "slide": "10057_014",
+  "slide_path": "images/final_images/10057_014.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/10057_014_r0.png",
+  "bbox_0_1000": [
+   36,
+   175,
+   940,
+   865
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "3rd Party",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Appliance",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Transactional",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Social Media",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "ETL",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Data Warehouse",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Read",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Reporting Tools",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Data Marts",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Active Data Management",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "DI",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "ETL/ET",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Analysis Data Tables",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Analytics",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

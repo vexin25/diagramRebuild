@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0625",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0625.png",
+ "source": {
+  "course_id": "9474",
+  "split": "train",
+  "slide": "9474_041",
+  "slide_path": "images/final_images/9474_041.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/9474_041_r0.png",
+  "bbox_0_1000": [
+   267,
+   282,
+   767,
+   618
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "High Uncertainty Low Delay"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "PAIN"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Low Uncertainty Low Delay"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Low Uncertainty High Delay"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

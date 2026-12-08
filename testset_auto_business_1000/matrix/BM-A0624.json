@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0624",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0624.png",
+ "source": {
+  "course_id": "4371",
+  "split": "train",
+  "slide": "4371_005",
+  "slide_path": "images/final_images/4371_005.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/4371_005_r1.png",
+  "bbox_0_1000": [
+   520,
+   208,
+   885,
+   708
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "BUSINESS VALUE",
+   "low": "LOW",
+   "high": "HIGH"
+  },
+  "y_axis": {
+   "label": "COST AND RISK",
+   "low": "LOW",
+   "high": "HIGH"
+  },
+  "row_labels": [
+   "HIGH",
+   "LOW"
+  ],
+  "col_labels": [
+   "LOW",
+   "HIGH"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Tolerate"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Innovate or invest"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Eliminate"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Migrate"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

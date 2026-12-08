@@ -1,0 +1,127 @@
+{
+ "figure_id": "BM-A0379",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0379.png",
+ "source": {
+  "course_id": "21433",
+  "split": "train",
+  "slide": "21433_006",
+  "slide_path": "images/final_images/21433_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21433_006_r1.png",
+  "bbox_0_1000": [
+   326,
+   267,
+   978,
+   847
+  ]
+ },
+ "typeir": {
+  "title": "Business Analytics & Optimization Solutions",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Business Analytics & Optimization Solutions",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business Analytics",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Trusted Information Platform",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Workload Optimized Systems & Services",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Financial Services",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Public",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Distribution",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Industrial",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Communications",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Financial Performance Analytics\nHuman Capital Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Cross Industry",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Supply Chain Analytics\nCustomer Relationship Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Business Intelligence",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Advanced Analytics",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Financial Performance\n& Strategy Management",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Analytic Applications",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Information Integration & Master Data Management\nData Warehousing",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Enterprise Content Management",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Data Management",
+    "group": "g3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

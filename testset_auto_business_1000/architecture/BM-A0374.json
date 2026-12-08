@@ -1,0 +1,180 @@
+{
+ "figure_id": "BM-A0374",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0374.png",
+ "source": {
+  "course_id": "24233",
+  "split": "train",
+  "slide": "24233_015",
+  "slide_path": "images/final_images/24233_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/24233_015_r0.png",
+  "bbox_0_1000": [
+   1,
+   142,
+   996,
+   975
+  ]
+ },
+ "typeir": {
+  "title": "SAP Precision Retailing Platform Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "SAP Precision Retailing Platform",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Legacy Systems & New SAP Services",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Marketing Platform",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Real-Time, Personalized Service",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "SAP Precision Retailing Platform",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Cloud Hosted SAP-HANA High Performance, In Memory Data Base",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "CRM",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "ERP",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "BI",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "POS",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "PIM",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Retailers Dashboard",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Inform, Influence & Analyze",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Mobility Services Engine Context Aware, Location Services and Network Analytics (ThinkSmart) (On Premise or Cloud Hosted)",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "MSE",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Cisco Prime Network Control System",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Cisco Wireless LAN Controller",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Cisco Aironet Access Point",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Consumer Personal Shopping Assistant",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "SAP",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "CISCO",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

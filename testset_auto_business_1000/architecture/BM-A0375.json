@@ -1,0 +1,226 @@
+{
+ "figure_id": "BM-A0375",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0375.png",
+ "source": {
+  "course_id": "2618",
+  "split": "train",
+  "slide": "2618_049",
+  "slide_path": "images/final_images/2618_049.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/2618_049_r6.png",
+  "bbox_0_1000": [
+   100,
+   188,
+   700,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "Data Virtualization",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Customers",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "CC",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Distributors",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Departments",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Portals",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Data Sources",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Service Portal",
+    "group": "g5"
+   },
+   {
+    "id": "n2",
+    "label": "Customer support",
+    "group": "g5"
+   },
+   {
+    "id": "n3",
+    "label": "Distributor Portal",
+    "group": "g5"
+   },
+   {
+    "id": "n4",
+    "label": "CRM",
+    "group": "g5"
+   },
+   {
+    "id": "n5",
+    "label": "Marketing Dpt.",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "Sales Dpt.",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Post-Sales Dpt.",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Siebel",
+    "group": "g6"
+   },
+   {
+    "id": "n9",
+    "label": "Single View",
+    "group": "g6"
+   },
+   {
+    "id": "n10",
+    "label": "Remedy",
+    "group": "g6"
+   },
+   {
+    "id": "n11",
+    "label": "Product Catalog",
+    "group": "g6"
+   },
+   {
+    "id": "n12",
+    "label": "Vitria",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "Street Directory",
+    "group": "g6"
+   },
+   {
+    "id": "n14",
+    "label": "Debt Control",
+    "group": "g6"
+   },
+   {
+    "id": "n15",
+    "label": "TV Scheduling",
+    "group": "g6"
+   },
+   {
+    "id": "n16",
+    "label": "DW",
+    "group": "g6"
+   },
+   {
+    "id": "n17",
+    "label": "Data Virtualization",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

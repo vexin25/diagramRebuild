@@ -1,0 +1,136 @@
+{
+ "figure_id": "CS-A0346",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0346.png",
+ "source": {
+  "course_id": "12912",
+  "split": "train",
+  "slide": "12912_051",
+  "slide_path": "images/final_images/12912_051.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12912_051_r0.png",
+  "bbox_0_1000": [
+   61,
+   242,
+   915,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "WSO2 Enterprise Service Bus",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "WSO2 Enterprise Service Bus",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Apache Synapse Runtime",
+    "parent": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "parent": "n1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Management and Configuration GUI",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Transports",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Tasks",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "Commands",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "Event Source",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Sequences",
+    "group": "n2"
+   },
+   {
+    "id": "n10",
+    "label": "Mediators",
+    "group": "n2"
+   },
+   {
+    "id": "n11",
+    "label": "Proxy Services",
+    "group": "n2"
+   },
+   {
+    "id": "n12",
+    "label": "Endpoints",
+    "group": "n2"
+   },
+   {
+    "id": "n13",
+    "label": "QOS",
+    "group": "n3"
+   },
+   {
+    "id": "n14",
+    "label": "RM",
+    "group": "n3"
+   },
+   {
+    "id": "n15",
+    "label": "Security",
+    "group": "n3"
+   },
+   {
+    "id": "n16",
+    "label": "WSO2 Governance Registry Core",
+    "group": "n1"
+   },
+   {
+    "id": "n17",
+    "label": "H2 Database",
+    "group": "n1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

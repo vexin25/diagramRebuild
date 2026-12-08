@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0529",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0529.png",
+ "source": {
+  "course_id": "10259",
+  "split": "train",
+  "slide": "10259_009",
+  "slide_path": "images/final_images/10259_009.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/10259_009_r0.png",
+  "bbox_0_1000": [
+   55,
+   315,
+   945,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "COM Cycle",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Sales Order Processing"
+   },
+   {
+    "id": "n2",
+    "label": "Inventory Sourcing"
+   },
+   {
+    "id": "n3",
+    "label": "Delivery"
+   },
+   {
+    "id": "n4",
+    "label": "Billing"
+   },
+   {
+    "id": "n5",
+    "label": "Payment"
+   },
+   {
+    "id": "n6",
+    "label": "Pre-Sales Activities"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "figure_id": "BM-A0408",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0408.png",
+ "source": {
+  "course_id": "19886",
+  "split": "train",
+  "slide": "19886_009",
+  "slide_path": "images/final_images/19886_009.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/19886_009_r0.png",
+  "bbox_0_1000": [
+   258,
+   150,
+   741,
+   958
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Scripts, Run Books"
+   },
+   {
+    "id": "n2",
+    "label": "Service Request Automation"
+   },
+   {
+    "id": "n3",
+    "label": "Process Automation"
+   },
+   {
+    "id": "n4",
+    "label": "Cloud Automation"
+   },
+   {
+    "id": "n5",
+    "label": "Workload Automation"
+   },
+   {
+    "id": "n6",
+    "label": "Business Process Automation"
+   },
+   {
+    "id": "n7",
+    "label": "Provisioning"
+   },
+   {
+    "id": "n8",
+    "label": "Data Automation"
+   },
+   {
+    "id": "n9",
+    "label": "Event Management"
+   },
+   {
+    "id": "n10",
+    "label": "Security & Compliance"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "figure_id": "BM-A0169",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0169.png",
+ "source": {
+  "course_id": "22720",
+  "split": "train",
+  "slide": "22720_017",
+  "slide_path": "images/final_images/22720_017.jpg",
+  "crop_path": "crops/business_management/flowchart/22720_017_r0.png",
+  "bbox_0_1000": [
+   78,
+   181,
+   915,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "Mine Trucks",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Mine Trucks",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Primary Crusher 90,000 tpd",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Stockpile",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Secondary Crushers (2) 67,000 tpd",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Pebble Crushers (2) 73,000 tpd",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "SAG MILLS (2) 55,000 tpd",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Ball Mills (2) 55,000 tpd",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "CIP",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Leach",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Carbon Stripping",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Gold Electrowinning",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Gold Furnace",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Gold Dore Bars",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "To Market",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Tailing",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "To Grav Circuit",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "To Grav Circuit",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n17",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

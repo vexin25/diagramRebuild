@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0660",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0660.png",
+ "source": {
+  "course_id": "18402",
+  "split": "train",
+  "slide": "18402_017",
+  "slide_path": "images/final_images/18402_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/18402_017_r0.png",
+  "bbox_0_1000": [
+   258,
+   218,
+   803,
+   737
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Manual",
+   "high": "Automated"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Too",
+   "high": "Manual"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Functional Test\nExamples\nStory Tests\nPrototypes\nSimulations\nQ2"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Exploratory Testing\nScenarios\nUsability Testing\nUAT\nAlpha/Beta\nQ3"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Unit Tests\nComponent Test\nQ1"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Q4\nPerformance\n& Load Testing\nSecurity Testing\nReliability Testing\nScalability Testing\n\"ility\" tests"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

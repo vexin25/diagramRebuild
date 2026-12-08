@@ -1,0 +1,67 @@
+{
+ "figure_id": "BM-A0341",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0341.png",
+ "source": {
+  "course_id": "5185",
+  "split": "train",
+  "slide": "5185_003",
+  "slide_path": "images/final_images/5185_003.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5185_003_r0.png",
+  "bbox_0_1000": [
+   42,
+   137,
+   660,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "SaaS - Solve Biz Opportunities",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "PaaS App4Gile",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "IaaS",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Pay as you go",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Cloud of Things (IoT), Pharma Cloud\nCRM ISV, Integration ISV, Vertical ISV, ...\nCLOUD - Ecosystem",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Time2Market\nIndustrialize IT services\nBridge between LOB and IT\nAgile development",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Private / Public / Hybrid\nvCLOUD, AZURE, PCF ...",
+    "group": "g3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

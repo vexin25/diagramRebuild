@@ -1,0 +1,87 @@
+{
+ "figure_id": "CS-A0738",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0738.png",
+ "source": {
+  "course_id": "11286",
+  "split": "train",
+  "slide": "11286_022",
+  "slide_path": "images/final_images/11286_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/11286_022_r0.png",
+  "bbox_0_1000": [
+   148,
+   32,
+   862,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "Big brands - SMM tools used",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "SocialFlow",
+   "HootSuite",
+   "Sparkcentral.com",
+   "Radiance",
+   "Sprinklr",
+   "Lithium Social Web",
+   "Buffer",
+   "Sprdfast app",
+   "Sprout Social",
+   "dlvr.it",
+   "Adobe Social",
+   "trueAnthem",
+   "SocCoCare (now owned by Fireos)",
+   "Aspect Social",
+   "Conversocial",
+   "Sprdfast",
+   "LiveWorld CRS",
+   "Engager",
+   "Chirpify",
+   "HubSpot"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     14.2,
+     8.2,
+     4.3,
+     4.1,
+     3.8,
+     3.5,
+     3.1,
+     2.9,
+     2.8,
+     1.3,
+     0.9,
+     0.8,
+     0.8,
+     0.8,
+     0.7,
+     0.7,
+     0.6,
+     0.6,
+     0.4,
+     0.3
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

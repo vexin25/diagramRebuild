@@ -1,0 +1,92 @@
+{
+ "figure_id": "BM-A0261",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0261.png",
+ "source": {
+  "course_id": "8033",
+  "split": "train",
+  "slide": "8033_021",
+  "slide_path": "images/final_images/8033_021.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8033_021_r0.png",
+  "bbox_0_1000": [
+   52,
+   221,
+   956,
+   821
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "ITSM & Service Definition",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Integration",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Service Catalog",
+    "group": "n2"
+   },
+   {
+    "id": "n5",
+    "label": "CMDB",
+    "group": "n2"
+   },
+   {
+    "id": "n6",
+    "label": "Service Management",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "Ticketing",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "Automation",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Discovery",
+    "group": "n2"
+   },
+   {
+    "id": "n10",
+    "label": "Monitoring",
+    "group": "n2"
+   },
+   {
+    "id": "n11",
+    "label": "Security",
+    "group": "n2"
+   },
+   {
+    "id": "n12",
+    "label": "Devices",
+    "group": "n2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "figure_id": "CS-A0884",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0884.png",
+ "source": {
+  "course_id": "1935",
+  "split": "train",
+  "slide": "1935_002",
+  "slide_path": "images/final_images/1935_002.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/1935_002_r0.png",
+  "bbox_0_1000": [
+   102,
+   298,
+   478,
+   740
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Government",
+    "value": 6
+   },
+   {
+    "label": "Financial",
+    "value": 45
+   },
+   {
+    "label": "Healthcare & Insurance",
+    "value": 25
+   },
+   {
+    "label": "Retail & Manufacturi...",
+    "value": null
+   },
+   {
+    "label": "Transportation",
+    "value": 8
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 84
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

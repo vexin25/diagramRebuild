@@ -1,0 +1,125 @@
+{
+ "figure_id": "BM-A0339",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0339.png",
+ "source": {
+  "course_id": "87",
+  "split": "test",
+  "slide": "87_025",
+  "slide_path": "images/final_images/87_025.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/87_025_r0.png",
+  "bbox_0_1000": [
+   158,
+   217,
+   882,
+   742
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "RE (Solar panel)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Car",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Air Condition",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Mobile",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Database",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "A P I (Platform)",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Service",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Service",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Service",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

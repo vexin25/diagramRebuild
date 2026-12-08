@@ -1,0 +1,114 @@
+{
+ "figure_id": "BM-A0913",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0913.png",
+ "source": {
+  "course_id": "14830",
+  "split": "train",
+  "slide": "14830_028",
+  "slide_path": "images/final_images/14830_028.jpg",
+  "crop_path": "crops/business_management/line_chart/14830_028_r0.png",
+  "bbox_0_1000": [
+   238,
+   245,
+   975,
+   620
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "Smartphone Owners",
+    "points": [
+     {
+      "x": "Dec-2009",
+      "y": 17.0
+     },
+     {
+      "x": "Mar-2010",
+      "y": 20.0
+     },
+     {
+      "x": "Jun-2010",
+      "y": 22.0
+     },
+     {
+      "x": "Sep-2010",
+      "y": 25.0
+     },
+     {
+      "x": "Dec-2010",
+      "y": 27.0
+     }
+    ]
+   },
+   {
+    "name": "3G/4G Subscribers",
+    "points": [
+     {
+      "x": "Dec-2009",
+      "y": 42.0
+     },
+     {
+      "x": "Mar-2010",
+      "y": 45.0
+     },
+     {
+      "x": "Jun-2010",
+      "y": 47.0
+     },
+     {
+      "x": "Sep-2010",
+      "y": 49.0
+     },
+     {
+      "x": "Dec-2010",
+      "y": 50.4
+     }
+    ]
+   },
+   {
+    "name": "Unlimited Data Plan Subscribers",
+    "points": [
+     {
+      "x": "Dec-2009",
+      "y": 21.0
+     },
+     {
+      "x": "Mar-2010",
+      "y": 24.0
+     },
+     {
+      "x": "Jun-2010",
+      "y": 26.0
+     },
+     {
+      "x": "Sep-2010",
+      "y": 28.0
+     },
+     {
+      "x": "Dec-2010",
+      "y": 28.7
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

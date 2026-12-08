@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0520",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0520.png",
+ "source": {
+  "course_id": "3221",
+  "split": "train",
+  "slide": "3221_011",
+  "slide_path": "images/final_images/3221_011.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/3221_011_r0.png",
+  "bbox_0_1000": [
+   20,
+   0,
+   980,
+   960
+  ]
+ },
+ "typeir": {
+  "title": "TELECOM COST MANAGEMENT",
+  "center_label": "TELECOM COST MANAGEMENT",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Audit & Recovery"
+   },
+   {
+    "id": "n2",
+    "label": "Network Utilization Study"
+   },
+   {
+    "id": "n3",
+    "label": "Financial Management"
+   },
+   {
+    "id": "n4",
+    "label": "Infrastructure Analysis"
+   },
+   {
+    "id": "n5",
+    "label": "Consolidation & Contracts"
+   },
+   {
+    "id": "n6",
+    "label": "Mobile Optimization"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

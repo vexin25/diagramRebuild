@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0097",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0097.png",
+ "source": {
+  "course_id": "5893",
+  "split": "train",
+  "slide": "5893_033",
+  "slide_path": "images/final_images/5893_033.jpg",
+  "crop_path": "crops/business_management/flowchart/5893_033_r0.png",
+  "bbox_0_1000": [
+   19,
+   158,
+   685,
+   735
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "An Internet user",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Visits your site",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Leaves your site",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Later, as they browse the Internet, your ad will display on other sites.",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Your retargeting ad captures their interest.",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "The Internet user then converts into a loyal customer.",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

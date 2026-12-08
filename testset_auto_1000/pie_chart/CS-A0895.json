@@ -1,0 +1,118 @@
+{
+ "figure_id": "CS-A0895",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0895.png",
+ "source": {
+  "course_id": "18454",
+  "split": "train",
+  "slide": "18454_001",
+  "slide_path": "images/final_images/18454_001.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/18454_001_r0.png",
+  "bbox_0_1000": [
+   178,
+   73,
+   810,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "",
+  "slices": [
+   {
+    "label": "2 MILLION Searches",
+    "value": null
+   },
+   {
+    "label": "14 New Songs Added",
+    "value": null
+   },
+   {
+    "label": "70 New Registered DOMAINS",
+    "value": null
+   },
+   {
+    "label": "15 THOUSAND Tracks downloaded from iTunes",
+    "value": null
+   },
+   {
+    "label": "347",
+    "value": null
+   },
+   {
+    "label": "New Blog Posts",
+    "value": null
+   },
+   {
+    "label": "571 New Created",
+    "value": null
+   },
+   {
+    "label": "17 THOUSAND Transactions",
+    "value": null
+   },
+   {
+    "label": "20 THOUSAND New Tumblr Photos",
+    "value": null
+   },
+   {
+    "label": "204 MILLION emails sent EMAIL",
+    "value": null
+   },
+   {
+    "label": "3.600 photos every second",
+    "value": null
+   },
+   {
+    "label": "11 THOUSAND Active Users",
+    "value": null
+   },
+   {
+    "label": "11 THOUSAND Professional searches",
+    "value": null
+   },
+   {
+    "label": "Amazon Sales $83,000",
+    "value": null
+   },
+   {
+    "label": "104 THOUSAND Photos Shared",
+    "value": null
+   },
+   {
+    "label": "278 THOUSAND Tweets",
+    "value": null
+   },
+   {
+    "label": "20 MILLION Photo Views",
+    "value": null
+   },
+   {
+    "label": "1.4 MILLION Minutes Connecting with Each other",
+    "value": null
+   },
+   {
+    "label": "1.8 MILLION likes",
+    "value": null
+   },
+   {
+    "label": "41 THOUSAND posts every second",
+    "value": null
+   },
+   {
+    "label": "72 HOURS of Video uploaded",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

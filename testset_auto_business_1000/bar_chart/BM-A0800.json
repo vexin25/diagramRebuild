@@ -1,0 +1,65 @@
+{
+ "figure_id": "BM-A0800",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0800.png",
+ "source": {
+  "course_id": "21310",
+  "split": "train",
+  "slide": "21310_015",
+  "slide_path": "images/final_images/21310_015.jpg",
+  "crop_path": "crops/business_management/bar_chart/21310_015_r0.png",
+  "bbox_0_1000": [
+   300,
+   342,
+   953,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "IT Spend (US$Billions)",
+   "unit": ""
+  },
+  "categories": [
+   "2009",
+   "2014"
+  ],
+  "series": [
+   {
+    "name": "Traditional IT Products - 5% CAGR",
+    "values": [
+     350,
+     450
+    ]
+   },
+   {
+    "name": "Public IT Cloud Services - 27% CAGR",
+    "values": [
+     20,
+     50
+    ]
+   },
+   {
+    "name": "Private IT Cloud Services (prelim) - 36% CAGR",
+    "values": [
+     15,
+     60
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

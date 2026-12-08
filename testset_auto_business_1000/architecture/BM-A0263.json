@@ -1,0 +1,109 @@
+{
+ "figure_id": "BM-A0263",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0263.png",
+ "source": {
+  "course_id": "15741",
+  "split": "train",
+  "slide": "15741_025",
+  "slide_path": "images/final_images/15741_025.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/15741_025_r0.png",
+  "bbox_0_1000": [
+   15,
+   188,
+   950,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Data Center",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Firewall",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "SaaS Solution A",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "SaaS Solution B",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "SaaS Solution B",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "External Data Center A",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "External Data Center B",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Daily file file exchange",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "Daily file file exchange",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

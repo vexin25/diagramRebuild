@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0422",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0422.png",
+ "source": {
+  "course_id": "24179",
+  "split": "train",
+  "slide": "24179_002",
+  "slide_path": "images/final_images/24179_002.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/24179_002_r0.png",
+  "bbox_0_1000": [
+   152,
+   208,
+   848,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Define"
+   },
+   {
+    "id": "n2",
+    "label": "Build"
+   },
+   {
+    "id": "n3",
+    "label": "Measure"
+   },
+   {
+    "id": "n4",
+    "label": "Analyze"
+   },
+   {
+    "id": "n5",
+    "label": "Improve"
+   },
+   {
+    "id": "n6",
+    "label": "Learn"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

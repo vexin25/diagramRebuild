@@ -1,0 +1,147 @@
+{
+ "figure_id": "BM-A0249",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0249.png",
+ "source": {
+  "course_id": "18957",
+  "split": "train",
+  "slide": "18957_018",
+  "slide_path": "images/final_images/18957_018.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18957_018_r0.png",
+  "bbox_0_1000": [
+   43,
+   270,
+   515,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Warehouse",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "General Ledger",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Loan 1",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Loan 2",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "CRM",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Derivative",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Warehouse",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Warehouse Updates",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Data",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0601",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0601.png",
+ "source": {
+  "course_id": "1508",
+  "split": "train",
+  "slide": "1508_023",
+  "slide_path": "images/final_images/1508_023.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/1508_023_r0.png",
+  "bbox_0_1000": [
+   125,
+   372,
+   762,
+   818
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "High cost",
+   "high": "Low cost"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low differentiation",
+   "high": "High differentiation"
+  },
+  "row_labels": [
+   "High differentiation",
+   "Low differentiation"
+  ],
+  "col_labels": [
+   "High cost",
+   "Low cost"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Build"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Buy"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Lease"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

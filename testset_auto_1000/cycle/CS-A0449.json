@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0449",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0449.png",
+ "source": {
+  "course_id": "3882",
+  "split": "train",
+  "slide": "3882_030",
+  "slide_path": "images/final_images/3882_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/3882_030_r1.png",
+  "bbox_0_1000": [
+   248,
+   438,
+   390,
+   675
+  ]
+ },
+ "typeir": {
+  "title": "V-Shape",
+  "center_label": "V-Shape",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Software"
+   },
+   {
+    "id": "n2",
+    "label": "Designer"
+   },
+   {
+    "id": "n3",
+    "label": "Manufacturing"
+   },
+   {
+    "id": "n4",
+    "label": "Server"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "figure_id": "BM-A0395",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0395.png",
+ "source": {
+  "course_id": "10504",
+  "split": "train",
+  "slide": "10504_016",
+  "slide_path": "images/final_images/10504_016.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/10504_016_r0.png",
+  "bbox_0_1000": [
+   90,
+   240,
+   910,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "Pentalog private Cloud Data Center",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Pentalog private Cloud Data Center",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Client database",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Open Source Database",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Open Source Business Intelligence",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Desktop Computer",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Tablet",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Laptop",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "ETL",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "ETL",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "VPN",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "VPN",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "VPN",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "VPN",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "ETL",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "VPN",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "VPN",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "VPN",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "figure_id": "CS-A0260",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0260.png",
+ "source": {
+  "course_id": "10181",
+  "split": "train",
+  "slide": "10181_010",
+  "slide_path": "images/final_images/10181_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/10181_010_r0.png",
+  "bbox_0_1000": [
+   33,
+   205,
+   968,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "Servers",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Client 1",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Client 2",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Server A",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Browser",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Browser",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "Internet",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Server B",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Bank Server",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "ERP",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "HTTP Server",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "App. Server",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Database Server",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "URL index.html prog1.cgi",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "prog2.class",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "g3",
+    "label": "HTTP TCP/IP",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

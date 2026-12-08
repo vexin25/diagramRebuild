@@ -1,0 +1,107 @@
+{
+ "figure_id": "CS-A0228",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0228.png",
+ "source": {
+  "course_id": "22137",
+  "split": "train",
+  "slide": "22137_003",
+  "slide_path": "images/final_images/22137_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22137_003_r0.png",
+  "bbox_0_1000": [
+   503,
+   182,
+   981,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Virtual Machine",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Virtual Machine",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Virtual Machine",
+    "parent": ""
+   },
+   {
+    "id": "n4",
+    "label": "Virtual Machine",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n5",
+    "label": "Application",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Windows",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Application",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "Linux",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Application",
+    "group": "n3"
+   },
+   {
+    "id": "n10",
+    "label": "Windows",
+    "group": "n3"
+   },
+   {
+    "id": "n11",
+    "label": "Application",
+    "group": "n4"
+   },
+   {
+    "id": "n12",
+    "label": "Linux",
+    "group": "n4"
+   },
+   {
+    "id": "n13",
+    "label": "VMware Server",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Windows or Linux Operating System",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Hardware",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

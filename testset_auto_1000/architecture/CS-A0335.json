@@ -1,0 +1,118 @@
+{
+ "figure_id": "CS-A0335",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0335.png",
+ "source": {
+  "course_id": "12912",
+  "split": "train",
+  "slide": "12912_063",
+  "slide_path": "images/final_images/12912_063.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12912_063_r0.png",
+  "bbox_0_1000": [
+   53,
+   195,
+   965,
+   871
+  ]
+ },
+ "typeir": {
+  "title": "WSO2 ESB",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "WSO2 ESB",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Proxy Service",
+    "parent": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "In Sequence",
+    "parent": "n2"
+   },
+   {
+    "id": "n4",
+    "label": "Out Sequence",
+    "parent": "n2"
+   },
+   {
+    "id": "n5",
+    "label": "Consumer",
+    "parent": ""
+   },
+   {
+    "id": "n6",
+    "label": "Service Provider",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n7",
+    "label": "JMS Client",
+    "group": "n5"
+   },
+   {
+    "id": "n8",
+    "label": "Send Mediator",
+    "group": "n3"
+   },
+   {
+    "id": "n9",
+    "label": "HTTP Endpoint",
+    "group": "n3"
+   },
+   {
+    "id": "n10",
+    "label": "Send Mediator",
+    "group": "n4"
+   },
+   {
+    "id": "n11",
+    "label": "Actual (http) Service",
+    "group": "n6"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

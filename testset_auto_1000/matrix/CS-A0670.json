@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0670",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0670.png",
+ "source": {
+  "course_id": "5797",
+  "split": "train",
+  "slide": "5797_030",
+  "slide_path": "images/final_images/5797_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/5797_030_r0.png",
+  "bbox_0_1000": [
+   355,
+   608,
+   608,
+   822
+  ]
+ },
+ "typeir": {
+  "title": "Spending by Category",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "LEFT",
+   "high": "RIGHT"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "BOTTOM",
+   "high": "TOP"
+  },
+  "row_labels": [
+   "TOP",
+   "BOTTOM"
+  ],
+  "col_labels": [
+   "LEFT",
+   "RIGHT"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Spending by Category"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "TOP"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "LEFT"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "RIGHT"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

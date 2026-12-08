@@ -1,0 +1,207 @@
+{
+ "figure_id": "CS-A0217",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0217.png",
+ "source": {
+  "course_id": "2254",
+  "split": "train",
+  "slide": "2254_009",
+  "slide_path": "images/final_images/2254_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/2254_009_r0.png",
+  "bbox_0_1000": [
+   78,
+   162,
+   692,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Applications & Developer Programs",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Middleware, Runtimes & APIs",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Operating Systems",
+    "parent": ""
+   },
+   {
+    "id": "n4",
+    "label": "Drivers",
+    "parent": ""
+   },
+   {
+    "id": "n5",
+    "label": "Sensors",
+    "parent": "n4"
+   },
+   {
+    "id": "n6",
+    "label": "CPU",
+    "parent": "n4"
+   },
+   {
+    "id": "n7",
+    "label": "Security",
+    "parent": "n4"
+   },
+   {
+    "id": "n8",
+    "label": "GPU",
+    "parent": "n4"
+   },
+   {
+    "id": "n9",
+    "label": "2D Camera",
+    "parent": "n4"
+   },
+   {
+    "id": "n10",
+    "label": "Audio",
+    "parent": "n4"
+   },
+   {
+    "id": "n11",
+    "label": "3D Camera",
+    "parent": "n4"
+   },
+   {
+    "id": "n12",
+    "label": "Comms",
+    "parent": "n4"
+   }
+  ],
+  "components": [
+   {
+    "id": "n13",
+    "label": "ANSYS",
+    "group": "n1"
+   },
+   {
+    "id": "n14",
+    "label": "Baidu",
+    "group": "n1"
+   },
+   {
+    "id": "n15",
+    "label": "chpx",
+    "group": "n1"
+   },
+   {
+    "id": "n16",
+    "label": "cisco",
+    "group": "n1"
+   },
+   {
+    "id": "n17",
+    "label": "NVIDIA",
+    "group": "n1"
+   },
+   {
+    "id": "n18",
+    "label": "Adobe",
+    "group": "n1"
+   },
+   {
+    "id": "n19",
+    "label": "Facebook",
+    "group": "n1"
+   },
+   {
+    "id": "n20",
+    "label": "Intel",
+    "group": "n1"
+   },
+   {
+    "id": "n21",
+    "label": "EA",
+    "group": "n1"
+   },
+   {
+    "id": "n22",
+    "label": "HTML5",
+    "group": "n2"
+   },
+   {
+    "id": "n23",
+    "label": "Java",
+    "group": "n2"
+   },
+   {
+    "id": "n24",
+    "label": "OpenMP",
+    "group": "n2"
+   },
+   {
+    "id": "n25",
+    "label": "OpenGL",
+    "group": "n2"
+   },
+   {
+    "id": "n26",
+    "label": "REALSENSE",
+    "group": "n2"
+   },
+   {
+    "id": "n27",
+    "label": "OpenStack",
+    "group": "n2"
+   },
+   {
+    "id": "n28",
+    "label": "Windows",
+    "group": "n3"
+   },
+   {
+    "id": "n29",
+    "label": "Apple",
+    "group": "n3"
+   },
+   {
+    "id": "n30",
+    "label": "Android",
+    "group": "n3"
+   },
+   {
+    "id": "n31",
+    "label": "Linux",
+    "group": "n3"
+   },
+   {
+    "id": "n32",
+    "label": "yocto project",
+    "group": "n3"
+   },
+   {
+    "id": "n33",
+    "label": "Intel",
+    "group": "n4"
+   },
+   {
+    "id": "n34",
+    "label": "Intel",
+    "group": "n4"
+   },
+   {
+    "id": "n35",
+    "label": "Intel",
+    "group": "n4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "figure_id": "BM-A0367",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0367.png",
+ "source": {
+  "course_id": "5079",
+  "split": "train",
+  "slide": "5079_010",
+  "slide_path": "images/final_images/5079_010.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5079_010_r1.png",
+  "bbox_0_1000": [
+   521,
+   270,
+   946,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "After",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Axonshare",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Shared Drive Interface",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Smart Rules Based Repository",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Web Access",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

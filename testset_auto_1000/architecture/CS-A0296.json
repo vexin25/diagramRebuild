@@ -1,0 +1,204 @@
+{
+ "figure_id": "CS-A0296",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0296.png",
+ "source": {
+  "course_id": "5927",
+  "split": "train",
+  "slide": "5927_026",
+  "slide_path": "images/final_images/5927_026.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5927_026_r0.png",
+  "bbox_0_1000": [
+   162,
+   245,
+   826,
+   836
+  ]
+ },
+ "typeir": {
+  "title": "OSI Model",
+  "groups": [
+   {
+    "id": "transmit_side",
+    "label": "TRANSMIT",
+    "parent": ""
+   },
+   {
+    "id": "receive_side",
+    "label": "RECEIVE",
+    "parent": ""
+   },
+   {
+    "id": "osi_stack",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "user_transmit",
+    "label": "USER",
+    "group": "transmit_side"
+   },
+   {
+    "id": "user_receive",
+    "label": "USER",
+    "group": "receive_side"
+   },
+   {
+    "id": "data_transmit",
+    "label": "DATA",
+    "group": "transmit_side"
+   },
+   {
+    "id": "data_receive",
+    "label": "DATA",
+    "group": "receive_side"
+   },
+   {
+    "id": "layer_app",
+    "label": "Application layer",
+    "group": "osi_stack"
+   },
+   {
+    "id": "layer_pres",
+    "label": "Presentation layer",
+    "group": "osi_stack"
+   },
+   {
+    "id": "layer_sess",
+    "label": "Session layer",
+    "group": "osi_stack"
+   },
+   {
+    "id": "layer_trans",
+    "label": "Transport layer",
+    "group": "osi_stack"
+   },
+   {
+    "id": "layer_net",
+    "label": "Network layer",
+    "group": "osi_stack"
+   },
+   {
+    "id": "layer_link",
+    "label": "Data link layer",
+    "group": "osi_stack"
+   },
+   {
+    "id": "layer_phys",
+    "label": "Physical layer",
+    "group": "osi_stack"
+   },
+   {
+    "id": "physical_link",
+    "label": "PHYSICAL LINK",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "data_transmit",
+    "target": "layer_app",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_app",
+    "target": "layer_pres",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_pres",
+    "target": "layer_sess",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_sess",
+    "target": "layer_trans",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_trans",
+    "target": "layer_net",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_net",
+    "target": "layer_link",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_link",
+    "target": "layer_phys",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_phys",
+    "target": "physical_link",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "physical_link",
+    "target": "layer_phys",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_phys",
+    "target": "layer_link",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_link",
+    "target": "layer_net",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_net",
+    "target": "layer_trans",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_trans",
+    "target": "layer_sess",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_sess",
+    "target": "layer_pres",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_pres",
+    "target": "layer_app",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "layer_app",
+    "target": "data_receive",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

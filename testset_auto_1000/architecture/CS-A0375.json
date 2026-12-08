@@ -1,0 +1,103 @@
+{
+ "figure_id": "CS-A0375",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0375.png",
+ "source": {
+  "course_id": "13877",
+  "split": "train",
+  "slide": "13877_112",
+  "slide_path": "images/final_images/13877_112.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13877_112_r0.png",
+  "bbox_0_1000": [
+   178,
+   288,
+   800,
+   688
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Clang C/C++/ObjC Frontend",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "llvm-gcc Frontend",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "GHC Frontend",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "LLVM Optimizer",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "LLVM X86 Backend",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "LLVM PowerPC Backend",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "LLVM ARM Backend",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

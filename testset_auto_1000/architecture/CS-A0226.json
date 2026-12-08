@@ -1,0 +1,147 @@
+{
+ "figure_id": "CS-A0226",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0226.png",
+ "source": {
+  "course_id": "24566",
+  "split": "train",
+  "slide": "24566_011",
+  "slide_path": "images/final_images/24566_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24566_011_r0.png",
+  "bbox_0_1000": [
+   438,
+   342,
+   903,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Power Tools",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Connectors",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Connectors",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Application",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Real-Time Pub/Sub(DCPS)",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Networking Technology",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "MDE",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Tuner",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "DBMS",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "SOAP",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "Object/Relational Mapping",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "Object-Oriented Pub/Sub (DRLS)",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Ownership",
+    "group": "g5"
+   },
+   {
+    "id": "n8",
+    "label": "Persistence",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "Content Subscription",
+    "group": "g5"
+   },
+   {
+    "id": "n10",
+    "label": "Minimum Profile",
+    "group": "g5"
+   },
+   {
+    "id": "n11",
+    "label": "Spike Absorber",
+    "group": "g6"
+   },
+   {
+    "id": "n12",
+    "label": "Secure Networking",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "Real-Time Networking",
+    "group": "g6"
+   },
+   {
+    "id": "n14",
+    "label": "Interoperable Wire Protocol (DDS)",
+    "group": "g6"
+   },
+   {
+    "id": "n15",
+    "label": "UDP/IP",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "DDS v1.2",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "DDSI v2.1",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

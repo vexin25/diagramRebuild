@@ -1,0 +1,148 @@
+{
+ "figure_id": "BM-A0149",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0149.png",
+ "source": {
+  "course_id": "1703",
+  "split": "train",
+  "slide": "1703_004",
+  "slide_path": "images/final_images/1703_004.jpg",
+  "crop_path": "crops/business_management/flowchart/1703_004_r0.png",
+  "bbox_0_1000": [
+   58,
+   115,
+   965,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "System configuration",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Definition of calendar",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Definition of resources",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Import of production operations",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "XML file with data from host system (MES, ERP)",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Preparation of schedule",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Choice of scheduling criterion",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Definition of KPI - indications of schedule evaluation",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Scheduling",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Schedule conversion",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Calculation of KPI for schedule",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Evaluation of schedule",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Comparison of schedule on the basis of calculated KPIs",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Confirmation of schedule",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Rating and confirmation of schedule",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Export of production operations",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "XML file with data for host system (MES, ERP)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

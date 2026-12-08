@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0195",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0195.png",
+ "source": {
+  "course_id": "10292",
+  "split": "train",
+  "slide": "10292_018",
+  "slide_path": "images/final_images/10292_018.jpg",
+  "crop_path": "crops/business_management/flowchart/10292_018_r0.png",
+  "bbox_0_1000": [
+   162,
+   128,
+   835,
+   527
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "hp.com",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Algorithm",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Reviewer classification Rules",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

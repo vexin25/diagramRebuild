@@ -1,0 +1,104 @@
+{
+ "figure_id": "CS-A0935",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0935.png",
+ "source": {
+  "course_id": "7240",
+  "split": "train",
+  "slide": "7240_006",
+  "slide_path": "images/final_images/7240_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/7240_006_r0.png",
+  "bbox_0_1000": [
+   347,
+   402,
+   905,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "JUN 2005",
+      "y": 1
+     },
+     {
+      "x": "MAR 2006",
+      "y": 186
+     },
+     {
+      "x": "OCT 2006",
+      "y": 299
+     },
+     {
+      "x": "MAY 2007",
+      "y": 438
+     },
+     {
+      "x": "DEC 2007",
+      "y": 593
+     },
+     {
+      "x": "JUL 2008",
+      "y": 865
+     },
+     {
+      "x": "FEB 2009",
+      "y": 1263
+     },
+     {
+      "x": "SEP 2009",
+      "y": 1546
+     },
+     {
+      "x": "APR 2010",
+      "y": 2026
+     },
+     {
+      "x": "NOV 2010",
+      "y": 2418
+     },
+     {
+      "x": "JUN 2011",
+      "y": 3422
+     },
+     {
+      "x": "JAN 2012",
+      "y": 5018
+     },
+     {
+      "x": "AUG 2012",
+      "y": 7182
+     },
+     {
+      "x": "MAR 2013",
+      "y": 9011
+     },
+     {
+      "x": "OCT 2013",
+      "y": 10302
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

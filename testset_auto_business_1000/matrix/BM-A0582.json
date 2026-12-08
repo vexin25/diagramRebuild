@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0582",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0582.png",
+ "source": {
+  "course_id": "11105",
+  "split": "train",
+  "slide": "11105_074",
+  "slide_path": "images/final_images/11105_074.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11105_074_r0.png",
+  "bbox_0_1000": [
+   235,
+   212,
+   755,
+   912
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "CHALLENGERS",
+   "high": "LEADERS"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "NICHE PLAYERS",
+   "high": "VISIONARIES"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "StatSoft"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "SAS\nIBM\nRapidMiner\nKNIME"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "SAP\nAngoss\nOracle\nMegastat\nAlpine Data Labs\nMicrosoft\nInfoCertainty\nActuate"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Revolution Analytics\nAlteryx"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

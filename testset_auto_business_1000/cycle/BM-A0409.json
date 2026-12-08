@@ -1,0 +1,84 @@
+{
+ "figure_id": "BM-A0409",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0409.png",
+ "source": {
+  "course_id": "3278",
+  "split": "train",
+  "slide": "3278_004",
+  "slide_path": "images/final_images/3278_004.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/3278_004_r0.png",
+  "bbox_0_1000": [
+   88,
+   140,
+   938,
+   958
+  ]
+ },
+ "typeir": {
+  "title": "UNICEF Business Principles",
+  "center_label": "PRINCIPLE 1: Child Rights Integration",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "PRINCIPLE 5: Products & services"
+   },
+   {
+    "id": "n2",
+    "label": "PRINCIPLE 6: Marketing & advertising"
+   },
+   {
+    "id": "n3",
+    "label": "PRINCIPLE 7: Environment & land"
+   },
+   {
+    "id": "n4",
+    "label": "PRINCIPLE 8: Security"
+   },
+   {
+    "id": "n5",
+    "label": "PRINCIPLE 9: Emergencies"
+   },
+   {
+    "id": "n6",
+    "label": "PRINCIPLE 10: Community & government efforts"
+   },
+   {
+    "id": "n7",
+    "label": "PRINCIPLE 2: Child labour"
+   },
+   {
+    "id": "n8",
+    "label": "PRINCIPLE 3: Young workers, parents, & caregivers"
+   },
+   {
+    "id": "n9",
+    "label": "PRINCIPLE 4: Child protection & safety"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "POLICY COMMITMENT"
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "label": "REMEDIES"
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "DUE DILIGENCE"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

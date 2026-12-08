@@ -1,0 +1,117 @@
+{
+ "figure_id": "BM-A0201",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0201.png",
+ "source": {
+  "course_id": "3900",
+  "split": "train",
+  "slide": "3900_020",
+  "slide_path": "images/final_images/3900_020.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/3900_020_r0.png",
+  "bbox_0_1000": [
+   118,
+   214,
+   645,
+   907
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Operations",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "n4",
+    "label": "Validation",
+    "parent": ""
+   },
+   {
+    "id": "n5",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n6",
+    "label": "Marketing",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "Personnel",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "Contribution",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Space",
+    "group": "n2"
+   },
+   {
+    "id": "n10",
+    "label": "Culture",
+    "group": "n3"
+   },
+   {
+    "id": "n11",
+    "label": "Value",
+    "group": "n3"
+   },
+   {
+    "id": "n12",
+    "label": "Customer",
+    "group": "n3"
+   },
+   {
+    "id": "n13",
+    "label": "Exchange",
+    "group": "n3"
+   },
+   {
+    "id": "n14",
+    "label": "Entity",
+    "group": "n3"
+   },
+   {
+    "id": "n15",
+    "label": "Stability",
+    "group": "n5"
+   },
+   {
+    "id": "n16",
+    "label": "Hypothesis",
+    "group": "n5"
+   },
+   {
+    "id": "n17",
+    "label": "Team",
+    "group": "n5"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

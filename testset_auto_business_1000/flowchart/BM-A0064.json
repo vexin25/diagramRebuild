@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0064",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0064.png",
+ "source": {
+  "course_id": "25253",
+  "split": "val",
+  "slide": "25253_002",
+  "slide_path": "images/final_images/25253_002.jpg",
+  "crop_path": "crops/business_management/flowchart/25253_002_r0.png",
+  "bbox_0_1000": [
+   53,
+   185,
+   925,
+   500
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Idea",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Requirements analysis and UI/UX design",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "MVP",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Launch, user feedback",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0131",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0131.png",
+ "source": {
+  "course_id": "3881",
+  "split": "train",
+  "slide": "3881_009",
+  "slide_path": "images/final_images/3881_009.jpg",
+  "crop_path": "crops/business_management/flowchart/3881_009_r1.png",
+  "bbox_0_1000": [
+   78,
+   605,
+   920,
+   795
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Seed / Angels\n(F&F)",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Series A",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Series B",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Series C... /\nIPO / M&A",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

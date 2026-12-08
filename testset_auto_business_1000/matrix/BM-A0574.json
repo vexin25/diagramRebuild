@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0574",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0574.png",
+ "source": {
+  "course_id": "14312",
+  "split": "train",
+  "slide": "14312_822",
+  "slide_path": "images/final_images/14312_822.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/14312_822_r0.png",
+  "bbox_0_1000": [
+   137,
+   342,
+   835,
+   785
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "Strategy Formulation",
+   "low": "Flawed",
+   "high": "Sound"
+  },
+  "row_labels": [
+   "Sound",
+   "Flawed"
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Missed Opportunity"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Strategic Success"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Doomed From The Start"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "At Risk"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

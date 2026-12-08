@@ -1,0 +1,52 @@
+{
+ "figure_id": "CS-A0448",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0448.png",
+ "source": {
+  "course_id": "1525",
+  "split": "train",
+  "slide": "1525_003",
+  "slide_path": "images/final_images/1525_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/1525_003_r0.png",
+  "bbox_0_1000": [
+   562,
+   295,
+   915,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Testing",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Measure"
+   },
+   {
+    "id": "n2",
+    "label": "Analyze"
+   },
+   {
+    "id": "n3",
+    "label": "Test"
+   },
+   {
+    "id": "n4",
+    "label": "Optimize"
+   },
+   {
+    "id": "n5",
+    "label": "Repeat"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

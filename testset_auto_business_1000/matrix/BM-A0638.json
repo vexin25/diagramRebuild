@@ -1,0 +1,95 @@
+{
+ "figure_id": "BM-A0638",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0638.png",
+ "source": {
+  "course_id": "7778",
+  "split": "train",
+  "slide": "7778_012",
+  "slide_path": "images/final_images/7778_012.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7778_012_r0.png",
+  "bbox_0_1000": [
+   0,
+   178,
+   1000,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   "OPPORTUNITIES",
+   "THREATS"
+  ],
+  "col_labels": [
+   "",
+   "STRENGTHS",
+   "WEAKNESSES"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 1,
+    "text": "1. Current profit ratio increased\n2. Employee devotion to work\n3. Market share has increased"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "1. Strategic management system"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "1. Worldwide free trade agreement\n2. Rising health consciousness in selecting foods\n3. Demand for brand food increasing annually"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "1. Develop new healthy food items\n2. More expansion of company capacity"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "1. Develop new farm products"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "1. Uneven competition in the world market\n2. Containers are not bio-degradable\n3. Unrest socio-political situation of the country"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "1. Develop new bio-degradable food containers"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "1. High cost western operations"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

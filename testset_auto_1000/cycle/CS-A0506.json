@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0506",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0506.png",
+ "source": {
+  "course_id": "20503",
+  "split": "train",
+  "slide": "20503_018",
+  "slide_path": "images/final_images/20503_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/20503_018_r0.png",
+  "bbox_0_1000": [
+   115,
+   226,
+   660,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "SSL-Verschlüsselung bei jedem Datentransport",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Node"
+   },
+   {
+    "id": "n2",
+    "label": "2"
+   },
+   {
+    "id": "n3",
+    "label": "Puppet Master"
+   },
+   {
+    "id": "n4",
+    "label": "4 Report"
+   },
+   {
+    "id": "n5",
+    "label": "3 Report"
+   },
+   {
+    "id": "n6",
+    "label": "1 Facts"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0597",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0597.png",
+ "source": {
+  "course_id": "750",
+  "split": "val",
+  "slide": "750_014",
+  "slide_path": "images/final_images/750_014.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/750_014_r0.png",
+  "bbox_0_1000": [
+   115,
+   438,
+   772,
+   788
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "High Involvement",
+   "high": "Low Involvement"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Few Differences Between Brands",
+   "high": "Significant Differences Between Brands"
+  },
+  "row_labels": [
+   "Significant Differences Between Brands",
+   "Few Differences Between Brands"
+  ],
+  "col_labels": [
+   "High Involvement",
+   "Low Involvement"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Complex Buying Behavior"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Variety-Seeking Buying Behavior"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Dissonance-Reducing Buying Behavior"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Habitual Buying Behavior"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "figure_id": "CS-A0322",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0322.png",
+ "source": {
+  "course_id": "14374",
+  "split": "train",
+  "slide": "14374_068",
+  "slide_path": "images/final_images/14374_068.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/14374_068_r0.png",
+  "bbox_0_1000": [
+   188,
+   152,
+   900,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "MagArRO Black Box",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "MagArRO Black Box",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Agent1, Agent2",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "Agent3, Agent4, Agent5, Agent6, Agent7",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "3D Scene Description",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Analyst",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Model Repository",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Master1",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Master2",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Blackboard",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Agent1",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Agent2",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Agent3",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Agent4",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Agent5",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Agent6",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Agent7",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Final Result",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0023",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0023.png",
+ "source": {
+  "course_id": "985",
+  "split": "train",
+  "slide": "985_013",
+  "slide_path": "images/final_images/985_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/985_013_r0.png",
+  "bbox_0_1000": [
+   128,
+   215,
+   835,
+   620
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Product Backlog",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Sprint Backlog",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Working increment of the software",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n3",
+    "condition": "24 h"
+   },
+   {
+    "source": "n3",
+    "target": "n3",
+    "condition": "2-4 Weeks"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0072",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0072.png",
+ "source": {
+  "course_id": "15061",
+  "split": "train",
+  "slide": "15061_022",
+  "slide_path": "images/final_images/15061_022.jpg",
+  "crop_path": "crops/business_management/flowchart/15061_022_r0.png",
+  "bbox_0_1000": [
+   18,
+   235,
+   985,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "ENGINE",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Contracted manufacturer",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "ENGINE",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Website",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Distributor",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Retailers & Partners",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Surfplan",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "3 days $70"
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "2+ weeks $25"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Direct 70% margin"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "35% margin"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "condition": "Deliver Orders"
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

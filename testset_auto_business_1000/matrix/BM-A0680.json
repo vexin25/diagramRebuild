@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0680",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0680.png",
+ "source": {
+  "course_id": "3231",
+  "split": "train",
+  "slide": "3231_022",
+  "slide_path": "images/final_images/3231_022.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/3231_022_r0.png",
+  "bbox_0_1000": [
+   73,
+   65,
+   900,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Technical /Sport",
+   "high": "Lifestyle /Fashion"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Tech",
+   "high": "High Tech"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Motion Responsive Sportswear\nAdidas 1 Shoe (self-adjustable)\nNike + ipod kit (displays info)\nAIQ"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Effloresce\nMarket Gap"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Sailing Clothing Store\nHeavy Duty Workwear & Work Clothes for Construction\nMarmot (dry, anti perspiration, light)\nNorthface (Hydrogen Jacket)"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Norwegian Rain\nMarket Gap"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

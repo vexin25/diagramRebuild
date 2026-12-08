@@ -1,0 +1,324 @@
+{
+ "figure_id": "CS-A0287",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0287.png",
+ "source": {
+  "course_id": "18791",
+  "split": "train",
+  "slide": "18791_003",
+  "slide_path": "images/final_images/18791_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/18791_003_r0.png",
+  "bbox_0_1000": [
+   115,
+   245,
+   858,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "dating business",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "dating website",
+    "parent": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "daters",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "guidelines",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "EULA",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "service policy enforcement",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "community managers",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "filter algorithms",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "marketing",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "website designers",
+    "group": "n1"
+   },
+   {
+    "id": "n11",
+    "label": "developers",
+    "group": "n1"
+   },
+   {
+    "id": "n12",
+    "label": "site copy + images",
+    "group": "n2"
+   },
+   {
+    "id": "n13",
+    "label": "images",
+    "group": "n2"
+   },
+   {
+    "id": "n14",
+    "label": "msging tools",
+    "group": "n2"
+   },
+   {
+    "id": "n15",
+    "label": "profile tools",
+    "group": "n2"
+   },
+   {
+    "id": "n16",
+    "label": "user profiles",
+    "group": "n3"
+   },
+   {
+    "id": "n17",
+    "label": "filtering tools",
+    "group": "n2"
+   },
+   {
+    "id": "n18",
+    "label": "user activity data",
+    "group": "n2"
+   },
+   {
+    "id": "n19",
+    "label": "free text",
+    "group": "n2"
+   },
+   {
+    "id": "n20",
+    "label": "structured data",
+    "group": "n2"
+   },
+   {
+    "id": "n21",
+    "label": "database",
+    "group": "n2"
+   },
+   {
+    "id": "n22",
+    "label": "algorithm designers",
+    "group": "n1"
+   },
+   {
+    "id": "n23",
+    "label": "matching code",
+    "group": "n2"
+   },
+   {
+    "id": "n24",
+    "label": "desirable match results",
+    "group": "n3"
+   },
+   {
+    "id": "n25",
+    "label": "undesirable match results",
+    "group": "n3"
+   },
+   {
+    "id": "n26",
+    "label": "pseudocode",
+    "group": "n1"
+   },
+   {
+    "id": "n27",
+    "label": "back-end",
+    "group": "n2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n18",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n19",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n20",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n21",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n23",
+    "target": "n24",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n23",
+    "target": "n25",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n26",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n22",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n19",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n20",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n21",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n23",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n24",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n26",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n22",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n27",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

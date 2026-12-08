@@ -1,0 +1,103 @@
+{
+ "figure_id": "CS-A0143",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0143.png",
+ "source": {
+  "course_id": "3264",
+  "split": "train",
+  "slide": "3264_056",
+  "slide_path": "images/final_images/3264_056.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/3264_056_r0.png",
+  "bbox_0_1000": [
+   0,
+   0,
+   1000,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Browser",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "GET /foo HTTP/1.1\nHost: foo.org",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Cache",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "GET /foo\nHTTP/1.1 200 OK\nEtag: abcdef\nCache-Control: max-age=10\n--\nHello",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "HTTP/1.1 200 OK\nEtag: abcdef\nCache-Control: max-age=10\n\nHello",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Your PHP application",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Before expiration",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": "Your application is not called"
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

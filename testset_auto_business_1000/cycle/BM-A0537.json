@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0537",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0537.png",
+ "source": {
+  "course_id": "7309",
+  "split": "train",
+  "slide": "7309_005",
+  "slide_path": "images/final_images/7309_005.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/7309_005_r0.png",
+  "bbox_0_1000": [
+   75,
+   188,
+   610,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "Project Life Cycle",
+  "center_label": "Project Life Cycle",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Leadership"
+   },
+   {
+    "id": "n2",
+    "label": "Entrepreneur ship"
+   },
+   {
+    "id": "n3",
+    "label": "Project Domain"
+   },
+   {
+    "id": "n4",
+    "label": "Project Management Life Cycle"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

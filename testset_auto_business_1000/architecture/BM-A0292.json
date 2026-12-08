@@ -1,0 +1,229 @@
+{
+ "figure_id": "BM-A0292",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0292.png",
+ "source": {
+  "course_id": "5598",
+  "split": "train",
+  "slide": "5598_007",
+  "slide_path": "images/final_images/5598_007.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5598_007_r0.png",
+  "bbox_0_1000": [
+   168,
+   168,
+   765,
+   952
+  ]
+ },
+ "typeir": {
+  "title": "Customer Engagement Platform",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Customer Engagement Platform",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Partner Integration",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Security",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Enterprise Applications",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Enterprise Integration",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Channels & Media",
+    "parent": "g1"
+   },
+   {
+    "id": "g7",
+    "label": "Customer Engagement",
+    "parent": "g1"
+   },
+   {
+    "id": "g8",
+    "label": "Customer Oriented Applications",
+    "parent": "g1"
+   },
+   {
+    "id": "g9",
+    "label": "Channel Interactions",
+    "parent": "g1"
+   },
+   {
+    "id": "g10",
+    "label": "Customer Oriented Services",
+    "parent": "g1"
+   },
+   {
+    "id": "g11",
+    "label": "Customer Journey Information",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Strategy & Policies",
+    "group": "g7"
+   },
+   {
+    "id": "n2",
+    "label": "Data Capture",
+    "group": "g7"
+   },
+   {
+    "id": "n3",
+    "label": "Measurement",
+    "group": "g7"
+   },
+   {
+    "id": "n4",
+    "label": "Analytics",
+    "group": "g7"
+   },
+   {
+    "id": "n5",
+    "label": "Communities",
+    "group": "g8"
+   },
+   {
+    "id": "n6",
+    "label": "Portals & Apps",
+    "group": "g8"
+   },
+   {
+    "id": "n7",
+    "label": "Contact Center",
+    "group": "g8"
+   },
+   {
+    "id": "n8",
+    "label": "Sharing",
+    "group": "g9"
+   },
+   {
+    "id": "n9",
+    "label": "Pers. Digital",
+    "group": "g9"
+   },
+   {
+    "id": "n10",
+    "label": "Pers. Assistance",
+    "group": "g9"
+   },
+   {
+    "id": "n11",
+    "label": "Partners",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Partner Platforms",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Authentication",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Authorization",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Non-Repudiation",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Auditing",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Marketing",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "Sales",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "Contracts",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "Products & Services",
+    "group": "g4"
+   },
+   {
+    "id": "n21",
+    "label": "Management Reporting",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0504",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0504.png",
+ "source": {
+  "course_id": "16401",
+  "split": "train",
+  "slide": "16401_001",
+  "slide_path": "images/final_images/16401_001.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/16401_001_r0.png",
+  "bbox_0_1000": [
+   22,
+   332,
+   478,
+   737
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Strategy"
+   },
+   {
+    "id": "n2",
+    "label": "Implementation"
+   },
+   {
+    "id": "n3",
+    "label": "Mentoring"
+   },
+   {
+    "id": "n4",
+    "label": "Networking & Contacts"
+   },
+   {
+    "id": "n5",
+    "label": "Diligence"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

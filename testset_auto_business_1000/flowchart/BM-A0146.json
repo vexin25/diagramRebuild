@@ -1,0 +1,108 @@
+{
+ "figure_id": "BM-A0146",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0146.png",
+ "source": {
+  "course_id": "7904",
+  "split": "train",
+  "slide": "7904_037",
+  "slide_path": "images/final_images/7904_037.jpg",
+  "crop_path": "crops/business_management/flowchart/7904_037_r0.png",
+  "bbox_0_1000": [
+   95,
+   238,
+   905,
+   668
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Initial Idea",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Envision",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Build a little",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Deploy",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Observe & Measure",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Productize",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Cancel",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Hypothesis"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": "Keep going"
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "condition": "Pivot"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "Proven Idea"
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": "Disproven Idea"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

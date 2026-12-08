@@ -1,0 +1,92 @@
+{
+ "figure_id": "CS-A0202",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0202.png",
+ "source": {
+  "course_id": "2262",
+  "split": "train",
+  "slide": "2262_002",
+  "slide_path": "images/final_images/2262_002.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/2262_002_r0.png",
+  "bbox_0_1000": [
+   85,
+   255,
+   845,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Doctrine ORM",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Doctrine DBAL",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "PDO",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Object-Relational Mapping API. The bridge between the relational model and the object model / domain model",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Complete database abstraction API, including introspection etc.",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Basic cross-database API",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

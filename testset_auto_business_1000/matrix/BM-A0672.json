@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0672",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0672.png",
+ "source": {
+  "course_id": "2416",
+  "split": "train",
+  "slide": "2416_087",
+  "slide_path": "images/final_images/2416_087.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2416_087_r0.png",
+  "bbox_0_1000": [
+   372,
+   321,
+   910,
+   973
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Value > property costs",
+   "low": "Value > property costs",
+   "high": "Costs > property value"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Cheaper to build in-house",
+   "high": "Cheaper goods exchange"
+  },
+  "row_labels": [
+   "Cheaper goods exchange",
+   "Cheaper to build in-house"
+  ],
+  "col_labels": [
+   "Value > property costs",
+   "Costs > property value"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Markets"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Commons"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Firms"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Property regimes"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

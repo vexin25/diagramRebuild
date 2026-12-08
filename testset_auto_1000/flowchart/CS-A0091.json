@@ -1,0 +1,123 @@
+{
+ "figure_id": "CS-A0091",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0091.png",
+ "source": {
+  "course_id": "24467",
+  "split": "train",
+  "slide": "24467_051",
+  "slide_path": "images/final_images/24467_051.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/24467_051_r0.png",
+  "bbox_0_1000": [
+   22,
+   232,
+   604,
+   834
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Social Networks",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Social Extractor",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Semantic Tagger",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Sentiment Analyzer",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Community Contributions",
+    "shape": "data"
+   },
+   {
+    "id": "n6",
+    "label": "Social Capital Mapper",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Community Promoter",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Community",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "DBpedia",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Sentiment WordNet",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

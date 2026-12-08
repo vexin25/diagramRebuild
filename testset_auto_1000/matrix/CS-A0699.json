@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0699",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0699.png",
+ "source": {
+  "course_id": "21767",
+  "split": "train",
+  "slide": "21767_017",
+  "slide_path": "images/final_images/21767_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/21767_017_r0.png",
+  "bbox_0_1000": [
+   107,
+   117,
+   868,
+   706
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Skills",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Challenges",
+   "low": "0 (Low)",
+   "high": "∞ (High)"
+  },
+  "row_labels": [
+   "High Challenges",
+   "Low Challenges"
+  ],
+  "col_labels": [
+   "Low Skills",
+   "High Skills"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Anxiety"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Flow Channel"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Boredom"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

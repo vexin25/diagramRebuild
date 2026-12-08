@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0052",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0052.png",
+ "source": {
+  "course_id": "24563",
+  "split": "train",
+  "slide": "24563_009",
+  "slide_path": "images/final_images/24563_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/24563_009_r0.png",
+  "bbox_0_1000": [
+   118,
+   27,
+   945,
+   972
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "A camera recognizes a deer",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "A shot is detected by a microphones array in the same area",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "The position of the hunter is computed",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "The network is reconfigured to look at the hunter position",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "The person (hunter) is detected by a camera",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "The system alerts an operator and sends the event description \"a hunter shot a deer\" and the audio/video data",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

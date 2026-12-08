@@ -1,0 +1,239 @@
+model qwen3.8:27b, already processed 8
+[10] 3.1s/fig | matrix bad_crop 2x2 grid comparing process and system scopes.
+[20] 2.7s/fig | line_chart bad_crop Line chart with axes, but table below is cut off.
+ERR crops/computer_science_information_technology/bar_chart/10058_014_r1.png: JSONDecodeError: Unterminated string starting at: line 1 column 6234 (char 6233)
+[30] 3.9s/fig | matrix keep 2x2 quadrant chart plotting companies on two strategic dimensions.
+[40] 3.6s/fig | line_chart blurry Line chart with axes, but labels are illegible.
+[50] 3.4s/fig | cycle keep Stages arranged in a closed loop with arrows indicating repetition.
+[60] 3.3s/fig | pie_chart keep Two distinct slices with labels and percentages.
+[70] 3.3s/fig | architecture keep Shows system components and modules in a block diagram structure.
+[80] 3.2s/fig | bar_chart too_simple Only two bars comparing two categories.
+[90] 3.1s/fig | flowchart keep Sequential steps connected by arrows showing compiler pipeline.
+[100] 3.1s/fig | matrix keep 2x2 quadrant chart plotting movies on two axes.
+ERR crops/computer_science_information_technology/line_chart/23363_017_r0.png: JSONDecodeError: Unterminated string starting at: line 192 column 29 (char 6789)
+[110] 3.3s/fig | flowchart misclassified Shows system modules (Pre-processing, Selective Attention) and data flow connections.
+[120] 3.4s/fig | matrix keep 2x2 grid comparing items along two dimensions.
+[130] 3.5s/fig | line_chart keep Multiple data series plotted as lines on a 2D axis.
+[140] 3.4s/fig | cycle blurry Three nodes in a loop, but cropped and lacks labels.
+[150] 3.5s/fig | pie_chart blurry Circular chart with multiple distinct colored slices.
+[160] 3.5s/fig | architecture keep Layered system components showing middleware connecting two application stacks.
+[170] 3.4s/fig | bar_chart blurry Vertical bars comparing consumption across categories.
+[180] 3.4s/fig | flowchart keep Arrows show the sequential steps of the voting process.
+[190] 3.5s/fig | matrix keep 2x2 grid with four labeled quadrants comparing items.
+[200] 3.5s/fig | line_chart keep Line chart with axes, data points, and annotations.
+[210] 3.4s/fig | cycle bad_crop Concentric circles show repeating stages, but crop cuts off edges.
+[220] 3.5s/fig | pie_chart too_simple Donut chart with a single 50% value, minimal structure.
+[230] 3.5s/fig | architecture keep Layered system components showing software architecture.
+[240] 3.5s/fig | bar_chart keep Grouped vertical bars comparing two series across six categories.
+ERR crops/computer_science_information_technology/line_chart/17503_008_r0.png: JSONDecodeError: Unterminated string starting at: line 1 column 5575 (char 5574)
+[250] 3.7s/fig | architecture keep System components and layers with connections.
+[260] 3.6s/fig | bar_chart keep Horizontal bars comparing values across multiple categories.
+[270] 3.6s/fig | flowchart keep Boxes connected by arrows showing a branching process flow.
+[280] 3.6s/fig | matrix keep 2x2 grid comparing outcomes for two players based on their choices.
+[290] 3.6s/fig | line_chart keep Clear line chart with axes, data points, and legend.
+[300] 3.6s/fig | cycle too_simple Simple four-point circular loop with minimal structure.
+[310] 3.6s/fig | pie_chart blurry Two-slice pie chart lacks labels and detailed structure.
+[320] 3.6s/fig | architecture bad_crop Stacked layers representing system components, but right side is cut off.
+ERR crops/computer_science_information_technology/matrix_diagram/3241_006_r0.png: JSONDecodeError: Unterminated string starting at: line 36 column 15 (char 714)
+[330] 3.7s/fig | pie_chart keep Donut chart with multiple labeled state slices.
+[340] 3.7s/fig | architecture keep Layered diagram showing system components and their relationships.
+[350] 3.6s/fig | bar_chart blurry Vertical bars with axis labels, but text is illegible.
+[360] 3.7s/fig | flowchart keep Linear process flow with arrows connecting distinct stages.
+[370] 3.7s/fig | matrix keep 2x2 grid comparing items across two dimensions.
+[380] 3.7s/fig | line_chart keep Area chart showing data trend over time with axes.
+[390] 3.7s/fig | cycle keep Arrows form a closed loop showing the disease transmission cycle.
+[400] 3.6s/fig | pie_chart keep Two labeled slices showing proportions.
+ERR crops/computer_science_information_technology/architecture_diagram/18452_006_r0.png: JSONDecodeError: Unterminated string starting at: line 609 column 16 (char 9468)
+[410] 3.7s/fig | cycle keep Four stages arranged in a closed loop with directional arrows.
+[420] 3.7s/fig | pie_chart blurry Circular chart divided into multiple colored slices.
+[430] 3.7s/fig | architecture too_simple Shows system components (kernels, memory) and their connections.
+[440] 3.6s/fig | bar_chart too_simple Vertical bars comparing three distinct categories on a quantitative axis.
+[450] 3.7s/fig | flowchart keep Sequential steps connected by arrows showing a process flow.
+[460] 3.7s/fig | matrix keep 2x2 grid comparing test types along two dimensions.
+[470] 3.7s/fig | line_chart too_simple Single line with few points, minimal structure.
+[480] 3.7s/fig | cycle keep Four stages arranged in a closed loop with arrows.
+[490] 3.6s/fig | pie_chart blurry Multiple slices with percentages, but labels are too small to read.
+[500] 3.6s/fig | architecture keep System components and connections shown in a block diagram.
+[510] 3.6s/fig | bar_chart keep Grouped vertical bars comparing browser performance metrics.
+[520] 3.6s/fig | flowchart keep Sequential boxes connected by arrows showing a processing pipeline.
+[530] 3.6s/fig | matrix keep 2x2 grid comparing four management categories.
+[540] 3.6s/fig | line_chart too_simple Single line segment with minimal data points.
+[550] 3.6s/fig | cycle keep Four stages arranged in a closed loop with arrows.
+[560] 3.6s/fig | pie_chart misclassified Grid comparing artists (columns) and years (rows) with pie charts.
+[570] 3.6s/fig | architecture keep System components and data flow connections shown.
+[580] 3.6s/fig | bar_chart keep Two stacked vertical bars with clear axes and labels.
+[590] 3.6s/fig | flowchart too_simple Simple input-process-output flow with one central block.
+[600] 3.6s/fig | matrix keep 2x2 quadrant chart plotting emotions on two dimensions.
+ERR crops/computer_science_information_technology/line_chart/19439_044_r0.png: JSONDecodeError: Unterminated string starting at: line 4 column 46 (char 118)
+[610] 3.7s/fig | flowchart misclassified Vertical stack of various shapes, not a standard flowchart or hierarchy.
+[620] 3.6s/fig | matrix misclassified Scatter plot with labeled points on two axes.
+[630] 3.6s/fig | line_chart keep Single curve with labeled axes and annotations.
+[640] 3.6s/fig | cycle keep Stages arranged in a closed loop with time scales.
+[650] 3.6s/fig | pie_chart bad_crop Pie chart with multiple slices and labels, but bottom is cut off.
+ERR crops/computer_science_information_technology/cycle_diagram/19664_020_r0.png: JSONDecodeError: Unterminated string starting at: line 682 column 7 (char 10249)
+[660] 3.7s/fig | cycle keep Five stages arranged in a closed loop with arrows.
+[670] 3.7s/fig | pie_chart blurry Pie chart with three slices, labels cut off.
+[680] 3.7s/fig | architecture keep System components and modules connected showing LLVM architecture.
+[690] 3.7s/fig | bar_chart keep Horizontal bars comparing failure types with clear axes and labels.
+[700] 3.6s/fig | flowchart keep Start node, decision diamonds, and action boxes connected by arrows.
+[710] 3.6s/fig | matrix too_simple 2x2 grid comparing technology independence and as-is/to-be states.
+ERR crops/computer_science_information_technology/bar_chart/24056_051_r0.png: JSONDecodeError: Expecting value: line 570 column 13 (char 7708)
+[720] 3.7s/fig | flowchart bad_crop Shows conditional branching logic with 'do this if true' block.
+[730] 3.7s/fig | matrix keep 2x2 quadrant chart plotting vendors on two axes.
+[740] 3.7s/fig | line_chart blurry Two line charts with axes, but cropped and illegible.
+[750] 3.6s/fig | cycle keep Stages arranged in a closed loop with repeating arrows.
+[760] 3.6s/fig | pie_chart keep Circular diagram divided into sectors representing categories.
+[770] 3.6s/fig | architecture keep System components and modules connected by labeled links.
+[780] 3.6s/fig | bar_chart keep Horizontal stacked bars comparing backend and frontend times across multiple domains.
+ERR crops/computer_science_information_technology/bar_chart/14913_019_r0.png: JSONDecodeError: Unterminated string starting at: line 602 column 5 (char 6597)
+[790] 3.7s/fig | architecture keep Shows system components and their connections.
+[800] 3.7s/fig | bar_chart blurry Horizontal bars with axis labels, but text is illegible.
+[810] 3.7s/fig | flowchart bad_crop Linear process flow with boxes and arrows.
+[820] 3.7s/fig | matrix keep 2x2 grid with labeled axes and center point.
+[830] 3.7s/fig | line_chart blurry Multiple lines plotted against a time axis.
+ERR crops/computer_science_information_technology/line_chart/16044_004_r0.png: ResponseError: prediction aborted, token repeat limit reached (status code: -1)
+[840] 3.7s/fig | matrix blurry Grid comparing items along two dimensions.
+[850] 3.6s/fig | line_chart blurry Multiple lines with data points plotted on axes.
+ERR crops/computer_science_information_technology/cycle_diagram/16182_040_r0.png: ResponseError: prediction aborted, token repeat limit reached (status code: -1)
+[860] 3.7s/fig | matrix bad_crop 2x2 grid with axes Remote/On Premise and Physical/Virtualized.
+[870] 3.6s/fig | line_chart keep Two lines plotted on axes showing exponential vs linear growth.
+[880] 3.6s/fig | cycle too_simple Two states in a closed loop with minimal structure.
+[890] 3.6s/fig | pie_chart blurry Cropped pie chart with partial labels and cut-off slices.
+[900] 3.6s/fig | architecture bad_crop Simple block diagram with few components, cropped.
+[910] 3.6s/fig | bar_chart keep Clear grouped bar chart with axes, legend, and multiple data series.
+[920] 3.6s/fig | flowchart keep Boxes connected by arrows showing a sequential process.
+[930] 3.6s/fig | matrix keep 2x2 grid comparing items along two dimensions.
+[940] 3.6s/fig | line_chart keep Multiple lines plotting query counts over hours.
+[950] 3.6s/fig | cycle keep Stages arranged in a closed loop with a repeating next iteration.
+[960] 3.6s/fig | pie_chart blurry Pie chart with only two slices, no labels.
+[970] 3.6s/fig | architecture keep Shows system components and their connections in a block diagram.
+[980] 3.6s/fig | bar_chart blurry Stacked bar chart with multiple bars and legend.
+[990] 3.6s/fig | flowchart blurry Boxes connected by arrows showing a process flow.
+[1000] 3.6s/fig | matrix keep 2x2 grid comparing tools along two dimensions.
+[1010] 3.6s/fig | line_chart keep Multiple lines plotted against a complexity axis.
+[1020] 3.6s/fig | cycle bad_crop Closed loop of research stages, but right side is cut off.
+[1030] 3.6s/fig | pie_chart bad_crop Cropped text on the left indicates the figure is incomplete.
+ERR crops/computer_science_information_technology/line_chart/8169_007_r1.png: JSONDecodeError: Unterminated string starting at: line 1 column 6353 (char 6352)
+[1040] 3.6s/fig | cycle keep Stages arranged in a closed loop representing a repeating process.
+[1050] 3.6s/fig | pie_chart keep Circular chart with radial segments representing data proportions.
+[1060] 3.6s/fig | architecture blurry Cropped text on the left side.
+[1070] 3.6s/fig | bar_chart keep Horizontal bars comparing kernel changes by company.
+[1080] 3.6s/fig | flowchart not_figure Only two arrows and labels, no complete diagram structure.
+[1090] 3.6s/fig | matrix misclassified Concept map plotting technologies on a 2D axis.
+[1100] 3.6s/fig | line_chart keep Multiple data series plotted against axes with a legend.
+[1110] 3.6s/fig | cycle bad_crop Three stages arranged in a closed loop with repeating phases.
+[1120] 3.6s/fig | pie_chart blurry Pie chart with multiple slices, but labels are cut off.
+[1130] 3.6s/fig | architecture keep Shows system components (Server, Client, DB) and their connections.
+ERR crops/computer_science_information_technology/matrix_diagram/21660_041_r0.png: ResponseError: prediction aborted, token repeat limit reached (status code: -1)
+[1140] 3.6s/fig | pie_chart keep Circular chart divided into labeled percentage slices.
+[1150] 3.6s/fig | architecture keep Shows system components and their connections in a virtualization setup.
+ERR crops/computer_science_information_technology/pie_chart/20440_005_r3.png: JSONDecodeError: Expecting ',' delimiter: line 1 column 13642 (char 13641)
+[1160] 3.6s/fig | pie_chart blurry Two-segment donut chart with legend labels.
+[1170] 3.6s/fig | architecture keep System components and their connections shown in a block diagram.
+[1180] 3.6s/fig | bar_chart keep Vertical bars comparing values across different message sizes.
+[1190] 3.6s/fig | flowchart misclassified Hierarchical structure showing requirement decomposition and traceability.
+[1200] 3.6s/fig | matrix blurry Grid comparing devices across two dimensions, but bottom labels are cut off.
+[1210] 3.6s/fig | line_chart bad_crop Multiple lines with data points on axes, but top is cropped.
+[1220] 3.6s/fig | cycle blurry Four stages arranged in a closed loop with arrows.
+[1230] 3.6s/fig | pie_chart bad_crop Right side labels are cut off by the crop.
+[1240] 3.6s/fig | architecture keep System components grouped by category showing network architecture.
+[1250] 3.6s/fig | bar_chart bad_crop Horizontal bar chart with only two bars.
+[1260] 3.6s/fig | flowchart keep Boxes connected by arrows showing a decision process flow.
+[1270] 3.6s/fig | matrix misclassified Simple partitioned box with three text labels, no complex structure.
+[1280] 3.6s/fig | line_chart blurry Line connecting data points on axes.
+[1290] 3.6s/fig | cycle bad_crop Circular diagram with repeating stages, but cropped.
+[1300] 3.6s/fig | pie_chart keep Two labeled slices with percentages and legend.
+[1310] 3.6s/fig | architecture keep Layered system components showing Android OS architecture.
+[1320] 3.6s/fig | bar_chart blurry Single horizontal stacked bar, no labels or axes.
+[1330] 3.6s/fig | flowchart misclassified Numbered steps form a closed loop with arrows.
+[1340] 3.6s/fig | matrix misclassified Conceptual scatter plot with labeled axes and data points.
+[1350] 3.6s/fig | line_chart blurry Multiple lines with data points, but labels are illegible.
+[1360] 3.6s/fig | cycle bad_crop Two arrows forming a loop, but cropped and minimal.
+[1370] 3.6s/fig | pie_chart too_simple Donut chart with a single 100% slice.
+[1380] 3.6s/fig | architecture keep Shows system components and their connections in a block diagram.
+[1390] 3.6s/fig | bar_chart keep Vertical bars with labeled axes showing user distribution.
+[1400] 3.6s/fig | flowchart bad_crop Vertical flow of components with directional arrows, but right side is cropped.
+[1410] 3.6s/fig | matrix keep 2x2 grid comparing products along growth and volume dimensions.
+ERR crops/computer_science_information_technology/architecture_diagram/4928_004_r0.png: JSONDecodeError: Unterminated string starting at: line 659 column 7 (char 9377)
+[1420] 3.6s/fig | flowchart misclassified Conceptual diagram showing BNS, P1, P3, and FIFOs with connections.
+[1430] 3.6s/fig | matrix keep 2x2 quadrant chart comparing items along two dimensions.
+[1440] 3.6s/fig | line_chart bad_crop Cropped area chart with inset donut chart.
+ERR crops/computer_science_information_technology/line_chart/8643_042_r1.png: JSONDecodeError: Unterminated string starting at: line 1 column 108 (char 107)
+[1450] 3.6s/fig | matrix keep 2x2 quadrant chart comparing vendors on two dimensions.
+[1460] 3.6s/fig | line_chart blurry Time-series line chart with axes and circled data points.
+[1470] 3.6s/fig | cycle keep Gears connected by arrows form a closed loop.
+[1480] 3.6s/fig | pie_chart keep Standard pie chart with multiple labeled percentage slices.
+[1490] 3.6s/fig | architecture misclassified Timing diagram showing signal waveforms and timing relationships.
+[1500] 3.6s/fig | bar_chart bad_crop Cropped bar chart with visible axes and grouped bars.
+[1510] 3.6s/fig | flowchart keep Two parallel tracks with sequential steps and cross-links.
+[1520] 3.6s/fig | matrix bad_crop 2x2 grid with quadrant labels I-IV, but cropped edges.
+[1530] 3.6s/fig | line_chart keep Multiple data series plotted as lines against a numerical x-axis.
+[1540] 3.6s/fig | cycle keep Stages arranged in a closed loop with arrows indicating repetition.
+[1550] 3.6s/fig | pie_chart keep Standard pie chart with multiple labeled slices.
+[1560] 3.6s/fig | architecture keep System block diagram showing processor, memory, and peripheral connections.
+[1570] 3.6s/fig | pie_chart bad_crop Cropped pie chart with visible percentage labels.
+ERR crops/computer_science_information_technology/bar_chart/7398_025_r0.png: JSONDecodeError: Expecting value: line 684 column 12 (char 8065)
+[1580] 3.6s/fig | bar_chart keep Four vertical bars with distinct categories and values.
+[1590] 3.6s/fig | architecture keep System components and bus connections shown in a block diagram.
+[1600] 3.6s/fig | line_chart bad_crop Stacked area chart showing trends over time.
+[1610] 3.6s/fig | bar_chart blurry Stacked bar chart with multiple bars, but axis labels are illegible.
+[1620] 3.6s/fig | architecture too_simple Two nested boxes showing components, minimal structure.
+[1630] 3.6s/fig | line_chart blurry Two lines plotted over time, but axis labels are illegible.
+[1640] 3.6s/fig | bar_chart bad_crop Clear vertical bar chart, but bottom axis labels are cut off.
+ERR crops/computer_science_information_technology/bar_chart/22596_018_r1.png: ResponseError: prediction aborted, token repeat limit reached (status code: -1)
+[1650] 3.6s/fig | cycle keep Five stages arranged in a closed loop with arrows.
+[1660] 3.6s/fig | cycle keep Three stages arranged in a closed loop with directional arrows.
+[1670] 3.6s/fig | cycle keep Three boxes connected in a closed loop.
+[1680] 3.6s/fig | cycle keep Three stages in a closed loop with arrows.
+[1690] 3.6s/fig | cycle keep Arrows form a closed loop connecting the steps.
+[1700] 3.6s/fig | cycle bad_crop Three stages form a closed loop, but left text is cut off.
+[1710] 3.6s/fig | cycle keep Four icons arranged in a closed loop with arrows.
+[1720] 3.6s/fig | pie_chart blurry Circular chart divided into multiple slices, no labels.
+[1730] 3.6s/fig | flowchart keep Sequential request/response steps connected by arrows.
+[1740] 3.6s/fig | architecture keep Shows compiler components and their connections.
+[1750] 3.6s/fig | pie_chart keep Circular chart with distinct slices and a legend.
+[1760] 3.6s/fig | flowchart keep Sequential boxes representing process steps.
+[1770] 3.6s/fig | architecture keep Shows layered system components (Buffer Pool, Data File) and their connections.
+[1780] 3.6s/fig | pie_chart blurry Cropped pie chart with unreadable labels.
+[1790] 3.6s/fig | flowchart blurry Sequential steps connected by arrows showing a process flow.
+[1800] 3.6s/fig | architecture keep Shows system components and their network connections.
+[1810] 3.6s/fig | pie_chart keep Circular chart divided into labeled percentage slices.
+[1820] 3.6s/fig | flowchart blurry Complex flowchart with many boxes and arrows, but text is illegible.
+[1830] 3.6s/fig | architecture keep Stacked layers showing system components and their connections.
+[1840] 3.6s/fig | pie_chart blurry Pie chart with two slices, but labels and values are cut off.
+[1850] 3.6s/fig | pie_chart keep Circular chart divided into labeled slices with percentages.
+[1860] 3.6s/fig | pie_chart blurry Cropped pie chart with cut-off labels and percentages.
+[1870] 3.6s/fig | pie_chart blurry Two distinct slices visible, no labels.
+[1880] 3.6s/fig | pie_chart blurry Donut chart with multiple segments, but labels are illegible.
+[1890] 3.6s/fig | pie_chart blurry Pie chart with multiple slices, but cropped and labels unreadable.
+[1900] 3.6s/fig | pie_chart blurry Circular chart with multiple labeled slices showing expense proportions.
+[1910] 3.6s/fig | pie_chart blurry Donut chart with multiple segments, but labels are illegible.
+ERR crops/computer_science_information_technology/pie_chart/11875_068_r3.png: JSONDecodeError: Expecting ',' delimiter: line 1 column 13642 (char 13641)
+[1920] 3.6s/fig | flowchart keep Decision tree with branching paths and terminal outcomes.
+[1930] 3.6s/fig | flowchart keep Sequential steps connected by arrows showing a process flow.
+ERR crops/computer_science_information_technology/flowchart/21480_017_r0.png: JSONDecodeError: Unterminated string starting at: line 202 column 33 (char 10522)
+[1940] 3.6s/fig | pie_chart blurry Multiple colored slices, no readable labels.
+[1950] 3.6s/fig | pie_chart blurry Multiple slices visible, no readable labels.
+[1960] 3.6s/fig | pie_chart blurry Two slices visible, but no labels or values.
+[1970] 3.6s/fig | pie_chart blurry Pie chart with multiple slices and labels.
+[1980] 3.6s/fig | pie_chart blurry Multiple labeled slices, but labels are too small to read.
+[1990] 3.6s/fig | pie_chart blurry Pie chart with multiple slices, but no readable labels or values.
+[2000] 3.6s/fig | pie_chart keep Five labeled slices with percentages, fully visible.
+type           done      keep  removed
+flowchart       372  200/200   misclassified:58, bad_crop:45, blurry:37, too_simple:23, not_figure:9
+architecture    297  200/200   bad_crop:35, blurry:26, misclassified:21, too_simple:10, not_figure:4, annotation_failed:1
+cycle           252  150/150   bad_crop:41, blurry:36, too_simple:12, misclassified:10, annotation_failed:3
+matrix          225  137/150   misclassified:30, bad_crop:23, blurry:17, too_simple:11, not_figure:5, annotation_failed:2
+bar_chart       248  100/100   blurry:106, bad_crop:21, too_simple:17, misclassified:2, annotation_failed:1, not_figure:1
+pie_chart       381  100/100   blurry:206, bad_crop:51, too_simple:16, annotation_failed:5, misclassified:2, not_figure:1
+line_chart      235  100/100   blurry:102, bad_crop:19, too_simple:8, misclassified:6
+model qwen3.8:27b, already processed 2030
+[10] 8.9s/fig | architecture keep Shows system components and their connections in a layered structure.
+type           done      keep  removed
+flowchart       373  200/200   misclassified:58, bad_crop:45, blurry:37, too_simple:23, not_figure:9, annotation_failed:1
+architecture    318  213/213   bad_crop:37, blurry:29, misclassified:21, too_simple:10, not_figure:4, annotation_failed:4
+cycle           254  150/150   bad_crop:41, blurry:36, too_simple:12, misclassified:10, annotation_failed:5
+matrix          227  137/137   misclassified:30, bad_crop:23, blurry:17, too_simple:11, not_figure:5, annotation_failed:4
+bar_chart       253  100/100   blurry:106, bad_crop:21, too_simple:17, annotation_failed:6, misclassified:2, not_figure:1
+pie_chart       383  100/100   blurry:206, bad_crop:51, too_simple:16, annotation_failed:7, misclassified:2, not_figure:1
+line_chart      241  100/100   blurry:102, bad_crop:19, too_simple:8, misclassified:6, annotation_failed:6

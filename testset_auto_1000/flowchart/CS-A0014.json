@@ -1,0 +1,158 @@
+{
+ "figure_id": "CS-A0014",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0014.png",
+ "source": {
+  "course_id": "17286",
+  "split": "train",
+  "slide": "17286_081",
+  "slide_path": "images/final_images/17286_081.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/17286_081_r0.png",
+  "bbox_0_1000": [
+   125,
+   128,
+   965,
+   835
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Visual Features",
+    "shape": "data"
+   },
+   {
+    "id": "n2",
+    "label": "Low level features",
+    "shape": "data"
+   },
+   {
+    "id": "n3",
+    "label": "Patch level features",
+    "shape": "data"
+   },
+   {
+    "id": "n4",
+    "label": "BoW representations (Holistic)",
+    "shape": "data"
+   },
+   {
+    "id": "n5",
+    "label": "Detection Results (Localized)",
+    "shape": "data"
+   },
+   {
+    "id": "n6",
+    "label": "Max pooling",
+    "shape": "data"
+   },
+   {
+    "id": "n7",
+    "label": "Kernel",
+    "shape": "data"
+   },
+   {
+    "id": "n8",
+    "label": "Nonlinear Kernel",
+    "shape": "data"
+   },
+   {
+    "id": "n9",
+    "label": "Linear Kernel",
+    "shape": "data"
+   },
+   {
+    "id": "n10",
+    "label": "Classification",
+    "shape": "data"
+   },
+   {
+    "id": "n11",
+    "label": "SVM",
+    "shape": "data"
+   },
+   {
+    "id": "n12",
+    "label": "Regression",
+    "shape": "data"
+   },
+   {
+    "id": "n13",
+    "label": "Lasso prediction with Exclusive Context",
+    "shape": "data"
+   },
+   {
+    "id": "n14",
+    "label": "Post Processing",
+    "shape": "data"
+   },
+   {
+    "id": "n15",
+    "label": "Kernel Regression",
+    "shape": "data"
+   },
+   {
+    "id": "n16",
+    "label": "Confidence Refinement with Exclusive prior",
+    "shape": "data"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

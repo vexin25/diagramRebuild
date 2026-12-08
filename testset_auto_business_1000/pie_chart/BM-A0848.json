@@ -1,0 +1,42 @@
+{
+ "figure_id": "BM-A0848",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0848.png",
+ "source": {
+  "course_id": "15824",
+  "split": "train",
+  "slide": "15824_057",
+  "slide_path": "images/final_images/15824_057.jpg",
+  "crop_path": "crops/business_management/pie_chart/15824_057_r2.png",
+  "bbox_0_1000": [
+   645,
+   438,
+   925,
+   658
+  ]
+ },
+ "typeir": {
+  "title": "Tweet Vs. ReTweet",
+  "kind": "pie",
+  "unit": "",
+  "slices": [
+   {
+    "label": "Retweets",
+    "value": null
+   },
+   {
+    "label": "Tweets",
+    "value": null
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

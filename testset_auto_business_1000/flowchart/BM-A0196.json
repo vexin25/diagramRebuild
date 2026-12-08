@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0196",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0196.png",
+ "source": {
+  "course_id": "3854",
+  "split": "train",
+  "slide": "3854_014",
+  "slide_path": "images/final_images/3854_014.jpg",
+  "crop_path": "crops/business_management/flowchart/3854_014_r0.png",
+  "bbox_0_1000": [
+   118,
+   208,
+   802,
+   710
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "External Data Source",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Triggered send API call initiated by external system",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Triggered Send API calls being received by email app",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Email Sent",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Marketer Determines next steps",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

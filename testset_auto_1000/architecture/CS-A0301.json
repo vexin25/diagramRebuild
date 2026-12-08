@@ -1,0 +1,118 @@
+{
+ "figure_id": "CS-A0301",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0301.png",
+ "source": {
+  "course_id": "16371",
+  "split": "train",
+  "slide": "16371_009",
+  "slide_path": "images/final_images/16371_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/16371_009_r0.png",
+  "bbox_0_1000": [
+   18,
+   113,
+   988,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Multi threaded server",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "User1",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "User2",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "User3 refreshes 2 times",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "T1",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "T2",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "T3",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "T4",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "T5",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "DB",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "FS",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "I/O request",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "I/O request",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n10",
+    "label": "Blocking",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n11",
+    "label": "Blocking",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

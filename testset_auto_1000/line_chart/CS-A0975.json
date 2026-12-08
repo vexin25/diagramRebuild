@@ -1,0 +1,96 @@
+{
+ "figure_id": "CS-A0975",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0975.png",
+ "source": {
+  "course_id": "8308",
+  "split": "train",
+  "slide": "8308_021",
+  "slide_path": "images/final_images/8308_021.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/8308_021_r0.png",
+  "bbox_0_1000": [
+   248,
+   458,
+   762,
+   833
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Week",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Web Servers",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Web Servers",
+    "points": [
+     {
+      "x": "1",
+      "y": 10
+     },
+     {
+      "x": "5",
+      "y": 15
+     },
+     {
+      "x": "9",
+      "y": 20
+     },
+     {
+      "x": "13",
+      "y": 35
+     },
+     {
+      "x": "17",
+      "y": 50
+     },
+     {
+      "x": "21",
+      "y": 25
+     },
+     {
+      "x": "25",
+      "y": 10
+     },
+     {
+      "x": "29",
+      "y": 8
+     },
+     {
+      "x": "33",
+      "y": 8
+     },
+     {
+      "x": "37",
+      "y": 8
+     },
+     {
+      "x": "41",
+      "y": 8
+     },
+     {
+      "x": "45",
+      "y": 8
+     },
+     {
+      "x": "49",
+      "y": 12
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

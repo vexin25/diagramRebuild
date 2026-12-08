@@ -1,0 +1,54 @@
+{
+ "figure_id": "BM-A0852",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0852.png",
+ "source": {
+  "course_id": "2276",
+  "split": "train",
+  "slide": "2276_004",
+  "slide_path": "images/final_images/2276_004.jpg",
+  "crop_path": "crops/business_management/pie_chart/2276_004_r1.png",
+  "bbox_0_1000": [
+   758,
+   238,
+   940,
+   578
+  ]
+ },
+ "typeir": {
+  "title": "Mobile",
+  "kind": "donut",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "0.7%",
+    "value": 0.7
+   },
+   {
+    "label": "89%",
+    "value": 89
+   },
+   {
+    "label": "4%",
+    "value": 4
+   },
+   {
+    "label": "3%",
+    "value": 3
+   },
+   {
+    "label": "3%",
+    "value": 3
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 99.7
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

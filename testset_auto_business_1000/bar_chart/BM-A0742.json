@@ -1,0 +1,69 @@
+{
+ "figure_id": "BM-A0742",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0742.png",
+ "source": {
+  "course_id": "6203",
+  "split": "train",
+  "slide": "6203_003",
+  "slide_path": "images/final_images/6203_003.jpg",
+  "crop_path": "crops/business_management/bar_chart/6203_003_r0.png",
+  "bbox_0_1000": [
+   68,
+   288,
+   708,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Toyota",
+   "Honda",
+   "Mazda",
+   "Nissan",
+   "Ford",
+   "Chevrolet",
+   "Nissan",
+   "Hyundai",
+   "Toyota",
+   "MG",
+   "Proton"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     2342,
+     642,
+     620,
+     141,
+     63,
+     35,
+     32,
+     20,
+     14,
+     13,
+     10
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

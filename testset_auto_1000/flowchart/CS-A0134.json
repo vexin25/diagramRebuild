@@ -1,0 +1,148 @@
+{
+ "figure_id": "CS-A0134",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0134.png",
+ "source": {
+  "course_id": "12270",
+  "split": "train",
+  "slide": "12270_136",
+  "slide_path": "images/final_images/12270_136.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/12270_136_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   998,
+   802
+  ]
+ },
+ "typeir": {
+  "title": "Computing the \"fitness\" of a solution (single link failure case)",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "For each arc a ∈A, set M(a) = 1; maxL(a) = -∞",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Route all demand on shortest path graph",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Determine load L(a) on each arc a ∈A.",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "For each arc a ∈A, set maxL(a) = max{L(a), maxL(a)}",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "For each arc e ∈A, remove arc e from network G.",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Compute shortest path graph on G \\ {e}",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Route all demand on shortest path graph",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Determine load L(a) on each arc a ∈A.",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "For each arc a ∈A, sct maxL(a) = max{L(a), maxL(a)}",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "For each arc e ∈A, compute M(a)",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Any M(a) changed?",
+    "shape": "decision"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n5",
+    "condition": "yes"
+   },
+   {
+    "source": "n11",
+    "target": "n2",
+    "condition": "no, then stop"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 1
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "figure_id": "CS-A0503",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0503.png",
+ "source": {
+  "course_id": "6136",
+  "split": "train",
+  "slide": "6136_056",
+  "slide_path": "images/final_images/6136_056.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/6136_056_r0.png",
+  "bbox_0_1000": [
+   578,
+   420,
+   920,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Suspect"
+   },
+   {
+    "id": "n2",
+    "label": "Prospect"
+   },
+   {
+    "id": "n3",
+    "label": "New\nCus tomer"
+   },
+   {
+    "id": "n4",
+    "label": "Customer"
+   },
+   {
+    "id": "n5",
+    "label": "Silver\nCustomer"
+   },
+   {
+    "id": "n6",
+    "label": "Gold\nCus tomer"
+   },
+   {
+    "id": "n7",
+    "label": "Dormant\nCustomer"
+   },
+   {
+    "id": "n8",
+    "label": "Lapse d\nCus tomer"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

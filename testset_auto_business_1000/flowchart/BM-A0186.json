@@ -1,0 +1,208 @@
+{
+ "figure_id": "BM-A0186",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0186.png",
+ "source": {
+  "course_id": "18284",
+  "split": "train",
+  "slide": "18284_017",
+  "slide_path": "images/final_images/18284_017.jpg",
+  "crop_path": "crops/business_management/flowchart/18284_017_r0.png",
+  "bbox_0_1000": [
+   88,
+   268,
+   910,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "FEEDBACK FROM CUSTOMERS",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "STRATEGIC ISSUES FROM LONG-TERM VISION",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "MANAGEMENT FEEDBACK",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "COMPANY OBJECTIVES",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "CARRIED OVER OBJECTIVES",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "FEEDBACK FROM THE WORKFORCE",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "BUDGETARY & BUSINESS PLAN REQTS",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "SPECIFIC PROJECT ALIGNMENT",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "OUTSTANDING FUNCTIONAL OBJECTIVES",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "DIVISIONAL/ PLANT OBJECTIVES",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "RESOURCE ALLOCATION",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "FUNCTIONAL ISSUES",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "PROJECT ALIGNMENT",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "FUNCTIONAL/ DEPART- MENTAL OBJECTIVES",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "RESOURCE ALLOCATION & DEPARTMENT AL ISSUES",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "INDIVIDUAL NEEDS",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "INDIVIDUAL OBJECTIVES",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "INDIVIDUAL & DEPARTMENTAL ISSUES",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n17",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

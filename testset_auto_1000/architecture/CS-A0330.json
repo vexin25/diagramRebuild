@@ -1,0 +1,91 @@
+{
+ "figure_id": "CS-A0330",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0330.png",
+ "source": {
+  "course_id": "1963",
+  "split": "train",
+  "slide": "1963_024",
+  "slide_path": "images/final_images/1963_024.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/1963_024_r0.png",
+  "bbox_0_1000": [
+   142,
+   315,
+   940,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Interface & Application",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Trust",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Proof",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Unifying Logic",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Query: SPARQL",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Ontology: OWL",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "RDFS",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Rule: RIF",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Data Interchange: RDF",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "XML / XSD",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "URI / IRI",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Crypto",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0432",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0432.png",
+ "source": {
+  "course_id": "672",
+  "split": "test",
+  "slide": "672_009",
+  "slide_path": "images/final_images/672_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/672_009_r0.png",
+  "bbox_0_1000": [
+   10,
+   38,
+   145,
+   158
+  ]
+ },
+ "typeir": {
+  "title": "Continuous Improvement - Jozef",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "P"
+   },
+   {
+    "id": "n2",
+    "label": "D"
+   },
+   {
+    "id": "n3",
+    "label": "C"
+   },
+   {
+    "id": "n4",
+    "label": "A"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

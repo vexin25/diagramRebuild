@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0636",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0636.png",
+ "source": {
+  "course_id": "7768",
+  "split": "train",
+  "slide": "7768_024",
+  "slide_path": "images/final_images/7768_024.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/7768_024_r0.png",
+  "bbox_0_1000": [
+   153,
+   200,
+   846,
+   900
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "1. Focused Strategy & Plan"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "2. Company Understanding"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "3. Full Top-Down Support"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "4. Ongoing Funding & Resources"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

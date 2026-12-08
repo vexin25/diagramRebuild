@@ -1,0 +1,74 @@
+{
+ "figure_id": "CS-A0886",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0886.png",
+ "source": {
+  "course_id": "21354",
+  "split": "train",
+  "slide": "21354_006",
+  "slide_path": "images/final_images/21354_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/21354_006_r0.png",
+  "bbox_0_1000": [
+   196,
+   342,
+   802,
+   883
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "donut",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Physics",
+    "value": 18
+   },
+   {
+    "label": "Astronomy",
+    "value": 13
+   },
+   {
+    "label": "Engineering",
+    "value": 13
+   },
+   {
+    "label": "Mathematical Analysis",
+    "value": 13
+   },
+   {
+    "label": "Social Sciences",
+    "value": 13
+   },
+   {
+    "label": "Environmental Sciences",
+    "value": 6
+   },
+   {
+    "label": "Medicine",
+    "value": 6
+   },
+   {
+    "label": "Meteorology",
+    "value": 6
+   },
+   {
+    "label": "Software Development",
+    "value": 6
+   },
+   {
+    "label": "Visualization",
+    "value": 6
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

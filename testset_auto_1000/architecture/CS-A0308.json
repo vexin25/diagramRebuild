@@ -1,0 +1,132 @@
+{
+ "figure_id": "CS-A0308",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0308.png",
+ "source": {
+  "course_id": "11035",
+  "split": "train",
+  "slide": "11035_020",
+  "slide_path": "images/final_images/11035_020.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/11035_020_r0.png",
+  "bbox_0_1000": [
+   238,
+   100,
+   745,
+   900
+  ]
+ },
+ "typeir": {
+  "title": "Double Diamond Design Process",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "strategy",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "scope",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "structure",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "skeleton",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "surface",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Needs",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Product Objectives",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Functional Specifications",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Content Requirements",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Interaction Design",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Architecture",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Interface Design",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Navigation Design",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Information Design",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "Sensory Design",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

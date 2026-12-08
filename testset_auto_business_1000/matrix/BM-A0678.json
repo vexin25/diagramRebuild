@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0678",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0678.png",
+ "source": {
+  "course_id": "20898",
+  "split": "train",
+  "slide": "20898_036",
+  "slide_path": "images/final_images/20898_036.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/20898_036_r0.png",
+  "bbox_0_1000": [
+   234,
+   270,
+   731,
+   770
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "PLM\nCAD Interface\nPDM\nERP Integration\nEnterprise Visualization"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "PPM\nProject Management\nPortfolio Management\nPortfolio analytics"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "DOC\nOpen text Solutions\nSAP DMS"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "EHS\nProduct Safety\nPeople Health\nEnvironmental Compliance"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

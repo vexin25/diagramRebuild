@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0125",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0125.png",
+ "source": {
+  "course_id": "7720",
+  "split": "train",
+  "slide": "7720_107",
+  "slide_path": "images/final_images/7720_107.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/7720_107_r0.png",
+  "bbox_0_1000": [
+   118,
+   568,
+   882,
+   882
+  ]
+ },
+ "typeir": {
+  "title": "RELATIONAL DIMENSIONAL",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Sales DB",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "ERP System",
+    "shape": "connector"
+   },
+   {
+    "id": "n3",
+    "label": "Accounting DB",
+    "shape": "connector"
+   },
+   {
+    "id": "n4",
+    "label": "Sales DB (2)",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "Sales DB (3)",
+    "shape": "connector"
+   },
+   {
+    "id": "n6",
+    "label": "Data Warehouse",
+    "shape": "connector"
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "shape": "connector"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": "ETL"
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": "ETL"
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": "ETL"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "ETL"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "ETL"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

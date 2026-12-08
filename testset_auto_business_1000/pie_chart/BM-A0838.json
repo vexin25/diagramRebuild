@@ -1,0 +1,62 @@
+{
+ "figure_id": "BM-A0838",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0838.png",
+ "source": {
+  "course_id": "19038",
+  "split": "train",
+  "slide": "19038_020",
+  "slide_path": "images/final_images/19038_020.jpg",
+  "crop_path": "crops/business_management/pie_chart/19038_020_r0.png",
+  "bbox_0_1000": [
+   238,
+   222,
+   770,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "",
+  "slices": [
+   {
+    "label": "Lobbying",
+    "value": null
+   },
+   {
+    "label": "Research",
+    "value": null
+   },
+   {
+    "label": "Crisis management",
+    "value": null
+   },
+   {
+    "label": "Financial relations",
+    "value": null
+   },
+   {
+    "label": "Community relations",
+    "value": null
+   },
+   {
+    "label": "Special events",
+    "value": null
+   },
+   {
+    "label": "Customer relations",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

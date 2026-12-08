@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0151",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0151.png",
+ "source": {
+  "course_id": "15665",
+  "split": "train",
+  "slide": "15665_016",
+  "slide_path": "images/final_images/15665_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/15665_016_r2.png",
+  "bbox_0_1000": [
+   142,
+   178,
+   878,
+   771
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "architecture ledcod_arch of ledcod is\nbegin\nif d = \"1110111\" when d = \"0000\" else\ns <= \"001100 10\" when d = \"0001\" else\n\"1101101\";\nend ledcod_arch;",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Netlist",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "FPGA",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Bitstream",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "XSA Board",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Synthesize"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Map, Place & Route"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Generate Bitstream"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "Download and Test"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

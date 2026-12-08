@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0147",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0147.png",
+ "source": {
+  "course_id": "2651",
+  "split": "train",
+  "slide": "2651_004",
+  "slide_path": "images/final_images/2651_004.jpg",
+  "crop_path": "crops/business_management/flowchart/2651_004_r0.png",
+  "bbox_0_1000": [
+   28,
+   142,
+   970,
+   352
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Identity",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Qualify",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Craft Proposal",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Submit",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Client Adjudication",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Delivery",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0004",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0004.png",
+ "source": {
+  "course_id": "15453",
+  "split": "train",
+  "slide": "15453_012",
+  "slide_path": "images/final_images/15453_012.jpg",
+  "crop_path": "crops/business_management/flowchart/15453_012_r0.png",
+  "bbox_0_1000": [
+   128,
+   175,
+   895,
+   966
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Traffic\n流量",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Random\n随机",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Alternative A\n选项A",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Alternative B\n选项B",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Alternative C\n选项C",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Alternative D\n选项D",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Google Website\nOptimizer, Omniture\nTest & Target\nGoogle 网站优化\nOmniture 测试&目标",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "25%\n70%"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "25%\n10%"
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": "25%\n10%"
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": "25%\n10%"
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

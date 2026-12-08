@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0029",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0029.png",
+ "source": {
+  "course_id": "19808",
+  "split": "train",
+  "slide": "19808_019",
+  "slide_path": "images/final_images/19808_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/19808_019_r0.png",
+  "bbox_0_1000": [
+   78,
+   262,
+   928,
+   382
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Raw input pixels 8/10/12 bits",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Macroblock arrangement",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "In-MB scale/space construction",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Quantization",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Delta coding",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

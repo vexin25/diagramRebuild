@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0058",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0058.png",
+ "source": {
+  "course_id": "15284",
+  "split": "train",
+  "slide": "15284_013",
+  "slide_path": "images/final_images/15284_013.jpg",
+  "crop_path": "crops/business_management/flowchart/15284_013_r0.png",
+  "bbox_0_1000": [
+   42,
+   170,
+   952,
+   880
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Desired perceptions about brand",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Visual Identity\nLogos\nPhotos, videos\nWriting/copy\nBrand experiences",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Actual perceptions about brand",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

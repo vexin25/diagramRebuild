@@ -1,0 +1,64 @@
+{
+ "figure_id": "BM-A0480",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0480.png",
+ "source": {
+  "course_id": "11851",
+  "split": "train",
+  "slide": "11851_004",
+  "slide_path": "images/final_images/11851_004.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11851_004_r0.png",
+  "bbox_0_1000": [
+   244,
+   154,
+   723,
+   788
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Share an\nInspiring Vision"
+   },
+   {
+    "id": "n2",
+    "label": "Focus on\nResults,\nProcess, &\nRelationship"
+   },
+   {
+    "id": "n3",
+    "label": "Seek\nMaximum\nAppropriate\nInvolvement"
+   },
+   {
+    "id": "n4",
+    "label": "Build\nthe\nClock"
+   },
+   {
+    "id": "n5",
+    "label": "Model Actions\nthat Facilitate\nCollaboration"
+   },
+   {
+    "id": "n6",
+    "label": "Design\nPathways\nto\nAction"
+   },
+   {
+    "id": "n7",
+    "label": "Bring\nOut the\nBest in\nOthers"
+   },
+   {
+    "id": "n8",
+    "label": "Celebrate\nAccomplishment"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

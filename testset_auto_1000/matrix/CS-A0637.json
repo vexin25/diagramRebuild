@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0637",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0637.png",
+ "source": {
+  "course_id": "10283",
+  "split": "train",
+  "slide": "10283_020",
+  "slide_path": "images/final_images/10283_020.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/10283_020_r0.png",
+  "bbox_0_1000": [
+   195,
+   115,
+   785,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Models",
+   "low": "Lack of data and models hinders progress",
+   "high": "Models guide data collection"
+  },
+  "y_axis": {
+   "label": "Data",
+   "low": "Lack of data and models hinders progress",
+   "high": "Data tests and improves models"
+  },
+  "row_labels": [
+   "Data tests and improves models",
+   "Lack of data and models hinders progress"
+  ],
+  "col_labels": [
+   "Lack of data and models hinders progress",
+   "Models guide data collection"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Data tests and improves models"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Research at height of its potential"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Lack of data and models hinders progress"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Models guide data collection"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

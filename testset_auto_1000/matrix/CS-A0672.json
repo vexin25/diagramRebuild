@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0672",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0672.png",
+ "source": {
+  "course_id": "17530",
+  "split": "train",
+  "slide": "17530_010",
+  "slide_path": "images/final_images/17530_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/17530_010_r0.png",
+  "bbox_0_1000": [
+   462,
+   256,
+   836,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "COMPLETENESS OF VISION",
+   "low": "MORE PLAYERS",
+   "high": "GAMEMAKERS"
+  },
+  "y_axis": {
+   "label": "AGILITY / AGILITY",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "CHALLENGERS",
+   "LEADERS"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Cisco"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Huawei\nIBM\nExtreme Networks\nAruba\nAlcatel-Lucent\nDell"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "HP\nJuniper Networks\nBrocade\nNokia Networks\nCisco\nArista\nMellanox\nForce10\nBrocade\nExtreme Networks\nArista\nMellanox\nForce10"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

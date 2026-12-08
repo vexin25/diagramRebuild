@@ -1,0 +1,198 @@
+{
+ "figure_id": "BM-A0984",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0984.png",
+ "source": {
+  "course_id": "5145",
+  "split": "train",
+  "slide": "5145_118",
+  "slide_path": "images/final_images/5145_118.jpg",
+  "crop_path": "crops/business_management/line_chart/5145_118_r0.png",
+  "bbox_0_1000": [
+   58,
+   321,
+   478,
+   808
+  ]
+ },
+ "typeir": {
+  "title": "PV OF SEARCH ENGINE ON PC (Mn)",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "Mn"
+  },
+  "series": [
+   {
+    "name": "Baidu",
+    "points": [
+     {
+      "x": "Jul-14",
+      "y": 210000
+     },
+     {
+      "x": "Aug-14",
+      "y": 210000
+     },
+     {
+      "x": "Sep-14",
+      "y": 200000
+     },
+     {
+      "x": "Oct-14",
+      "y": 195000
+     },
+     {
+      "x": "Nov-14",
+      "y": 200000
+     },
+     {
+      "x": "Dec-14",
+      "y": 210000
+     },
+     {
+      "x": "Jan-15",
+      "y": 200000
+     },
+     {
+      "x": "Feb-15",
+      "y": 160000
+     },
+     {
+      "x": "Mar-15",
+      "y": 210000
+     },
+     {
+      "x": "Apr-15",
+      "y": 220000
+     },
+     {
+      "x": "May-15",
+      "y": 220000
+     },
+     {
+      "x": "Jun-15",
+      "y": 220000
+     }
+    ]
+   },
+   {
+    "name": "360",
+    "points": [
+     {
+      "x": "Jul-14",
+      "y": 30000
+     },
+     {
+      "x": "Aug-14",
+      "y": 30000
+     },
+     {
+      "x": "Sep-14",
+      "y": 30000
+     },
+     {
+      "x": "Oct-14",
+      "y": 30000
+     },
+     {
+      "x": "Nov-14",
+      "y": 30000
+     },
+     {
+      "x": "Dec-14",
+      "y": 30000
+     },
+     {
+      "x": "Jan-15",
+      "y": 30000
+     },
+     {
+      "x": "Feb-15",
+      "y": 30000
+     },
+     {
+      "x": "Mar-15",
+      "y": 40000
+     },
+     {
+      "x": "Apr-15",
+      "y": 40000
+     },
+     {
+      "x": "May-15",
+      "y": 40000
+     },
+     {
+      "x": "Jun-15",
+      "y": 40000
+     }
+    ]
+   },
+   {
+    "name": "搜狗搜索",
+    "points": [
+     {
+      "x": "Jul-14",
+      "y": 20000
+     },
+     {
+      "x": "Aug-14",
+      "y": 20000
+     },
+     {
+      "x": "Sep-14",
+      "y": 20000
+     },
+     {
+      "x": "Oct-14",
+      "y": 20000
+     },
+     {
+      "x": "Nov-14",
+      "y": 20000
+     },
+     {
+      "x": "Dec-14",
+      "y": 20000
+     },
+     {
+      "x": "Jan-15",
+      "y": 20000
+     },
+     {
+      "x": "Feb-15",
+      "y": 20000
+     },
+     {
+      "x": "Mar-15",
+      "y": 20000
+     },
+     {
+      "x": "Apr-15",
+      "y": 20000
+     },
+     {
+      "x": "May-15",
+      "y": 20000
+     },
+     {
+      "x": "Jun-15",
+      "y": 20000
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

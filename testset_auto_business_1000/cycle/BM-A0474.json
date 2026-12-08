@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0474",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0474.png",
+ "source": {
+  "course_id": "4387",
+  "split": "train",
+  "slide": "4387_025",
+  "slide_path": "images/final_images/4387_025.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/4387_025_r12.png",
+  "bbox_0_1000": [
+   270,
+   200,
+   730,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Skills & Processes",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Build"
+   },
+   {
+    "id": "n2",
+    "label": "Integrate"
+   },
+   {
+    "id": "n3",
+    "label": "Use"
+   },
+   {
+    "id": "n4",
+    "label": "Share"
+   },
+   {
+    "id": "n5",
+    "label": "Self-Service"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

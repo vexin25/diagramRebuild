@@ -1,0 +1,179 @@
+{
+ "figure_id": "CS-A0313",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0313.png",
+ "source": {
+  "course_id": "12479",
+  "split": "train",
+  "slide": "12479_040",
+  "slide_path": "images/final_images/12479_040.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12479_040_r0.png",
+  "bbox_0_1000": [
+   38,
+   38,
+   981,
+   971
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Presentation",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "User",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Content",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "System",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Block",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Menu",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Theme",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "User",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Role",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Node",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Comment",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Taxonomy",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Content Type",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "System",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "Module",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Locale",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

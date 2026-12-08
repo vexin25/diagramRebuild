@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0637",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0637.png",
+ "source": {
+  "course_id": "13616",
+  "split": "train",
+  "slide": "13616_004",
+  "slide_path": "images/final_images/13616_004.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/13616_004_r0.png",
+  "bbox_0_1000": [
+   45,
+   258,
+   572,
+   955
+  ]
+ },
+ "typeir": {
+  "title": "Marketing Map",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "PUSH",
+   "high": "PARTICIPATE"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "GENERIC/MASS",
+   "high": "PERSONAL"
+  },
+  "row_labels": [
+   "PERSONAL",
+   "GENERIC/MASS"
+  ],
+  "col_labels": [
+   "PUSH",
+   "PARTICIPATE"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Direct Sales\nDirect Marketing\nEvent Marketing\nTraveling Sales / Telemarketing"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "The Queer\nPink Marketing\nThe Highten\nOpen Source\nGuerrilla Marketing\nViral/WOW Marketing"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Promotions\nAdvertising"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "SEED\nPublic Relations"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

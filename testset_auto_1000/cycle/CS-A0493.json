@@ -1,0 +1,83 @@
+{
+ "figure_id": "CS-A0493",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0493.png",
+ "source": {
+  "course_id": "2382",
+  "split": "train",
+  "slide": "2382_008",
+  "slide_path": "images/final_images/2382_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/2382_008_r0.png",
+  "bbox_0_1000": [
+   478,
+   318,
+   868,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "Agile Development",
+  "center_label": "Agile Development",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Develop functionality with Team"
+   },
+   {
+    "id": "n2",
+    "label": "Demo Release"
+   },
+   {
+    "id": "n3",
+    "label": "Client feedback"
+   },
+   {
+    "id": "n4",
+    "label": "Make Changes"
+   },
+   {
+    "id": "n5",
+    "label": "Update Scope"
+   },
+   {
+    "id": "n6",
+    "label": "All Functionality Complete?"
+   },
+   {
+    "id": "n7",
+    "label": "Develop functionality 1"
+   },
+   {
+    "id": "n8",
+    "label": "Integrate and Test"
+   },
+   {
+    "id": "n9",
+    "label": "Develop functionality 2"
+   },
+   {
+    "id": "n10",
+    "label": "Integrate and Test"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "No"
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "Yes"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

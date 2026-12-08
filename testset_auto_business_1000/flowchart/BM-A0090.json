@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0090",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0090.png",
+ "source": {
+  "course_id": "20898",
+  "split": "train",
+  "slide": "20898_026",
+  "slide_path": "images/final_images/20898_026.jpg",
+  "crop_path": "crops/business_management/flowchart/20898_026_r3.png",
+  "bbox_0_1000": [
+   88,
+   466,
+   870,
+   610
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Design",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Source",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Make",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Sell",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Service",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0018",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0018.png",
+ "source": {
+  "course_id": "5199",
+  "split": "train",
+  "slide": "5199_030",
+  "slide_path": "images/final_images/5199_030.jpg",
+  "crop_path": "crops/business_management/flowchart/5199_030_r5.png",
+  "bbox_0_1000": [
+   420,
+   371,
+   620,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "LIME TEST",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Technology",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Analysis",
+    "shape": "start_end"
+   },
+   {
+    "id": "n3",
+    "label": "Sell !",
+    "shape": "start_end"
+   },
+   {
+    "id": "n4",
+    "label": "Profit",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

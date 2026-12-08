@@ -1,0 +1,84 @@
+{
+ "figure_id": "BM-A0955",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0955.png",
+ "source": {
+  "course_id": "4244",
+  "split": "train",
+  "slide": "4244_019",
+  "slide_path": "images/final_images/4244_019.jpg",
+  "crop_path": "crops/business_management/line_chart/4244_019_r0.png",
+  "bbox_0_1000": [
+   95,
+   290,
+   460,
+   720
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "N impressions",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Causal lift",
+   "unit": "Exposure = 15-30 secs"
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "1",
+      "y": 0.0
+     },
+     {
+      "x": "2",
+      "y": 0.02
+     },
+     {
+      "x": "3",
+      "y": 0.1
+     },
+     {
+      "x": "4",
+      "y": 0.14
+     },
+     {
+      "x": "5",
+      "y": 0.12
+     },
+     {
+      "x": "6",
+      "y": 0.27
+     },
+     {
+      "x": "7",
+      "y": 0.29
+     },
+     {
+      "x": "8",
+      "y": 0.2
+     },
+     {
+      "x": "9",
+      "y": 0.27
+     },
+     {
+      "x": "10",
+      "y": 0.17
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

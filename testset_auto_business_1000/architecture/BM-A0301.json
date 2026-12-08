@@ -1,0 +1,116 @@
+{
+ "figure_id": "BM-A0301",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0301.png",
+ "source": {
+  "course_id": "10223",
+  "split": "train",
+  "slide": "10223_003",
+  "slide_path": "images/final_images/10223_003.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/10223_003_r0.png",
+  "bbox_0_1000": [
+   58,
+   168,
+   942,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "NAVEG GLOBAL GATEWAY",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "NAVEG GLOBAL GATEWAY",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "ADVISORY SERVICES",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "PROFESSIONAL SERVICES",
+    "parent": ""
+   },
+   {
+    "id": "n4",
+    "label": "INTEGRATED COMPLIANCE DATA",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n5",
+    "label": "Hotline",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Expanded Intake",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Case Management",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "Policy Management",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "Annual Certifications",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "Online Training",
+    "group": "n1"
+   },
+   {
+    "id": "n11",
+    "label": "Third Party Risk Mgmt.",
+    "group": "n1"
+   },
+   {
+    "id": "n12",
+    "label": "Standard & Ad-Hoc Reporting",
+    "group": "n1"
+   },
+   {
+    "id": "n13",
+    "label": "Employee Awareness",
+    "group": "n1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

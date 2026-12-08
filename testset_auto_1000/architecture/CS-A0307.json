@@ -1,0 +1,131 @@
+{
+ "figure_id": "CS-A0307",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0307.png",
+ "source": {
+  "course_id": "5372",
+  "split": "train",
+  "slide": "5372_030",
+  "slide_path": "images/final_images/5372_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5372_030_r0.png",
+  "bbox_0_1000": [
+   182,
+   332,
+   662,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Server",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Logs",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Client",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Logs",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "DB",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Logs",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Monitoring",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

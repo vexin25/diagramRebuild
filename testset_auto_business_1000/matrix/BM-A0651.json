@@ -1,0 +1,100 @@
+{
+ "figure_id": "BM-A0651",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0651.png",
+ "source": {
+  "course_id": "11876",
+  "split": "train",
+  "slide": "11876_002",
+  "slide_path": "images/final_images/11876_002.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11876_002_r0.png",
+  "bbox_0_1000": [
+   38,
+   62,
+   961,
+   916
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "Performance & Commitment",
+   "low": "LOW",
+   "high": "HIGH"
+  },
+  "y_axis": {
+   "label": "Development & Potential",
+   "low": "LOW",
+   "high": "HIGH"
+  },
+  "row_labels": [
+   "HIGH",
+   "OBSERVE",
+   "OBSERVE/EXIT"
+  ],
+  "col_labels": [
+   "LOW",
+   "",
+   "HIGH"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "DEVELOP\nMay be an individual who has recently been promoted and has not had an opportunity to demonstrate higher performance.\nFocus should be on coaching and a solid development plan. If an individual has been in the role for some time, there could be a serious issue."
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "STRETCH/DEVELOP\nIndividual is a valuable asset for the future. There is still room for maximizing performance in current role; potential may not fully be realized yet.\nFocus should be on increasing performance contribution to \"high\" after which greater challenge and for broader scope are likely."
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "STRETCH / NEW ROLE\nIndividual has mastered the current role and is ready (and anticipating) a new challenge.\nNext steps are to provide greater scale and/or scope or a new assignment which will stretch them in a significant way to provide new skills. Retention is critical."
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "OBSERVE\nIndividual shows some potential but performance considered low at this time.\nFocus should be on reasons for lower performance and actions to improve performance. If performance does not improve, potential should be reassessed and performance improvement plan put in place."
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "DEVELOP\nIndividual has potential for increased accountability and is meeting current performance expectations.\nDevelopment should focus on increasing performance contribution to \"high\" with further assessment of potential growth."
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "STRETCH/DEVELOP / NEW ROLE\nIndividual is exceeding performance expectations and is a good candidate for growth and development.\nDevelopment should focus on closing specific gaps needed to broaden or to move to the next level of responsibility."
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "OBSERVE/EXIT\nIndividual is not meeting performance expectations and demonstrates limited potential.\nFocus should be on significant performance improvement or finding a more suitable role (internal or external)."
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "OBSERVE\nIndividual is currently a consistent contributor but shows him limited potential.\nFocus should be on maximizing performance while assessing future potential and/or a more suitable role. There may need to be a plan for a successor. In some instances, if performance declines or individual is a \"blocker\", retention may be reviewed."
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "DEVELOP\nIndividual is a strong performer but unlikely to move to a higher level role.\nEngaging this individual will be important for continued motivation and retention. This individual may be a real value to developing others."
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

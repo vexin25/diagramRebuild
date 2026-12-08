@@ -1,0 +1,184 @@
+{
+ "figure_id": "BM-A0904",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0904.png",
+ "source": {
+  "course_id": "11815",
+  "split": "train",
+  "slide": "11815_031",
+  "slide_path": "images/final_images/11815_031.jpg",
+  "crop_path": "crops/business_management/line_chart/11815_031_r0.png",
+  "bbox_0_1000": [
+   12,
+   458,
+   995,
+   618
+  ]
+ },
+ "typeir": {
+  "title": "Sessions",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "Sessions"
+  },
+  "series": [
+   {
+    "name": "Sessions",
+    "points": [
+     {
+      "x": "Sep 1",
+      "y": 5000
+     },
+     {
+      "x": "Sep 2",
+      "y": 5500
+     },
+     {
+      "x": "Sep 3",
+      "y": 5500
+     },
+     {
+      "x": "Sep 4",
+      "y": 5000
+     },
+     {
+      "x": "Sep 5",
+      "y": 4000
+     },
+     {
+      "x": "Sep 6",
+      "y": 4000
+     },
+     {
+      "x": "Sep 7",
+      "y": 4500
+     },
+     {
+      "x": "Sep 8",
+      "y": 5000
+     },
+     {
+      "x": "Sep 9",
+      "y": 5000
+     },
+     {
+      "x": "Sep 10",
+      "y": 5000
+     },
+     {
+      "x": "Sep 11",
+      "y": 5000
+     },
+     {
+      "x": "Sep 12",
+      "y": 5000
+     },
+     {
+      "x": "Sep 13",
+      "y": 4500
+     },
+     {
+      "x": "Sep 14",
+      "y": 4000
+     },
+     {
+      "x": "Sep 15",
+      "y": 4000
+     },
+     {
+      "x": "Sep 16",
+      "y": 4500
+     },
+     {
+      "x": "Sep 17",
+      "y": 5000
+     },
+     {
+      "x": "Sep 18",
+      "y": 5000
+     },
+     {
+      "x": "Sep 19",
+      "y": 7000
+     },
+     {
+      "x": "Sep 20",
+      "y": 6000
+     },
+     {
+      "x": "Sep 21",
+      "y": 5500
+     },
+     {
+      "x": "Sep 22",
+      "y": 5000
+     },
+     {
+      "x": "Sep 23",
+      "y": 4500
+     },
+     {
+      "x": "Sep 24",
+      "y": 4000
+     },
+     {
+      "x": "Sep 25",
+      "y": 4000
+     },
+     {
+      "x": "Sep 26",
+      "y": 4500
+     },
+     {
+      "x": "Sep 27",
+      "y": 5000
+     },
+     {
+      "x": "Sep 28",
+      "y": 5000
+     },
+     {
+      "x": "Sep 29",
+      "y": 5000
+     },
+     {
+      "x": "Sep 30",
+      "y": 5500
+     },
+     {
+      "x": "Oct 1",
+      "y": 5000
+     },
+     {
+      "x": "Oct 2",
+      "y": 5000
+     },
+     {
+      "x": "Oct 3",
+      "y": 5000
+     },
+     {
+      "x": "Oct 4",
+      "y": 5000
+     },
+     {
+      "x": "Oct 5",
+      "y": 5000
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

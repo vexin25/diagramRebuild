@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0476",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0476.png",
+ "source": {
+  "course_id": "24034",
+  "split": "train",
+  "slide": "24034_012",
+  "slide_path": "images/final_images/24034_012.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/24034_012_r0.png",
+  "bbox_0_1000": [
+   318,
+   275,
+   711,
+   806
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "'Add MyEffecto' to your site' link with every widget"
+   },
+   {
+    "id": "n2",
+    "label": "SEO"
+   },
+   {
+    "id": "n3",
+    "label": "In-marketplace promotion (Wordpress)"
+   },
+   {
+    "id": "n4",
+    "label": "Approach web publishers, digital agencies"
+   },
+   {
+    "id": "n5",
+    "label": "Forums- Online and Offline Like Blogathon"
+   },
+   {
+    "id": "n6",
+    "label": "International PR Network"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

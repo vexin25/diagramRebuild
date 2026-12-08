@@ -1,0 +1,100 @@
+{
+ "figure_id": "BM-A0673",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0673.png",
+ "source": {
+  "course_id": "1240",
+  "split": "train",
+  "slide": "1240_021",
+  "slide_path": "images/final_images/1240_021.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/1240_021_r0.png",
+  "bbox_0_1000": [
+   65,
+   57,
+   538,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Customer Satisfaction",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Customer Loyalty",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "High",
+   "Medium",
+   "Low"
+  ],
+  "col_labels": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Hostage"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Hostage"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Apostle"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Detractor"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Detractor"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Mercenary"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Detractor"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "Detractor"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "Mercenary"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

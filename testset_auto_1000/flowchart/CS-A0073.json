@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0073",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0073.png",
+ "source": {
+  "course_id": "16582",
+  "split": "train",
+  "slide": "16582_010",
+  "slide_path": "images/final_images/16582_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/16582_010_r0.png",
+  "bbox_0_1000": [
+   68,
+   188,
+   930,
+   461
+  ]
+ },
+ "typeir": {
+  "title": "Runbook",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Create AD Account",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Create Fileshare",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Create Mailbox",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Send E-mail",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0109",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0109.png",
+ "source": {
+  "course_id": "15376",
+  "split": "train",
+  "slide": "15376_043",
+  "slide_path": "images/final_images/15376_043.jpg",
+  "crop_path": "crops/business_management/flowchart/15376_043_r0.png",
+  "bbox_0_1000": [
+   20,
+   358,
+   980,
+   575
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Vendors",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Channel Partner",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "End User Customer",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Product"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Solution"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

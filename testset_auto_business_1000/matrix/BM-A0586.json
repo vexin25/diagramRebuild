@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0586",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0586.png",
+ "source": {
+  "course_id": "19442",
+  "split": "train",
+  "slide": "19442_003",
+  "slide_path": "images/final_images/19442_003.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/19442_003_r0.png",
+  "bbox_0_1000": [
+   228,
+   231,
+   745,
+   846
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "HELPFUL",
+   "high": "HARMFUL"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "EXTERNAL",
+   "high": "INTERNAL"
+  },
+  "row_labels": [
+   "INTERNAL",
+   "EXTERNAL"
+  ],
+  "col_labels": [
+   "HELPFUL",
+   "HARMFUL"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "STRENGTH is simply dummy text of the printing and typesetting"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "WEAKNESS is simply dummy text of the printing and typesetting"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "OPPORTUNITY is simply dummy text of the printing and typesetting"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "THREAT is simply dummy text of the printing and typesetting"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

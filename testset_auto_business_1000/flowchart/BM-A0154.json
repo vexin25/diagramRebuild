@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0154",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0154.png",
+ "source": {
+  "course_id": "19311",
+  "split": "train",
+  "slide": "19311_008",
+  "slide_path": "images/final_images/19311_008.jpg",
+  "crop_path": "crops/business_management/flowchart/19311_008_r0.png",
+  "bbox_0_1000": [
+   62,
+   628,
+   918,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "R&D\nFill raw materials",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "ingrédients\nnutriments\nrisques\ncoûts\n... and few seconds later ...",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "ingrédients\nnutriments\nrisques\ncoûts\nthe product is formulated",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

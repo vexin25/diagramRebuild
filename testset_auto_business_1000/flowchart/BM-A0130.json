@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0130",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0130.png",
+ "source": {
+  "course_id": "1303",
+  "split": "train",
+  "slide": "1303_028",
+  "slide_path": "images/final_images/1303_028.jpg",
+  "crop_path": "crops/business_management/flowchart/1303_028_r0.png",
+  "bbox_0_1000": [
+   40,
+   275,
+   940,
+   825
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Scale\n# of staff\n# of contacts\nFundraising complexity\nTech skills",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Requirements\nContact management\nDonations\nEmail marketing\nEvents\nVolunteers",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Technology\nDatabase\nEmail tools\nOnline payments\nEcommerce",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

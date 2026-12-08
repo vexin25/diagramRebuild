@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0124",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0124.png",
+ "source": {
+  "course_id": "18799",
+  "split": "train",
+  "slide": "18799_019",
+  "slide_path": "images/final_images/18799_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/18799_019_r0.png",
+  "bbox_0_1000": [
+   90,
+   310,
+   880,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Client",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Primary",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Secondary",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Client",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "w(x=1)"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Replication"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "success"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

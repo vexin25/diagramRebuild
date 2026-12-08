@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0120",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0120.png",
+ "source": {
+  "course_id": "14156",
+  "split": "train",
+  "slide": "14156_006",
+  "slide_path": "images/final_images/14156_006.jpg",
+  "crop_path": "crops/business_management/flowchart/14156_006_r0.png",
+  "bbox_0_1000": [
+   40,
+   208,
+   975,
+   331
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Phase I",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Phase II",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Phase III",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Regulatory\nNDA Submission",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Phase IV",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

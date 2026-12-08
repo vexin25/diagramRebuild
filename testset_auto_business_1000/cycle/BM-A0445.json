@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0445",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0445.png",
+ "source": {
+  "course_id": "4982",
+  "split": "train",
+  "slide": "4982_015",
+  "slide_path": "images/final_images/4982_015.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/4982_015_r0.png",
+  "bbox_0_1000": [
+   308,
+   192,
+   640,
+   670
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Mission People",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Timely and Effective Decision-making"
+   },
+   {
+    "id": "n2",
+    "label": "Unity of Effort"
+   },
+   {
+    "id": "n3",
+    "label": "Decentralized Execution"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

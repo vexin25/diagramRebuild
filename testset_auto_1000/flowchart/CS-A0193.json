@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0193",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0193.png",
+ "source": {
+  "course_id": "18853",
+  "split": "train",
+  "slide": "18853_010",
+  "slide_path": "images/final_images/18853_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/18853_010_r0.png",
+  "bbox_0_1000": [
+   188,
+   312,
+   810,
+   933
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Document Load",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Parsing",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Extraction",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Transformation",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

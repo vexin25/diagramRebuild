@@ -1,0 +1,248 @@
+{
+ "figure_id": "CS-A0360",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0360.png",
+ "source": {
+  "course_id": "7820",
+  "split": "train",
+  "slide": "7820_030",
+  "slide_path": "images/final_images/7820_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7820_030_r0.png",
+  "bbox_0_1000": [
+   18,
+   158,
+   685,
+   735
+  ]
+ },
+ "typeir": {
+  "title": "VNS3 Overlay Network Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "VPC us-east-1",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "VNS3 Overlay Network",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "europe-west1-b",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Miami",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "EC2 sa-east-1",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Zurich",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "EC2 ap-southeast-1",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "amazon web services",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Hyphenate Server",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "VNS3 Manager A",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Google",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "VNS3 Manager B",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "verizon terremark",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "VNS3 Manager C",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "amazon web services",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "VNS3 Manager D",
+    "group": "g5"
+   },
+   {
+    "id": "n10",
+    "label": "CloudSigma",
+    "group": "g6"
+   },
+   {
+    "id": "n11",
+    "label": "VNS3 Manager E",
+    "group": "g6"
+   },
+   {
+    "id": "n12",
+    "label": "amazon web services",
+    "group": "g7"
+   },
+   {
+    "id": "n13",
+    "label": "VNS3 Manager F",
+    "group": "g7"
+   },
+   {
+    "id": "n14",
+    "label": "Samsung Galaxy 4S",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Samsung Galaxy 3S",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Samsung Galaxy Tab",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "A",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "C",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0441",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0441.png",
+ "source": {
+  "course_id": "8882",
+  "split": "train",
+  "slide": "8882_012",
+  "slide_path": "images/final_images/8882_012.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/8882_012_r0.png",
+  "bbox_0_1000": [
+   333,
+   233,
+   666,
+   833
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "what they think"
+   },
+   {
+    "id": "n2",
+    "label": "what they like"
+   },
+   {
+    "id": "n3",
+    "label": "what they talk about"
+   },
+   {
+    "id": "n4",
+    "label": "what they search for"
+   },
+   {
+    "id": "n5",
+    "label": "what they consume"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

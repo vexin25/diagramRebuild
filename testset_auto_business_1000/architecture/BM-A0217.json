@@ -1,0 +1,99 @@
+{
+ "figure_id": "BM-A0217",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0217.png",
+ "source": {
+  "course_id": "553",
+  "split": "test",
+  "slide": "553_011",
+  "slide_path": "images/final_images/553_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/553_011_r0.png",
+  "bbox_0_1000": [
+   112,
+   112,
+   888,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "IoT Business Model Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Industry Transformation",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Application & Solution",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Programming Platform",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Engineering Platform",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Device & Network Ecosystem",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Your business",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Potential Value from IoT",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Industry Insights",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Service & Warranty",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "New revenue\nBetter processes\nBetter experience\nImproved processes\nand experience",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Connectivity\nSecurity\nAnalytics",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Integration\nVariation\nCompliance",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

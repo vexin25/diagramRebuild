@@ -1,0 +1,198 @@
+{
+ "figure_id": "BM-A0060",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0060.png",
+ "source": {
+  "course_id": "20044",
+  "split": "train",
+  "slide": "20044_022",
+  "slide_path": "images/final_images/20044_022.jpg",
+  "crop_path": "crops/business_management/flowchart/20044_022_r0.png",
+  "bbox_0_1000": [
+   112,
+   142,
+   842,
+   902
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Financial Accounts",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "CDP Information request",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Guide",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "IFRS",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Investors, Analysts",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "CDSS Framework",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Guide",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Mainstream Report",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Other Stakeholders",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Governments",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Stock Exchanges",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "XBR",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "XBR",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "XBR",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Idea",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Industry",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Consumer",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n15",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "condition": "XBR"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "XBR"
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

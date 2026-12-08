@@ -1,0 +1,44 @@
+{
+ "figure_id": "CS-A0436",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0436.png",
+ "source": {
+  "course_id": "14220",
+  "split": "train",
+  "slide": "14220_004",
+  "slide_path": "images/final_images/14220_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/14220_004_r0.png",
+  "bbox_0_1000": [
+   173,
+   182,
+   535,
+   610
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Applications",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Single-Click Deployment"
+   },
+   {
+    "id": "n2",
+    "label": "Monitoring and Metering"
+   },
+   {
+    "id": "n3",
+    "label": "Run-Time Service Level Management"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

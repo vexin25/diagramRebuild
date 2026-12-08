@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0549",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0549.png",
+ "source": {
+  "course_id": "9152",
+  "split": "train",
+  "slide": "9152_006",
+  "slide_path": "images/final_images/9152_006.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/9152_006_r0.png",
+  "bbox_0_1000": [
+   42,
+   300,
+   938,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "TELL THE STORY",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Analysis"
+   },
+   {
+    "id": "n2",
+    "label": "Story"
+   },
+   {
+    "id": "n3",
+    "label": "TAKE ACTION"
+   },
+   {
+    "id": "n4",
+    "label": "COLLECT THE DATA"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

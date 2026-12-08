@@ -1,0 +1,202 @@
+{
+ "figure_id": "BM-A0280",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0280.png",
+ "source": {
+  "course_id": "12636",
+  "split": "train",
+  "slide": "12636_003",
+  "slide_path": "images/final_images/12636_003.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/12636_003_r0.png",
+  "bbox_0_1000": [
+   170,
+   222,
+   778,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Development Tools",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Hardware",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Boot Loader",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Operating System",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Drivers",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Middleware",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Camera Image",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "Encryption & Validation",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Camera",
+    "group": "g2"
+   },
+   {
+    "id": "n2",
+    "label": "Sensor",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "ISP",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Digital I/F",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "UART",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Security",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Firmware",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "SDRAM",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "USB",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "UFS",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Display",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "ISP",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "USB",
+    "group": "g6"
+   },
+   {
+    "id": "n14",
+    "label": "UFS",
+    "group": "g6"
+   },
+   {
+    "id": "n15",
+    "label": "SD",
+    "group": "g6"
+   },
+   {
+    "id": "n16",
+    "label": "SDIO",
+    "group": "g6"
+   },
+   {
+    "id": "n17",
+    "label": "Display",
+    "group": "g6"
+   },
+   {
+    "id": "n18",
+    "label": "Security Manager",
+    "group": "g6"
+   },
+   {
+    "id": "n19",
+    "label": "Camera Manager",
+    "group": "g6"
+   },
+   {
+    "id": "n20",
+    "label": "JPEG",
+    "group": "g6"
+   },
+   {
+    "id": "n21",
+    "label": "3D",
+    "group": "g6"
+   },
+   {
+    "id": "n22",
+    "label": "HDR",
+    "group": "g6"
+   },
+   {
+    "id": "n23",
+    "label": "Sensor",
+    "group": "g6"
+   },
+   {
+    "id": "n24",
+    "label": "File",
+    "group": "g6"
+   },
+   {
+    "id": "n25",
+    "label": "Hardware",
+    "group": "g6"
+   },
+   {
+    "id": "n26",
+    "label": "ISP",
+    "group": "g6"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

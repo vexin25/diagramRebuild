@@ -1,0 +1,87 @@
+{
+ "figure_id": "CS-A0231",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0231.png",
+ "source": {
+  "course_id": "9515",
+  "split": "train",
+  "slide": "9515_051",
+  "slide_path": "images/final_images/9515_051.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/9515_051_r2.png",
+  "bbox_0_1000": [
+   85,
+   621,
+   405,
+   901
+  ]
+ },
+ "typeir": {
+  "title": "Cluster Storage Replication Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Main site",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Secondary site",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "File share witness (used by cluster)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Clients",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Cluster storage for main site: read-write",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Cluster storage for secondary site: read-only",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "Replication of latest data back to cluster storage for main site",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0686",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0686.png",
+ "source": {
+  "course_id": "7941",
+  "split": "train",
+  "slide": "7941_014",
+  "slide_path": "images/final_images/7941_014.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7941_014_r0.png",
+  "bbox_0_1000": [
+   588,
+   281,
+   953,
+   871
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Urgent",
+   "high": "Not Urgent"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Not Important",
+   "high": "Important"
+  },
+  "row_labels": [
+   "Important",
+   "Not Important"
+  ],
+  "col_labels": [
+   "Urgent",
+   "Not Urgent"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "necessity"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "quality"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "bla deception"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "waste"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

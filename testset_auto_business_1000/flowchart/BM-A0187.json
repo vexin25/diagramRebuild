@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0187",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0187.png",
+ "source": {
+  "course_id": "5618",
+  "split": "train",
+  "slide": "5618_028",
+  "slide_path": "images/final_images/5618_028.jpg",
+  "crop_path": "crops/business_management/flowchart/5618_028_r0.png",
+  "bbox_0_1000": [
+   278,
+   308,
+   868,
+   408
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "NON-READER",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "DRIVE BY",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "REPEAT READER",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "REGISTERED READER",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "SUBSCRIBER",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "LOYALIST",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

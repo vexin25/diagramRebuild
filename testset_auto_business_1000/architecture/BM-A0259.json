@@ -1,0 +1,114 @@
+{
+ "figure_id": "BM-A0259",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0259.png",
+ "source": {
+  "course_id": "23373",
+  "split": "train",
+  "slide": "23373_436",
+  "slide_path": "images/final_images/23373_436.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/23373_436_r0.png",
+  "bbox_0_1000": [
+   38,
+   248,
+   975,
+   818
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Radio Access",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Backhaul",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Core Network",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Technology\n2G / 3G / 4G /\nWi-Fi",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Sectors\n# of Directions\nPer Cell Site",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Carriers\n# of Spectrum s\nIn Use",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "T1 / Fiber /\nMicrowave to\nCell Site",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Wireline Internet\nBackbone",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

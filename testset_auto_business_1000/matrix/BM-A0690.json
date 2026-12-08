@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0690",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0690.png",
+ "source": {
+  "course_id": "21869",
+  "split": "train",
+  "slide": "21869_013",
+  "slide_path": "images/final_images/21869_013.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/21869_013_r0.png",
+  "bbox_0_1000": [
+   138,
+   302,
+   902,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Lower Revenue",
+   "high": "Higher Revenue"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Lower Growth",
+   "high": "Higher Growth"
+  },
+  "row_labels": [
+   "Higher Growth",
+   "Lower Growth"
+  ],
+  "col_labels": [
+   "Lower Revenue",
+   "Higher Revenue"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Lower Revenue, Higher Growth\nIndia\nRussia\nLatin America\nChina"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Higher Revenue, Higher Growth"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Lower Revenue, Lower Growth\nMiddle East & Africa\nRest of Asia\nAustralia"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Higher Revenue, Lower Growth\nJapan\nNorth America\nEurope"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

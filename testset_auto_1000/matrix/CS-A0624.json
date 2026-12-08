@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0624",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0624.png",
+ "source": {
+  "course_id": "4715",
+  "split": "train",
+  "slide": "4715_075",
+  "slide_path": "images/final_images/4715_075.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/4715_075_r0.png",
+  "bbox_0_1000": [
+   78,
+   212,
+   910,
+   812
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Advanced usage",
+   "high": "Less-advanced usage"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "✓ High penetration\n✓ Easy avatar & asset mobility\n✓ High scalability & security\n✓ Business transformation"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "✓ Ease of mobility\n✓ Self-governance\n✓ Dominance by gaming generation\n✓ Traditional vs. virtual business"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Virtual Silos\n✓ Many competing, limited worlds\n✓ Difficult avatar & asset mobility\n✓ Limited scalability\n✓ High security\n✓ New business models"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Wild Wests\n✓ Individual \"MMORPG\" dominant\n✓ Virtual vandalism\n✓ Security problems\n✓ Retreat"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

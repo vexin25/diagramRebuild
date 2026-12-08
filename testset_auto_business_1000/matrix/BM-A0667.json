@@ -1,0 +1,95 @@
+{
+ "figure_id": "BM-A0667",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0667.png",
+ "source": {
+  "course_id": "4369",
+  "split": "train",
+  "slide": "4369_080",
+  "slide_path": "images/final_images/4369_080.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/4369_080_r0.png",
+  "bbox_0_1000": [
+   21,
+   215,
+   978,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "COMPLEMENTORS",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "OPERATING MODEL: Creates Value",
+   "VALUE PROPOSITION: Delivers Value"
+  ],
+  "col_labels": [
+   "Suppliers/Input (Key Partners)",
+   "Value Chain (Key Activities)",
+   "Product/Service (Ideal Solution)",
+   "Customer/Client (Goal/Constraints)"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Suppliers/Input (Key Partners)"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Value Chain (Key Activities)"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Product/Service (Ideal Solution)"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Customer/Client (Goal/Constraints)"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Cost Model (Pain)"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "PROFIT MODEL (Captures VALUE)"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Revenue Model (Delight)"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   4
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

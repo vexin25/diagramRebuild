@@ -1,0 +1,59 @@
+{
+ "figure_id": "CS-A0278",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0278.png",
+ "source": {
+  "course_id": "12287",
+  "split": "train",
+  "slide": "12287_011",
+  "slide_path": "images/final_images/12287_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12287_011_r0.png",
+  "bbox_0_1000": [
+   110,
+   220,
+   1000,
+   820
+  ]
+ },
+ "typeir": {
+  "title": "Lots of Possibilities",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "TestMaker",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "amazon web services Seattle, Datacenter TestNode",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "PEPSICO Dallas, Texas Datacenter",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Test Sent",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Generating Load",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

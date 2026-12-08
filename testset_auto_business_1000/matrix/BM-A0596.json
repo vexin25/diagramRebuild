@@ -1,0 +1,80 @@
+{
+ "figure_id": "BM-A0596",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0596.png",
+ "source": {
+  "course_id": "1718",
+  "split": "train",
+  "slide": "1718_031",
+  "slide_path": "images/final_images/1718_031.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/1718_031_r0.png",
+  "bbox_0_1000": [
+   20,
+   202,
+   978,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   "TEAM/LEARNING",
+   "IN ENTERPRISE"
+  ],
+  "col_labels": [
+   "PERSEVERE OR PIVOT?",
+   "PROCESS",
+   "GET OUT OF ENTERPRISE"
+  ],
+  "cells": [
+   {
+    "row": 1,
+    "col": 0,
+    "text": "How do we create value or happiness?"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "HOW BEST TO WIN?"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "What is our customer problem or job to get done?"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "How do we capture/share value or happiness? FINANCIAL MODEL"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "GO"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

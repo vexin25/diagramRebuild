@@ -1,0 +1,141 @@
+{
+ "figure_id": "CS-A0265",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0265.png",
+ "source": {
+  "course_id": "11726",
+  "split": "train",
+  "slide": "11726_067",
+  "slide_path": "images/final_images/11726_067.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/11726_067_r0.png",
+  "bbox_0_1000": [
+   468,
+   245,
+   988,
+   515
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Port Monitors",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Non-Port Monitors",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Component",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Monitor arriving events",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Monitor incoming calls",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Monitor published events",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Monitor outgoing calls",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Observe state",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Monitor resource usage",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Monitor control flow triggering",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Receiver / Proxied",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Publisher / Managed",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

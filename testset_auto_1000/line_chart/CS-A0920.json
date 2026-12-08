@@ -1,0 +1,89 @@
+{
+ "figure_id": "CS-A0920",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0920.png",
+ "source": {
+  "course_id": "5325",
+  "split": "train",
+  "slide": "5325_010",
+  "slide_path": "images/final_images/5325_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/5325_010_r0.png",
+  "bbox_0_1000": [
+   518,
+   254,
+   986,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "demonstration of Type II errors",
+  "x_axis": {
+   "label": "experiment number (ranked by effect size)",
+   "unit": "",
+   "scale": "numeric"
+  },
+  "y_axis": {
+   "label": "estimated ATE",
+   "unit": "ATE (estimated average treatment effect)"
+  },
+  "series": [
+   {
+    "name": "FALSE",
+    "points": [
+     {
+      "x": "0",
+      "y": 0.0
+     },
+     {
+      "x": "10",
+      "y": 0.1
+     },
+     {
+      "x": "20",
+      "y": 0.2
+     },
+     {
+      "x": "30",
+      "y": 0.3
+     },
+     {
+      "x": "40",
+      "y": 0.4
+     },
+     {
+      "x": "50",
+      "y": 0.5
+     }
+    ]
+   },
+   {
+    "name": "TRUE",
+    "points": [
+     {
+      "x": "50",
+      "y": 0.5
+     },
+     {
+      "x": "100",
+      "y": 0.6
+     },
+     {
+      "x": "150",
+      "y": 0.7
+     },
+     {
+      "x": "200",
+      "y": 0.8
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "figure_id": "BM-A0986",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0986.png",
+ "source": {
+  "course_id": "4851",
+  "split": "train",
+  "slide": "4851_003",
+  "slide_path": "images/final_images/4851_003.jpg",
+  "crop_path": "crops/business_management/line_chart/4851_003_r0.png",
+  "bbox_0_1000": [
+   28,
+   217,
+   888,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "$ (USD, thousands/millions as labeled: $0, $10,000, ..., $40,000, and negative values like -$10,000 to -$40,000), "
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "$0",
+      "y": -45000
+     },
+     {
+      "x": "$20,000",
+      "y": -40000
+     },
+     {
+      "x": "$40,000",
+      "y": -30000
+     },
+     {
+      "x": "$60,000",
+      "y": -25000
+     },
+     {
+      "x": "$80,000",
+      "y": -15000
+     },
+     {
+      "x": "$100,000",
+      "y": -5000
+     },
+     {
+      "x": "$120,000",
+      "y": 0
+     },
+     {
+      "x": "$140,000",
+      "y": 5000
+     },
+     {
+      "x": "$160,000",
+      "y": 15000
+     },
+     {
+      "x": "$180,000",
+      "y": 22000
+     },
+     {
+      "x": "$200,000",
+      "y": 30000
+     },
+     {
+      "x": "$220,000",
+      "y": 38000
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

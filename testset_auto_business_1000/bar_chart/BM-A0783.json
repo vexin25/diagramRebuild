@@ -1,0 +1,53 @@
+{
+ "figure_id": "BM-A0783",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0783.png",
+ "source": {
+  "course_id": "6561",
+  "split": "train",
+  "slide": "6561_001",
+  "slide_path": "images/final_images/6561_001.jpg",
+  "crop_path": "crops/business_management/bar_chart/6561_001_r0.png",
+  "bbox_0_1000": [
+   65,
+   400,
+   450,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "Types of Asset Manager (%)",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Equity/fixed income strategies",
+   "Highly diversified (major offerings in both equity/fixed income and alternative strategies)",
+   "Alternative strategies"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     49,
+     36,
+     15
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

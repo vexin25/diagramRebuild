@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0013",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0013.png",
+ "source": {
+  "course_id": "15528",
+  "split": "train",
+  "slide": "15528_049",
+  "slide_path": "images/final_images/15528_049.jpg",
+  "crop_path": "crops/business_management/flowchart/15528_049_r0.png",
+  "bbox_0_1000": [
+   85,
+   320,
+   888,
+   520
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Understand Audience",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Messaging Strategy",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Organize Content",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Execute Tracks",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Track Results and Engagement",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

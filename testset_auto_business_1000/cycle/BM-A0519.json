@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0519",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0519.png",
+ "source": {
+  "course_id": "2890",
+  "split": "train",
+  "slide": "2890_013",
+  "slide_path": "images/final_images/2890_013.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/2890_013_r0.png",
+  "bbox_0_1000": [
+   378,
+   395,
+   630,
+   735
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "$",
+  "direction": "counterclockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Prove"
+   },
+   {
+    "id": "n2",
+    "label": "Replay"
+   },
+   {
+    "id": "n3",
+    "label": "Predict"
+   },
+   {
+    "id": "n4",
+    "label": "Record"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

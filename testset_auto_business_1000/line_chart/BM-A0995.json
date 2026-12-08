@@ -1,0 +1,90 @@
+{
+ "figure_id": "BM-A0995",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0995.png",
+ "source": {
+  "course_id": "23470",
+  "split": "train",
+  "slide": "23470_012",
+  "slide_path": "images/final_images/23470_012.jpg",
+  "crop_path": "crops/business_management/line_chart/23470_012_r0.png",
+  "bbox_0_1000": [
+   100,
+   192,
+   920,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "10% confidence",
+    "points": [
+     {
+      "x": "2 days",
+      "y": 0.1
+     },
+     {
+      "x": "5 days",
+      "y": 0.9
+     },
+     {
+      "x": "12 days",
+      "y": 0.1
+     }
+    ]
+   },
+   {
+    "name": "50% confidence",
+    "points": [
+     {
+      "x": "2 days",
+      "y": 0.05
+     },
+     {
+      "x": "5 days",
+      "y": 0.5
+     },
+     {
+      "x": "12 days",
+      "y": 0.95
+     }
+    ]
+   },
+   {
+    "name": "95% confidence",
+    "points": [
+     {
+      "x": "2 days",
+      "y": 0.0
+     },
+     {
+      "x": "5 days",
+      "y": 0.7
+     },
+     {
+      "x": "12 days",
+      "y": 1.0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

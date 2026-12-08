@@ -1,0 +1,213 @@
+{
+ "figure_id": "BM-A0396",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0396.png",
+ "source": {
+  "course_id": "5762",
+  "split": "train",
+  "slide": "5762_052",
+  "slide_path": "images/final_images/5762_052.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5762_052_r0.png",
+  "bbox_0_1000": [
+   138,
+   85,
+   862,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "nile FORCE SOLUTIONS & Development",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "elasticsearch",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "APIs",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Content application",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Catalog application",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Client application",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Content API",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Catalog API",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Client API",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "API Magento",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "IND EX : Catalog, local offers, 360° customer data, content",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Click & collect",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "ERP",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "3rd party recommendations engine",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "spring",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "ANDROID",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "CORDOVA",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "ANGULARJS",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Magento",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "Consommation des données en lecture seule",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "Customer data changes Specific data registration Recommendations",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "Push catalog, customer data, content, order data",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "label": "POS offer",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n8",
+    "label": "Other data",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

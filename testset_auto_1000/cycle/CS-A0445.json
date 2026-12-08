@@ -1,0 +1,64 @@
+{
+ "figure_id": "CS-A0445",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0445.png",
+ "source": {
+  "course_id": "16217",
+  "split": "train",
+  "slide": "16217_005",
+  "slide_path": "images/final_images/16217_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/16217_005_r0.png",
+  "bbox_0_1000": [
+   208,
+   175,
+   745,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Applications and Business Services\nPlatform as a Service\nDBaaS\nMWaaS\nInfrastructure\nas a Service",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Plan"
+   },
+   {
+    "id": "n2",
+    "label": "Setup"
+   },
+   {
+    "id": "n3",
+    "label": "Build"
+   },
+   {
+    "id": "n4",
+    "label": "Test"
+   },
+   {
+    "id": "n5",
+    "label": "Monitor"
+   },
+   {
+    "id": "n6",
+    "label": "Manage"
+   },
+   {
+    "id": "n7",
+    "label": "Meter &\nCharge"
+   },
+   {
+    "id": "n8",
+    "label": "Optimize"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

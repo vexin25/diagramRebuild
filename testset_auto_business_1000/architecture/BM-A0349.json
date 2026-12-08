@@ -1,0 +1,145 @@
+{
+ "figure_id": "BM-A0349",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0349.png",
+ "source": {
+  "course_id": "20530",
+  "split": "train",
+  "slide": "20530_011",
+  "slide_path": "images/final_images/20530_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/20530_011_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   998,
+   996
+  ]
+ },
+ "typeir": {
+  "title": "Therefore Cloud Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Customer",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Therefore Cloud",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Therefore Backend System",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Decision Makers across hierarchies",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Mediums Wise Virtual Numbers",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Unique Code",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Promotion and Offer Engines",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Therefore Cloud Based System",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Business Sales Executive",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Ethnographer",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Human intelligence and automated processes",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Periodic Reports",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Web Interface",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "Dash boards",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "figure_id": "BM-A0264",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0264.png",
+ "source": {
+  "course_id": "12136",
+  "split": "train",
+  "slide": "12136_004",
+  "slide_path": "images/final_images/12136_004.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/12136_004_r0.png",
+  "bbox_0_1000": [
+   118,
+   228,
+   856,
+   813
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Reputation repository",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "IP2P",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Trusted partners",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Everyone",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "Change reputation",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "Get reputation",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "API",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "Facebook",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

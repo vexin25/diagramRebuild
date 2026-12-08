@@ -1,0 +1,89 @@
+{
+ "figure_id": "BM-A0937",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0937.png",
+ "source": {
+  "course_id": "16945",
+  "split": "train",
+  "slide": "16945_026",
+  "slide_path": "images/final_images/16945_026.jpg",
+  "crop_path": "crops/business_management/line_chart/16945_026_r0.png",
+  "bbox_0_1000": [
+   168,
+   273,
+   848,
+   843
+  ]
+ },
+ "typeir": {
+  "title": "Create a Marketing Annuity",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Traditional Advertising",
+    "points": [
+     {
+      "x": "0",
+      "y": 10
+     },
+     {
+      "x": "1",
+      "y": 80
+     },
+     {
+      "x": "2",
+      "y": 20
+     },
+     {
+      "x": "3",
+      "y": 15
+     },
+     {
+      "x": "4",
+      "y": 10
+     }
+    ]
+   },
+   {
+    "name": "Word Of Mouth (UGC)",
+    "points": [
+     {
+      "x": "0",
+      "y": 10
+     },
+     {
+      "x": "1",
+      "y": 30
+     },
+     {
+      "x": "2",
+      "y": 60
+     },
+     {
+      "x": "3",
+      "y": 80
+     },
+     {
+      "x": "4",
+      "y": 85
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

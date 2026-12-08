@@ -1,0 +1,295 @@
+{
+ "figure_id": "CS-A0272",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0272.png",
+ "source": {
+  "course_id": "21263",
+  "split": "train",
+  "slide": "21263_004",
+  "slide_path": "images/final_images/21263_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/21263_004_r1.png",
+  "bbox_0_1000": [
+   85,
+   572,
+   915,
+   868
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Sensor Networks",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Infrastructure Networks",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Wireless access Networks",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

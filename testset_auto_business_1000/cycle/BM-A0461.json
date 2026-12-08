@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0461",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0461.png",
+ "source": {
+  "course_id": "3005",
+  "split": "train",
+  "slide": "3005_001",
+  "slide_path": "images/final_images/3005_001.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/3005_001_r0.png",
+  "bbox_0_1000": [
+   525,
+   257,
+   968,
+   918
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Sustainable City Planning"
+   },
+   {
+    "id": "n2",
+    "label": "Green Building Consulting"
+   },
+   {
+    "id": "n3",
+    "label": "IBMS and Building Automation"
+   },
+   {
+    "id": "n4",
+    "label": "Energy Performance Contracts"
+   },
+   {
+    "id": "n5",
+    "label": "Energy Audits"
+   },
+   {
+    "id": "n6",
+    "label": "Energy Savings Contracts (ESCO)"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

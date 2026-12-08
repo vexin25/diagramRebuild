@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0095",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0095.png",
+ "source": {
+  "course_id": "15689",
+  "split": "train",
+  "slide": "15689_013",
+  "slide_path": "images/final_images/15689_013.jpg",
+  "crop_path": "crops/business_management/flowchart/15689_013_r1.png",
+  "bbox_0_1000": [
+   50,
+   648,
+   955,
+   832
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "CPM",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "CPC",
+    "shape": "connector"
+   },
+   {
+    "id": "n3",
+    "label": "CPL",
+    "shape": "connector"
+   },
+   {
+    "id": "n4",
+    "label": "CPS",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "Rev Share",
+    "shape": "connector"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

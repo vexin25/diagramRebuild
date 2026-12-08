@@ -1,0 +1,136 @@
+{
+ "figure_id": "BM-A0902",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0902.png",
+ "source": {
+  "course_id": "16638",
+  "split": "train",
+  "slide": "16638_039",
+  "slide_path": "images/final_images/16638_039.jpg",
+  "crop_path": "crops/business_management/line_chart/16638_039_r0.png",
+  "bbox_0_1000": [
+   83,
+   303,
+   915,
+   821
+  ]
+ },
+ "typeir": {
+  "title": "Virtual Goods Introduction Drove 5x Revenue Increase",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "$, scale: linear"
+  },
+  "series": [
+   {
+    "name": "Revenue",
+    "points": [
+     {
+      "x": "Jan",
+      "y": 15000
+     },
+     {
+      "x": "Feb",
+      "y": 5000
+     },
+     {
+      "x": "Mar",
+      "y": 5000
+     },
+     {
+      "x": "Apr",
+      "y": 5000
+     },
+     {
+      "x": "May",
+      "y": 5000
+     },
+     {
+      "x": "June",
+      "y": 5000
+     },
+     {
+      "x": "Jul",
+      "y": 5000
+     },
+     {
+      "x": "Aug",
+      "y": 5000
+     },
+     {
+      "x": "Sept",
+      "y": 5000
+     },
+     {
+      "x": "Oct",
+      "y": 5000
+     },
+     {
+      "x": "Nov",
+      "y": 15000
+     },
+     {
+      "x": "Dec",
+      "y": 30000
+     },
+     {
+      "x": "Jan",
+      "y": 25000
+     },
+     {
+      "x": "Feb",
+      "y": 15000
+     },
+     {
+      "x": "Mar",
+      "y": 45000
+     },
+     {
+      "x": "Apr",
+      "y": 50000
+     },
+     {
+      "x": "May",
+      "y": 40000
+     },
+     {
+      "x": "June",
+      "y": 45000
+     },
+     {
+      "x": "Jul",
+      "y": 50000
+     },
+     {
+      "x": "Aug",
+      "y": 55000
+     },
+     {
+      "x": "Sept",
+      "y": 60000
+     },
+     {
+      "x": "Oct",
+      "y": 70000
+     },
+     {
+      "x": "Nov",
+      "y": 75000
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

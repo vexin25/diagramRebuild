@@ -1,0 +1,62 @@
+{
+ "figure_id": "BM-A0330",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0330.png",
+ "source": {
+  "course_id": "16486",
+  "split": "train",
+  "slide": "16486_007",
+  "slide_path": "images/final_images/16486_007.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/16486_007_r0.png",
+  "bbox_0_1000": [
+   232,
+   233,
+   765,
+   451
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "CRM",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "SCM",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "PLM",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "SRM",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "ERP",
+    "group": "n1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

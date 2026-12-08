@@ -1,0 +1,146 @@
+{
+ "figure_id": "CS-A0255",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0255.png",
+ "source": {
+  "course_id": "7164",
+  "split": "train",
+  "slide": "7164_234",
+  "slide_path": "images/final_images/7164_234.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7164_234_r0.png",
+  "bbox_0_1000": [
+   1,
+   83,
+   573,
+   626
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Cloud computing",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Cloud computing",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Super-high-rate low-latency broadband",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

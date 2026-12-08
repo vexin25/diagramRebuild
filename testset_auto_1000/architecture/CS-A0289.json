@@ -1,0 +1,70 @@
+{
+ "figure_id": "CS-A0289",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0289.png",
+ "source": {
+  "course_id": "24677",
+  "split": "train",
+  "slide": "24677_018",
+  "slide_path": "images/final_images/24677_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24677_018_r0.png",
+  "bbox_0_1000": [
+   53,
+   218,
+   935,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application 1",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Application 2",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Surface Flinger",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Écran\n(Frame Buffer)",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

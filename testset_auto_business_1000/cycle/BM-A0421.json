@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0421",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0421.png",
+ "source": {
+  "course_id": "2025",
+  "split": "train",
+  "slide": "2025_016",
+  "slide_path": "images/final_images/2025_016.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/2025_016_r0.png",
+  "bbox_0_1000": [
+   305,
+   188,
+   725,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Design"
+   },
+   {
+    "id": "n2",
+    "label": "Implement"
+   },
+   {
+    "id": "n3",
+    "label": "Accept"
+   },
+   {
+    "id": "n4",
+    "label": "Deploy"
+   },
+   {
+    "id": "n5",
+    "label": "Analyze"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "No"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

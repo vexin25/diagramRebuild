@@ -1,0 +1,157 @@
+{
+ "figure_id": "BM-A0317",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0317.png",
+ "source": {
+  "course_id": "4361",
+  "split": "train",
+  "slide": "4361_005",
+  "slide_path": "images/final_images/4361_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4361_005_r0.png",
+  "bbox_0_1000": [
+   28,
+   208,
+   718,
+   845
+  ]
+ },
+ "typeir": {
+  "title": "TOTAL OUTSOURCING SOLUTION",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "STRATEGY & IT CONSULTING",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "INTEGRATED ROADMAP",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "SYSTEMS INTEGRATION",
+    "parent": "g1"
+   },
+   {
+    "id": "g4",
+    "label": "ENTERPRISE APPLICATION INTEGRATION",
+    "parent": "g3"
+   },
+   {
+    "id": "g5",
+    "label": "NUCLEUS RELATED SERVICES",
+    "parent": "g3"
+   },
+   {
+    "id": "g6",
+    "label": "CUSTOM APPLICATION DEVELOPMENT",
+    "parent": "g3"
+   },
+   {
+    "id": "g7",
+    "label": "BUSINESS PROCESS MANAGEMENT",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "IT OUTSOURCING",
+    "parent": ""
+   },
+   {
+    "id": "g9",
+    "label": "REENGINEERING AND MAINTENANCE",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Business Process Reengineering",
+    "group": "g2"
+   },
+   {
+    "id": "n2",
+    "label": "Host based App",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "POS",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Enterprise Architecture Definition",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "PCI",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "SQL",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "NCRT",
+    "group": "g5"
+   },
+   {
+    "id": "n8",
+    "label": "NCRM",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "Ncart",
+    "group": "g5"
+   },
+   {
+    "id": "n10",
+    "label": "Netail",
+    "group": "g5"
+   },
+   {
+    "id": "n11",
+    "label": "Design",
+    "group": "g6"
+   },
+   {
+    "id": "n12",
+    "label": "Develop",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "Test",
+    "group": "g6"
+   },
+   {
+    "id": "n14",
+    "label": "Deploy",
+    "group": "g6"
+   },
+   {
+    "id": "n15",
+    "label": "Industry Specific Processes",
+    "group": "g7"
+   },
+   {
+    "id": "n16",
+    "label": "Cross-Industry Processes",
+    "group": "g7"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

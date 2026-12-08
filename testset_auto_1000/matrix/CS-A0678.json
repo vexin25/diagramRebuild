@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0678",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0678.png",
+ "source": {
+  "course_id": "11163",
+  "split": "train",
+  "slide": "11163_009",
+  "slide_path": "images/final_images/11163_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/11163_009_r0.png",
+  "bbox_0_1000": [
+   515,
+   352,
+   968,
+   845
+  ]
+ },
+ "typeir": {
+  "title": "Comprehensive mobile enablement",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "Endpoint management",
+   "Workspace management"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Mobile Management"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Mobile Workspace"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "System Management"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Desktop Workspace"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

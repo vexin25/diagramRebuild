@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0401",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0401.png",
+ "source": {
+  "course_id": "22619",
+  "split": "train",
+  "slide": "22619_009",
+  "slide_path": "images/final_images/22619_009.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/22619_009_r0.png",
+  "bbox_0_1000": [
+   25,
+   245,
+   535,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Plant"
+   },
+   {
+    "id": "n2",
+    "label": "Cultivate"
+   },
+   {
+    "id": "n3",
+    "label": "Evaluate"
+   },
+   {
+    "id": "n4",
+    "label": "Action"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

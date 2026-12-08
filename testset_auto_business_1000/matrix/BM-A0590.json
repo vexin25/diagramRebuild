@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0590",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0590.png",
+ "source": {
+  "course_id": "11288",
+  "split": "train",
+  "slide": "11288_092",
+  "slide_path": "images/final_images/11288_092.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11288_092_r0.png",
+  "bbox_0_1000": [
+   215,
+   152,
+   845,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "PLAYERS",
+   "low": "CONTENT",
+   "high": "PLAYERS"
+  },
+  "y_axis": {
+   "label": "ACTING",
+   "low": "INTERACTING",
+   "high": "ACTING"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "EXPRESS\nPurchase\nDecorate\nDesign\nLayout\nChoose\nCustomize\nDress-up\nShow off\nBuild"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "COMPETE\nWin\nBeat\nBrag\nChallenge\nPass\nFight\nShow off (achievement)\nCompare"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "EXPLORE\nView\nRead\nSearch\nCurate\nWrite\nEvaluate\nRate\nCollect\nReview"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "COLLABORATE\nHelp\nGreet\nLike\nComment\nShare\nJoin\nGift\nTrade\nExchange"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "figure_id": "BM-A0798",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0798.png",
+ "source": {
+  "course_id": "9889",
+  "split": "train",
+  "slide": "9889_001",
+  "slide_path": "images/final_images/9889_001.jpg",
+  "crop_path": "crops/business_management/bar_chart/9889_001_r0.png",
+  "bbox_0_1000": [
+   52,
+   258,
+   663,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec",
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     1542,
+     1157,
+     815,
+     841,
+     595,
+     728,
+     777,
+     936,
+     1161,
+     661,
+     734,
+     833,
+     728
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     275,
+     197,
+     757,
+     363,
+     668,
+     349,
+     285,
+     375,
+     358,
+     298,
+     323,
+     296,
+     250
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     292,
+     166,
+     155,
+     277,
+     301,
+     239,
+     188,
+     274,
+     228,
+     89,
+     90,
+     108,
+     131
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     338,
+     189,
+     202,
+     191,
+     219,
+     141,
+     215,
+     229,
+     223,
+     125,
+     118,
+     132,
+     183
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     237,
+     140,
+     181,
+     105,
+     161,
+     136,
+     37,
+     94,
+     86,
+     88,
+     76,
+     97,
+     119
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     172,
+     null,
+     145,
+     null,
+     29,
+     25,
+     null,
+     95,
+     null,
+     55,
+     null,
+     null,
+     45
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "figure_id": "BM-A0241",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0241.png",
+ "source": {
+  "course_id": "6429",
+  "split": "train",
+  "slide": "6429_024",
+  "slide_path": "images/final_images/6429_024.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/6429_024_r0.png",
+  "bbox_0_1000": [
+   1,
+   130,
+   998,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Touchpoints",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "USE",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "REMEMBER",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Marketing Automation",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "CMS",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "CRM",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Analytics",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Contact Center",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Social Media",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Communities",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Social Media Monitoring",
+    "group": "g4"
+   },
+   {
+    "id": "n5",
+    "label": "E-mail Marketing",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "Lead Scoring",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Campaigns",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

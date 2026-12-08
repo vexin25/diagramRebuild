@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0695",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0695.png",
+ "source": {
+  "course_id": "3797",
+  "split": "train",
+  "slide": "3797_005",
+  "slide_path": "images/final_images/3797_005.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/3797_005_r0.png",
+  "bbox_0_1000": [
+   258,
+   238,
+   626,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "RESEARCH",
+   "high": "REALIZATION"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "UNDERSTAND",
+   "high": "ANALYSIS"
+  },
+  "row_labels": [
+   "ANALYSIS",
+   "UNDERSTAND"
+  ],
+  "col_labels": [
+   "RESEARCH",
+   "REALIZATION"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "4"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "5\n6"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "3\n2"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "7"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

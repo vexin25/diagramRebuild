@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0506",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0506.png",
+ "source": {
+  "course_id": "22657",
+  "split": "train",
+  "slide": "22657_003",
+  "slide_path": "images/final_images/22657_003.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/22657_003_r0.png",
+  "bbox_0_1000": [
+   25,
+   275,
+   408,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "PRINCE2 Phases",
+  "center_label": "PRINCE2 Phases",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Planning and starting Project"
+   },
+   {
+    "id": "n2",
+    "label": "Controlling Stage and Product Delivery"
+   },
+   {
+    "id": "n3",
+    "label": "Management Stage Boundaries"
+   },
+   {
+    "id": "n4",
+    "label": "Closing Project"
+   },
+   {
+    "id": "n5",
+    "label": "Starting and initiating Project"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "figure_id": "CS-A0358",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0358.png",
+ "source": {
+  "course_id": "9747",
+  "split": "train",
+  "slide": "9747_015",
+  "slide_path": "images/final_images/9747_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/9747_015_r0.png",
+  "bbox_0_1000": [
+   15,
+   276,
+   840,
+   926
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Knowledge Solutions",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Flexible Data Store Software",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Various types of data",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Machine Learning",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Big Data",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Virtual Data Integration",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "RDB",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "DWH",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "NoSQL",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "File",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Hardware Acceleration",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Enterprise data",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Web, SNS Lifelog",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Sensor data",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Open/Public data",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0515",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0515.png",
+ "source": {
+  "course_id": "24684",
+  "split": "train",
+  "slide": "24684_034",
+  "slide_path": "images/final_images/24684_034.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/24684_034_r0.png",
+  "bbox_0_1000": [
+   598,
+   100,
+   868,
+   428
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Start Cycle Timer"
+   },
+   {
+    "id": "n2",
+    "label": "Read Inputs to PII"
+   },
+   {
+    "id": "n3",
+    "label": "Overwrite PII"
+   },
+   {
+    "id": "n4",
+    "label": "Execute Logic"
+   },
+   {
+    "id": "n5",
+    "label": "Overwrite PIO"
+   },
+   {
+    "id": "n6",
+    "label": "Send PIO to Outputs"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

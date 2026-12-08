@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0426",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0426.png",
+ "source": {
+  "course_id": "10321",
+  "split": "train",
+  "slide": "10321_023",
+  "slide_path": "images/final_images/10321_023.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/10321_023_r0.png",
+  "bbox_0_1000": [
+   68,
+   268,
+   615,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "3D Printing",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Manufacturing"
+   },
+   {
+    "id": "n2",
+    "label": "Logistics"
+   },
+   {
+    "id": "n3",
+    "label": "Sales and marketing"
+   },
+   {
+    "id": "n4",
+    "label": "Product use"
+   },
+   {
+    "id": "n5",
+    "label": "End of life disposal"
+   },
+   {
+    "id": "n6",
+    "label": "Waste leakage (ultimate)"
+   },
+   {
+    "id": "n7",
+    "label": "Reverse logistics"
+   },
+   {
+    "id": "n8",
+    "label": "Procurement"
+   },
+   {
+    "id": "n9",
+    "label": "Product design"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

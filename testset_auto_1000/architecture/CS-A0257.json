@@ -1,0 +1,99 @@
+{
+ "figure_id": "CS-A0257",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0257.png",
+ "source": {
+  "course_id": "1975",
+  "split": "train",
+  "slide": "1975_030",
+  "slide_path": "images/final_images/1975_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/1975_030_r0.png",
+  "bbox_0_1000": [
+   125,
+   192,
+   425,
+   558
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Home",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "Smart Meter",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "Smart Refrigerator",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Smart Washing Machine",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Other Smart Devices",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Smart Oven",
+    "group": "n1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "ZigBee",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "ZigBee",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "WIFI",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "PLC",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "ZigBee",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "4G",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

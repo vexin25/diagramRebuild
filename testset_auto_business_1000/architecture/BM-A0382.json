@@ -1,0 +1,191 @@
+{
+ "figure_id": "BM-A0382",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0382.png",
+ "source": {
+  "course_id": "17045",
+  "split": "train",
+  "slide": "17045_005",
+  "slide_path": "images/final_images/17045_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17045_005_r0.png",
+  "bbox_0_1000": [
+   105,
+   271,
+   905,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Business Strategy",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Marketing Plan",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Campaign",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Customer Insights",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Customer Experience",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Recommendations",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Performance Management",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Content Management",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Customer Contact Management",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Kiosk",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "E-Channels",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Web Analytics",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Mobile Lean Portal\nMobile App\nEnterprise Messaging\nand Notifications",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Information\nArchitecture Solutions",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Marketing\nAutomation and\nOperation\nManagement\nCustomer Relation\nManagement",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

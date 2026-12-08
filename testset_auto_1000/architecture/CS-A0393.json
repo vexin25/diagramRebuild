@@ -1,0 +1,150 @@
+{
+ "figure_id": "CS-A0393",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0393.png",
+ "source": {
+  "course_id": "7403",
+  "split": "train",
+  "slide": "7403_015",
+  "slide_path": "images/final_images/7403_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7403_015_r0.png",
+  "bbox_0_1000": [
+   132,
+   207,
+   863,
+   958
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Presentation Layer",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business Layer",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Data Layer",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Resources",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Business Tier",
+    "parent": "g2"
+   },
+   {
+    "id": "g6",
+    "label": "Data Tier",
+    "parent": "g4"
+   },
+   {
+    "id": "g7",
+    "label": "External",
+    "parent": "g4"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Presentation",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Controller",
+    "group": "g5"
+   },
+   {
+    "id": "n3",
+    "label": "Service",
+    "group": "g5"
+   },
+   {
+    "id": "n4",
+    "label": "Service",
+    "group": "g5"
+   },
+   {
+    "id": "n5",
+    "label": "Repository",
+    "group": "g5"
+   },
+   {
+    "id": "n6",
+    "label": "Integration Gateway",
+    "group": "g5"
+   },
+   {
+    "id": "n7",
+    "label": "Relational Database",
+    "group": "g6"
+   },
+   {
+    "id": "n8",
+    "label": "External System",
+    "group": "g7"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

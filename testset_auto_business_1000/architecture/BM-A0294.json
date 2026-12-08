@@ -1,0 +1,72 @@
+{
+ "figure_id": "BM-A0294",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0294.png",
+ "source": {
+  "course_id": "13778",
+  "split": "train",
+  "slide": "13778_031",
+  "slide_path": "images/final_images/13778_031.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/13778_031_r0.png",
+  "bbox_0_1000": [
+   128,
+   325,
+   860,
+   525
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "WFE",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "ASPX Pages",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "Web Services",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "WCF Endpoints",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "CSOM",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "OData",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Business Objects",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "Forwarder",
+    "group": "n1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

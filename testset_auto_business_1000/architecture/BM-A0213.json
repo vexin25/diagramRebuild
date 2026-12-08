@@ -1,0 +1,97 @@
+{
+ "figure_id": "BM-A0213",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0213.png",
+ "source": {
+  "course_id": "2150",
+  "split": "train",
+  "slide": "2150_011",
+  "slide_path": "images/final_images/2150_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/2150_011_r0.png",
+  "bbox_0_1000": [
+   28,
+   293,
+   365,
+   786
+  ]
+ },
+ "typeir": {
+  "title": "Insurance Systems",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Insurance Systems",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "Products",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "Processes",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Templates",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Rules Engines",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Data & document storage",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Policy",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "Claim",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "Finance",
+    "group": "n1"
+   },
+   {
+    "id": "n10",
+    "label": "Quotation",
+    "group": "n1"
+   },
+   {
+    "id": "n11",
+    "label": "Contacts",
+    "group": "n1"
+   },
+   {
+    "id": "n12",
+    "label": "Customer",
+    "group": "n1"
+   },
+   {
+    "id": "n13",
+    "label": "Enterprise Service Bus",
+    "group": "n1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "figure_id": "CS-A0293",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0293.png",
+ "source": {
+  "course_id": "22616",
+  "split": "train",
+  "slide": "22616_023",
+  "slide_path": "images/final_images/22616_023.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22616_023_r0.png",
+  "bbox_0_1000": [
+   0,
+   71,
+   1000,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "ELB",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "N number of EC2 instances\n• varnish\n• logstash",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Events Server\n• nginx\n• logstash",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Redis cluster",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "ElasticSearch",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Kibana",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "plugin front ends",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "API",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

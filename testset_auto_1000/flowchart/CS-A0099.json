@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0099",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0099.png",
+ "source": {
+  "course_id": "13964",
+  "split": "train",
+  "slide": "13964_046",
+  "slide_path": "images/final_images/13964_046.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/13964_046_r1.png",
+  "bbox_0_1000": [
+   235,
+   242,
+   975,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Array",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "UI Module",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Validator",
+    "shape": "decision"
+   },
+   {
+    "id": "n4",
+    "label": "Internal Tree",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Generate"
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Validate"
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "condition": "Validate"
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "condition": "Customize"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 1
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "figure_id": "BM-A0985",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0985.png",
+ "source": {
+  "course_id": "16775",
+  "split": "train",
+  "slide": "16775_017",
+  "slide_path": "images/final_images/16775_017.jpg",
+  "crop_path": "crops/business_management/line_chart/16775_017_r0.png",
+  "bbox_0_1000": [
+   88,
+   262,
+   770,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Investment (developer-weeks)",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Return (Value Created)",
+   "unit": "Value Created (arbitrary units)"
+  },
+  "series": [
+   {
+    "name": "Idea A",
+    "points": [
+     {
+      "x": "1",
+      "y": 3
+     }
+    ]
+   },
+   {
+    "name": "Idea B",
+    "points": [
+     {
+      "x": "3",
+      "y": 6
+     }
+    ]
+   },
+   {
+    "name": "Idea C",
+    "points": [
+     {
+      "x": "5",
+      "y": 8
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

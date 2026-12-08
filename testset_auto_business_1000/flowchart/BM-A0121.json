@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0121",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0121.png",
+ "source": {
+  "course_id": "615",
+  "split": "test",
+  "slide": "615_006",
+  "slide_path": "images/final_images/615_006.jpg",
+  "crop_path": "crops/business_management/flowchart/615_006_r0.png",
+  "bbox_0_1000": [
+   100,
+   292,
+   900,
+   562
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Current Situation",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Current Situation Report",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Ref to",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Detailed Reports",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Create Database Formal RFP",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "RFP",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Detailed Evaluation & Selection",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Written Seller Responses",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Contract Closeout",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": "Seller 1"
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": "2"
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": "n (Up to Dozens of Sellers)"
+   },
+   {
+    "source": "n8",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

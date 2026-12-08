@@ -1,0 +1,335 @@
+{
+ "figure_id": "BM-A0269",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0269.png",
+ "source": {
+  "course_id": "8325",
+  "split": "train",
+  "slide": "8325_005",
+  "slide_path": "images/final_images/8325_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8325_005_r0.png",
+  "bbox_0_1000": [
+   278,
+   178,
+   826,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Building / Commercial",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Industrial",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Home",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Service Provider",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Operations",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Distribution",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Markets",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Thermal Storage",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Solar",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Building Automation",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Campus",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Meter",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Building Gateway",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Multi-Dwelling",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "Distributed Wind",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Co-Generation",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Lighting",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "Automation",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "Meter",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "Sub-Metered Processes",
+    "group": "g2"
+   },
+   {
+    "id": "n18",
+    "label": "Industrial Gateway",
+    "group": "g2"
+   },
+   {
+    "id": "n19",
+    "label": "Electric Vehicle",
+    "group": "g2"
+   },
+   {
+    "id": "n20",
+    "label": "Solar Generation",
+    "group": "g3"
+   },
+   {
+    "id": "n21",
+    "label": "Thermostat",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "Automation",
+    "group": "g3"
+   },
+   {
+    "id": "n23",
+    "label": "Appliances",
+    "group": "g3"
+   },
+   {
+    "id": "n24",
+    "label": "Meter",
+    "group": "g3"
+   },
+   {
+    "id": "n25",
+    "label": "Home Gateway",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n24",
+    "target": "n25",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n23",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n22",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n25",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n25",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n25",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

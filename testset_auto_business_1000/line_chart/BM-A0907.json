@@ -1,0 +1,210 @@
+{
+ "figure_id": "BM-A0907",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0907.png",
+ "source": {
+  "course_id": "16923",
+  "split": "train",
+  "slide": "16923_020",
+  "slide_path": "images/final_images/16923_020.jpg",
+  "crop_path": "crops/business_management/line_chart/16923_020_r0.png",
+  "bbox_0_1000": [
+   342,
+   188,
+   835,
+   488
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "12-Dec",
+      "y": 0.1
+     },
+     {
+      "x": "13-Jan",
+      "y": 0.05
+     },
+     {
+      "x": "13-Feb",
+      "y": 0.1
+     },
+     {
+      "x": "13-Mar",
+      "y": 0.1
+     },
+     {
+      "x": "13-Apr",
+      "y": 0.1
+     },
+     {
+      "x": "13-May",
+      "y": 0.3
+     },
+     {
+      "x": "13-Jun",
+      "y": 0.1
+     },
+     {
+      "x": "13-Jul",
+      "y": 0.05
+     },
+     {
+      "x": "13-Aug",
+      "y": 0.05
+     },
+     {
+      "x": "13-Sep",
+      "y": 0.05
+     },
+     {
+      "x": "13-Oct",
+      "y": 0.05
+     },
+     {
+      "x": "13-Nov",
+      "y": 0.1
+     },
+     {
+      "x": "13-Dec",
+      "y": 0.15
+     }
+    ]
+   },
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "12-Dec",
+      "y": 0.1
+     },
+     {
+      "x": "13-Jan",
+      "y": 0.05
+     },
+     {
+      "x": "13-Feb",
+      "y": 0.1
+     },
+     {
+      "x": "13-Mar",
+      "y": 0.1
+     },
+     {
+      "x": "13-Apr",
+      "y": 0.1
+     },
+     {
+      "x": "13-May",
+      "y": 0.5
+     },
+     {
+      "x": "13-Jun",
+      "y": 0.1
+     },
+     {
+      "x": "13-Jul",
+      "y": 0.05
+     },
+     {
+      "x": "13-Aug",
+      "y": 0.05
+     },
+     {
+      "x": "13-Sep",
+      "y": 0.05
+     },
+     {
+      "x": "13-Oct",
+      "y": 0.05
+     },
+     {
+      "x": "13-Nov",
+      "y": 0.1
+     },
+     {
+      "x": "13-Dec",
+      "y": 0.15
+     }
+    ]
+   },
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "12-Dec",
+      "y": 0.1
+     },
+     {
+      "x": "13-Jan",
+      "y": 0.05
+     },
+     {
+      "x": "13-Feb",
+      "y": 0.1
+     },
+     {
+      "x": "13-Mar",
+      "y": 0.1
+     },
+     {
+      "x": "13-Apr",
+      "y": 0.1
+     },
+     {
+      "x": "13-May",
+      "y": 1.0
+     },
+     {
+      "x": "13-Jun",
+      "y": 0.1
+     },
+     {
+      "x": "13-Jul",
+      "y": 0.05
+     },
+     {
+      "x": "13-Aug",
+      "y": 0.05
+     },
+     {
+      "x": "13-Sep",
+      "y": 0.05
+     },
+     {
+      "x": "13-Oct",
+      "y": 0.05
+     },
+     {
+      "x": "13-Nov",
+      "y": 0.1
+     },
+     {
+      "x": "13-Dec",
+      "y": 0.15
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

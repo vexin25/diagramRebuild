@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0471",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0471.png",
+ "source": {
+  "course_id": "24848",
+  "split": "train",
+  "slide": "24848_069",
+  "slide_path": "images/final_images/24848_069.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/24848_069_r0.png",
+  "bbox_0_1000": [
+   258,
+   182,
+   742,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "IT Governance",
+  "center_label": "Direct Control",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Plan and Organise"
+   },
+   {
+    "id": "n2",
+    "label": "Acquire and Implement"
+   },
+   {
+    "id": "n3",
+    "label": "Deliver and Support"
+   },
+   {
+    "id": "n4",
+    "label": "Monitor and Evaluate"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

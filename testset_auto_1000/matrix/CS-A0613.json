@@ -1,0 +1,95 @@
+{
+ "figure_id": "CS-A0613",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0613.png",
+ "source": {
+  "course_id": "18557",
+  "split": "train",
+  "slide": "18557_024",
+  "slide_path": "images/final_images/18557_024.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/18557_024_r0.png",
+  "bbox_0_1000": [
+   193,
+   202,
+   810,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Strategy",
+   "low": "Weak",
+   "high": "Strong"
+  },
+  "y_axis": {
+   "label": "Current offering",
+   "low": "Weak",
+   "high": "Strong"
+  },
+  "row_labels": [
+   "Strong",
+   "Weak"
+  ],
+  "col_labels": [
+   "Risky Bets",
+   "Contenders",
+   "Strong Performers",
+   "Leaders"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Global IDE"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Acaptive"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "SAP, Calibra, Informatica, Trillium Software, ASG Software Solutions, SAS Institute, Information Builders"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "IBM"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   4
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

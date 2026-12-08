@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0118",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0118.png",
+ "source": {
+  "course_id": "4361",
+  "split": "train",
+  "slide": "4361_019",
+  "slide_path": "images/final_images/4361_019.jpg",
+  "crop_path": "crops/business_management/flowchart/4361_019_r0.png",
+  "bbox_0_1000": [
+   35,
+   228,
+   965,
+   342
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "1",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "2",
+    "shape": "connector"
+   },
+   {
+    "id": "n3",
+    "label": "3",
+    "shape": "connector"
+   },
+   {
+    "id": "n4",
+    "label": "4",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "5",
+    "shape": "connector"
+   },
+   {
+    "id": "n6",
+    "label": "HeartBeat",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Ticket",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "checkout",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Authorize",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Approve",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

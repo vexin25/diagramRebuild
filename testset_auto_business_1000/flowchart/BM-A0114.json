@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0114",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0114.png",
+ "source": {
+  "course_id": "3887",
+  "split": "train",
+  "slide": "3887_004",
+  "slide_path": "images/final_images/3887_004.jpg",
+  "crop_path": "crops/business_management/flowchart/3887_004_r0.png",
+  "bbox_0_1000": [
+   152,
+   252,
+   928,
+   420
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Kick off your project",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Prioritize your projects",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Monitor your projects on a regular basis",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

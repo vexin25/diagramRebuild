@@ -1,0 +1,164 @@
+{
+ "figure_id": "BM-A0298",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0298.png",
+ "source": {
+  "course_id": "20826",
+  "split": "train",
+  "slide": "20826_049",
+  "slide_path": "images/final_images/20826_049.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/20826_049_r0.png",
+  "bbox_0_1000": [
+   71,
+   358,
+   930,
+   822
+  ]
+ },
+ "typeir": {
+  "title": "Data Driven Marketing Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Data Driven Marketing",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business Intelligence",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "CRM Front-Office Operational",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Analysis",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Communication, Personalization",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Analysis",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Modelling",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Personalization",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Communication",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Optimization",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Interaction",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Reporting",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "OLAP",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Data Mining",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Marketing",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Sales",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Cust. Service",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "E-Commerce",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Enterprise Data Warehouse",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n16",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

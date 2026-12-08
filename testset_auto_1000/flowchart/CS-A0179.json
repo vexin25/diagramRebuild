@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0179",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0179.png",
+ "source": {
+  "course_id": "2218",
+  "split": "train",
+  "slide": "2218_004",
+  "slide_path": "images/final_images/2218_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/2218_004_r0.png",
+  "bbox_0_1000": [
+   65,
+   252,
+   428,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Textual Requirements",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Executable Specification",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "...",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Model used for production code generation",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "C Source Code",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Executable Object Code",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

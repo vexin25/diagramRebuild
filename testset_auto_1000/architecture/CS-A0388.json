@@ -1,0 +1,99 @@
+{
+ "figure_id": "CS-A0388",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0388.png",
+ "source": {
+  "course_id": "10373",
+  "split": "train",
+  "slide": "10373_006",
+  "slide_path": "images/final_images/10373_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/10373_006_r0.png",
+  "bbox_0_1000": [
+   52,
+   157,
+   952,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Client-side",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Front-end",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Back-end",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Persistence Layer",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "js libs",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "uwsgi + flask",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "uwsgi + flask",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "memcached",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "git",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "gerrit",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "launchpad",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "mail archives",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

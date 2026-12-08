@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0621",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0621.png",
+ "source": {
+  "course_id": "11526",
+  "split": "train",
+  "slide": "11526_008",
+  "slide_path": "images/final_images/11526_008.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11526_008_r0.png",
+  "bbox_0_1000": [
+   152,
+   162,
+   620,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Not Legal",
+   "high": "Legal"
+  },
+  "row_labels": [
+   "Legal",
+   "Not Legal"
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Patient Messenger, Registered Post, Encrypted email"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Healthlink, Mediref"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Regular post"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Regular email"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

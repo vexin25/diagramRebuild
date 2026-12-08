@@ -1,0 +1,63 @@
+{
+ "figure_id": "CS-A0721",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0721.png",
+ "source": {
+  "course_id": "24606",
+  "split": "train",
+  "slide": "24606_019",
+  "slide_path": "images/final_images/24606_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/24606_019_r0.png",
+  "bbox_0_1000": [
+   108,
+   222,
+   950,
+   882
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "2008 \"Security\"",
+   "2010 \"Security of sensitive data\"",
+   "2008 \"Hard to integrate\"",
+   "2010 \"Integration with existing inf\"",
+   "2008 \"Worried will cost more\"",
+   "2010 \"Costs are too high\"",
+   "2008 \"Regulatory reqs prohibit\"",
+   "2010 \"Geog legal/comp issues\""
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     75,
+     52,
+     62,
+     20,
+     50,
+     18,
+     48,
+     19
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

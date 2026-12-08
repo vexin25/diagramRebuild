@@ -1,0 +1,108 @@
+{
+ "figure_id": "CS-A0036",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0036.png",
+ "source": {
+  "course_id": "10273",
+  "split": "train",
+  "slide": "10273_036",
+  "slide_path": "images/final_images/10273_036.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/10273_036_r0.png",
+  "bbox_0_1000": [
+   525,
+   258,
+   850,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Historical BMJ Collection Reader",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "LingPipe Sentence Splitter",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "GENIA Tagger",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Medical Condition Tagger",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "NERSuite",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "XML Writer",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Dictionary matching",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Machine learning",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

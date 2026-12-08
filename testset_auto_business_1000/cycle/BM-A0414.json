@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0414",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0414.png",
+ "source": {
+  "course_id": "4839",
+  "split": "train",
+  "slide": "4839_020",
+  "slide_path": "images/final_images/4839_020.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/4839_020_r0.png",
+  "bbox_0_1000": [
+   78,
+   250,
+   410,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "ANOW",
+  "center_label": "ANOW",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Be Authentic"
+   },
+   {
+    "id": "n2",
+    "label": "Be Courageous"
+   },
+   {
+    "id": "n3",
+    "label": "Be Transparent"
+   },
+   {
+    "id": "n4",
+    "label": "Be Polite"
+   },
+   {
+    "id": "n5",
+    "label": "Be Confidential"
+   },
+   {
+    "id": "n6",
+    "label": "Be Proactive"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

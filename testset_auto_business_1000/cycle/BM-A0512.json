@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0512",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0512.png",
+ "source": {
+  "course_id": "6713",
+  "split": "train",
+  "slide": "6713_092",
+  "slide_path": "images/final_images/6713_092.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/6713_092_r0.png",
+  "bbox_0_1000": [
+   420,
+   478,
+   660,
+   897
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Lack of Executive Management Support"
+   },
+   {
+    "id": "n2",
+    "label": "Unclear Objectives"
+   },
+   {
+    "id": "n3",
+    "label": "No User Involvement"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

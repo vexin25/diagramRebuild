@@ -1,0 +1,133 @@
+{
+ "figure_id": "BM-A0083",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0083.png",
+ "source": {
+  "course_id": "10549",
+  "split": "train",
+  "slide": "10549_002",
+  "slide_path": "images/final_images/10549_002.jpg",
+  "crop_path": "crops/business_management/flowchart/10549_002_r0.png",
+  "bbox_0_1000": [
+   85,
+   77,
+   962,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "Audit Process Flow",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Initial Considerations (Chapters 3,4,5)",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Planning the Audit (Chapter 6)",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Performing the Audit and Gathering Evidence (Chapter 7)",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Evaluating Evidence and Forming Conclusions (Chapter 8)",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Reporting (Chapter 9)",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Determine compliance audit objective and scope\nConsider principles with ethical significance (eg independence and objectivity)\nEnsure quality control procedures in place",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Determine parties involved/legal basis\nIdentify subject matter and criteria\nUnderstand the entity and its environment\nDevelop audit strategy and plan\nUnderstand internal control\nEstablish materiality for planning purposes\nAssess risk\nPlan audit procedures to enable reasonable assurance",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Gather evidence through various means\nContinually update planning and risk assessment\nOngoing documentation, communication and quality control\nConsider non-compliance that may indicate suspected unlawful acts",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Evaluate whether sufficient appropriate evidence obtained\nConsider materiality for reporting purposes\nForm conclusions\nObtain written representations as necessary\nAddress subsequent events as necessary",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Prepare report\nInclude recommendations and responses from entity as appropriate\nFollow-up previous reports as necessary",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Documentation, Communication, Quality Control",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

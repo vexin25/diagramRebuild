@@ -1,0 +1,120 @@
+{
+ "figure_id": "BM-A0392",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0392.png",
+ "source": {
+  "course_id": "3932",
+  "split": "train",
+  "slide": "3932_008",
+  "slide_path": "images/final_images/3932_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/3932_008_r0.png",
+  "bbox_0_1000": [
+   414,
+   288,
+   945,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Internet",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "SIP",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "SIP",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Internet",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "PoE Switch",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "WAB-5120",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "WAB-5120",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "WAB-5120",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

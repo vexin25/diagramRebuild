@@ -1,0 +1,248 @@
+{
+ "figure_id": "CS-A0267",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0267.png",
+ "source": {
+  "course_id": "7131",
+  "split": "train",
+  "slide": "7131_077",
+  "slide_path": "images/final_images/7131_077.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7131_077_r0.png",
+  "bbox_0_1000": [
+   1,
+   202,
+   1000,
+   998
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "LLVM Optimize",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "C Front-End",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "C++ FrontEnd",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "... Front-End",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "LLVM bitcode",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "BitCode Passes",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Selection DAG Passes",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Machine Passes",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Stream-out Optimized LLVM bitcode",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Not in LLVM",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "In LLVM",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Use LLVM Target",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "LLVM C/C++ Back-End",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "C/C++ Source",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "LLVM ARM Back-End",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "ARM ASM",
+    "group": "g4"
+   },
+   {
+    "id": "n16",
+    "label": "ARM Object",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "Execution (JIT)",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "LLVM x86 Back-End",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "X86 ASM",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "X86 Object",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Execution (JIT)",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n20",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

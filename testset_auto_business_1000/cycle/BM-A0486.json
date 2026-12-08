@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0486",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0486.png",
+ "source": {
+  "course_id": "5081",
+  "split": "train",
+  "slide": "5081_022",
+  "slide_path": "images/final_images/5081_022.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/5081_022_r0.png",
+  "bbox_0_1000": [
+   10,
+   178,
+   180,
+   478
+  ]
+ },
+ "typeir": {
+  "title": "Empirical Process",
+  "center_label": "Continuous Improvement",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Evaluate"
+   },
+   {
+    "id": "n2",
+    "label": "Assess"
+   },
+   {
+    "id": "n3",
+    "label": "Design"
+   },
+   {
+    "id": "n4",
+    "label": "Implement"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

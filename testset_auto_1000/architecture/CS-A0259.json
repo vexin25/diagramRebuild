@@ -1,0 +1,70 @@
+{
+ "figure_id": "CS-A0259",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0259.png",
+ "source": {
+  "course_id": "22127",
+  "split": "train",
+  "slide": "22127_017",
+  "slide_path": "images/final_images/22127_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22127_017_r0.png",
+  "bbox_0_1000": [
+   178,
+   242,
+   458,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "WCF Data Services",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Database",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Entity Data Model",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "OData",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Insert your favorite client here",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

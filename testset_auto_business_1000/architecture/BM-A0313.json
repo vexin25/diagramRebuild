@@ -1,0 +1,142 @@
+{
+ "figure_id": "BM-A0313",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0313.png",
+ "source": {
+  "course_id": "1311",
+  "split": "train",
+  "slide": "1311_012",
+  "slide_path": "images/final_images/1311_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1311_012_r0.png",
+  "bbox_0_1000": [
+   100,
+   208,
+   605,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Ingres® Service Desk",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Intacct",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Salesforce",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Orgs",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Contacts",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Cases",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Knowledge",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "Customers",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Sales Orders",
+    "group": "n2"
+   },
+   {
+    "id": "n10",
+    "label": "Invoices",
+    "group": "n2"
+   },
+   {
+    "id": "n11",
+    "label": "Revenue",
+    "group": "n2"
+   },
+   {
+    "id": "n12",
+    "label": "Accounts",
+    "group": "n3"
+   },
+   {
+    "id": "n13",
+    "label": "Opportunities",
+    "group": "n3"
+   },
+   {
+    "id": "n14",
+    "label": "Products",
+    "group": "n3"
+   },
+   {
+    "id": "n15",
+    "label": "Custom Objects",
+    "group": "n3"
+   },
+   {
+    "id": "n16",
+    "label": "INGRES",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "JASPER SO",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

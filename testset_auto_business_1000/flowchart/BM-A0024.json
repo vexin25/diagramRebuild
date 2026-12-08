@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0024",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0024.png",
+ "source": {
+  "course_id": "24541",
+  "split": "train",
+  "slide": "24541_033",
+  "slide_path": "images/final_images/24541_033.jpg",
+  "crop_path": "crops/business_management/flowchart/24541_033_r1.png",
+  "bbox_0_1000": [
+   50,
+   752,
+   950,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Document Risk and Control Matrix",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Assess Scope Based on Risk",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Test Controls and Analyze Exceptions",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Remediate and Optimize",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Certify and Publish",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

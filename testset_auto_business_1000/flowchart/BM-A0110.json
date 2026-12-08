@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0110",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0110.png",
+ "source": {
+  "course_id": "3604",
+  "split": "train",
+  "slide": "3604_024",
+  "slide_path": "images/final_images/3604_024.jpg",
+  "crop_path": "crops/business_management/flowchart/3604_024_r0.png",
+  "bbox_0_1000": [
+   318,
+   163,
+   663,
+   907
+  ]
+ },
+ "typeir": {
+  "title": "What is a mortgage-backed security?",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "1\nHome buyer gets mortgage from bank or mortgage lending service.",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "2\nBank could sell mortgages to Wall Street investment bank for funding",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Bank could sell mortgages to mortgage auctioneers Freddie Mac and Fannie Mae.",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "3\nWall Street may repackage mortgages together with other debt into collateralized debt obligations (CDOs).",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "3\nFreddie Mac and Fannie Mae bundle the mortgages into securities.",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "4\nCDOs are sold to institutional investors, such as:\n• pension funds\n• mutual funds\n• hedge funds",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "4\nSecurities are sold to Wall Street.",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "figure_id": "CS-A0284",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0284.png",
+ "source": {
+  "course_id": "4780",
+  "split": "train",
+  "slide": "4780_011",
+  "slide_path": "images/final_images/4780_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/4780_011_r0.png",
+  "bbox_0_1000": [
+   535,
+   212,
+   958,
+   802
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Server Environment",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Client Environment",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Web Browsers",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Extra Credit",
+    "parent": "g2"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Your App",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Web Server",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Database",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Internet",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Internet Explorer",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Safari",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Chrome",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Firefox",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Mobile Devices",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

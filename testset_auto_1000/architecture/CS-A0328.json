@@ -1,0 +1,182 @@
+{
+ "figure_id": "CS-A0328",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0328.png",
+ "source": {
+  "course_id": "24718",
+  "split": "train",
+  "slide": "24718_028",
+  "slide_path": "images/final_images/24718_028.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24718_028_r0.png",
+  "bbox_0_1000": [
+   118,
+   148,
+   888,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "Android Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Applications",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Android Framework",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "System Library",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Android Runtime",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Linux Kernel",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Gallery",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Phone",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Web Browser",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Google Maps",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Activity Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Window Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Content Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "View System",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Notification Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Package Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Telephony Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Resource Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Location Manager",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "SurfaceFlinger",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "OpenCORE",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "SQLite",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "OpenGL/ES",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "AudioFlinger",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "WebKit",
+    "group": "g3"
+   },
+   {
+    "id": "n20",
+    "label": "SGL",
+    "group": "g3"
+   },
+   {
+    "id": "n21",
+    "label": "OpenSSL",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "bionic libc",
+    "group": "g3"
+   },
+   {
+    "id": "n23",
+    "label": "Freetype",
+    "group": "g3"
+   },
+   {
+    "id": "n24",
+    "label": "Class Library",
+    "group": "g4"
+   },
+   {
+    "id": "n25",
+    "label": "Dalvik Virtual Machine",
+    "group": "g4"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

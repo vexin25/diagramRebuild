@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0100",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0100.png",
+ "source": {
+  "course_id": "14913",
+  "split": "train",
+  "slide": "14913_008",
+  "slide_path": "images/final_images/14913_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/14913_008_r0.png",
+  "bbox_0_1000": [
+   25,
+   318,
+   955,
+   702
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Hadoop\n•MapReduce\n•HDFS\n•RPC",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Monitor\nRecord Trace\nusing AspectJ",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Profile\nCount up frequency\nof\ninstruction",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

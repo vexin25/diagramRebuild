@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0971",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0971.png",
+ "source": {
+  "course_id": "18540",
+  "split": "train",
+  "slide": "18540_022",
+  "slide_path": "images/final_images/18540_022.jpg",
+  "crop_path": "crops/business_management/line_chart/18540_022_r1.png",
+  "bbox_0_1000": [
+   512,
+   150,
+   912,
+   478
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "PAGE LIKES",
+    "points": [
+     {
+      "x": "APRIL 2012",
+      "y": 13000
+     },
+     {
+      "x": "APRIL 2013",
+      "y": 19000
+     },
+     {
+      "x": "APRIL 2014",
+      "y": 20000
+     }
+    ]
+   },
+   {
+    "name": "VIEWER REACH",
+    "points": [
+     {
+      "x": "APRIL 2012",
+      "y": 3000
+     },
+     {
+      "x": "APRIL 2013",
+      "y": 2500
+     },
+     {
+      "x": "APRIL 2014",
+      "y": 1500
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

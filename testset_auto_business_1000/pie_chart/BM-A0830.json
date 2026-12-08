@@ -1,0 +1,70 @@
+{
+ "figure_id": "BM-A0830",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0830.png",
+ "source": {
+  "course_id": "21869",
+  "split": "train",
+  "slide": "21869_004",
+  "slide_path": "images/final_images/21869_004.jpg",
+  "crop_path": "crops/business_management/pie_chart/21869_004_r0.png",
+  "bbox_0_1000": [
+   348,
+   478,
+   703,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "North America",
+    "value": 25
+   },
+   {
+    "label": "Latin America",
+    "value": 7
+   },
+   {
+    "label": "Europe",
+    "value": 19
+   },
+   {
+    "label": "Middle East & Africa",
+    "value": null
+   },
+   {
+    "label": "Russia",
+    "value": 5
+   },
+   {
+    "label": "India",
+    "value": 3
+   },
+   {
+    "label": "China",
+    "value": 12
+   },
+   {
+    "label": "Japan",
+    "value": 17
+   },
+   {
+    "label": "Australia",
+    "value": 3
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 91
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

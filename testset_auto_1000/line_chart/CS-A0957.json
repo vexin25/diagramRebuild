@@ -1,0 +1,204 @@
+{
+ "figure_id": "CS-A0957",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0957.png",
+ "source": {
+  "course_id": "9776",
+  "split": "train",
+  "slide": "9776_053",
+  "slide_path": "images/final_images/9776_053.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/9776_053_r0.png",
+  "bbox_0_1000": [
+   152,
+   131,
+   942,
+   548
+  ]
+ },
+ "typeir": {
+  "title": "Ramnit Domain Query Patterns by Seed",
+  "x_axis": {
+   "label": "Hours",
+   "unit": "",
+   "scale": "numeric"
+  },
+  "y_axis": {
+   "label": "Query Counts",
+   "unit": "count"
+  },
+  "series": [
+   {
+    "name": "seed_1",
+    "points": [
+     {
+      "x": "0",
+      "y": 50
+     },
+     {
+      "x": "50",
+      "y": 75
+     },
+     {
+      "x": "100",
+      "y": 100
+     },
+     {
+      "x": "150",
+      "y": 125
+     },
+     {
+      "x": "200",
+      "y": 150
+     },
+     {
+      "x": "250",
+      "y": 175
+     },
+     {
+      "x": "300",
+      "y": 200
+     }
+    ]
+   },
+   {
+    "name": "seed_2",
+    "points": [
+     {
+      "x": "0",
+      "y": 25
+     },
+     {
+      "x": "50",
+      "y": 50
+     },
+     {
+      "x": "100",
+      "y": 75
+     },
+     {
+      "x": "150",
+      "y": 100
+     },
+     {
+      "x": "200",
+      "y": 125
+     },
+     {
+      "x": "250",
+      "y": 150
+     },
+     {
+      "x": "300",
+      "y": 175
+     }
+    ]
+   },
+   {
+    "name": "seed_3",
+    "points": [
+     {
+      "x": "0",
+      "y": 10
+     },
+     {
+      "x": "50",
+      "y": 25
+     },
+     {
+      "x": "100",
+      "y": 50
+     },
+     {
+      "x": "150",
+      "y": 75
+     },
+     {
+      "x": "200",
+      "y": 100
+     },
+     {
+      "x": "250",
+      "y": 125
+     },
+     {
+      "x": "300",
+      "y": 150
+     }
+    ]
+   },
+   {
+    "name": "seed_4",
+    "points": [
+     {
+      "x": "0",
+      "y": 5
+     },
+     {
+      "x": "50",
+      "y": 15
+     },
+     {
+      "x": "100",
+      "y": 30
+     },
+     {
+      "x": "150",
+      "y": 50
+     },
+     {
+      "x": "200",
+      "y": 75
+     },
+     {
+      "x": "250",
+      "y": 100
+     },
+     {
+      "x": "300",
+      "y": 125
+     }
+    ]
+   },
+   {
+    "name": "seed_5",
+    "points": [
+     {
+      "x": "0",
+      "y": 2
+     },
+     {
+      "x": "50",
+      "y": 10
+     },
+     {
+      "x": "100",
+      "y": 20
+     },
+     {
+      "x": "150",
+      "y": 35
+     },
+     {
+      "x": "200",
+      "y": 50
+     },
+     {
+      "x": "250",
+      "y": 75
+     },
+     {
+      "x": "300",
+      "y": 100
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

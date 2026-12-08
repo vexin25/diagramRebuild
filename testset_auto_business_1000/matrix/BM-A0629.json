@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0629",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0629.png",
+ "source": {
+  "course_id": "20798",
+  "split": "train",
+  "slide": "20798_046",
+  "slide_path": "images/final_images/20798_046.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/20798_046_r0.png",
+  "bbox_0_1000": [
+   15,
+   48,
+   985,
+   951
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "complex",
+   "high": "easy"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "expensive",
+   "high": "affordable"
+  },
+  "row_labels": [
+   "affordable",
+   "expensive"
+  ],
+  "col_labels": [
+   "complex",
+   "easy"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "cloudtrade\ninvitbox\nABBYY"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "datamolino\nshoeboxed.com\nreceipt bank"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "KOFAX\nREADSoft\nitella\nSPS a Swiss Post company"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Celaton\nESKER Document Process Automation\nbasware"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

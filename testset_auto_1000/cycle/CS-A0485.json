@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0485",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0485.png",
+ "source": {
+  "course_id": "15821",
+  "split": "train",
+  "slide": "15821_009",
+  "slide_path": "images/final_images/15821_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/15821_009_r1.png",
+  "bbox_0_1000": [
+   518,
+   220,
+   908,
+   445
+  ]
+ },
+ "typeir": {
+  "title": "Planning and Budgeting",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Cascade Targets"
+   },
+   {
+    "id": "n2",
+    "label": "Detailed Budgeting"
+   },
+   {
+    "id": "n3",
+    "label": "Allocate Resources"
+   },
+   {
+    "id": "n4",
+    "label": "Forecasting"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

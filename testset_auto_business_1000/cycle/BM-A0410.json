@@ -1,0 +1,62 @@
+{
+ "figure_id": "BM-A0410",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0410.png",
+ "source": {
+  "course_id": "11699",
+  "split": "train",
+  "slide": "11699_023",
+  "slide_path": "images/final_images/11699_023.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11699_023_r0.png",
+  "bbox_0_1000": [
+   180,
+   128,
+   800,
+   952
+  ]
+ },
+ "typeir": {
+  "title": "CUSTOMER EXPERIENCE",
+  "center_label": "CUSTOMER JOURNEY",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "AWARENESS"
+   },
+   {
+    "id": "n2",
+    "label": "CONSIDERA-TION"
+   },
+   {
+    "id": "n3",
+    "label": "SELECTION"
+   },
+   {
+    "id": "n4",
+    "label": "ACTION"
+   },
+   {
+    "id": "n5",
+    "label": "RETENTION"
+   },
+   {
+    "id": "n6",
+    "label": "ADVOCACY"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n6",
+    "target": "n4",
+    "label": "Another Purchase"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

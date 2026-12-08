@@ -1,0 +1,116 @@
+{
+ "figure_id": "BM-A0377",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0377.png",
+ "source": {
+  "course_id": "5889",
+  "split": "train",
+  "slide": "5889_008",
+  "slide_path": "images/final_images/5889_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5889_008_r0.png",
+  "bbox_0_1000": [
+   198,
+   475,
+   645,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Data Integration",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Infrastructure",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Analytics",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "cloud code",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Integration",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Big Data Ecosystem",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "MAPR",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "amazon web services",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Enterprise Datawarehouse",
+    "group": "n2"
+   },
+   {
+    "id": "n10",
+    "label": "Data Sciences",
+    "group": "n2"
+   },
+   {
+    "id": "n11",
+    "label": "alteryx",
+    "group": "n2"
+   },
+   {
+    "id": "n12",
+    "label": "Visualization & Advanced Analytics",
+    "group": "n3"
+   },
+   {
+    "id": "n13",
+    "label": "tableau",
+    "group": "n3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

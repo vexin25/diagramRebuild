@@ -1,0 +1,69 @@
+{
+ "figure_id": "BM-A0526",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0526.png",
+ "source": {
+  "course_id": "820",
+  "split": "val",
+  "slide": "820_019",
+  "slide_path": "images/final_images/820_019.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/820_019_r0.png",
+  "bbox_0_1000": [
+   1,
+   288,
+   498,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "WHAT"
+   },
+   {
+    "id": "n2",
+    "label": "WHO"
+   },
+   {
+    "id": "n3",
+    "label": "WHY"
+   },
+   {
+    "id": "n4",
+    "label": "HOW"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "CHANNEL RELATIONSHIPS"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "REVENUE STREAMS"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "COST STRUCTURE"
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "ACTIVITIES (PROCESS)"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

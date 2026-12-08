@@ -1,0 +1,148 @@
+{
+ "figure_id": "CS-A0049",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0049.png",
+ "source": {
+  "course_id": "16777",
+  "split": "train",
+  "slide": "16777_042",
+  "slide_path": "images/final_images/16777_042.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/16777_042_r0.png",
+  "bbox_0_1000": [
+   1,
+   1,
+   1000,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "shader code\nRSL",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "surface\nmatte( float Ka = 1;\nfloat Kd = 1;)\n{\nnormal Nf = faceforward(normalize(N), I);\nOi = Os;\nCi = Os * Cs * (Ka * ambient() + Kd * diffuse(Nf));\n}",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "compiled shader code\nLLVM bitcode",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "compiled builtin\nLLVM bitcode",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "builtin function source\nC/C++,etc",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "faceforward()\nnormalize()\n...",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "offline",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "runtime",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "JIT-ed, specialized shader code\nnative",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Renderer\nnative",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "lexure()\ndiffuse()\nambient()\ntrace()\n...",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "LLVM = Low Level Virtual Machine",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "compile"
+   },
+   {
+    "source": "n3",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": "compile"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n9",
+    "condition": "JIT compile & specialization by LLVM"
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": "interact"
+   },
+   {
+    "source": "n10",
+    "target": "n9",
+    "condition": "call"
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

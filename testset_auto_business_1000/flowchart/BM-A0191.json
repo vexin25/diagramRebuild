@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0191",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0191.png",
+ "source": {
+  "course_id": "25356",
+  "split": "val",
+  "slide": "25356_008",
+  "slide_path": "images/final_images/25356_008.jpg",
+  "crop_path": "crops/business_management/flowchart/25356_008_r0.png",
+  "bbox_0_1000": [
+   48,
+   188,
+   910,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "1 Connect",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "2 Discover",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "3 Generate UI",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "4 Define Data",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "5 Publish",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

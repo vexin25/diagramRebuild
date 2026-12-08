@@ -1,0 +1,102 @@
+{
+ "figure_id": "BM-A0346",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0346.png",
+ "source": {
+  "course_id": "17058",
+  "split": "train",
+  "slide": "17058_006",
+  "slide_path": "images/final_images/17058_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17058_006_r0.png",
+  "bbox_0_1000": [
+   83,
+   238,
+   905,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "Digital Engagement Services Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Digital Engagement Services",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Digital Framework",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Continuous Delivery Cloud",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Digital Customer success",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Aquila Lift",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Aquila Motion",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Aquila Search",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Your Own",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "CONTENT",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "COMMERCE",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "COMMUNITY",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Drupal",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Aquila Cloud",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Aquila Site Factory",
+    "group": "g3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0053",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0053.png",
+ "source": {
+  "course_id": "5165",
+  "split": "train",
+  "slide": "5165_003",
+  "slide_path": "images/final_images/5165_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/5165_003_r0.png",
+  "bbox_0_1000": [
+   85,
+   240,
+   905,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Devices and Applications Proliferating... Types of Devices",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Employees Increasingly Mobile... Traveling per Month",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "D aily ...Have to Use Multiple Methods of Reaching Coworkers...",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "D aily ...Unable to Reach Coworkers on First Try...",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Monthly ...Results in Delays and Missed Deadlines",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Wasting the Business Case",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

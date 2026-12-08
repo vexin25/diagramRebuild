@@ -1,0 +1,317 @@
+{
+ "figure_id": "BM-A0389",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0389.png",
+ "source": {
+  "course_id": "1558",
+  "split": "train",
+  "slide": "1558_008",
+  "slide_path": "images/final_images/1558_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1558_008_r0.png",
+  "bbox_0_1000": [
+   68,
+   218,
+   968,
+   968
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Workflow Automation",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Customer Communications",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Content Management",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Intelligent Capture",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Print Management",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Process, Automate and Integration",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Industry (Vertical) Solutions",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Cross-Industry (Horizontal) Solutions",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Multi-channel Personalised Customer Communications & Content Generation",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Documents",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Mail",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Email",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Web",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Mobile",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Social",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "SMS",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Video",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Phone",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Telephony",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "eCommerce",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "Call Centre",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "Securely, store, share and manage information",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "Documents",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "Share",
+    "group": "g3"
+   },
+   {
+    "id": "n20",
+    "label": "Share & Collaborate",
+    "group": "g3"
+   },
+   {
+    "id": "n21",
+    "label": "Search",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "Secure",
+    "group": "g3"
+   },
+   {
+    "id": "n23",
+    "label": "Mobile",
+    "group": "g3"
+   },
+   {
+    "id": "n24",
+    "label": "Lifecycle",
+    "group": "g3"
+   },
+   {
+    "id": "n25",
+    "label": "Forms",
+    "group": "g3"
+   },
+   {
+    "id": "n26",
+    "label": "Workflow",
+    "group": "g3"
+   },
+   {
+    "id": "n27",
+    "label": "Metadata",
+    "group": "g3"
+   },
+   {
+    "id": "n28",
+    "label": "Multi-channel ingestion, capture and smart processing",
+    "group": "g4"
+   },
+   {
+    "id": "n29",
+    "label": "Mail",
+    "group": "g4"
+   },
+   {
+    "id": "n30",
+    "label": "Fax",
+    "group": "g4"
+   },
+   {
+    "id": "n31",
+    "label": "Print",
+    "group": "g4"
+   },
+   {
+    "id": "n32",
+    "label": "Mobile",
+    "group": "g4"
+   },
+   {
+    "id": "n33",
+    "label": "Smart Devices",
+    "group": "g4"
+   },
+   {
+    "id": "n34",
+    "label": "Web",
+    "group": "g4"
+   },
+   {
+    "id": "n35",
+    "label": "IOT Devices",
+    "group": "g4"
+   },
+   {
+    "id": "n36",
+    "label": "Administration and management of print equipment",
+    "group": "g5"
+   },
+   {
+    "id": "n37",
+    "label": "Monitors",
+    "group": "g5"
+   },
+   {
+    "id": "n38",
+    "label": "Cost Recovery",
+    "group": "g5"
+   },
+   {
+    "id": "n39",
+    "label": "Security",
+    "group": "g5"
+   },
+   {
+    "id": "n40",
+    "label": "Sustainability",
+    "group": "g5"
+   },
+   {
+    "id": "n41",
+    "label": "Workflow",
+    "group": "g5"
+   },
+   {
+    "id": "n42",
+    "label": "Mobile",
+    "group": "g5"
+   },
+   {
+    "id": "n43",
+    "label": "Meters",
+    "group": "g5"
+   },
+   {
+    "id": "n44",
+    "label": "Hosting",
+    "group": "g5"
+   },
+   {
+    "id": "n45",
+    "label": "Continuous Improvement and Value Creation",
+    "group": ""
+   },
+   {
+    "id": "n46",
+    "label": "Trusted Advice & Support",
+    "group": ""
+   },
+   {
+    "id": "n47",
+    "label": "Consulting, Professional Services, Support, Training",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "figure_id": "CS-A0038",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0038.png",
+ "source": {
+  "course_id": "19757",
+  "split": "train",
+  "slide": "19757_005",
+  "slide_path": "images/final_images/19757_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/19757_005_r0.png",
+  "bbox_0_1000": [
+   12,
+   170,
+   991,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "RECRUITMENT",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "DEVELOPMENT",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "BRAND EXPOSURE",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "TRAINING",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "TRY BEFORE YOU BUY\nObserve coders' development before recruiting",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "SAVE RECRUITER FEES\ncodeX is your filter\nFirst crack at new talent",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "COMMISSION PROJECTS\nCoders build product you need, compatible with our curriculum",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "KEEP THE PRODUCT\nIf you like the result, pay highly discounted rate",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "LINK YOUR NAME\nWith bringing new diverse talent into the tech ecosystem",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "VISIBILITY\nat codeX, on website, social media, press, events",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "TRAIN YOUR TALENT\nSend your rising stars to us for agile and coding skills.",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "DEVELOP LEADERS\nDedicate staff as product owners, help train young coders",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

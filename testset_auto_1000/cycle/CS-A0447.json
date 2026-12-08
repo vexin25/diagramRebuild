@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0447",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0447.png",
+ "source": {
+  "course_id": "6612",
+  "split": "train",
+  "slide": "6612_044",
+  "slide_path": "images/final_images/6612_044.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/6612_044_r0.png",
+  "bbox_0_1000": [
+   202,
+   278,
+   796,
+   957
+  ]
+ },
+ "typeir": {
+  "title": "The Cycle",
+  "center_label": "Spores",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Biting Fly From infected animal"
+   },
+   {
+    "id": "n2",
+    "label": "Ingestion"
+   },
+   {
+    "id": "n3",
+    "label": "Inhalation"
+   },
+   {
+    "id": "n4",
+    "label": "Vegetative Forms Bacteria in animal waste and decomposition"
+   },
+   {
+    "id": "n5",
+    "label": "Exposure to oxygen"
+   },
+   {
+    "id": "n6",
+    "label": "Cutaneous"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

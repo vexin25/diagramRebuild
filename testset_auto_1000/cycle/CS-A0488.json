@@ -1,0 +1,60 @@
+{
+ "figure_id": "CS-A0488",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0488.png",
+ "source": {
+  "course_id": "20682",
+  "split": "train",
+  "slide": "20682_019",
+  "slide_path": "images/final_images/20682_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/20682_019_r0.png",
+  "bbox_0_1000": [
+   152,
+   255,
+   815,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1. Polls P4"
+   },
+   {
+    "id": "n2",
+    "label": "2. Compile"
+   },
+   {
+    "id": "n3",
+    "label": "3. Run Tests\n(unit, Ats etc)"
+   },
+   {
+    "id": "n4",
+    "label": "4. Package"
+   },
+   {
+    "id": "n5",
+    "label": "5. Deploy"
+   },
+   {
+    "id": "n6",
+    "label": "6. Run Its /smoke/\nperformance tests"
+   },
+   {
+    "id": "n7",
+    "label": "7. Release"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

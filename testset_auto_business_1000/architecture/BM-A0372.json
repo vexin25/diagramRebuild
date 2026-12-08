@@ -1,0 +1,82 @@
+{
+ "figure_id": "BM-A0372",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0372.png",
+ "source": {
+  "course_id": "12321",
+  "split": "train",
+  "slide": "12321_006",
+  "slide_path": "images/final_images/12321_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/12321_006_r0.png",
+  "bbox_0_1000": [
+   218,
+   462,
+   860,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Cross-Survey Roll-Up",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Analytics & Reporting",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Action Management",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Customer Experience",
+    "group": "n2"
+   },
+   {
+    "id": "n5",
+    "label": "Partner Experience",
+    "group": "n2"
+   },
+   {
+    "id": "n6",
+    "label": "Support Transactions",
+    "group": "n2"
+   },
+   {
+    "id": "n7",
+    "label": "Win-Loss Intelligence",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "Employee Experience",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Resolve Issues",
+    "group": "n3"
+   },
+   {
+    "id": "n10",
+    "label": "Kudos & Leads",
+    "group": "n3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

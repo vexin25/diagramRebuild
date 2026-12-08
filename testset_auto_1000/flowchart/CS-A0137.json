@@ -1,0 +1,243 @@
+{
+ "figure_id": "CS-A0137",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0137.png",
+ "source": {
+  "course_id": "14975",
+  "split": "train",
+  "slide": "14975_018",
+  "slide_path": "images/final_images/14975_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/14975_018_r0.png",
+  "bbox_0_1000": [
+   262,
+   18,
+   700,
+   982
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Application Resources",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "aapt",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "R.java",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Application Source Code",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Java Interfaces",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "aidl files",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "aidl",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Java Compiler",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": ".class Files",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "dx",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "3rd Party Libraries and class Files",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "dex files",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Compiled Resources",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "apkbuilder",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Other Resources",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Android Package (.apk)",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "jarsigner",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Debug or Release Key Store",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Signed .apk",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "zipalign (optional)",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Signed and Aligned .apk",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n19",
+    "condition": ""
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "condition": ""
+   },
+   {
+    "source": "n20",
+    "target": "n21",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

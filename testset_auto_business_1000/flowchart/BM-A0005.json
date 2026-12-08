@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0005",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0005.png",
+ "source": {
+  "course_id": "7392",
+  "split": "train",
+  "slide": "7392_012",
+  "slide_path": "images/final_images/7392_012.jpg",
+  "crop_path": "crops/business_management/flowchart/7392_012_r0.png",
+  "bbox_0_1000": [
+   468,
+   248,
+   930,
+   481
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Acquire Assets",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Operate and Maintain Assets",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Dispose of Assets",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

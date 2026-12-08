@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0668",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0668.png",
+ "source": {
+  "course_id": "13264",
+  "split": "train",
+  "slide": "13264_005",
+  "slide_path": "images/final_images/13264_005.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/13264_005_r0.png",
+  "bbox_0_1000": [
+   528,
+   283,
+   888,
+   763
+  ]
+ },
+ "typeir": {
+  "title": "Summit Ridge has Cross-Disciplinary Skills",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Investment Banking"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Research"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Consulting"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Legal"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

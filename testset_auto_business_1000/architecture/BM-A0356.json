@@ -1,0 +1,87 @@
+{
+ "figure_id": "BM-A0356",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0356.png",
+ "source": {
+  "course_id": "11238",
+  "split": "train",
+  "slide": "11238_006",
+  "slide_path": "images/final_images/11238_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/11238_006_r0.png",
+  "bbox_0_1000": [
+   78,
+   300,
+   920,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Campaign Management",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business rules",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Scoring models",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Analytical Environment",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Algolytics: Analytical data marts + SNA variables",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Customers Data Warehouse",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Retention",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Up-sell\nCross-sell",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Acquisition\n(member get\nmember, saturation\nconversion)",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Credit scoring\nDebt\ncollection\nFraud scoring",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Customer\nExperience\nManagement\n(customer loyalty\n& satisfaction)",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

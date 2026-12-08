@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0173",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0173.png",
+ "source": {
+  "course_id": "14923",
+  "split": "train",
+  "slide": "14923_019",
+  "slide_path": "images/final_images/14923_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/14923_019_r0.png",
+  "bbox_0_1000": [
+   298,
+   492,
+   640,
+   906
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Login",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "",
+    "shape": "decision"
+   },
+   {
+    "id": "n3",
+    "label": "error",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "member home",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 1
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

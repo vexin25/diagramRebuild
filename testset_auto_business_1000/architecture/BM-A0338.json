@@ -1,0 +1,109 @@
+{
+ "figure_id": "BM-A0338",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0338.png",
+ "source": {
+  "course_id": "9570",
+  "split": "train",
+  "slide": "9570_026",
+  "slide_path": "images/final_images/9570_026.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/9570_026_r0.png",
+  "bbox_0_1000": [
+   230,
+   235,
+   765,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Model Base Management",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Modela (Model Base)\n• Strategic, tactical, operational\n• Statical, financial, marketing,\nmanagement science,\naccounting, engineering, etc.\n• Model building blocks",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Model Directory",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Modeling commands: creation\n• Maintenance: update\n• Database interface\n• Modeling language",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Model execution,\nintegration, and\ncommand processor",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Data\nmanagement",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Interface\nmanagement",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Knowledge-based\nsubsystem",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

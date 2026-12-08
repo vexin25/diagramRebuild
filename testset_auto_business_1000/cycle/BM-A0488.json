@@ -1,0 +1,80 @@
+{
+ "figure_id": "BM-A0488",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0488.png",
+ "source": {
+  "course_id": "6880",
+  "split": "train",
+  "slide": "6880_310",
+  "slide_path": "images/final_images/6880_310.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/6880_310_r0.png",
+  "bbox_0_1000": [
+   178,
+   181,
+   848,
+   945
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Onboard"
+   },
+   {
+    "id": "n2",
+    "label": "Airport"
+   },
+   {
+    "id": "n3",
+    "label": "Transfer"
+   },
+   {
+    "id": "n4",
+    "label": "Hotel"
+   },
+   {
+    "id": "n5",
+    "label": "Transfer"
+   },
+   {
+    "id": "n6",
+    "label": "Airport"
+   },
+   {
+    "id": "n7",
+    "label": "Onboard"
+   },
+   {
+    "id": "n8",
+    "label": "Airport"
+   },
+   {
+    "id": "n9",
+    "label": "Transfer"
+   },
+   {
+    "id": "n10",
+    "label": "Home"
+   },
+   {
+    "id": "n11",
+    "label": "Transfer"
+   },
+   {
+    "id": "n12",
+    "label": "Airport"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "figure_id": "BM-A0048",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0048.png",
+ "source": {
+  "course_id": "3962",
+  "split": "train",
+  "slide": "3962_017",
+  "slide_path": "images/final_images/3962_017.jpg",
+  "crop_path": "crops/business_management/flowchart/3962_017_r0.png",
+  "bbox_0_1000": [
+   158,
+   158,
+   878,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "ISSUE ORDER 1",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "ISSUE ORDER 2",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "ISSUE ORDER 3",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "ISSUE ORDER 4",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "ISSUE ORDER 5",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "SHIPMENT 1",
+    "shape": "start_end"
+   },
+   {
+    "id": "n7",
+    "label": "SHIPMENT 2",
+    "shape": "start_end"
+   },
+   {
+    "id": "n8",
+    "label": "SHIPMENT 3",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": "Rules for order merge"
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

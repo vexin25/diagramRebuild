@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0064",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0064.png",
+ "source": {
+  "course_id": "10122",
+  "split": "train",
+  "slide": "10122_022",
+  "slide_path": "images/final_images/10122_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/10122_022_r0.png",
+  "bbox_0_1000": [
+   125,
+   418,
+   875,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Select Targeted Customer from Database (Male, Age 25-50)",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Send Valentine's day promotion email to selected customer",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Increase no of booking & REVENUE!!!",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "figure_id": "CS-A0787",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0787.png",
+ "source": {
+  "course_id": "12131",
+  "split": "train",
+  "slide": "12131_047",
+  "slide_path": "images/final_images/12131_047.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/12131_047_r0.png",
+  "bbox_0_1000": [
+   85,
+   275,
+   950,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "http://united.com",
+   "1: united.com - /",
+   "2: www.united.com - /",
+   "3: mobile.united.com - /",
+   "4: mobile.united.com - konyiFramework.js",
+   "5: mobile.united.com - konyiphone.css",
+   "6: mobile.united.com - konycalendar.js",
+   "7: mobile.united.com - motionpack.js",
+   "8: mobile.united.com - inewbg.png",
+   "9: mobile.united.com - inewh.png",
+   "10: mobile.united.com - bac.png",
+   "11: mobile.united.com - icin.png",
+   "12: mobile.united.com - ind2.png",
+   "13: mobile.united.com - ifstat.png",
+   "14: mobile.united.com - ires.png",
+   "15: mobile.united.com - ifavail.png",
+   "16: mobile.united.com - imps.png",
+   "17: mobile.united.com - ifnot.png",
+   "18: mobile.united.com - imore.png",
+   "19: mobile.united.com - istar.png"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     null,
+     676,
+     405,
+     955,
+     6373,
+     3377,
+     1252,
+     1247,
+     4868,
+     754,
+     606,
+     609,
+     6044,
+     5771,
+     5648,
+     409,
+     6277,
+     407,
+     401,
+     639
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

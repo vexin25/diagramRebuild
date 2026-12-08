@@ -1,0 +1,154 @@
+{
+ "figure_id": "CS-A0241",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0241.png",
+ "source": {
+  "course_id": "13508",
+  "split": "train",
+  "slide": "13508_008",
+  "slide_path": "images/final_images/13508_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13508_008_r0.png",
+  "bbox_0_1000": [
+   128,
+   281,
+   866,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "HTTP Request Servlet",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Update Servlet",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Solr Core",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Admin Interface",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Standard Request Handler",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Disjunction Max Request Handler",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "Custom Request Handler",
+    "group": "n1"
+   },
+   {
+    "id": "n8",
+    "label": "XML Response Writer",
+    "group": "n1"
+   },
+   {
+    "id": "n9",
+    "label": "XML Update Interface",
+    "group": "n2"
+   },
+   {
+    "id": "n10",
+    "label": "Config",
+    "group": "n3"
+   },
+   {
+    "id": "n11",
+    "label": "Schema",
+    "group": "n3"
+   },
+   {
+    "id": "n12",
+    "label": "Analysis",
+    "group": "n3"
+   },
+   {
+    "id": "n13",
+    "label": "Caching",
+    "group": "n3"
+   },
+   {
+    "id": "n14",
+    "label": "Concurrency",
+    "group": "n3"
+   },
+   {
+    "id": "n15",
+    "label": "Update Handler",
+    "group": "n3"
+   },
+   {
+    "id": "n16",
+    "label": "Lucene",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Replication",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

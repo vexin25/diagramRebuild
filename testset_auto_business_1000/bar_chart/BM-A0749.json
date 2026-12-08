@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0749",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0749.png",
+ "source": {
+  "course_id": "10175",
+  "split": "train",
+  "slide": "10175_006",
+  "slide_path": "images/final_images/10175_006.jpg",
+  "crop_path": "crops/business_management/bar_chart/10175_006_r0.png",
+  "bbox_0_1000": [
+   197,
+   288,
+   645,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Percentage of time spent",
+   "unit": "%"
+  },
+  "categories": [
+   "2013",
+   "2014"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     80,
+     86
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     20,
+     14
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

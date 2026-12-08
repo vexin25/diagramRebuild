@@ -1,0 +1,59 @@
+{
+ "figure_id": "BM-A0435",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0435.png",
+ "source": {
+  "course_id": "586",
+  "split": "test",
+  "slide": "586_023",
+  "slide_path": "images/final_images/586_023.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/586_023_r0.png",
+  "bbox_0_1000": [
+   125,
+   132,
+   860,
+   890
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Doing Work\nin clear roles"
+   },
+   {
+    "id": "n2",
+    "label": "Sensing\n\"Tensions\"\nas challenges\nor opportunities"
+   },
+   {
+    "id": "n3",
+    "label": "Governance\nMeetings\nto clarify and improve\nrole structure"
+   },
+   {
+    "id": "n4",
+    "label": "Tactical\nMeetings\nto sync and triage\nnext actions"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": ""
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0271",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0271.png",
+ "source": {
+  "course_id": "9776",
+  "split": "train",
+  "slide": "9776_024",
+  "slide_path": "images/final_images/9776_024.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/9776_024_r0.png",
+  "bbox_0_1000": [
+   562,
+   192,
+   908,
+   622
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Registrar",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Operator",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "DNS Resolver",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "C2 Server",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

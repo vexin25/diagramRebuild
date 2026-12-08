@@ -1,0 +1,65 @@
+{
+ "figure_id": "CS-A0310",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0310.png",
+ "source": {
+  "course_id": "3001",
+  "split": "train",
+  "slide": "3001_003",
+  "slide_path": "images/final_images/3001_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/3001_003_r1.png",
+  "bbox_0_1000": [
+   460,
+   240,
+   940,
+   620
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Model",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "View",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Controller",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

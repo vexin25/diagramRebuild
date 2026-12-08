@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0490",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0490.png",
+ "source": {
+  "course_id": "10892",
+  "split": "train",
+  "slide": "10892_009",
+  "slide_path": "images/final_images/10892_009.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/10892_009_r0.png",
+  "bbox_0_1000": [
+   252,
+   198,
+   738,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Better New Home Information",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Better Investment Decisions"
+   },
+   {
+    "id": "n2",
+    "label": "Better Manage Business"
+   },
+   {
+    "id": "n3",
+    "label": "Better Data with NHCD Database"
+   },
+   {
+    "id": "n4",
+    "label": "Better Appraise New Homes"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

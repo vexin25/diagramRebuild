@@ -1,0 +1,97 @@
+{
+ "figure_id": "BM-A0251",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0251.png",
+ "source": {
+  "course_id": "2595",
+  "split": "train",
+  "slide": "2595_025",
+  "slide_path": "images/final_images/2595_025.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/2595_025_r0.png",
+  "bbox_0_1000": [
+   142,
+   315,
+   830,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "Customer Solution",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Intelligence Layer",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Data Handling Layer",
+    "parent": ""
+   },
+   {
+    "id": "n3",
+    "label": "Infrastructure Layer",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n4",
+    "label": "Data Analytics",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Real-time Monitoring",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Business Process Management",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "HA Datastore",
+    "group": "n2"
+   },
+   {
+    "id": "n8",
+    "label": "Data Aggregation",
+    "group": "n2"
+   },
+   {
+    "id": "n9",
+    "label": "Data Collection",
+    "group": "n2"
+   },
+   {
+    "id": "n10",
+    "label": "WiFi",
+    "group": "n3"
+   },
+   {
+    "id": "n11",
+    "label": "Beacon",
+    "group": "n3"
+   },
+   {
+    "id": "n12",
+    "label": "Laser",
+    "group": "n3"
+   },
+   {
+    "id": "n13",
+    "label": "Camera",
+    "group": "n3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

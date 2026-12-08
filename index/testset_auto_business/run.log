@@ -1,0 +1,215 @@
+model qwen3.8:27b, already processed 7
+[10] 2.6s/fig | cycle keep Four stages arranged in a closed loop with directional arrows.
+[20] 2.9s/fig | pie_chart blurry Pie chart with multiple slices, but labels cut off.
+[30] 3.0s/fig | architecture keep System components and data flow connections shown.
+[40] 3.2s/fig | bar_chart blurry Vertical bars with axes, but labels are illegible.
+[50] 3.2s/fig | flowchart keep Three boxes connected by arrows showing a sequential process.
+[60] 3.0s/fig | matrix keep 2x2 quadrant chart comparing present/future delight and pain.
+[70] 3.0s/fig | line_chart blurry Multiple data series plotted against axes with annotations.
+[80] 3.3s/fig | cycle keep Principles arranged in a circular loop with directional arrows.
+[90] 3.2s/fig | pie_chart blurry Two slices with labels, but text is illegible.
+[100] 3.3s/fig | architecture bad_crop Stacked blocks showing system layers, but left side is cut off.
+[110] 3.3s/fig | bar_chart keep Horizontal bars comparing values across multiple categories.
+[120] 3.3s/fig | flowchart not_figure Most content is blurred and unreadable.
+[130] 3.4s/fig | matrix keep 2x2 quadrant chart comparing items along two dimensions.
+[140] 3.5s/fig | line_chart keep Multiple lines plotting data points over time axes.
+[150] 3.4s/fig | cycle keep Four stages arranged in a closed loop with arrows.
+[160] 3.4s/fig | pie_chart blurry Pie chart with one slice, labels cut off.
+[170] 3.4s/fig | architecture keep Layered system components showing IoT ecosystem architecture.
+[180] 3.4s/fig | bar_chart too_simple Two vertical bars with values and year labels.
+[190] 3.4s/fig | flowchart keep Steps connected by arrows showing a process flow.
+[200] 3.4s/fig | matrix keep 2x2 quadrant chart comparing policy and technology dimensions.
+ERR crops/business_management/line_chart/21236_007_r0.png: JSONDecodeError: Expecting value: line 1 column 7115 (char 7114)
+[210] 3.5s/fig | line_chart annotation_failed 
+[220] 3.5s/fig | cycle keep Four stages arranged in a closed loop around a central concept.
+[230] 3.5s/fig | pie_chart blurry Three distinct slices visible, but no labels or values.
+[240] 3.5s/fig | architecture blurry System components and modules arranged in a layered block diagram.
+[250] 3.5s/fig | bar_chart keep Grouped vertical bars comparing two series across time intervals.
+[260] 3.4s/fig | flowchart misclassified System components connected by arrows showing data flow.
+[270] 3.5s/fig | matrix bad_crop 2x2 grid with four labeled quadrants.
+[280] 3.5s/fig | line_chart blurry Line chart with axes, but red banner obscures labels.
+[290] 3.5s/fig | cycle keep Four stages arranged in a closed loop with arrows.
+[300] 3.5s/fig | pie_chart blurry Circular chart divided into four labeled quadrants.
+[310] 3.5s/fig | architecture keep Layered blocks showing system components and categories.
+[320] 3.5s/fig | bar_chart bad_crop Vertical bars with values, but axis labels are cut off.
+[330] 3.5s/fig | flowchart blurry Process steps connected by flow lines.
+[340] 3.5s/fig | matrix blurry 2x2 grid with quadrant labels and arrows.
+[350] 3.4s/fig | line_chart blurry Line chart with data points, but axis labels are illegible.
+ERR crops/business_management/line_chart/13087_004_r0.png: JSONDecodeError: Unterminated string starting at: line 6 column 6463 (char 6586)
+[360] 3.5s/fig | cycle blurry Circular arrows indicate a repeating cycle, but cropped.
+[370] 3.5s/fig | pie_chart keep Circular chart divided into labeled percentage slices.
+[380] 3.5s/fig | architecture keep System components and modules connected to a central workflow system.
+[390] 3.5s/fig | bar_chart keep Horizontal bars comparing three strategic priority levels with values.
+[400] 3.4s/fig | flowchart keep Boxes connected by arrows showing a sequential process flow.
+[410] 3.4s/fig | matrix annotation_failed 2x2 grid comparing items along two dimensions.
+[420] 3.4s/fig | line_chart blurry Multiple lines plotted on axes, but labels illegible.
+[430] 3.4s/fig | cycle keep Stages arranged in a closed loop with arrows.
+[440] 3.4s/fig | pie_chart keep Clear pie chart with four labeled percentage slices.
+[450] 3.4s/fig | architecture keep System components and network connections across offices.
+[460] 3.5s/fig | bar_chart too_simple Vertical bars with axis labels and trend line.
+[470] 3.5s/fig | flowchart too_simple Only two activities and one arrow.
+[480] 3.5s/fig | matrix keep Four quadrants defined by two intersecting axes.
+[490] 3.5s/fig | line_chart keep Stacked area chart showing trends over time.
+[500] 3.5s/fig | cycle too_simple Three stages arranged in a closed loop with circular arrows.
+[510] 3.4s/fig | pie_chart too_simple Pie chart with only one labeled slice.
+[520] 3.4s/fig | architecture misclassified Sequential steps connected by arrows showing data flow.
+[530] 3.4s/fig | bar_chart bad_crop Horizontal stacked bars with numeric values, bottom bar cut off.
+[540] 3.4s/fig | flowchart keep Arrows show data flow from sources to central database and outputs.
+[550] 3.4s/fig | matrix keep 2x2 grid comparing pros and cons of two strategies.
+[560] 3.5s/fig | line_chart blurry Multiple lines plotted against axes, but labels illegible.
+ERR crops/business_management/line_chart/617_036_r0.png: JSONDecodeError: Unterminated string starting at: line 1 column 120 (char 119)
+[570] 3.6s/fig | cycle bad_crop Arrows form a closed loop between four labeled nodes.
+[580] 3.5s/fig | pie_chart keep Seven labeled sectors arranged radially around a central point.
+[590] 3.5s/fig | architecture keep Shows system components (Radio Access, Backhaul, Core) and their connections.
+[600] 3.5s/fig | bar_chart blurry Vertical bars with labels, but text is blurry.
+ERR crops/business_management/line_chart/16561_030_r0.png: JSONDecodeError: Unterminated string starting at: line 1 column 6254 (char 6253)
+[610] 3.6s/fig | flowchart too_simple Linear sequence of four boxes connected by arrows.
+[620] 3.6s/fig | matrix keep Two-dimensional grid comparing states along Skills and Challenge axes.
+[630] 3.6s/fig | line_chart bad_crop Cropped line chart with multiple data series and axes.
+[640] 3.5s/fig | cycle blurry Circular arrows indicate a repeating process cycle.
+[650] 3.5s/fig | pie_chart bad_crop Pie chart with multiple labeled slices, but left edge is cropped.
+[660] 3.5s/fig | architecture misclassified Categorization of services, not a standard diagram type.
+[670] 3.5s/fig | bar_chart keep Vertical columns with values over years.
+[680] 3.5s/fig | flowchart keep Boxes connected by arrows showing a sequential planning process.
+[690] 3.5s/fig | matrix keep Four quadrants arranged around two intersecting axes.
+[700] 3.5s/fig | line_chart too_simple Axes and legend present, but no data lines are plotted.
+[710] 3.5s/fig | cycle keep Six stages arranged in a closed loop with arrows.
+[720] 3.5s/fig | pie_chart blurry Multiple slices with labels, but text is illegible.
+[730] 3.5s/fig | architecture keep Shows system components and their network connections.
+[740] 3.5s/fig | bar_chart keep Grouped vertical bars comparing categories with percentage labels.
+[750] 3.5s/fig | flowchart keep Boxes connected by arrows showing a process flow.
+[760] 3.5s/fig | matrix keep Grid comparing key focus areas against top analytics domains.
+[770] 3.5s/fig | line_chart blurry Simple stacked area chart with no axes or data points.
+ERR crops/business_management/line_chart/617_040_r0.png: ResponseError: prediction aborted, token repeat limit reached (status code: -1)
+[780] 3.5s/fig | cycle keep Five nodes arranged in a closed loop.
+[790] 3.5s/fig | pie_chart bad_crop Pie chart with multiple labeled slices, top label cut off.
+[800] 3.5s/fig | architecture blurry System components and connections shown, but text is illegible.
+[810] 3.5s/fig | bar_chart keep Vertical bars with a trend line on a labeled axis.
+[820] 3.4s/fig | flowchart misclassified Simple legend mapping three items to labels, minimal structure.
+[830] 3.4s/fig | matrix keep 2x2 quadrant chart comparing items along two dimensions.
+[840] 3.4s/fig | line_chart blurry Single line segment, no axes or labels.
+[850] 3.4s/fig | cycle keep Five stages arranged in a closed loop with arrows.
+[860] 3.4s/fig | pie_chart blurry Pie chart with multiple slices, but labels cut off.
+[870] 3.4s/fig | architecture keep System components and connections shown in a block diagram.
+ERR crops/business_management/bar_chart/21688_013_r0.png: JSONDecodeError: Expecting value: line 1 column 4275 (char 4274)
+[880] 3.5s/fig | bar_chart keep Horizontal bars comparing categories with a percentage axis.
+[890] 3.5s/fig | flowchart bad_crop Sequential numbered steps connected by arrows indicate a process flow.
+[900] 3.4s/fig | matrix keep 2x2 quadrant chart plotting vendors on two axes.
+[910] 3.4s/fig | line_chart blurry Multiple lines plotted, but axes and labels are missing.
+ERR crops/business_management/bar_chart/25078_007_r0.png: JSONDecodeError: Expecting ',' delimiter: line 780 column 10 (char 8640)
+[920] 3.5s/fig | cycle blurry Stages arranged in a closed loop with arrows.
+[930] 3.5s/fig | pie_chart keep Four labeled slices showing percentage distribution.
+[940] 3.5s/fig | architecture misclassified Stacked boxes form a vertical hierarchy structure.
+[950] 3.5s/fig | bar_chart bad_crop Title is cut off at the top.
+[960] 3.5s/fig | flowchart misclassified Three names connected by two arrows, minimal structure.
+[970] 3.5s/fig | matrix too_simple 2x2 grid comparing markets and capabilities.
+[980] 3.5s/fig | line_chart blurry Single line segment, no axes or labels.
+[990] 3.5s/fig | cycle blurry Four stages arranged in a closed loop around a central concept.
+[1000] 3.5s/fig | pie_chart keep Circular chart divided into four labeled percentage slices.
+[1010] 3.5s/fig | architecture keep System components and modules connected showing organizational structure.
+[1020] 3.5s/fig | bar_chart keep Horizontal bars comparing airport costs with clear labels.
+[1030] 3.5s/fig | flowchart keep Numbered steps connected by arrows show a process flow.
+[1040] 3.5s/fig | matrix keep 2x2 grid comparing technology types along two axes.
+ERR crops/business_management/architecture_diagram/19506_015_r0.png: JSONDecodeError: Unterminated string starting at: line 622 column 7 (char 9040)
+[1050] 3.5s/fig | line_chart too_simple Only three data points connected by a single line segment.
+[1060] 3.5s/fig | cycle keep Four steps arranged in a closed loop with arrows.
+[1070] 3.5s/fig | pie_chart not_figure Multiple unrelated screenshots and charts, not a single figure.
+[1080] 3.5s/fig | architecture keep Shows system components and layers within a WFE architecture.
+[1090] 3.5s/fig | bar_chart blurry Vertical bars with categories, but axis labels are unreadable.
+ERR crops/business_management/pie_chart/7363_007_r1.png: JSONDecodeError: Expecting value: line 1 column 6697 (char 6696)
+[1100] 3.5s/fig | flowchart misclassified Boxes represent system components connected by arrows showing relationships.
+[1110] 3.5s/fig | matrix keep 2x2 grid comparing customer segments along two dimensions.
+[1120] 3.5s/fig | line_chart blurry Step line chart with axes, but labels illegible.
+[1130] 3.5s/fig | cycle keep Stages arranged in a closed loop with arrows indicating a repeating process.
+[1140] 3.5s/fig | pie_chart keep Standard pie chart with multiple labeled slices and percentages.
+[1150] 3.5s/fig | architecture keep Block diagram showing system modules and layers.
+[1160] 3.5s/fig | bar_chart keep Grouped vertical bars comparing 2011 and 2012 data across multiple categories.
+[1170] 3.5s/fig | flowchart keep Six sequential steps in boxes indicate a process flow.
+[1180] 3.5s/fig | matrix misclassified Scatter plot with labeled points on two axes.
+[1190] 3.5s/fig | line_chart keep Multiple lines plotted against axes with legend.
+[1200] 3.5s/fig | cycle keep Four stages arranged in a closed loop with arrows.
+[1210] 3.5s/fig | pie_chart keep Standard pie chart with multiple labeled percentage slices.
+[1220] 3.5s/fig | architecture keep System components and data flow modules connected by arrows.
+[1230] 3.5s/fig | bar_chart keep Horizontal bars comparing three asset manager types with clear labels and values.
+[1240] 3.5s/fig | flowchart not_figure Mostly text with a red arrow, not a structured diagram.
+[1250] 3.5s/fig | matrix keep 2x2 quadrant chart comparing technology types along two axes.
+[1260] 3.5s/fig | line_chart keep Multiple lines plotted over time with axes and legend.
+[1270] 3.5s/fig | cycle keep Seven nodes arranged in a closed loop with directional arrows.
+[1280] 3.5s/fig | pie_chart keep Four labeled sectors forming a complete circle.
+[1290] 3.5s/fig | architecture bad_crop Stacked layers labeled SaaS, PaaS, IaaS indicate a system architecture diagram.
+[1300] 3.5s/fig | bar_chart keep Clear vertical bar chart with labeled axes and data points.
+[1310] 3.5s/fig | flowchart keep Linear sequence of steps connected by arrows.
+[1320] 3.5s/fig | matrix blurry 2x2 grid comparing items along two dimensions.
+[1330] 3.5s/fig | line_chart keep Single line chart with clear axes and data points.
+[1340] 3.5s/fig | cycle keep Three nodes connected by arrows in a closed loop.
+[1350] 3.5s/fig | pie_chart keep Donut chart with two distinct slices and a visible percentage label.
+[1360] 3.5s/fig | architecture keep Three parallel modules with internal components and connections.
+[1370] 3.5s/fig | bar_chart keep Stacked vertical bars with monthly labels and values.
+[1380] 3.5s/fig | flowchart keep Boxes connected by arrows showing a sequential process flow.
+[1390] 3.5s/fig | matrix keep Grid layout comparing business model components across two main dimensions.
+[1400] 3.5s/fig | line_chart keep Clear line chart with three data points and labeled axes.
+[1410] 3.5s/fig | cycle keep Four stages arranged in a closed loop.
+[1420] 3.5s/fig | pie_chart blurry Four distinct slices, no labels or legend visible.
+[1430] 3.5s/fig | architecture keep Central ERP module surrounded by related system components.
+[1440] 3.5s/fig | pie_chart bad_crop Pie chart with two slices but cropped labels.
+[1450] 3.5s/fig | cycle keep Four stages arranged in a closed loop with arrows.
+[1460] 3.5s/fig | flowchart misclassified Four stages arranged in a closed loop with bidirectional arrows.
+[1470] 3.5s/fig | pie_chart blurry Donut chart with multiple slices, but labels are illegible.
+[1480] 3.5s/fig | cycle bad_crop Steps form a closed loop, but bottom text is cut off.
+[1490] 3.5s/fig | flowchart bad_crop Process flow with entities and data exchange arrows.
+[1500] 3.5s/fig | pie_chart blurry 3D pie chart with multiple slices, no labels.
+ERR crops/business_management/line_chart/15769_011_r0.png: JSONDecodeError: Unterminated string starting at: line 1 column 108 (char 107)
+[1510] 3.5s/fig | cycle keep Stages arranged in a closed loop with arrows.
+[1520] 3.5s/fig | flowchart blurry Process flow with connected equipment and arrows.
+[1530] 3.5s/fig | pie_chart blurry Pie chart visible but cropped, labels unreadable.
+[1540] 3.5s/fig | cycle bad_crop Closed loop of boxes connected by arrows, but right side is cropped.
+[1550] 3.5s/fig | flowchart too_simple Sequential stages connected by arrows showing a process flow.
+[1560] 3.5s/fig | pie_chart keep Circular chart divided into multiple labeled percentage slices.
+[1570] 3.5s/fig | cycle keep Three stages arranged in a closed loop with arrows.
+[1580] 3.5s/fig | flowchart misclassified Horizontal sequence of labeled boxes representing a process flow.
+[1590] 3.5s/fig | pie_chart keep Clear pie chart with multiple labeled percentage slices.
+[1600] 3.5s/fig | cycle keep Four stages arranged in a closed loop.
+[1610] 3.5s/fig | flowchart keep Boxes connected by arrows showing a process flow.
+[1620] 3.5s/fig | pie_chart bad_crop Pie chart with multiple slices, but labels are cut off.
+[1630] 3.5s/fig | cycle keep Stages arranged in a closed loop with repeating feedback.
+[1640] 3.5s/fig | line_chart keep Line chart showing cost curve with labeled regions.
+[1650] 3.5s/fig | architecture keep Shows system components (ERP, CRM) feeding into a central data warehouse.
+[1660] 3.5s/fig | line_chart keep Multiple lines with data points plotted against a time axis.
+[1670] 3.5s/fig | architecture misclassified Concept map with boxes and arrows, not a standard flowchart.
+[1680] 3.5s/fig | flowchart keep Sequential steps in boxes connected by arrows.
+[1690] 3.5s/fig | flowchart keep Boxes connected by arrows showing process steps.
+[1700] 3.5s/fig | flowchart bad_crop Boxes connected by arrows showing a process flow.
+[1710] 3.5s/fig | flowchart misclassified Five stages connected by arrows forming a closed loop.
+ERR crops/business_management/architecture_diagram/15027_045_r0.png: JSONDecodeError: Expecting value: line 670 column 7 (char 9945)
+[1720] 3.5s/fig | flowchart keep Sequential steps connected by arrows showing a process flow.
+[1730] 3.6s/fig | flowchart misclassified Central hub with multiple connected components and data flows.
+[1740] 3.6s/fig | flowchart keep Sequential steps connected by arrows showing a process flow.
+[1750] 3.6s/fig | flowchart keep Three sequential steps connected by a directional arrow.
+[1760] 3.6s/fig | flowchart too_simple Two boxes connected by a single arrow.
+[1770] 3.6s/fig | flowchart keep Sequential steps connected by arrows show a process flow.
+[1780] 3.6s/fig | flowchart keep Process steps connected by arrows with decision branches.
+[1790] 3.6s/fig | flowchart too_simple Only two boxes connected in a simple sequence.
+[1800] 3.6s/fig | flowchart too_simple Three sequential boxes with arrows, minimal structure.
+ERR crops/business_management/architecture_diagram/6867_008_r0.png: JSONDecodeError: Expecting value: line 659 column 15 (char 9395)
+[1810] 3.6s/fig | flowchart bad_crop Steps connected by arrows showing a customer journey flow.
+[1820] 3.6s/fig | flowchart keep Boxes connected by arrows showing a sequential process flow.
+[1830] 3.6s/fig | flowchart keep Boxes connected by arrows showing a process flow.
+[1840] 3.6s/fig | flowchart blurry Boxes connected by arrows showing a process flow.
+[1850] 3.6s/fig | flowchart blurry Simple linear flow with few boxes and arrows.
+[1860] 3.6s/fig | flowchart bad_crop Linear process steps connected by arrows.
+[1870] 3.6s/fig | flowchart misclassified Three stacked boxes with side arrows, no connecting flow.
+[1880] 3.6s/fig | flowchart keep Boxes connected by arrows showing a process flow.
+[1890] 3.6s/fig | flowchart keep Boxes connected by arrows showing a process flow.
+[1900] 3.6s/fig | flowchart keep Sequential process steps connected by directional arrows.
+[1910] 3.6s/fig | flowchart not_figure Text list with one arrow, no diagram structure.
+[1920] 3.6s/fig | flowchart keep Sequential process steps connected by directional arrows.
+[1930] 3.6s/fig | flowchart misclassified System components and their connections shown in a block diagram.
+[1940] 3.6s/fig | flowchart bad_crop Funnel diagram showing sequential lead flow stages with arrows.
+type           done      keep  removed
+flowchart       434  200/200   misclassified:89, bad_crop:47, blurry:47, too_simple:36, not_figure:15
+architecture    332  200/200   blurry:49, misclassified:36, bad_crop:34, too_simple:7, annotation_failed:3, not_figure:3
+cycle           239  150/150   bad_crop:36, blurry:36, too_simple:10, annotation_failed:5, not_figure:1, misclassified:1
+matrix          251  150/150   misclassified:32, too_simple:23, bad_crop:21, blurry:16, not_figure:6, annotation_failed:3
+bar_chart       206  100/100   bad_crop:51, blurry:42, too_simple:9, annotation_failed:3, not_figure:1
+pie_chart       238  100/100   blurry:83, bad_crop:34, too_simple:14, annotation_failed:5, misclassified:1, not_figure:1
+line_chart      250  100/100   blurry:112, bad_crop:18, too_simple:7, annotation_failed:6, misclassified:4, not_figure:3

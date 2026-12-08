@@ -1,0 +1,210 @@
+{
+ "figure_id": "BM-A0987",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0987.png",
+ "source": {
+  "course_id": "16340",
+  "split": "train",
+  "slide": "16340_013",
+  "slide_path": "images/final_images/16340_013.jpg",
+  "crop_path": "crops/business_management/line_chart/16340_013_r3.png",
+  "bbox_0_1000": [
+   523,
+   595,
+   918,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "time"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "LME nickel (LHS)",
+    "points": [
+     {
+      "x": "90",
+      "y": 10
+     },
+     {
+      "x": "92",
+      "y": 10
+     },
+     {
+      "x": "94",
+      "y": 10
+     },
+     {
+      "x": "96",
+      "y": 10
+     },
+     {
+      "x": "98",
+      "y": 10
+     },
+     {
+      "x": "00",
+      "y": 10
+     },
+     {
+      "x": "02",
+      "y": 10
+     },
+     {
+      "x": "04",
+      "y": 10
+     },
+     {
+      "x": "06",
+      "y": 10
+     },
+     {
+      "x": "08",
+      "y": 10
+     },
+     {
+      "x": "10",
+      "y": 10
+     },
+     {
+      "x": "12",
+      "y": 10
+     },
+     {
+      "x": "14",
+      "y": 10
+     }
+    ]
+   },
+   {
+    "name": "Daily price - 18,072 USD/t (RHS)",
+    "points": [
+     {
+      "x": "90",
+      "y": 1
+     },
+     {
+      "x": "92",
+      "y": 1
+     },
+     {
+      "x": "94",
+      "y": 1
+     },
+     {
+      "x": "96",
+      "y": 1
+     },
+     {
+      "x": "98",
+      "y": 1
+     },
+     {
+      "x": "00",
+      "y": 1
+     },
+     {
+      "x": "02",
+      "y": 1
+     },
+     {
+      "x": "04",
+      "y": 1
+     },
+     {
+      "x": "06",
+      "y": 1
+     },
+     {
+      "x": "08",
+      "y": 1
+     },
+     {
+      "x": "10",
+      "y": 1
+     },
+     {
+      "x": "12",
+      "y": 1
+     },
+     {
+      "x": "14",
+      "y": 1
+     }
+    ]
+   },
+   {
+    "name": "Forecasted price (RHS)",
+    "points": [
+     {
+      "x": "90",
+      "y": 1
+     },
+     {
+      "x": "92",
+      "y": 1
+     },
+     {
+      "x": "94",
+      "y": 1
+     },
+     {
+      "x": "96",
+      "y": 1
+     },
+     {
+      "x": "98",
+      "y": 1
+     },
+     {
+      "x": "00",
+      "y": 1
+     },
+     {
+      "x": "02",
+      "y": 1
+     },
+     {
+      "x": "04",
+      "y": 1
+     },
+     {
+      "x": "06",
+      "y": 1
+     },
+     {
+      "x": "08",
+      "y": 1
+     },
+     {
+      "x": "10",
+      "y": 1
+     },
+     {
+      "x": "12",
+      "y": 1
+     },
+     {
+      "x": "14",
+      "y": 1
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

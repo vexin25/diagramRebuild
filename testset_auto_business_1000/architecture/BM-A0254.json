@@ -1,0 +1,142 @@
+{
+ "figure_id": "BM-A0254",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0254.png",
+ "source": {
+  "course_id": "2700",
+  "split": "train",
+  "slide": "2700_010",
+  "slide_path": "images/final_images/2700_010.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/2700_010_r0.png",
+  "bbox_0_1000": [
+   0,
+   168,
+   1000,
+   952
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "STEER : Strategy-Vision + Values-Identity + Main KPIs in Obeya-Visual Management",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Build & Run",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "HR : Learning & Evolution Process, Talent Development",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "System & Subsystem cross-functional integrated approach",
+    "group": "g2"
+   },
+   {
+    "id": "n2",
+    "label": "Agile & Set Based concurrent engineering",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "Design for Manufacturing Layout design",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Design for Service",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "SALES & MARKETING : Pitch, Value Added",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "RESEARCH & DEVELOPMENT : Innovation",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "PRODUCTION : Best Practices, Pb Solving",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "AFTER SALES SERVICE : Customer Loyalty",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Finance : Productivity, ROI",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Procurement : Optimisation, Trust",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Admin : Regulations",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Legal : Contract Rules, Conditions",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Suppliers partnership Make/Buy + Slow build",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Contract conditions steering",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "figure_id": "CS-A0237",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0237.png",
+ "source": {
+  "course_id": "574",
+  "split": "test",
+  "slide": "574_010",
+  "slide_path": "images/final_images/574_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/574_010_r0.png",
+  "bbox_0_1000": [
+   52,
+   258,
+   950,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Local Sub-System",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Source database",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Local Sub-System",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Source database",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Local Sub-System",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Source database",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Local Sub-System",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Source database",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Local Sub-System",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Source database",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Local Sub-System",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Source database",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Local Sub-System",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "Source database",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "Warehouse",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "Central System",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n22",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

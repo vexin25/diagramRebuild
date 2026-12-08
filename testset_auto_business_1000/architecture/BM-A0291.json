@@ -1,0 +1,268 @@
+{
+ "figure_id": "BM-A0291",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0291.png",
+ "source": {
+  "course_id": "1303",
+  "split": "train",
+  "slide": "1303_038",
+  "slide_path": "images/final_images/1303_038.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1303_038_r0.png",
+  "bbox_0_1000": [
+   1,
+   221,
+   998,
+   981
+  ]
+ },
+ "typeir": {
+  "title": "Donor Management System Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Social media monitor and broadcast",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Donor database",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Volunteers",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Help desk",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Finance",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Operations",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Retail",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "HR",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Website",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Content Management System",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "PayPal",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Bulk Email",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Online Advocacy",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Data import layer",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Text donation",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "JustGiving",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "money giving",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Off-line capture",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Data house",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Survey",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Political & media",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "purple vision",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Events | Organisations | Volunteers | Donors",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "Payments",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n2",
+    "label": "Subscriptions",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n15",
+    "label": "API",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "g5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "g6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "g7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "g8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

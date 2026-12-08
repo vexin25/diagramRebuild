@@ -1,0 +1,78 @@
+{
+ "figure_id": "CS-A0106",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0106.png",
+ "source": {
+  "course_id": "6136",
+  "split": "train",
+  "slide": "6136_041",
+  "slide_path": "images/final_images/6136_041.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/6136_041_r0.png",
+  "bbox_0_1000": [
+   69,
+   325,
+   930,
+   555
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Data is an asset of your corporation",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Needs to be understood to be managed",
+    "shape": "start_end"
+   },
+   {
+    "id": "n3",
+    "label": "Don't need to look at the detail right away (or sometimes ever)",
+    "shape": "start_end"
+   },
+   {
+    "id": "n4",
+    "label": "An aid to understanding",
+    "shape": "start_end"
+   },
+   {
+    "id": "n5",
+    "label": "Provides a common vocabulary",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

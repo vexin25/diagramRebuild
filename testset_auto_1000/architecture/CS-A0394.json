@@ -1,0 +1,168 @@
+{
+ "figure_id": "CS-A0394",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0394.png",
+ "source": {
+  "course_id": "5571",
+  "split": "train",
+  "slide": "5571_007",
+  "slide_path": "images/final_images/5571_007.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5571_007_r0.png",
+  "bbox_0_1000": [
+   48,
+   242,
+   956,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Building",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Web Application",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Cloud",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Connector",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Connector",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Connector",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "MCU",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Mobile App",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "BLE",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "MCU",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Sensor",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Connector",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

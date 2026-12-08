@@ -1,0 +1,155 @@
+{
+ "figure_id": "CS-A0298",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0298.png",
+ "source": {
+  "course_id": "12750",
+  "split": "train",
+  "slide": "12750_004",
+  "slide_path": "images/final_images/12750_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12750_004_r0.png",
+  "bbox_0_1000": [
+   85,
+   182,
+   860,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Input",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Architecture Work",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Related work",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Requirements",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Motivation",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Goals",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Reference Architectures",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Patterns",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Concrete Architectures",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Related Models",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Protocols",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Profiles",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Specifications",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Standards",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Reference Model",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Service Oriented Architecture Implementations",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n12",
+    "target": "n4",
+    "label": "guided by",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "label": "derived",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g1",
+    "label": "accounts for",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "considers",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "g1",
+    "label": "accounts for",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "g2",
+    "label": "constrained by",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "g3",
+    "label": "use",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

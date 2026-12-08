@@ -1,0 +1,69 @@
+{
+ "figure_id": "CS-A0789",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0789.png",
+ "source": {
+  "course_id": "8644",
+  "split": "train",
+  "slide": "8644_005",
+  "slide_path": "images/final_images/8644_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/8644_005_r0.png",
+  "bbox_0_1000": [
+   288,
+   152,
+   750,
+   952
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Emails Sent",
+   "Vines Uploaded",
+   "Spotify Songs Added",
+   "Amazon Sales Per Minute",
+   "Apple Apps downloaded",
+   "Content Uploaded To YouTube",
+   "Facebook Logins",
+   "Pinterest Images Added",
+   "Instagram Photos Uploaded",
+   "Google Searches",
+   "Tweets"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     7.3,
+     25,
+     55.5,
+     20.8,
+     35.6,
+     197,
+     29.9,
+     25.92,
+     76.31,
+     1.9,
+     24.7
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

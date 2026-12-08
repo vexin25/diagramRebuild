@@ -1,0 +1,133 @@
+{
+ "figure_id": "CS-A0001",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0001.png",
+ "source": {
+  "course_id": "16552",
+  "split": "train",
+  "slide": "16552_039",
+  "slide_path": "images/final_images/16552_039.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/16552_039_r0.png",
+  "bbox_0_1000": [
+   92,
+   428,
+   845,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "System Software",
+    "shape": "data"
+   },
+   {
+    "id": "n2",
+    "label": "System History",
+    "shape": "data"
+   },
+   {
+    "id": "n3",
+    "label": "System",
+    "shape": "data"
+   },
+   {
+    "id": "n4",
+    "label": "extract",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Repository",
+    "shape": "data"
+   },
+   {
+    "id": "n6",
+    "label": "abstract",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "present",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "text describing the structure of the system",
+    "shape": "data"
+   },
+   {
+    "id": "n9",
+    "label": "",
+    "shape": "data"
+   },
+   {
+    "id": "n10",
+    "label": "",
+    "shape": "data"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "figure_id": "CS-A0965",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0965.png",
+ "source": {
+  "course_id": "20567",
+  "split": "train",
+  "slide": "20567_052",
+  "slide_path": "images/final_images/20567_052.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/20567_052_r0.png",
+  "bbox_0_1000": [
+   78,
+   548,
+   493,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "numeric"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "0.0, 0.2, 0.4, 0.6, 0.8, 1.0"
+  },
+  "series": [
+   {
+    "name": "Series 1",
+    "points": [
+     {
+      "x": "0.0",
+      "y": 0.1
+     },
+     {
+      "x": "0.2",
+      "y": 0.3
+     },
+     {
+      "x": "0.4",
+      "y": 0.5
+     },
+     {
+      "x": "0.6",
+      "y": 0.7
+     },
+     {
+      "x": "0.8",
+      "y": 0.9
+     },
+     {
+      "x": "1.0",
+      "y": 1.1
+     }
+    ]
+   },
+   {
+    "name": "Series 2",
+    "points": [
+     {
+      "x": "0.0",
+      "y": 0.1
+     },
+     {
+      "x": "0.2",
+      "y": 0.3
+     },
+     {
+      "x": "0.4",
+      "y": 0.5
+     },
+     {
+      "x": "0.6",
+      "y": 0.7
+     },
+     {
+      "x": "0.8",
+      "y": 0.9
+     },
+     {
+      "x": "1.0",
+      "y": 1.1
+     }
+    ]
+   },
+   {
+    "name": "Series 3",
+    "points": [
+     {
+      "x": "0.0",
+      "y": 0.1
+     },
+     {
+      "x": "0.2",
+      "y": 0.3
+     },
+     {
+      "x": "0.4",
+      "y": 0.5
+     },
+     {
+      "x": "0.6",
+      "y": 0.7
+     },
+     {
+      "x": "0.8",
+      "y": 0.9
+     },
+     {
+      "x": "1.0",
+      "y": 1.1
+     }
+    ]
+   },
+   {
+    "name": "Series 4",
+    "points": [
+     {
+      "x": "0.0",
+      "y": 0.1
+     },
+     {
+      "x": "0.2",
+      "y": 0.3
+     },
+     {
+      "x": "0.4",
+      "y": 0.5
+     },
+     {
+      "x": "0.6",
+      "y": 0.7
+     },
+     {
+      "x": "0.8",
+      "y": 0.9
+     },
+     {
+      "x": "1.0",
+      "y": 1.1
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

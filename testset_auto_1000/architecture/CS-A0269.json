@@ -1,0 +1,81 @@
+{
+ "figure_id": "CS-A0269",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0269.png",
+ "source": {
+  "course_id": "4798",
+  "split": "train",
+  "slide": "4798_006",
+  "slide_path": "images/final_images/4798_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/4798_006_r0.png",
+  "bbox_0_1000": [
+   548,
+   62,
+   814,
+   404
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Router",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Router",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Switch",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "HostA",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "HostB",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

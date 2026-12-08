@@ -1,0 +1,92 @@
+{
+ "figure_id": "CS-A0213",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0213.png",
+ "source": {
+  "course_id": "14930",
+  "split": "train",
+  "slide": "14930_007",
+  "slide_path": "images/final_images/14930_007.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/14930_007_r0.png",
+  "bbox_0_1000": [
+   30,
+   282,
+   968,
+   742
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Media and Brand management",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Financial Services",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Healthcare",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Social Networking",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Web 2.0 Start-ups",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Best in class technology practice\nJava, RoR, Adobe RIA, Mobility",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Architecture, Platform and Tooling",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Process Management, Acceptance and Visibility",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Quality Assurance and Sustaining",
+    "group": "g3"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "figure_id": "CS-A0288",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0288.png",
+ "source": {
+  "course_id": "16042",
+  "split": "train",
+  "slide": "16042_021",
+  "slide_path": "images/final_images/16042_021.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/16042_021_r0.png",
+  "bbox_0_1000": [
+   22,
+   312,
+   978,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Block device layer",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Channel Subsystem",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "DA ranks",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application program",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "VFS",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Page cache",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "I/O scheduler",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "dasd driver",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "a",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "b",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "c",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "d",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "chpid 1",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "chpid 2",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "chpid 3",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "chpid 4",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Switch",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "HBA 1",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "HBA 2",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "HBA 3",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "HBA 4",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Server 0",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "Server 1",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "1",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "3",
+    "group": "g3"
+   },
+   {
+    "id": "n23",
+    "label": "5",
+    "group": "g3"
+   },
+   {
+    "id": "n24",
+    "label": "7",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n16",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n17",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n19",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n24",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

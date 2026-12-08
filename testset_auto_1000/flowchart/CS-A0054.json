@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0054",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0054.png",
+ "source": {
+  "course_id": "7580",
+  "split": "train",
+  "slide": "7580_019",
+  "slide_path": "images/final_images/7580_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/7580_019_r0.png",
+  "bbox_0_1000": [
+   25,
+   412,
+   550,
+   710
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "START",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Fetch next instruction",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Execute instruction",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Check for interrupt; initiate interrupt handler",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "HALT",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Interrupts Enabled"
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "condition": "Interrupts Disabled"
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "figure_id": "BM-A0256",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0256.png",
+ "source": {
+  "course_id": "14546",
+  "split": "train",
+  "slide": "14546_011",
+  "slide_path": "images/final_images/14546_011.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/14546_011_r0.png",
+  "bbox_0_1000": [
+   152,
+   202,
+   840,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "Online Community Platforms",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Online Community Platforms",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Social Analytics",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Consumer Apps",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Collab",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "CRM",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Content Apps",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Enablers",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Wiki\nBlogs\n+traditional Collab",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Ideasourcing\nSocial Customer Service\nSocial SFA (predictive selling)\nBrand Monitoring / building",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Wiki\nBlogs\nIdeasourcing",
+    "group": "g2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

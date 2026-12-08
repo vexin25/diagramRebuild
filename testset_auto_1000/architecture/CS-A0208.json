@@ -1,0 +1,192 @@
+{
+ "figure_id": "CS-A0208",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0208.png",
+ "source": {
+  "course_id": "6104",
+  "split": "train",
+  "slide": "6104_018",
+  "slide_path": "images/final_images/6104_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6104_018_r0.png",
+  "bbox_0_1000": [
+   32,
+   248,
+   955,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "/ocv_cevr_OpenCVCamera",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "/Camera0",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "/imaging",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "/0",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "/semantic",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "/ir",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "/ocv_cevr_LEDPositionalTracking",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "/VisionTracker0",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "/tracker",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "/0",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "/semantic",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "/hmd",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "/me",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "/head",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0537",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0537.png",
+ "source": {
+  "course_id": "9655",
+  "split": "train",
+  "slide": "9655_016",
+  "slide_path": "images/final_images/9655_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/9655_016_r0.png",
+  "bbox_0_1000": [
+   238,
+   285,
+   700,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "RightsWATCH",
+  "center_label": "data-centric security",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Exchange OWA"
+   },
+   {
+    "id": "n2",
+    "label": "Office"
+   },
+   {
+    "id": "n3",
+    "label": "SharePoint"
+   },
+   {
+    "id": "n4",
+    "label": "Mobile Devices"
+   },
+   {
+    "id": "n5",
+    "label": "PDF"
+   },
+   {
+    "id": "n6",
+    "label": "RMS App & Any File"
+   },
+   {
+    "id": "n7",
+    "label": "Admin, Audit Trails & Forensics"
+   },
+   {
+    "id": "n8",
+    "label": "AD RMS & Azure RMS"
+   },
+   {
+    "id": "n9",
+    "label": "Outlook"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

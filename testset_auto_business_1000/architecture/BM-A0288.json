@@ -1,0 +1,133 @@
+{
+ "figure_id": "BM-A0288",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0288.png",
+ "source": {
+  "course_id": "149",
+  "split": "test",
+  "slide": "149_022",
+  "slide_path": "images/final_images/149_022.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/149_022_r0.png",
+  "bbox_0_1000": [
+   72,
+   368,
+   920,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Legacy ISVs",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Corporate Customers",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Enabling Technology Vendors",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "xSPs",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Channel Partners",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "New SaaS Providers",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Consumers",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0442",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0442.png",
+ "source": {
+  "course_id": "17267",
+  "split": "train",
+  "slide": "17267_030",
+  "slide_path": "images/final_images/17267_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/17267_030_r0.png",
+  "bbox_0_1000": [
+   335,
+   282,
+   665,
+   718
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1 Assess Needs"
+   },
+   {
+    "id": "n2",
+    "label": "2 Design Specifications"
+   },
+   {
+    "id": "n3",
+    "label": "3 Design / Develop / Test software"
+   },
+   {
+    "id": "n4",
+    "label": "4 Implement Systems"
+   },
+   {
+    "id": "n5",
+    "label": "5 Support Operations"
+   },
+   {
+    "id": "n6",
+    "label": "6 Evaluate Performance"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

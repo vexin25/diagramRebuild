@@ -1,0 +1,93 @@
+{
+ "figure_id": "BM-A0792",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0792.png",
+ "source": {
+  "course_id": "224",
+  "split": "test",
+  "slide": "224_011",
+  "slide_path": "images/final_images/224_011.jpg",
+  "crop_path": "crops/business_management/bar_chart/224_011_r0.png",
+  "bbox_0_1000": [
+   157,
+   228,
+   838,
+   857
+  ]
+ },
+ "typeir": {
+  "title": "Growth of nr. of Events in Statistical year report",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013"
+  ],
+  "series": [
+   {
+    "name": "Shepnet per year",
+    "values": [
+     5323,
+     5838,
+     6881,
+     7475,
+     8294,
+     9620,
+     10070,
+     11150,
+     11685
+    ]
+   },
+   {
+    "name": "Growth to 2012 report",
+    "values": [
+     2542,
+     2727,
+     2590,
+     2674,
+     2130,
+     3040,
+     2182,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Growth to 2012 report",
+    "values": [
+     185,
+     198,
+     861,
+     502,
+     507,
+     662,
+     802,
+     1267,
+     null
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

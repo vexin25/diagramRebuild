@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0613",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0613.png",
+ "source": {
+  "course_id": "10803",
+  "split": "train",
+  "slide": "10803_008",
+  "slide_path": "images/final_images/10803_008.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/10803_008_r0.png",
+  "bbox_0_1000": [
+   125,
+   238,
+   862,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "CENTRALIZED",
+   "high": "DISTRIBUTED"
+  },
+  "y_axis": {
+   "label": "POSITIONING OF USAGE WITHIN THE CUSTOMER",
+   "low": "TACTICAL",
+   "high": "STRATEGIC"
+  },
+  "row_labels": [
+   "STRATEGIC",
+   "TACTICAL"
+  ],
+  "col_labels": [
+   "CENTRALIZED",
+   "DISTRIBUTED"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "confirmity\nSPSS\nGMI"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "DIGIUM"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "COO-MARK\ndefgo.net\nWEBOPOL"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "questback\nENABLER\nzoomerang"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

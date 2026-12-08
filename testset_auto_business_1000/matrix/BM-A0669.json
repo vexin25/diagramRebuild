@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0669",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0669.png",
+ "source": {
+  "course_id": "13971",
+  "split": "train",
+  "slide": "13971_160",
+  "slide_path": "images/final_images/13971_160.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/13971_160_r0.png",
+  "bbox_0_1000": [
+   152,
+   255,
+   846,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "WEB 2.0 Landscape",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "CONTENT SHARING",
+   "high": "RECOMMENDATIONS/ FILTERING"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "SOCIAL NETWORK",
+   "high": "WEB APPLICATION"
+  },
+  "row_labels": [
+   "WEB APPLICATION",
+   "SOCIAL NETWORK"
+  ],
+  "col_labels": [
+   "CONTENT SHARING",
+   "RECOMMENDATIONS/ FILTERING"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Weblog/ comment aggregation\n\nBlogroll\nFeedBurner\nTypePad\nBlogger\nNing\n\nPodcast\n\nFlickr\nYouTube\n\nRating/ tagging\n\nFURL\n\nFUTURE EXPLOITATION NETWORK"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Aggregation/ recommendation\n\nBloglines\nsnap!r\ntrulia\n\nRECOMMENDATIONS/ FILTERING\n\nFindory"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "SOCIAL NETWORK\n\nFlickr\nYouTube\n\nRating/ tagging\n\nFURL\n\nFUTURE EXPLOITATION NETWORK"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "RECOMMENDATIONS/ FILTERING\n\nFindory\n\nCollaborative filtering"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "figure_id": "CS-A0887",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0887.png",
+ "source": {
+  "course_id": "24792",
+  "split": "train",
+  "slide": "24792_021",
+  "slide_path": "images/final_images/24792_021.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/24792_021_r0.png",
+  "bbox_0_1000": [
+   88,
+   318,
+   458,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "Halo 3",
+  "kind": "donut",
+  "unit": "",
+  "slices": [
+   {
+    "label": "HALO 2",
+    "value": null
+   },
+   {
+    "label": "PRODUCTS",
+    "value": null
+   },
+   {
+    "label": "HALO 3",
+    "value": null
+   },
+   {
+    "label": "GAME",
+    "value": null
+   },
+   {
+    "label": "ODST",
+    "value": null
+   },
+   {
+    "label": "REACH",
+    "value": null
+   },
+   {
+    "label": "VIDEO",
+    "value": null
+   },
+   {
+    "label": "COMBAT",
+    "value": null
+   },
+   {
+    "label": "HALO PRECUESE",
+    "value": null
+   },
+   {
+    "label": "SERIES",
+    "value": null
+   },
+   {
+    "label": "REACH",
+    "value": null
+   },
+   {
+    "label": "ODST",
+    "value": null
+   },
+   {
+    "label": "NEWS",
+    "value": null
+   },
+   {
+    "label": "BUNGIE",
+    "value": null
+   },
+   {
+    "label": "HALO 3",
+    "value": null
+   },
+   {
+    "label": "MAPS",
+    "value": null
+   },
+   {
+    "label": "HALO REACH",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

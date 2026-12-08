@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0176",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0176.png",
+ "source": {
+  "course_id": "13684",
+  "split": "train",
+  "slide": "13684_017",
+  "slide_path": "images/final_images/13684_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/13684_017_r0.png",
+  "bbox_0_1000": [
+   10,
+   100,
+   990,
+   300
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "f",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "a[m] = <f, ψ_m> ∈ ℝ",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "q[m] ∈ ℤ",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "{ 0,1,0,0,1,... }",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "q[m] ∈ ℤ",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "ã[m]",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "f_R = Σ ã[m]ψ_m",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "forward transform"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "quantization bin T"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "coding"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "decoding"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "dequantization"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "backward transform"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

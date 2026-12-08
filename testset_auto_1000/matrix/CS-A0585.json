@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0585",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0585.png",
+ "source": {
+  "course_id": "15595",
+  "split": "train",
+  "slide": "15595_026",
+  "slide_path": "images/final_images/15595_026.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/15595_026_r0.png",
+  "bbox_0_1000": [
+   48,
+   100,
+   950,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "With others",
+   "high": "By myself"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "For pleasure",
+   "high": "Task oriented"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Always be available to others\nGet to know new people\nHelp others\nStay in touch with loved ones"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Take care of personal administrative tasks\nEducate myself\nPlan my time effectively\nHave access to information\nArchive my media and documents"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Share my experiences\nLet others know how I am feeling\nPlan social gatherings\nRelive shared experiences"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Know what's going on\nShopping\nEntertain myself\nFill downtime"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

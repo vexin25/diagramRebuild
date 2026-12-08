@@ -1,0 +1,46 @@
+{
+ "figure_id": "BM-A0821",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0821.png",
+ "source": {
+  "course_id": "16867",
+  "split": "train",
+  "slide": "16867_043",
+  "slide_path": "images/final_images/16867_043.jpg",
+  "crop_path": "crops/business_management/pie_chart/16867_043_r0.png",
+  "bbox_0_1000": [
+   6,
+   0,
+   735,
+   872
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Investment <= Return",
+    "value": 10
+   },
+   {
+    "label": "Investment > Return",
+    "value": 20
+   },
+   {
+    "label": "Return ≈ 0",
+    "value": 70
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

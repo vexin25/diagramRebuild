@@ -1,0 +1,93 @@
+{
+ "figure_id": "BM-A0152",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0152.png",
+ "source": {
+  "course_id": "3272",
+  "split": "train",
+  "slide": "3272_041",
+  "slide_path": "images/final_images/3272_041.jpg",
+  "crop_path": "crops/business_management/flowchart/3272_041_r0.png",
+  "bbox_0_1000": [
+   68,
+   68,
+   920,
+   630
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Defining Need",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Learner Context",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Work Context",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Building Capability",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Ensuring Engagement",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Demonstrating Value",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

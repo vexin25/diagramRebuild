@@ -1,0 +1,92 @@
+{
+ "figure_id": "BM-A0295",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0295.png",
+ "source": {
+  "course_id": "8070",
+  "split": "train",
+  "slide": "8070_015",
+  "slide_path": "images/final_images/8070_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8070_015_r0.png",
+  "bbox_0_1000": [
+   225,
+   320,
+   775,
+   731
+  ]
+ },
+ "typeir": {
+  "title": "Enterprise Business Analytics Program",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Enterprise Business Analytics Program",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Data Stewardship",
+    "parent": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "Internal Processes",
+    "parent": "n2"
+   },
+   {
+    "id": "n4",
+    "label": "Technologies",
+    "parent": "n3"
+   },
+   {
+    "id": "n5",
+    "label": "Data Management",
+    "parent": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "Information Delivery",
+    "parent": "n1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n7",
+    "label": "Operational Sources",
+    "group": "n5"
+   },
+   {
+    "id": "n8",
+    "label": "Data Quality Business Rules",
+    "group": "n5"
+   },
+   {
+    "id": "n9",
+    "label": "EDW Schema",
+    "group": "n5"
+   },
+   {
+    "id": "n10",
+    "label": "User Training Support",
+    "group": "n6"
+   },
+   {
+    "id": "n11",
+    "label": "BI & BA Marts",
+    "group": "n6"
+   },
+   {
+    "id": "n12",
+    "label": "How BI & BA are used",
+    "group": "n6"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

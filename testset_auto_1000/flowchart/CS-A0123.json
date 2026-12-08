@@ -1,0 +1,88 @@
+{
+ "figure_id": "CS-A0123",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0123.png",
+ "source": {
+  "course_id": "21247",
+  "split": "train",
+  "slide": "21247_067",
+  "slide_path": "images/final_images/21247_067.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/21247_067_r0.png",
+  "bbox_0_1000": [
+   158,
+   425,
+   852,
+   751
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "developer",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "server",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "internet",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "telco network",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "device",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "browser",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

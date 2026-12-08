@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0460",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0460.png",
+ "source": {
+  "course_id": "18489",
+  "split": "train",
+  "slide": "18489_005",
+  "slide_path": "images/final_images/18489_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/18489_005_r0.png",
+  "bbox_0_1000": [
+   232,
+   245,
+   768,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Data Harvesting"
+   },
+   {
+    "id": "n2",
+    "label": "Data Model"
+   },
+   {
+    "id": "n3",
+    "label": "Data Quality"
+   },
+   {
+    "id": "n4",
+    "label": "Right Check"
+   },
+   {
+    "id": "n5",
+    "label": "Publish"
+   },
+   {
+    "id": "n6",
+    "label": "Exploit"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

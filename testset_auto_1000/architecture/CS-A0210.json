@@ -1,0 +1,119 @@
+{
+ "figure_id": "CS-A0210",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0210.png",
+ "source": {
+  "course_id": "22645",
+  "split": "train",
+  "slide": "22645_014",
+  "slide_path": "images/final_images/22645_014.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/22645_014_r0.png",
+  "bbox_0_1000": [
+   95,
+   198,
+   925,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "OMG IDL 2.0",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "OMG IDL 3.0",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "OMG IDL 2.0",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "OMG IDL 3.0 Compiler",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "OMG IDL 2.0",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "OMG IDL 2.0",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "OMG Local IDL",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "CCMObject",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Server",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

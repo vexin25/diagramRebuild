@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0449",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0449.png",
+ "source": {
+  "course_id": "14519",
+  "split": "train",
+  "slide": "14519_007",
+  "slide_path": "images/final_images/14519_007.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/14519_007_r1.png",
+  "bbox_0_1000": [
+   540,
+   333,
+   880,
+   710
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Data Segmentation"
+   },
+   {
+    "id": "n2",
+    "label": "Clean Database"
+   },
+   {
+    "id": "n3",
+    "label": "High Value Asset"
+   },
+   {
+    "id": "n4",
+    "label": "Validation"
+   },
+   {
+    "id": "n5",
+    "label": "Customized Solutions"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

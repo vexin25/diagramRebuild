@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0142",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0142.png",
+ "source": {
+  "course_id": "19004",
+  "split": "train",
+  "slide": "19004_053",
+  "slide_path": "images/final_images/19004_053.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/19004_053_r1.png",
+  "bbox_0_1000": [
+   492,
+   1,
+   1000,
+   853
+  ]
+ },
+ "typeir": {
+  "title": "Activity Lifecycle",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "New Activity",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Running",
+    "shape": "start_end"
+   },
+   {
+    "id": "n3",
+    "label": "Paused",
+    "shape": "start_end"
+   },
+   {
+    "id": "n4",
+    "label": "Stopped",
+    "shape": "start_end"
+   },
+   {
+    "id": "n5",
+    "label": "Destroyed",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "1. onCreate()\n2. onStart()\n3. onResume()"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "onPause()"
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "condition": "onResume()"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "onStop()"
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "condition": "3. onResume()\n2. onStart()\n1. onRestart()"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "onDestroy()"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "<<kill>>"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "<<kill>>"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

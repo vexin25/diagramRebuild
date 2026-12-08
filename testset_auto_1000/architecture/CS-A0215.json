@@ -1,0 +1,248 @@
+{
+ "figure_id": "CS-A0215",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0215.png",
+ "source": {
+  "course_id": "23396",
+  "split": "train",
+  "slide": "23396_090",
+  "slide_path": "images/final_images/23396_090.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/23396_090_r0.png",
+  "bbox_0_1000": [
+   75,
+   163,
+   920,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Nova",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Cinder",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Compute Node",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Block Storage Node",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Network Node",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Glance",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Keystone",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "Quantum",
+    "parent": ""
+   },
+   {
+    "id": "g9",
+    "label": "Swift",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "c1",
+    "label": "UI : Horizon /CLI",
+    "group": ""
+   },
+   {
+    "id": "c2",
+    "label": "Nova API",
+    "group": "g1"
+   },
+   {
+    "id": "c3",
+    "label": "Scheduler",
+    "group": "g1"
+   },
+   {
+    "id": "c4",
+    "label": "Conductor",
+    "group": "g1"
+   },
+   {
+    "id": "c5",
+    "label": "Queue",
+    "group": "g1"
+   },
+   {
+    "id": "c6",
+    "label": "Nova DB",
+    "group": "g1"
+   },
+   {
+    "id": "c7",
+    "label": "Cinder API",
+    "group": "g2"
+   },
+   {
+    "id": "c8",
+    "label": "Scheduler",
+    "group": "g2"
+   },
+   {
+    "id": "c9",
+    "label": "Cinder Vol",
+    "group": "g2"
+   },
+   {
+    "id": "c10",
+    "label": "Queue",
+    "group": "g2"
+   },
+   {
+    "id": "c11",
+    "label": "Cinder DB",
+    "group": "g2"
+   },
+   {
+    "id": "c12",
+    "label": "Hypervisor",
+    "group": "g3"
+   },
+   {
+    "id": "c13",
+    "label": "Nova compute",
+    "group": "g3"
+   },
+   {
+    "id": "c14",
+    "label": "VM",
+    "group": "g3"
+   },
+   {
+    "id": "c15",
+    "label": "Network",
+    "group": "g3"
+   },
+   {
+    "id": "c16",
+    "label": "Storage",
+    "group": "g4"
+   },
+   {
+    "id": "c17",
+    "label": "DHCP/PAM",
+    "group": "g5"
+   },
+   {
+    "id": "c18",
+    "label": "Router/GW",
+    "group": "g5"
+   },
+   {
+    "id": "c19",
+    "label": "Glance API",
+    "group": "g6"
+   },
+   {
+    "id": "c20",
+    "label": "GlanceRegistry",
+    "group": "g6"
+   },
+   {
+    "id": "c21",
+    "label": "Cin der DB",
+    "group": "g6"
+   },
+   {
+    "id": "c22",
+    "label": "Keyston e Server",
+    "group": "g7"
+   },
+   {
+    "id": "c23",
+    "label": "Keyston e DB",
+    "group": "g7"
+   },
+   {
+    "id": "c24",
+    "label": "Quantum Server",
+    "group": "g8"
+   },
+   {
+    "id": "c25",
+    "label": "Plugin/Agent",
+    "group": "g8"
+   },
+   {
+    "id": "c26",
+    "label": "Quantum DB",
+    "group": "g8"
+   },
+   {
+    "id": "c27",
+    "label": "Proxy Server",
+    "group": "g9"
+   },
+   {
+    "id": "c28",
+    "label": "Object Stor e",
+    "group": "g9"
+   }
+  ],
+  "connections": [
+   {
+    "source": "c1",
+    "target": "c13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "c13",
+    "target": "c14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "c13",
+    "target": "c15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "c13",
+    "target": "c19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "c19",
+    "target": "c1",
+    "label": "Glance renvoi un HTTP Get URI (Path) si l'image ID fourni existe.",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

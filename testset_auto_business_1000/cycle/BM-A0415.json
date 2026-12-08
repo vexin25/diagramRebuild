@@ -1,0 +1,60 @@
+{
+ "figure_id": "BM-A0415",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0415.png",
+ "source": {
+  "course_id": "24713",
+  "split": "train",
+  "slide": "24713_004",
+  "slide_path": "images/final_images/24713_004.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/24713_004_r1.png",
+  "bbox_0_1000": [
+   518,
+   331,
+   898,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "United Kingdom"
+   },
+   {
+    "id": "n2",
+    "label": "Germany"
+   },
+   {
+    "id": "n3",
+    "label": "France"
+   },
+   {
+    "id": "n4",
+    "label": "Spain"
+   },
+   {
+    "id": "n5",
+    "label": "Italy"
+   },
+   {
+    "id": "n6",
+    "label": "Scandinavia"
+   },
+   {
+    "id": "n7",
+    "label": "Benelux"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

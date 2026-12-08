@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0685",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0685.png",
+ "source": {
+  "course_id": "24889",
+  "split": "train",
+  "slide": "24889_115",
+  "slide_path": "images/final_images/24889_115.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24889_115_r0.png",
+  "bbox_0_1000": [
+   298,
+   222,
+   901,
+   795
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "EPISTEMOLOGY",
+   "low": "Rules",
+   "high": "Heuristics"
+  },
+  "y_axis": {
+   "label": "ONTOLOGY",
+   "low": "Order",
+   "high": "Un-order"
+  },
+  "row_labels": [
+   "Un-order",
+   "Order"
+  ],
+  "col_labels": [
+   "Rules",
+   "Heuristics"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Mathematical Complexity\nAxelrod, Kauffman"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Social Complexity\nStacy, Marjorero"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Process Engineering\nTaylor, Harnmel"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Systems Thinking\nSenge, Perovs"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

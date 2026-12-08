@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0133",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0133.png",
+ "source": {
+  "course_id": "12225",
+  "split": "train",
+  "slide": "12225_004",
+  "slide_path": "images/final_images/12225_004.jpg",
+  "crop_path": "crops/business_management/flowchart/12225_004_r0.png",
+  "bbox_0_1000": [
+   278,
+   368,
+   718,
+   856
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Other stimuli: Personal and Environmental Uncontrollable Factors\nDemographic, personal, cultural, ecological, economic, legal, environmental, etc.",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Marketing stimuli\n(traditional Marketing Mix)",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Buyer's Decision Process\nProblem identification, Search, True building, Evaluation of alternatives, Choice, Post-Purchase Behavior",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Buyer's Decision\nProduct choice\nBrand choice\nDealer choice\nPurchase timing",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Web Experience:\nOnline Controllable Marketing Factors",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

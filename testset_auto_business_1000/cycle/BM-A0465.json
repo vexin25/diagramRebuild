@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0465",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0465.png",
+ "source": {
+  "course_id": "8071",
+  "split": "train",
+  "slide": "8071_078",
+  "slide_path": "images/final_images/8071_078.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/8071_078_r3.png",
+  "bbox_0_1000": [
+   1,
+   681,
+   198,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Releasing is hard"
+   },
+   {
+    "id": "n2",
+    "label": "Release seldom"
+   },
+   {
+    "id": "n3",
+    "label": "Releasing is easy"
+   },
+   {
+    "id": "n4",
+    "label": "Release often"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

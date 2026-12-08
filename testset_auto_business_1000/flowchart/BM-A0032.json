@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0032",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0032.png",
+ "source": {
+  "course_id": "11304",
+  "split": "train",
+  "slide": "11304_030",
+  "slide_path": "images/final_images/11304_030.jpg",
+  "crop_path": "crops/business_management/flowchart/11304_030_r0.png",
+  "bbox_0_1000": [
+   108,
+   192,
+   872,
+   768
+  ]
+ },
+ "typeir": {
+  "title": "Path to Royalties",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "music editor",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "cue sheet data",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "studio/ production",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "cue sheet data",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "outsourced data (re)entry",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "ASCAP",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "SESAC",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "BMI",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "final cue sheet",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "broadcast",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "$",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": "6 to 12+ Months"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

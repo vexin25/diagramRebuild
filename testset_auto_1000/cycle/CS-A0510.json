@@ -1,0 +1,118 @@
+{
+ "figure_id": "CS-A0510",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0510.png",
+ "source": {
+  "course_id": "10677",
+  "split": "train",
+  "slide": "10677_106",
+  "slide_path": "images/final_images/10677_106.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/10677_106_r0.png",
+  "bbox_0_1000": [
+   115,
+   148,
+   865,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Evaluation",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Open world:\nevolve, iterate\nredesign, redeploy"
+   },
+   {
+    "id": "n2",
+    "label": "Rapid\nprototype"
+   },
+   {
+    "id": "n3",
+    "label": "Leverage\ntechnology\ninfrastructure"
+   },
+   {
+    "id": "n4",
+    "label": "Adopt\ntechnology\napproach"
+   },
+   {
+    "id": "n5",
+    "label": "Science/expert\nreviews and\niteration"
+   },
+   {
+    "id": "n6",
+    "label": "Use tools"
+   },
+   {
+    "id": "n7",
+    "label": "Develop\nmodel\nontology"
+   },
+   {
+    "id": "n8",
+    "label": "Analysis"
+   },
+   {
+    "id": "n9",
+    "label": "Small team,\nmixed skills"
+   },
+   {
+    "id": "n10",
+    "label": "Use case"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n10",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": ""
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

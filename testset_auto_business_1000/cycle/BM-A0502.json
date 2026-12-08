@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0502",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0502.png",
+ "source": {
+  "course_id": "11585",
+  "split": "train",
+  "slide": "11585_045",
+  "slide_path": "images/final_images/11585_045.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11585_045_r0.png",
+  "bbox_0_1000": [
+   108,
+   288,
+   840,
+   718
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Critical Mass Adoption"
+   },
+   {
+    "id": "n2",
+    "label": "Mainstream Adoption"
+   },
+   {
+    "id": "n3",
+    "label": "Sustainable Adoption"
+   },
+   {
+    "id": "n4",
+    "label": "Early Adoption"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

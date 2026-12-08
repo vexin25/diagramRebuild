@@ -1,0 +1,44 @@
+{
+ "figure_id": "CS-A0484",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0484.png",
+ "source": {
+  "course_id": "24608",
+  "split": "train",
+  "slide": "24608_027",
+  "slide_path": "images/final_images/24608_027.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/24608_027_r0.png",
+  "bbox_0_1000": [
+   298,
+   442,
+   688,
+   951
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "game creates output"
+   },
+   {
+    "id": "n2",
+    "label": "player makes internal decision"
+   },
+   {
+    "id": "n3",
+    "label": "player takes action"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

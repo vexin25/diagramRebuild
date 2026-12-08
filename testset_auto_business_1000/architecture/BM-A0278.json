@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0278",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0278.png",
+ "source": {
+  "course_id": "1635",
+  "split": "train",
+  "slide": "1635_014",
+  "slide_path": "images/final_images/1635_014.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1635_014_r0.png",
+  "bbox_0_1000": [
+   588,
+   338,
+   925,
+   788
+  ]
+ },
+ "typeir": {
+  "title": "INVO-PACK (EMC AX)",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "INVO-PACK (EMC AX)",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Workflow Module",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Capture Module",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Search Engine Module",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Information Rights Management Module",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Application Integration Module",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Reports Management Module",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

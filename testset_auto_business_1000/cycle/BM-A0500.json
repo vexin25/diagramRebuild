@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0500",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0500.png",
+ "source": {
+  "course_id": "19117",
+  "split": "train",
+  "slide": "19117_006",
+  "slide_path": "images/final_images/19117_006.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/19117_006_r0.png",
+  "bbox_0_1000": [
+   128,
+   202,
+   865,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "Advocacy Programs",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Advocacy Programs"
+   },
+   {
+    "id": "n2",
+    "label": "Maximize Organic Reach and Trust of your Content"
+   },
+   {
+    "id": "n3",
+    "label": "Increase Engagement: Sharing, Voting, Attending, Buying"
+   },
+   {
+    "id": "n4",
+    "label": "Gain Insight through Analytics, Improve Content Performance"
+   },
+   {
+    "id": "n5",
+    "label": "Boost Employee Morale, Build Brand Champions"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

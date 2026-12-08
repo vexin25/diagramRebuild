@@ -1,0 +1,131 @@
+{
+ "figure_id": "CS-A0400",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0400.png",
+ "source": {
+  "course_id": "6673",
+  "split": "train",
+  "slide": "6673_033",
+  "slide_path": "images/final_images/6673_033.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/6673_033_r7.png",
+  "bbox_0_1000": [
+   128,
+   436,
+   790,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Cloud",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Wind Turbines",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Single Wind Turbine",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Meter",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Persistence Service",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Recording Service",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Data Table",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Control Room 1",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Server Room",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Control Room 2",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

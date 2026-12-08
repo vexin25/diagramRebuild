@@ -1,0 +1,60 @@
+{
+ "figure_id": "BM-A0964",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0964.png",
+ "source": {
+  "course_id": "19894",
+  "split": "train",
+  "slide": "19894_022",
+  "slide_path": "images/final_images/19894_022.jpg",
+  "crop_path": "crops/business_management/line_chart/19894_022_r0.png",
+  "bbox_0_1000": [
+   1,
+   192,
+   937,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "very little, if any, learning!",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "€"
+  },
+  "series": [
+   {
+    "name": "unconscious incompetence",
+    "points": [
+     {
+      "x": "unconscious incompetence",
+      "y": 0
+     },
+     {
+      "x": "conscious incompetence",
+      "y": -1
+     },
+     {
+      "x": "CAN DO",
+      "y": 0
+     },
+     {
+      "x": "conscious competence",
+      "y": 1
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

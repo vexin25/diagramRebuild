@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0600",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0600.png",
+ "source": {
+  "course_id": "17529",
+  "split": "train",
+  "slide": "17529_067",
+  "slide_path": "images/final_images/17529_067.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/17529_067_r0.png",
+  "bbox_0_1000": [
+   0,
+   0,
+   1000,
+   1000
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Thinking\nmindmapping\nmessage architecture\ncontent priority planner\ncore + paths\nrhetorical map\nstakeholder interviews"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Composing\nmessage architecture\npersonas\ntext expansion\nempathy map\nMarkdown\npersonas"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "version control\nID numbers\ncanonical draft\nNotable\nMarked 2\nediting lists\nstyle guide\nGlui\nEditing"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "AppleScripts\ngovernance\nAppleScripts\ninventories\nplain-text tags\nIFTTT\nFinishing"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "figure_id": "BM-A0789",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0789.png",
+ "source": {
+  "course_id": "12225",
+  "split": "train",
+  "slide": "12225_036",
+  "slide_path": "images/final_images/12225_036.jpg",
+  "crop_path": "crops/business_management/bar_chart/12225_036_r0.png",
+  "bbox_0_1000": [
+   200,
+   382,
+   798,
+   868
+  ]
+ },
+ "typeir": {
+  "title": "Fixation Count",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "AOI",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Count",
+   "unit": ""
+  },
+  "categories": [
+   "banner",
+   "foto",
+   "navigation",
+   "H1",
+   "Logo",
+   "H2"
+  ],
+  "series": [
+   {
+    "name": "http://www.berlingake.dk/ (CRO)",
+    "values": [
+     12,
+     40,
+     5,
+     34,
+     2,
+     38
+    ]
+   },
+   {
+    "name": "Mean",
+    "values": [
+     12,
+     40,
+     5,
+     34,
+     2,
+     38
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

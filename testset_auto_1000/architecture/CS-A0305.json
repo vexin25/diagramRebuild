@@ -1,0 +1,104 @@
+{
+ "figure_id": "CS-A0305",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0305.png",
+ "source": {
+  "course_id": "12930",
+  "split": "train",
+  "slide": "12930_017",
+  "slide_path": "images/final_images/12930_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12930_017_r0.png",
+  "bbox_0_1000": [
+   48,
+   163,
+   695,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "Contextual Notification Framework",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Alice",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Bob",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Carol",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Context",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Context",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "Context",
+    "group": "g3"
+   },
+   {
+    "id": "n4",
+    "label": "Contextual Notification Framework",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "notifications",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "context",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "notifications",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "label": "context",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "notifications",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "context",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

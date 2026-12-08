@@ -1,0 +1,65 @@
+{
+ "figure_id": "BM-A0746",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0746.png",
+ "source": {
+  "course_id": "8007",
+  "split": "train",
+  "slide": "8007_024",
+  "slide_path": "images/final_images/8007_024.jpg",
+  "crop_path": "crops/business_management/bar_chart/8007_024_r0.png",
+  "bbox_0_1000": [
+   262,
+   352,
+   953,
+   852
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "…I don’t usually click on ads",
+   "…I don’t usually interact with ads",
+   "There was nothing more that I wanted to learn about the products",
+   "…I got all the information I needed without interacting with the ad",
+   "…I was afraid the ad would open a new page",
+   "…the ad did not seem unique",
+   "…the ad did not seem me relevant",
+   "…I didn’t know I could interact with the ad",
+   "…the ad did not seem informative"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     90,
+     87,
+     73,
+     54,
+     42,
+     40,
+     36,
+     36,
+     29
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

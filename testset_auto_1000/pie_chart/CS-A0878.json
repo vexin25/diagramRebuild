@@ -1,0 +1,70 @@
+{
+ "figure_id": "CS-A0878",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0878.png",
+ "source": {
+  "course_id": "14353",
+  "split": "train",
+  "slide": "14353_015",
+  "slide_path": "images/final_images/14353_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/14353_015_r0.png",
+  "bbox_0_1000": [
+   198,
+   132,
+   724,
+   952
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Phone",
+    "value": 31
+   },
+   {
+    "label": "PC",
+    "value": 29
+   },
+   {
+    "label": "Smart Phone",
+    "value": 10
+   },
+   {
+    "label": "Connected TV",
+    "value": 8
+   },
+   {
+    "label": "Game Players",
+    "value": 5
+   },
+   {
+    "label": "Media Players",
+    "value": 5
+   },
+   {
+    "label": "Smart Pad",
+    "value": 5
+   },
+   {
+    "label": "eReader",
+    "value": 4
+   },
+   {
+    "label": "Others",
+    "value": 3
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

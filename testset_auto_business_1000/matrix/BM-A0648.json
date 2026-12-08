@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0648",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0648.png",
+ "source": {
+  "course_id": "2222",
+  "split": "train",
+  "slide": "2222_012",
+  "slide_path": "images/final_images/2222_012.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2222_012_r0.png",
+  "bbox_0_1000": [
+   41,
+   183,
+   959,
+   923
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "COACH KNOWS THE SOLUTION",
+   "high": "COACH DOESN'T KNOW THE SOLUTION"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "COACH TELLS",
+   "high": "COACH ASKS QUESTIONS"
+  },
+  "row_labels": [
+   "COACH ASKS QUESTIONS",
+   "COACH TELLS"
+  ],
+  "col_labels": [
+   "COACH KNOWS THE SOLUTION",
+   "COACH DOESN'T KNOW THE SOLUTION"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "GUIDE"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "FACILITATOR/ CATALYST"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "INSTRUCTOR/ TEACHER"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "(PLEASE AVOID)"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

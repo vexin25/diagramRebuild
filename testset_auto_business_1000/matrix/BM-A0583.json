@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0583",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0583.png",
+ "source": {
+  "course_id": "4191",
+  "split": "train",
+  "slide": "4191_006",
+  "slide_path": "images/final_images/4191_006.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/4191_006_r0.png",
+  "bbox_0_1000": [
+   112,
+   238,
+   512,
+   798
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "completeness of vision",
+   "low": "challengers",
+   "high": "leaders"
+  },
+  "y_axis": {
+   "label": "ability to execute",
+   "low": "niche players",
+   "high": "challengers"
+  },
+  "row_labels": [
+   "challengers",
+   "niche players"
+  ],
+  "col_labels": [
+   "challengers",
+   "leaders"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Cisco\nIBM\nAvaya"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Microsoft\nNortel\nAlcatel-Lucent"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "NEC\nMitel\nEricsson\nAVST\nAdamo"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Siemens\nInteractive Intelligence\nOracle\nInterwise\nTeleWare"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

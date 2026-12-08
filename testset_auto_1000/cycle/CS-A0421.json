@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0421",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0421.png",
+ "source": {
+  "course_id": "19969",
+  "split": "train",
+  "slide": "19969_011",
+  "slide_path": "images/final_images/19969_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/19969_011_r0.png",
+  "bbox_0_1000": [
+   58,
+   200,
+   940,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Design"
+   },
+   {
+    "id": "n2",
+    "label": "Build"
+   },
+   {
+    "id": "n3",
+    "label": "Limited Deploy & Test"
+   },
+   {
+    "id": "n4",
+    "label": "Full Deploy"
+   },
+   {
+    "id": "n5",
+    "label": "Collect"
+   },
+   {
+    "id": "n6",
+    "label": "Analyze"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0045",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0045.png",
+ "source": {
+  "course_id": "2222",
+  "split": "train",
+  "slide": "2222_011",
+  "slide_path": "images/final_images/2222_011.jpg",
+  "crop_path": "crops/business_management/flowchart/2222_011_r0.png",
+  "bbox_0_1000": [
+   83,
+   178,
+   972,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Task",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "RNR",
+    "shape": "start_end"
+   },
+   {
+    "id": "n3",
+    "label": "Knows how",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Does not know how",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Coaching",
+    "shape": "connector"
+   },
+   {
+    "id": "n6",
+    "label": "Training",
+    "shape": "connector"
+   },
+   {
+    "id": "n7",
+    "label": "Task",
+    "shape": "connector"
+   },
+   {
+    "id": "n8",
+    "label": "2 way feed backing",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Ultimatum",
+    "shape": "connector"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Does It."
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "Does not do It."
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": "Does not do It."
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "condition": "Does It."
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "Does not do It."
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

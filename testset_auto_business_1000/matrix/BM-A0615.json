@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0615",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0615.png",
+ "source": {
+  "course_id": "10853",
+  "split": "train",
+  "slide": "10853_024",
+  "slide_path": "images/final_images/10853_024.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/10853_024_r0.png",
+  "bbox_0_1000": [
+   88,
+   158,
+   952,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "COMMERCIAL",
+   "high": "SOCIAL IMPACT"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "SAY",
+   "high": "DO"
+  },
+  "row_labels": [
+   "DO",
+   "SAY"
+  ],
+  "col_labels": [
+   "COMMERCIAL",
+   "SOCIAL IMPACT"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "COMMERCIAL AGAINST \"SOCIETY\" COMMERCIAL AGAINST COMPANY VALUES COMMERCIAL ALIGNED WITH COMPANY VALUES"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "SOCIAL IMPACT"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "COMMERCIAL ALIGNED WITH COMPANY VALUES"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "SOCIAL IMPACT"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

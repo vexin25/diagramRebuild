@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0620",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0620.png",
+ "source": {
+  "course_id": "5813",
+  "split": "train",
+  "slide": "5813_032",
+  "slide_path": "images/final_images/5813_032.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/5813_032_r0.png",
+  "bbox_0_1000": [
+   318,
+   372,
+   602,
+   640
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "actual class",
+   "low": "versicolor",
+   "high": "setosa"
+  },
+  "row_labels": [
+   "setosa",
+   "versicolor"
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "TP\n47"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "FN\n3"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "FP\n2"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "TN\n48"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

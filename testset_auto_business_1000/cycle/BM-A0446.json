@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0446",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0446.png",
+ "source": {
+  "course_id": "11267",
+  "split": "train",
+  "slide": "11267_011",
+  "slide_path": "images/final_images/11267_011.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11267_011_r0.png",
+  "bbox_0_1000": [
+   308,
+   292,
+   762,
+   808
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Increase organic downloads"
+   },
+   {
+    "id": "n2",
+    "label": "Gain ranking in app store"
+   },
+   {
+    "id": "n3",
+    "label": "Burst campaign using paid advertising to spur downloads"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

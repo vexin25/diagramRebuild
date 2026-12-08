@@ -1,0 +1,268 @@
+{
+ "figure_id": "BM-A0244",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0244.png",
+ "source": {
+  "course_id": "19958",
+  "split": "train",
+  "slide": "19958_116",
+  "slide_path": "images/final_images/19958_116.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/19958_116_r0.png",
+  "bbox_0_1000": [
+   197,
+   100,
+   945,
+   681
+  ]
+ },
+ "typeir": {
+  "title": "Network Architecture Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Branch Office",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Corporate Headquarters",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Regional Office",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Key System",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Router",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Cluster Controller",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Dedicated Circuits",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Switched LANs",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Mobile Users & Field Sales",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Mainframe",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Mini",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "LAN Based Client/Server",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Switched LANs",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Intranet",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Remote Access Server",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Web Sites",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Mini",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Switched LANs",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Telecommuters & Remote Users",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "PSTN",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "PSTN",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Frame Relay",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "Internet",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "T1/E1",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n13",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n14",
+    "label": "PBX",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n1",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n18",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

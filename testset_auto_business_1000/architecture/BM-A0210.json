@@ -1,0 +1,223 @@
+{
+ "figure_id": "BM-A0210",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0210.png",
+ "source": {
+  "course_id": "4361",
+  "split": "train",
+  "slide": "4361_006",
+  "slide_path": "images/final_images/4361_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4361_006_r0.png",
+  "bbox_0_1000": [
+   200,
+   175,
+   805,
+   985
+  ]
+ },
+ "typeir": {
+  "title": "Consumer and ISO-Channel Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Consumer",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "ISO-Channel",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Core Services",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Management Layer",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Rule Engine",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Social Networking",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Request Card",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Opt-In / Opt-Out",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Card Issuance",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Fraud Checks",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Reports",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Clip-A-Coupon",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Loyalty Mgt",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "CRM",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Reward Usage",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "BI",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "VT",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "Alerts / Triggers",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "E-Apps",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "POS Mgt",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "Org Mgt",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "Commission Setup",
+    "group": "g2"
+   },
+   {
+    "id": "n18",
+    "label": "Merchant Acquisition",
+    "group": "g2"
+   },
+   {
+    "id": "n19",
+    "label": "Multi-Lingual",
+    "group": "g2"
+   },
+   {
+    "id": "n20",
+    "label": "Prepaid",
+    "group": "g3"
+   },
+   {
+    "id": "n21",
+    "label": "Credit",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "ACH",
+    "group": "g3"
+   },
+   {
+    "id": "n23",
+    "label": "Gift",
+    "group": "g3"
+   },
+   {
+    "id": "n24",
+    "label": "Healthcare",
+    "group": "g3"
+   },
+   {
+    "id": "n25",
+    "label": "$",
+    "group": "g3"
+   },
+   {
+    "id": "n26",
+    "label": "Loyalty",
+    "group": "g4"
+   },
+   {
+    "id": "n27",
+    "label": "Rule Engine",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "g5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g5",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

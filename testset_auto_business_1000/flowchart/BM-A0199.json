@@ -1,0 +1,183 @@
+{
+ "figure_id": "BM-A0199",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0199.png",
+ "source": {
+  "course_id": "17196",
+  "split": "train",
+  "slide": "17196_022",
+  "slide_path": "images/final_images/17196_022.jpg",
+  "crop_path": "crops/business_management/flowchart/17196_022_r0.png",
+  "bbox_0_1000": [
+   238,
+   352,
+   795,
+   802
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "User",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Initiate Request",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Role Owner",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Mail",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "SOO",
+    "shape": "decision"
+   },
+   {
+    "id": "n6",
+    "label": "Decline",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Approve",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Decline",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Approve",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Risk Owner",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Mail",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Comp Control",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Accepted Risk",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Decline",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Mail",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Assignment",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "N"
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": "N"
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": "N"
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "condition": "Y"
+   },
+   {
+    "source": "n7",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 1
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

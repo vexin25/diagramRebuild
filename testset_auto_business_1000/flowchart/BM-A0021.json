@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0021",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0021.png",
+ "source": {
+  "course_id": "7352",
+  "split": "train",
+  "slide": "7352_013",
+  "slide_path": "images/final_images/7352_013.jpg",
+  "crop_path": "crops/business_management/flowchart/7352_013_r1.png",
+  "bbox_0_1000": [
+   168,
+   422,
+   812,
+   512
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Eng",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "QA",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Video Ops",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Field Ops",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

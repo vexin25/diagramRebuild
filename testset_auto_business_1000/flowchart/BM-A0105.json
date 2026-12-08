@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0105",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0105.png",
+ "source": {
+  "course_id": "25110",
+  "split": "val",
+  "slide": "25110_011",
+  "slide_path": "images/final_images/25110_011.jpg",
+  "crop_path": "crops/business_management/flowchart/25110_011_r0.png",
+  "bbox_0_1000": [
+   138,
+   292,
+   880,
+   692
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Quote",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Sales Order",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Pick, Pack & Ship",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Invoice",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Payment",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Returns",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "SALES"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "ACCOUNTING"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "RECEIVING"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

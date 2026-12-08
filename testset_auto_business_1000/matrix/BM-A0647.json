@@ -1,0 +1,74 @@
+{
+ "figure_id": "BM-A0647",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0647.png",
+ "source": {
+  "course_id": "2448",
+  "split": "train",
+  "slide": "2448_028",
+  "slide_path": "images/final_images/2448_028.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2448_028_r0.png",
+  "bbox_0_1000": [
+   200,
+   288,
+   862,
+   833
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Addition",
+   "Subtraction"
+  ],
+  "col_labels": [
+   "",
+   "Positive",
+   "Negative"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Positive Reinforcement Pleasurable and increases probability of repeat behaviour"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Punishment Unpleasant leading to a decrease in repeat behaviour"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Extinction Avoidance of an unpleasant stimulus increases the likelihood of repeat behaviour"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Negative Reinforcement Removal of a pleasant stimulus decreases the likelihood of repeat b ehaviour"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

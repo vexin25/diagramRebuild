@@ -1,13 +1,18 @@
 """Lock the analysis to the target figure types (user decision 2026-11-30).
 
 Input : index/figures_<slug>_dedup.csv (+ _regions.csv for bbox/description), index/review_cs.csv (spot-check labels)
-Output: index/target_figures_cs.csv  -- representatives only (is_representative=1) of the target types
+Output: index/target_figures_<tag>.csv  -- representatives only (is_representative=1) of the target types
+  .venv/bin/python scripts/select_targets.py                       # CS  -> target_figures_cs.csv
+  .venv/bin/python scripts/select_targets.py --domain business     # Business & Management -> target_figures_business.csv
 """
-import collections, csv, os
+import argparse, collections, csv, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDX = os.path.join(ROOT, "index")
-SLUG = "computer_science_information_technology"
+DOMAINS = {"cs": "computer_science_information_technology", "business": "business_management"}
+_ap = argparse.ArgumentParser(); _ap.add_argument("--domain", choices=list(DOMAINS), default="cs")
+TAG = _ap.parse_args().domain
+SLUG = DOMAINS[TAG]
 TARGET = {  # VLM category -> target label
     "tree_hierarchy": "hierarchy", "architecture_diagram": "architecture", "flowchart": "flowchart",
     "cycle_diagram": "cycle", "matrix_diagram": "matrix",
@@ -22,7 +27,7 @@ rows = [r for r in dedup if r["category"] in TARGET and r["is_representative"] =
 
 cols = ["target_type", "category", "split", "course_id", "segment_id", "slide", "region", "group_size", "dup_kind",
         "bbox_x1", "bbox_y1", "bbox_x2", "bbox_y2", "description", "crop_path", "slide_path"]
-with open(os.path.join(IDX, "target_figures_cs.csv"), "w", newline="", encoding="utf-8-sig") as f:
+with open(os.path.join(IDX, f"target_figures_{TAG}.csv"), "w", newline="", encoding="utf-8-sig") as f:
     w = csv.writer(f); w.writerow(cols)
     for r in sorted(rows, key=lambda r: (TARGET[r["category"]], r["slide"])):
         g = regs[r["crop_path"]]
@@ -31,7 +36,7 @@ with open(os.path.join(IDX, "target_figures_cs.csv"), "w", newline="", encoding=
                     g["description"], r["crop_path"], g["slide_path"]])
 
 rev = collections.defaultdict(collections.Counter)
-p = os.path.join(IDX, "review_cs.csv")
+p = os.path.join(IDX, f"review_{TAG}.csv")  # manual spot-check (CS only)
 if os.path.exists(p):
     for r in csv.DictReader(open(p, encoding="utf-8-sig")):
         if r["label"] and r["category"] in TARGET:

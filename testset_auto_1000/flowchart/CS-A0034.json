@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0034",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0034.png",
+ "source": {
+  "course_id": "1975",
+  "split": "train",
+  "slide": "1975_055",
+  "slide_path": "images/final_images/1975_055.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/1975_055_r0.png",
+  "bbox_0_1000": [
+   93,
+   220,
+   922,
+   692
+  ]
+ },
+ "typeir": {
+  "title": "THREE EASY STEPS FOR A COMPLETE LORAWAN SOLUTION",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "STEP ONE\nSelect End-Node Module\nMicrochip\nIMST\nAbeeway\nMultiTech\nLink-Lab\nEmbit\nNemeus\nLibelium\nHopeRF\nAnyLink\nAdenius\nInvisible\nSystems",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "STEP TWO\nSelect Gateway Solution\nKerlink\nIMST\nMultiTech\nCisco\nLink-Lab",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "STEP THREE\nProvision Gateway to Network Controller\nIBM\nActility\nLink-Lab",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

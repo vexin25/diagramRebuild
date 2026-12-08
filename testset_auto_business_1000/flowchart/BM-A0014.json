@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0014",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0014.png",
+ "source": {
+  "course_id": "9734",
+  "split": "train",
+  "slide": "9734_056",
+  "slide_path": "images/final_images/9734_056.jpg",
+  "crop_path": "crops/business_management/flowchart/9734_056_r0.png",
+  "bbox_0_1000": [
+   115,
+   270,
+   840,
+   830
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Idea Generation",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Screening & Refinement",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Testing/Test MKTG",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Introduction",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Exultation",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Disenchantment",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Confusion",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Search for the guilty",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Punishment for innocent",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Distinction for uninvolved",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

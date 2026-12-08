@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0608",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0608.png",
+ "source": {
+  "course_id": "1623",
+  "split": "train",
+  "slide": "1623_015",
+  "slide_path": "images/final_images/1623_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/1623_015_r0.png",
+  "bbox_0_1000": [
+   162,
+   210,
+   838,
+   818
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Difficulty",
+   "low": "Information",
+   "high": "Optimization"
+  },
+  "y_axis": {
+   "label": "Value",
+   "low": "Hindsight",
+   "high": "Foresight"
+  },
+  "row_labels": [
+   "High Value",
+   "Low Value"
+  ],
+  "col_labels": [
+   "Low Difficulty",
+   "High Difficulty"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Prescriptive Analytics\nHow can we make it happen?"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Predictive Analytics\nWhat will happen?"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Diagnostic Analytics\nWhy did it happen?"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Descriptive Analytics\nWhat happened?"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

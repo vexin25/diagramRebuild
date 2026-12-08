@@ -1,0 +1,183 @@
+{
+ "figure_id": "BM-A0235",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0235.png",
+ "source": {
+  "course_id": "8280",
+  "split": "train",
+  "slide": "8280_005",
+  "slide_path": "images/final_images/8280_005.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8280_005_r0.png",
+  "bbox_0_1000": [
+   108,
+   222,
+   865,
+   789
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Customer",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Data Services",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Sensors + Device",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Device Management",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Hosting",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Data Store",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Scripting",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Analytics",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Reporting",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Applications",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Sharing",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Historical Data",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

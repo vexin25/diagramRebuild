@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0508",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0508.png",
+ "source": {
+  "course_id": "1211",
+  "split": "train",
+  "slide": "1211_015",
+  "slide_path": "images/final_images/1211_015.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/1211_015_r0.png",
+  "bbox_0_1000": [
+   318,
+   228,
+   703,
+   678
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "WHAT WHERE WHEN WHY HOW TIONS AND",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Identify the business issue"
+   },
+   {
+    "id": "n2",
+    "label": "Collect Relevant Data"
+   },
+   {
+    "id": "n3",
+    "label": "Conduct Analysis"
+   },
+   {
+    "id": "n4",
+    "label": "Form strategy"
+   },
+   {
+    "id": "n5",
+    "label": "Execute"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

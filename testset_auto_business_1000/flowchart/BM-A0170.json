@@ -1,0 +1,158 @@
+{
+ "figure_id": "BM-A0170",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0170.png",
+ "source": {
+  "course_id": "11314",
+  "split": "train",
+  "slide": "11314_008",
+  "slide_path": "images/final_images/11314_008.jpg",
+  "crop_path": "crops/business_management/flowchart/11314_008_r4.png",
+  "bbox_0_1000": [
+   425,
+   525,
+   905,
+   798
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Collect\nSearch, crawl, and index web pages, documents, and other content",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Analyze\nLanguage understanding, entity extraction, and other machine learning",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Index\nStore and organize information to enable fast search and retrieval",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Deliver\nProvide users with fast and relevant access to their needed content",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Language understanding",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Entity extraction",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Content classification",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Sentiment analysis",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Keyword search",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Name search",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Browsing & saving",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Chatbots",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Advanced search & natural language",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n13",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0062",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0062.png",
+ "source": {
+  "course_id": "12377",
+  "split": "train",
+  "slide": "12377_008",
+  "slide_path": "images/final_images/12377_008.jpg",
+  "crop_path": "crops/business_management/flowchart/12377_008_r0.png",
+  "bbox_0_1000": [
+   158,
+   372,
+   465,
+   918
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Worker",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Worker",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Worker",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Worker",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Production tasks allocated to workers specializing in performing those tasks",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Result? Production Efficiency",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n5",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

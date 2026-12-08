@@ -1,0 +1,101 @@
+{
+ "figure_id": "BM-A0228",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0228.png",
+ "source": {
+  "course_id": "1277",
+  "split": "train",
+  "slide": "1277_010",
+  "slide_path": "images/final_images/1277_010.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1277_010_r1.png",
+  "bbox_0_1000": [
+   520,
+   250,
+   950,
+   450
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "DISTRIBUTION",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "INSURER",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "CUSTOMERS",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Aggregator",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Reinsurance",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Broker",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "MGA (*)",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Insurer 1",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Insurer 2",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Capacity provider 1",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

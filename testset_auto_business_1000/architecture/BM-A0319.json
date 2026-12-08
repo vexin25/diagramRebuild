@@ -1,0 +1,131 @@
+{
+ "figure_id": "BM-A0319",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0319.png",
+ "source": {
+  "course_id": "5138",
+  "split": "train",
+  "slide": "5138_001",
+  "slide_path": "images/final_images/5138_001.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5138_001_r0.png",
+  "bbox_0_1000": [
+   138,
+   152,
+   862,
+   770
+  ]
+ },
+ "typeir": {
+  "title": "Customer Solution",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Customer Solution",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Blueprint Configuration",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Test Management",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Solution Monitoring",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Support Desk",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Service Delivery",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Change Management",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Knowledge Transfer",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Project Management",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Customer Solution",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n1",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

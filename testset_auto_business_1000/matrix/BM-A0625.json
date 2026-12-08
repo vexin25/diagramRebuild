@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0625",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0625.png",
+ "source": {
+  "course_id": "2020",
+  "split": "train",
+  "slide": "2020_014",
+  "slide_path": "images/final_images/2020_014.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2020_014_r1.png",
+  "bbox_0_1000": [
+   100,
+   245,
+   915,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Inside Control",
+   "high": "Outside Drive"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Evolution",
+   "high": "Disruption"
+  },
+  "row_labels": [
+   "Disruption",
+   "Evolution"
+  ],
+  "col_labels": [
+   "Inside Control",
+   "Outside Drive"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Disruption\n> Establish new position\n> Replace current value logic\n> Build value from alternative assets\n> Create radically new market"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Outside Drive\n> New consumer behavior\n> Changed regulatory rules\n> Disruptive technology\n> Redefined competition"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Evolution\n> Expand from established position\n> Reinforce existing value system\n> Improve offering to current market\n> Focus on efficiencies"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Inside Control\n> Definition of core business\n> Scale gain opportunities\n> Maturing technology\n> Consolidation"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

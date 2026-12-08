@@ -1,0 +1,203 @@
+{
+ "figure_id": "BM-A0140",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0140.png",
+ "source": {
+  "course_id": "8346",
+  "split": "train",
+  "slide": "8346_029",
+  "slide_path": "images/final_images/8346_029.jpg",
+  "crop_path": "crops/business_management/flowchart/8346_029_r0.png",
+  "bbox_0_1000": [
+   68,
+   358,
+   950,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Real-time Analytics",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Common database platform",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Customer information database",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Enterprise Portal",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Collaboration tools",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Smart Policy\nProviding customers\ninformation when\nand how they need\nit",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Delivery\nExcellence\nProviding delivery\nsupport to project\nteams to improve\ndelivery of new\nchanges",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Insight and Data\nManagement",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Delivery Support",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Able to use\ncustomer insights\nto provide\nrelevant customer\ninformation on\ntheir policy",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Able to improve\nexecution by\nintroducing\ndelivery support.",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Increase policy\ntransparency",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Increase customer\ncommunication",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Reduce project\nfailures by 10%",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Increase speed of\ndelivery by 15%",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Increase\nRevenue",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Increase\noperational\nefficiencies",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n17",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

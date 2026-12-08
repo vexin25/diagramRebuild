@@ -1,0 +1,209 @@
+{
+ "figure_id": "BM-A0380",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0380.png",
+ "source": {
+  "course_id": "8206",
+  "split": "train",
+  "slide": "8206_008",
+  "slide_path": "images/final_images/8206_008.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8206_008_r0.png",
+  "bbox_0_1000": [
+   43,
+   152,
+   830,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Trust Framework",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Digital Identity Solution",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Attribute provider",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "User",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Relying party",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Platform",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Digital Identity Solution",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "DISP",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Identity provider",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Processing",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Directory",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Broker",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Processing",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Name\nAddress\nAge\n...",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Preferences\nRating\nBank balance\n...",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Governance/\nBusiness\nApplication\nTechnology",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "1. End-to-end trust",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "2.",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "3.",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "label": "4.",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n6",
+    "label": "5.",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n6",
+    "label": "Level of Assurance",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

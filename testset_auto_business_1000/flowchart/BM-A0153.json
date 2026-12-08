@@ -1,0 +1,328 @@
+{
+ "figure_id": "BM-A0153",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0153.png",
+ "source": {
+  "course_id": "20807",
+  "split": "train",
+  "slide": "20807_009",
+  "slide_path": "images/final_images/20807_009.jpg",
+  "crop_path": "crops/business_management/flowchart/20807_009_r0.png",
+  "bbox_0_1000": [
+   28,
+   215,
+   862,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "Distribution Structure, North America, 2013",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Offshore Manufacturer",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Exporter",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "OEM",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Parallel Importer",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "US Parts Manufacturer",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Remanufacturer",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Co-manufacturer",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "OES",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Auto Parts Retailers",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Mass Merchandisers",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Programmed Distribution Groups",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "WD",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Service Chain Distribution Centers",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "New Car Dealer Parts Departments",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Internet/Mail Order",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Collision Parts Distributors",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "New Car Dealer Service Departments",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Body Shops",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Jobbers",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "Retailer/Service Bays",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Independent Installers",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "Service Chain Outlets",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Vehicle Owners",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n20",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n20",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n18",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n19",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n22",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n19",
+    "target": "n21",
+    "condition": ""
+   },
+   {
+    "source": "n20",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n21",
+    "target": "n23",
+    "condition": ""
+   },
+   {
+    "source": "n22",
+    "target": "n23",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

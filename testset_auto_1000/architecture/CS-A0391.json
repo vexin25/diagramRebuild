@@ -1,0 +1,110 @@
+{
+ "figure_id": "CS-A0391",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0391.png",
+ "source": {
+  "course_id": "23721",
+  "split": "train",
+  "slide": "23721_017",
+  "slide_path": "images/final_images/23721_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/23721_017_r0.png",
+  "bbox_0_1000": [
+   615,
+   107,
+   968,
+   586
+  ]
+ },
+ "typeir": {
+  "title": "MIPv6",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Internet",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Visited network (LL/WPAN)",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Corresponding node",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Corresponding node",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Home agent",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Access router (edge router)",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Mobile node (LL/WPAN node)",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "Corresponding node sends packet to home address",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "Home agent tunnels packets to the care-of-address",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n1",
+    "label": "Route-optimized communications",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

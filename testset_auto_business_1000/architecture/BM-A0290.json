@@ -1,0 +1,197 @@
+{
+ "figure_id": "BM-A0290",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0290.png",
+ "source": {
+  "course_id": "22548",
+  "split": "train",
+  "slide": "22548_017",
+  "slide_path": "images/final_images/22548_017.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/22548_017_r0.png",
+  "bbox_0_1000": [
+   278,
+   168,
+   948,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Design",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Build",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Run",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Secure",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Advisory Services",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Platform Control",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Managed Services",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Risk Management",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "ROI",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Service Catalogue",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Reference Architecture",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Compass",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "GPS",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "bullx",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "mobull",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Bullion Cloud",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Escala",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Storeway",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "Novascale blades",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "Extreme Factory",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Managed Private Cloud",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "E-business PAAS",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "Agarik Cloudmaker",
+    "group": "g3"
+   },
+   {
+    "id": "n20",
+    "label": "Core Protection",
+    "group": "g4"
+   },
+   {
+    "id": "n21",
+    "label": "Managed Security",
+    "group": "g4"
+   },
+   {
+    "id": "n22",
+    "label": "Dynamic Security",
+    "group": "g4"
+   },
+   {
+    "id": "n23",
+    "label": "Link and Data Security",
+    "group": "g4"
+   },
+   {
+    "id": "n24",
+    "label": "Risk Assessment",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

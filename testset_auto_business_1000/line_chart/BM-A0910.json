@@ -1,0 +1,140 @@
+{
+ "figure_id": "BM-A0910",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0910.png",
+ "source": {
+  "course_id": "14921",
+  "split": "train",
+  "slide": "14921_055",
+  "slide_path": "images/final_images/14921_055.jpg",
+  "crop_path": "crops/business_management/line_chart/14921_055_r0.png",
+  "bbox_0_1000": [
+   218,
+   277,
+   785,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "scale: linear"
+  },
+  "series": [
+   {
+    "name": "",
+    "points": [
+     {
+      "x": "12 AM",
+      "y": 0.7
+     },
+     {
+      "x": "1 AM",
+      "y": 0.6
+     },
+     {
+      "x": "2 AM",
+      "y": 1.8
+     },
+     {
+      "x": "3 AM",
+      "y": 1.5
+     },
+     {
+      "x": "4 AM",
+      "y": 1.2
+     },
+     {
+      "x": "5 AM",
+      "y": 1.4
+     },
+     {
+      "x": "6 AM",
+      "y": 1.7
+     },
+     {
+      "x": "7 AM",
+      "y": 2.9
+     },
+     {
+      "x": "8 AM",
+      "y": 1.7
+     },
+     {
+      "x": "9 AM",
+      "y": 1.6
+     },
+     {
+      "x": "10 AM",
+      "y": 1.5
+     },
+     {
+      "x": "11 AM",
+      "y": 1.2
+     },
+     {
+      "x": "12 PM",
+      "y": 1.4
+     },
+     {
+      "x": "1 PM",
+      "y": 1.6
+     },
+     {
+      "x": "2 PM",
+      "y": 1.2
+     },
+     {
+      "x": "3 PM",
+      "y": 1.1
+     },
+     {
+      "x": "4 PM",
+      "y": 1.2
+     },
+     {
+      "x": "5 PM",
+      "y": 1.1
+     },
+     {
+      "x": "6 PM",
+      "y": 1.0
+     },
+     {
+      "x": "7 PM",
+      "y": 0.8
+     },
+     {
+      "x": "8 PM",
+      "y": 0.8
+     },
+     {
+      "x": "9 PM",
+      "y": 0.7
+     },
+     {
+      "x": "10 PM",
+      "y": 0.8
+     },
+     {
+      "x": "11 PM",
+      "y": 1.0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "figure_id": "BM-A0297",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0297.png",
+ "source": {
+  "course_id": "5949",
+  "split": "train",
+  "slide": "5949_024",
+  "slide_path": "images/final_images/5949_024.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5949_024_r0.png",
+  "bbox_0_1000": [
+   0,
+   78,
+   1000,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "Oracle Business Intelligence Enterprise Edition (OBIEE) Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Client Tier",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Server Tier",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Database Tier",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Developer Work Station",
+    "parent": "g1"
+   },
+   {
+    "id": "g5",
+    "label": "End User",
+    "parent": "g1"
+   },
+   {
+    "id": "g6",
+    "label": "Golden Gate Source Server",
+    "parent": "g2"
+   },
+   {
+    "id": "g7",
+    "label": "Golden Gate Target Server",
+    "parent": "g2"
+   },
+   {
+    "id": "g8",
+    "label": "WebLogic ODI Managed Server",
+    "parent": "g2"
+   },
+   {
+    "id": "g9",
+    "label": "BI Foundation Suite(BIFS)",
+    "parent": "g2"
+   },
+   {
+    "id": "g10",
+    "label": "Source System",
+    "parent": "g3"
+   },
+   {
+    "id": "g11",
+    "label": "Source Mirror Image",
+    "parent": "g3"
+   },
+   {
+    "id": "g12",
+    "label": "Metadata Repository Schemas/Data Warehouse",
+    "parent": "g3"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "ODI Studio - Mapping Dev/Custom",
+    "group": "g4"
+   },
+   {
+    "id": "n2",
+    "label": "Systems Admin, using Conf Mgr+FSM",
+    "group": "g4"
+   },
+   {
+    "id": "n3",
+    "label": "OBIFF Dashboard Browser",
+    "group": "g4"
+   },
+   {
+    "id": "n4",
+    "label": "OBIEE Admin",
+    "group": "g4"
+   },
+   {
+    "id": "n5",
+    "label": "OBIEE EM",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "Interactive Dashboards and Reports",
+    "group": "g5"
+   },
+   {
+    "id": "n7",
+    "label": "Proactive Detection & Alerts",
+    "group": "g5"
+   },
+   {
+    "id": "n8",
+    "label": "Access: via Microsoft Office",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "Ad-hoc Analysis",
+    "group": "g5"
+   },
+   {
+    "id": "n10",
+    "label": "Published Reporting",
+    "group": "g5"
+   },
+   {
+    "id": "n11",
+    "label": "Mobile BI",
+    "group": "g5"
+   },
+   {
+    "id": "n12",
+    "label": "Manager",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "Extract Process",
+    "group": "g6"
+   },
+   {
+    "id": "n14",
+    "label": "Source Trail File",
+    "group": "g6"
+   },
+   {
+    "id": "n15",
+    "label": "Data Pump",
+    "group": "g6"
+   },
+   {
+    "id": "n16",
+    "label": "Manager",
+    "group": "g7"
+   },
+   {
+    "id": "n17",
+    "label": "Replicate Process",
+    "group": "g7"
+   },
+   {
+    "id": "n18",
+    "label": "Target Trail File",
+    "group": "g7"
+   },
+   {
+    "id": "n19",
+    "label": "Server Collector",
+    "group": "g7"
+   },
+   {
+    "id": "n20",
+    "label": "OB/APPs Conf. Mgr.",
+    "group": "g8"
+   },
+   {
+    "id": "n21",
+    "label": "Load Plan Generator",
+    "group": "g8"
+   },
+   {
+    "id": "n22",
+    "label": "ODI Console",
+    "group": "g8"
+   },
+   {
+    "id": "n23",
+    "label": "ODI JEE Agent",
+    "group": "g8"
+   },
+   {
+    "id": "n24",
+    "label": "Admin Server",
+    "group": "g9"
+   },
+   {
+    "id": "n25",
+    "label": "Admin Console",
+    "group": "g9"
+   },
+   {
+    "id": "n26",
+    "label": "Enterprise Manage",
+    "group": "g9"
+   },
+   {
+    "id": "n27",
+    "label": "JMX Beans",
+    "group": "g9"
+   },
+   {
+    "id": "n28",
+    "label": "Managed Server (BI Server)",
+    "group": "g9"
+   },
+   {
+    "id": "n29",
+    "label": "Action Service",
+    "group": "g9"
+   },
+   {
+    "id": "n30",
+    "label": "BI Publisher",
+    "group": "g9"
+   },
+   {
+    "id": "n31",
+    "label": "BI Plugin",
+    "group": "g9"
+   },
+   {
+    "id": "n32",
+    "label": "BI Office",
+    "group": "g9"
+   },
+   {
+    "id": "n33",
+    "label": "WS/SOA",
+    "group": "g9"
+   },
+   {
+    "id": "n34",
+    "label": "Security",
+    "group": "g9"
+   },
+   {
+    "id": "n35",
+    "label": "BI Server",
+    "group": "g9"
+   },
+   {
+    "id": "n36",
+    "label": "Presentation Server",
+    "group": "g9"
+   },
+   {
+    "id": "n37",
+    "label": "Scheduler",
+    "group": "g9"
+   },
+   {
+    "id": "n38",
+    "label": "Java Host",
+    "group": "g9"
+   },
+   {
+    "id": "n39",
+    "label": "OPMN",
+    "group": "g9"
+   },
+   {
+    "id": "n40",
+    "label": "Cluster Controller",
+    "group": "g9"
+   },
+   {
+    "id": "n41",
+    "label": "ERP",
+    "group": "g10"
+   },
+   {
+    "id": "n42",
+    "label": "Redo Log File",
+    "group": "g10"
+   },
+   {
+    "id": "n43",
+    "label": "ERP",
+    "group": "g11"
+   },
+   {
+    "id": "n44",
+    "label": "Redo Log File",
+    "group": "g11"
+   },
+   {
+    "id": "n45",
+    "label": "BIPLATFORM",
+    "group": "g12"
+   },
+   {
+    "id": "n46",
+    "label": "OBI_COMP",
+    "group": "g12"
+   },
+   {
+    "id": "n47",
+    "label": "MDS",
+    "group": "g12"
+   },
+   {
+    "id": "n48",
+    "label": "OBICOMP_IO",
+    "group": "g12"
+   },
+   {
+    "id": "n49",
+    "label": "ODI_REPO",
+    "group": "g12"
+   },
+   {
+    "id": "n50",
+    "label": "Staging Tables",
+    "group": "g12"
+   },
+   {
+    "id": "n51",
+    "label": "ORACLE BUSINESS ANALYTICS WAREHOUSE",
+    "group": "g12"
+   },
+   {
+    "id": "n52",
+    "label": "Server-A",
+    "group": "g2"
+   },
+   {
+    "id": "n53",
+    "label": "Server-B",
+    "group": "g2"
+   },
+   {
+    "id": "n54",
+    "label": "Server-C",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g4",
+    "target": "g6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g5",
+    "target": "g9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g10",
+    "target": "g6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g6",
+    "target": "g7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g7",
+    "target": "g11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g11",
+    "target": "g12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g8",
+    "target": "g12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g9",
+    "target": "g12",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

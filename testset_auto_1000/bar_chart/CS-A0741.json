@@ -1,0 +1,76 @@
+{
+ "figure_id": "CS-A0741",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0741.png",
+ "source": {
+  "course_id": "13142",
+  "split": "train",
+  "slide": "13142_058",
+  "slide_path": "images/final_images/13142_058.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/13142_058_r0.png",
+  "bbox_0_1000": [
+   138,
+   332,
+   820,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Business Intelligence and analytics",
+   "Mobility solutions",
+   "Virtualization",
+   "Cloud computing",
+   "Business process management",
+   "Risk management and compliance",
+   "Self-service portals",
+   "Collaboration and Social Networking"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     83,
+     74,
+     68,
+     60,
+     60,
+     58,
+     57,
+     55
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     83,
+     68,
+     75,
+     33,
+     64,
+     71,
+     66,
+     54
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

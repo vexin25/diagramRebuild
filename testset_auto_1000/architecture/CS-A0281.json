@@ -1,0 +1,142 @@
+{
+ "figure_id": "CS-A0281",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0281.png",
+ "source": {
+  "course_id": "15511",
+  "split": "train",
+  "slide": "15511_004",
+  "slide_path": "images/final_images/15511_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/15511_004_r0.png",
+  "bbox_0_1000": [
+   140,
+   342,
+   860,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Description, Website, CVS / SVN / Mailing lists URLs",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "FM Retrieval System",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Mailing Lists Dumps",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "CVS/SVN Dumps",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Bug Tracking",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "MLStats",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "CVSAnalYT",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Posters\nNumber of posts",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Committers\nNumber of commits",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Compare and contrast developers activities in SVN and mailing lists",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "Projects",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Projects",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "Projects",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "Projects",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

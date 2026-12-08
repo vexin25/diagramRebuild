@@ -1,0 +1,64 @@
+{
+ "figure_id": "BM-A0413",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0413.png",
+ "source": {
+  "course_id": "15042",
+  "split": "train",
+  "slide": "15042_054",
+  "slide_path": "images/final_images/15042_054.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/15042_054_r0.png",
+  "bbox_0_1000": [
+   182,
+   592,
+   820,
+   998
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1.\nYou think about a meal containing carbohydrates."
+   },
+   {
+    "id": "n2",
+    "label": "2.\nYou begin secreting insulin."
+   },
+   {
+    "id": "n3",
+    "label": "3.\nInsulin tells your body to store fatty acids and keeps you from burning it as energy."
+   },
+   {
+    "id": "n4",
+    "label": "4.\nYou get hungry."
+   },
+   {
+    "id": "n5",
+    "label": "5.\nYou start eating."
+   },
+   {
+    "id": "n6",
+    "label": "6.\nYou secrete more insulin."
+   },
+   {
+    "id": "n7",
+    "label": "7.\nDigested carbohydrates enter your bloodstream"
+   },
+   {
+    "id": "n8",
+    "label": "8.\nYour blood-sugar levels rise."
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

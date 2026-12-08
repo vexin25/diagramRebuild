@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0525",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0525.png",
+ "source": {
+  "course_id": "23327",
+  "split": "train",
+  "slide": "23327_014",
+  "slide_path": "images/final_images/23327_014.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/23327_014_r0.png",
+  "bbox_0_1000": [
+   268,
+   283,
+   700,
+   958
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "TRIGGER\nOR\nFAILURE"
+   },
+   {
+    "id": "n2",
+    "label": "ACTION"
+   },
+   {
+    "id": "n3",
+    "label": "NEW\nEVIDENCE\nOR\nLEARNING"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0553",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0553.png",
+ "source": {
+  "course_id": "3447",
+  "split": "train",
+  "slide": "3447_001",
+  "slide_path": "images/final_images/3447_001.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/3447_001_r1.png",
+  "bbox_0_1000": [
+   545,
+   218,
+   890,
+   688
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Tier 2",
+   "Tier 1"
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "YELLOW - Integrated Self"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "TURQUOISE - Global Order"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "ORANGE - Encompassing Self\nRED - Imaginal Self\nBEIGE - Survival Self\nMemetic Spires"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "GREEN - Egalitarian Order\nBLUE - Absolute Order\nPURPLE - Tribal Order"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

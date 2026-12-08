@@ -1,0 +1,206 @@
+{
+ "figure_id": "BM-A0206",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0206.png",
+ "source": {
+  "course_id": "20382",
+  "split": "train",
+  "slide": "20382_002",
+  "slide_path": "images/final_images/20382_002.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/20382_002_r0.png",
+  "bbox_0_1000": [
+   73,
+   255,
+   950,
+   950
+  ]
+ },
+ "typeir": {
+  "title": "geniSIGHTS enterprise data warehouse architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "geniSIGHTS enterprise data warehouse",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Client data sources",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Reporting engine",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Analytical engine",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SQL",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "NoSQL",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "SQL\nHadoop\nRbase\nMongoDB\nDynamoDB",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Research data",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "CRM data",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Finance data",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "...",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Dept n data",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Other private data",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "R1",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "R2",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "A1",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "A2",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "Aggregator and integrators",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Enhanced with advanced analytics",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n4",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n14",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

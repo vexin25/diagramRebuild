@@ -1,0 +1,62 @@
+{
+ "figure_id": "CS-A0294",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0294.png",
+ "source": {
+  "course_id": "17176",
+  "split": "train",
+  "slide": "17176_007",
+  "slide_path": "images/final_images/17176_007.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/17176_007_r0.png",
+  "bbox_0_1000": [
+   43,
+   228,
+   491,
+   728
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Logical Application Tier",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "Logical Application Tier",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n3",
+    "label": "Application 1",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Independent Colocated Cache",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Application N",
+    "group": "n2"
+   },
+   {
+    "id": "n6",
+    "label": "Independent Colocated Cache",
+    "group": "n2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

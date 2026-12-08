@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0655",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0655.png",
+ "source": {
+  "course_id": "10644",
+  "split": "train",
+  "slide": "10644_015",
+  "slide_path": "images/final_images/10644_015.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/10644_015_r0.png",
+  "bbox_0_1000": [
+   222,
+   192,
+   805,
+   785
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Niche",
+   "high": "Visionaries"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Challengers",
+   "high": "Leaders"
+  },
+  "row_labels": [
+   "Leaders",
+   "Visionaries"
+  ],
+  "col_labels": [
+   "Challengers",
+   "Leaders"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Challengers"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Leaders\nApple\nAndroid\nMicrosoft\nNokia\nTelenor/Globe"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Niche\nVodafone\nOrange\nAT&T\nVerizon\nRIM\nSprint\nChina Mobile\n3\nTelus\nSamsung\nBT\nPalm\nHandango"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Visionaries\nSalesforce\nSun\ngetjar"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

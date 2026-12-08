@@ -1,0 +1,71 @@
+{
+ "figure_id": "BM-A0710",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0710.png",
+ "source": {
+  "course_id": "12305",
+  "split": "train",
+  "slide": "12305_017",
+  "slide_path": "images/final_images/12305_017.jpg",
+  "crop_path": "crops/business_management/bar_chart/12305_017_r0.png",
+  "bbox_0_1000": [
+   108,
+   372,
+   892,
+   650
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Provide a single point of access to all images and information",
+   "Optimise workflow efficiency",
+   "Offer anywhere-anytime access to imaging",
+   "Support and enhance current workflow",
+   "Develop a fully integrated structured reporting capability",
+   "Allow sharing with other organization(s)",
+   "Replace some of the current workflow steps",
+   "Foster greater collaboration among the cardiovascular team",
+   "Allow new practice models",
+   "Help physicians achieve work-life balance",
+   "Enable teleradiology services",
+   "Simplify the accreditation process"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     8.0,
+     7.5,
+     7.0,
+     7.0,
+     7.0,
+     6.0,
+     6.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

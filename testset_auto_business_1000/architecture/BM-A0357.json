@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0357",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0357.png",
+ "source": {
+  "course_id": "12453",
+  "split": "train",
+  "slide": "12453_086",
+  "slide_path": "images/final_images/12453_086.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/12453_086_r0.png",
+  "bbox_0_1000": [
+   188,
+   142,
+   700,
+   458
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Alpha national / regional network",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Other. Alpha national / regional network",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "1",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "2",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "3",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "4",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "1",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "2",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "3",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "4",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "5",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "i",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "i",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

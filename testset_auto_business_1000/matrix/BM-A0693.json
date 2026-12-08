@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0693",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0693.png",
+ "source": {
+  "course_id": "10127",
+  "split": "train",
+  "slide": "10127_037",
+  "slide_path": "images/final_images/10127_037.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/10127_037_r0.png",
+  "bbox_0_1000": [
+   292,
+   252,
+   688,
+   772
+  ]
+ },
+ "typeir": {
+  "title": "ONLINE PERSUASION",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Desire",
+   "low": "Rational",
+   "high": "Irrational"
+  },
+  "y_axis": {
+   "label": "Present",
+   "low": "Irrational",
+   "high": "Rational"
+  },
+  "row_labels": [
+   "Present = Rational",
+   "Present = Irrational"
+  ],
+  "col_labels": [
+   "Desire = Rational",
+   "Desire = Irrational"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Speedy"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Downers"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Uppers"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Coma"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

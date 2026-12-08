@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0112",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0112.png",
+ "source": {
+  "course_id": "18702",
+  "split": "train",
+  "slide": "18702_012",
+  "slide_path": "images/final_images/18702_012.jpg",
+  "crop_path": "crops/business_management/flowchart/18702_012_r0.png",
+  "bbox_0_1000": [
+   38,
+   132,
+   592,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "C-level decision makers are not data knowledgeable",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Most CIOs are not data knowledgeable",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Bad data decisions",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Poor treatment of organizational data assets",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Poor quality data",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Poor organizational outcomes",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n2",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

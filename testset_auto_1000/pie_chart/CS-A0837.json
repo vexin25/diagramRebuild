@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0837",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0837.png",
+ "source": {
+  "course_id": "7702",
+  "split": "train",
+  "slide": "7702_035",
+  "slide_path": "images/final_images/7702_035.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/7702_035_r2.png",
+  "bbox_0_1000": [
+   495,
+   448,
+   815,
+   908
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "",
+  "slices": [
+   {
+    "label": "Function",
+    "value": null
+   },
+   {
+    "label": "States",
+    "value": null
+   },
+   {
+    "label": "Faults",
+    "value": null
+   },
+   {
+    "label": "Security properties",
+    "value": null
+   },
+   {
+    "label": "Protections",
+    "value": null
+   },
+   {
+    "label": "Resource use",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

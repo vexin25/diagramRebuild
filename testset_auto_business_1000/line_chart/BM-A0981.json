@@ -1,0 +1,153 @@
+{
+ "figure_id": "BM-A0981",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0981.png",
+ "source": {
+  "course_id": "6782",
+  "split": "train",
+  "slide": "6782_046",
+  "slide_path": "images/final_images/6782_046.jpg",
+  "crop_path": "crops/business_management/line_chart/6782_046_r0.png",
+  "bbox_0_1000": [
+   628,
+   250,
+   968,
+   500
+  ]
+ },
+ "typeir": {
+  "title": "% Payments share per mobile device type",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "Smartphone",
+    "points": [
+     {
+      "x": "Mar",
+      "y": 11.0
+     },
+     {
+      "x": "Apr",
+      "y": 11.5
+     },
+     {
+      "x": "May",
+      "y": 12.0
+     },
+     {
+      "x": "Jun",
+      "y": 12.5
+     },
+     {
+      "x": "Jul",
+      "y": 13.5
+     },
+     {
+      "x": "Aug",
+      "y": 13.5
+     },
+     {
+      "x": "Sep",
+      "y": 13.5
+     },
+     {
+      "x": "Oct",
+      "y": 15.0
+     },
+     {
+      "x": "Nov",
+      "y": 15.5
+     },
+     {
+      "x": "Dec",
+      "y": 16.0
+     },
+     {
+      "x": "Jan",
+      "y": 16.5
+     },
+     {
+      "x": "Feb",
+      "y": 16.5
+     },
+     {
+      "x": "Mar",
+      "y": 16.0
+     }
+    ]
+   },
+   {
+    "name": "Feature Phone",
+    "points": [
+     {
+      "x": "Mar",
+      "y": 9.5
+     },
+     {
+      "x": "Apr",
+      "y": 9.8
+     },
+     {
+      "x": "May",
+      "y": 10.0
+     },
+     {
+      "x": "Jun",
+      "y": 10.2
+     },
+     {
+      "x": "Jul",
+      "y": 10.5
+     },
+     {
+      "x": "Aug",
+      "y": 10.5
+     },
+     {
+      "x": "Sep",
+      "y": 10.2
+     },
+     {
+      "x": "Oct",
+      "y": 11.0
+     },
+     {
+      "x": "Nov",
+      "y": 11.2
+     },
+     {
+      "x": "Dec",
+      "y": 11.0
+     },
+     {
+      "x": "Jan",
+      "y": 11.2
+     },
+     {
+      "x": "Feb",
+      "y": 11.5
+     },
+     {
+      "x": "Mar",
+      "y": 11.5
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

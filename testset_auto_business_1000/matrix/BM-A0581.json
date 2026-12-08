@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0581",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0581.png",
+ "source": {
+  "course_id": "24713",
+  "split": "train",
+  "slide": "24713_011",
+  "slide_path": "images/final_images/24713_011.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24713_011_r0.png",
+  "bbox_0_1000": [
+   222,
+   292,
+   850,
+   792
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Low Growth Impact",
+   "high": "Very High Growth Impact"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Growth Impact",
+   "high": "High Growth Impact"
+  },
+  "row_labels": [
+   "High Growth Impact",
+   "Low Growth Impact"
+  ],
+  "col_labels": [
+   "",
+   "Very High Growth Impact"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Commercialization of investigation of CAD areas\nGrowth and performance of CAD software manufacturers have greater dependence on larger OEMs"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Increased prevalence and awareness of cancer and coronary artery disease"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "High cost of solution and a highly competitive market which is price driven"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Urgent need for a high number of white papers and publications validating efficiency\nTransition to Electronic Health Records (EHR)\nMedium Growth Impact"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

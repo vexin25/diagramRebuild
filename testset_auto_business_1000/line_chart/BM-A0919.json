@@ -1,0 +1,60 @@
+{
+ "figure_id": "BM-A0919",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0919.png",
+ "source": {
+  "course_id": "1412",
+  "split": "train",
+  "slide": "1412_002",
+  "slide_path": "images/final_images/1412_002.jpg",
+  "crop_path": "crops/business_management/line_chart/1412_002_r0.png",
+  "bbox_0_1000": [
+   162,
+   145,
+   852,
+   735
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "time"
+  },
+  "y_axis": {
+   "label": "Interest",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "User activation",
+    "points": [
+     {
+      "x": "Sign-up",
+      "y": 0.8
+     },
+     {
+      "x": "Peak of interest",
+      "y": 0.9
+     },
+     {
+      "x": "Trough of disinterest",
+      "y": 0.1
+     },
+     {
+      "x": "Rescue",
+      "y": 0.2
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

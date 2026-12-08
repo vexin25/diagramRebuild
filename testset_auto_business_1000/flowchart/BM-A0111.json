@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0111",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0111.png",
+ "source": {
+  "course_id": "9709",
+  "split": "train",
+  "slide": "9709_011",
+  "slide_path": "images/final_images/9709_011.jpg",
+  "crop_path": "crops/business_management/flowchart/9709_011_r0.png",
+  "bbox_0_1000": [
+   48,
+   295,
+   940,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "To indicate ideal behavior of individuals, groups, and organizations and the possible impact they have on the performance",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "To actual behavior of individual, group, and organization and the possible impact they have on the performance",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "To compare the ideal and the actual behavior of individual, group, and organization and explain why there can be a gap between them",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "To prescribe workable strategies that could have bringing the actual behavior of individuals, groups, and organizations as close as possible to the ideal",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

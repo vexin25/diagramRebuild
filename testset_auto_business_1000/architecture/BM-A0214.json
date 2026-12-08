@@ -1,0 +1,134 @@
+{
+ "figure_id": "BM-A0214",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0214.png",
+ "source": {
+  "course_id": "24504",
+  "split": "train",
+  "slide": "24504_046",
+  "slide_path": "images/final_images/24504_046.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/24504_046_r0.png",
+  "bbox_0_1000": [
+   52,
+   242,
+   968,
+   817
+  ]
+ },
+ "typeir": {
+  "title": "Motion Power",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Motion Power",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Logic",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "HMI",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Process Control",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Device Network",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Control Network",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Logic",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "HMI",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Common Development Platform & Configuration Tools",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Common Tagging & Single Database",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Process Control",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Motion",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Power",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

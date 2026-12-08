@@ -1,0 +1,144 @@
+{
+ "figure_id": "BM-A0945",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0945.png",
+ "source": {
+  "course_id": "15290",
+  "split": "train",
+  "slide": "15290_030",
+  "slide_path": "images/final_images/15290_030.jpg",
+  "crop_path": "crops/business_management/line_chart/15290_030_r0.png",
+  "bbox_0_1000": [
+   68,
+   362,
+   905,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "Cumulative Delay",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "days"
+  },
+  "series": [
+   {
+    "name": "Cumulative Delay",
+    "points": [
+     {
+      "x": "15-Apr-09",
+      "y": 0
+     },
+     {
+      "x": "15-May-09",
+      "y": 0
+     },
+     {
+      "x": "15-Jun-09",
+      "y": 10
+     },
+     {
+      "x": "15-Jul-09",
+      "y": 20
+     },
+     {
+      "x": "15-Aug-09",
+      "y": 30
+     },
+     {
+      "x": "15-Sep-09",
+      "y": 40
+     },
+     {
+      "x": "15-Oct-09",
+      "y": 65
+     },
+     {
+      "x": "15-Nov-09",
+      "y": 90
+     },
+     {
+      "x": "15-Dec-09",
+      "y": 135
+     },
+     {
+      "x": "15-Jan-10",
+      "y": 140
+     },
+     {
+      "x": "15-Feb-10",
+      "y": 150
+     },
+     {
+      "x": "15-Mar-10",
+      "y": 150
+     },
+     {
+      "x": "15-Apr-10",
+      "y": 150
+     },
+     {
+      "x": "15-May-10",
+      "y": 150
+     },
+     {
+      "x": "15-Jun-10",
+      "y": 130
+     },
+     {
+      "x": "15-Jul-10",
+      "y": 140
+     },
+     {
+      "x": "15-Aug-10",
+      "y": 180
+     },
+     {
+      "x": "15-Sep-10",
+      "y": 200
+     },
+     {
+      "x": "15-Oct-10",
+      "y": 210
+     },
+     {
+      "x": "15-Nov-10",
+      "y": 220
+     },
+     {
+      "x": "15-Dec-10",
+      "y": 220
+     },
+     {
+      "x": "15-Jan-11",
+      "y": 210
+     },
+     {
+      "x": "15-Feb-11",
+      "y": 220
+     },
+     {
+      "x": "15-Mar-11",
+      "y": 260
+     },
+     {
+      "x": "15-Apr-11",
+      "y": 300
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

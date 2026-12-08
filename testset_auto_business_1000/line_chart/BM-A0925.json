@@ -1,0 +1,136 @@
+{
+ "figure_id": "BM-A0925",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0925.png",
+ "source": {
+  "course_id": "20347",
+  "split": "train",
+  "slide": "20347_003",
+  "slide_path": "images/final_images/20347_003.jpg",
+  "crop_path": "crops/business_management/line_chart/20347_003_r0.png",
+  "bbox_0_1000": [
+   208,
+   178,
+   820,
+   642
+  ]
+ },
+ "typeir": {
+  "title": "U.S. Demand Growth, 1930-2040",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "time"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "Demand Growth",
+    "points": [
+     {
+      "x": "1930",
+      "y": 11.5
+     },
+     {
+      "x": "1935",
+      "y": 10.0
+     },
+     {
+      "x": "1940",
+      "y": 8.5
+     },
+     {
+      "x": "1945",
+      "y": 7.0
+     },
+     {
+      "x": "1950",
+      "y": 6.0
+     },
+     {
+      "x": "1955",
+      "y": 5.0
+     },
+     {
+      "x": "1960",
+      "y": 4.5
+     },
+     {
+      "x": "1965",
+      "y": 4.0
+     },
+     {
+      "x": "1970",
+      "y": 3.5
+     },
+     {
+      "x": "1975",
+      "y": 3.0
+     },
+     {
+      "x": "1980",
+      "y": 2.5
+     },
+     {
+      "x": "1985",
+      "y": 2.0
+     },
+     {
+      "x": "1990",
+      "y": 1.5
+     },
+     {
+      "x": "1995",
+      "y": 1.0
+     },
+     {
+      "x": "2000",
+      "y": 0.5
+     },
+     {
+      "x": "2005",
+      "y": 0.0
+     },
+     {
+      "x": "2010",
+      "y": -0.5
+     },
+     {
+      "x": "2015",
+      "y": 0.0
+     },
+     {
+      "x": "2020",
+      "y": 0.5
+     },
+     {
+      "x": "2025",
+      "y": 1.0
+     },
+     {
+      "x": "2030",
+      "y": 1.5
+     },
+     {
+      "x": "2035",
+      "y": 2.0
+     },
+     {
+      "x": "2040",
+      "y": 2.5
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

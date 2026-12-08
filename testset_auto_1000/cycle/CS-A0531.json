@@ -1,0 +1,59 @@
+{
+ "figure_id": "CS-A0531",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0531.png",
+ "source": {
+  "course_id": "23406",
+  "split": "train",
+  "slide": "23406_010",
+  "slide_path": "images/final_images/23406_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/23406_010_r0.png",
+  "bbox_0_1000": [
+   95,
+   265,
+   905,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Idea"
+   },
+   {
+    "id": "n2",
+    "label": "Failing test"
+   },
+   {
+    "id": "n3",
+    "label": "Succeeding test"
+   },
+   {
+    "id": "n4",
+    "label": "Good design"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Test"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "Refactor"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

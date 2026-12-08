@@ -1,0 +1,79 @@
+{
+ "figure_id": "BM-A0427",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0427.png",
+ "source": {
+  "course_id": "1564",
+  "split": "train",
+  "slide": "1564_006",
+  "slide_path": "images/final_images/1564_006.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/1564_006_r0.png",
+  "bbox_0_1000": [
+   228,
+   333,
+   700,
+   648
+  ]
+ },
+ "typeir": {
+  "title": "Work 2.0: Using Communities",
+  "center_label": "Working Mode\nGenerate Content/Results\nBenefits:\n- Transparent information\n- Increase of efficiency and speed\n- Improved Knowledge Management\n- Same information level of team members\n- Retrievability of information\n- Team involvement & engagement\n- Collaboration across organizational,\ncountry and time borders\n- Visibility of experts\n- Crowd intelligence\n- Fast on boarding of new team members",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1\nIdea (Use Case)"
+   },
+   {
+    "id": "n2",
+    "label": "2\nConception"
+   },
+   {
+    "id": "n3",
+    "label": "3\nCreation"
+   },
+   {
+    "id": "n4",
+    "label": "4\nRamp-Up"
+   },
+   {
+    "id": "n5",
+    "label": "5\nGo Live"
+   },
+   {
+    "id": "n6",
+    "label": "6\nWorking Mode"
+   },
+   {
+    "id": "n7",
+    "label": "7\nCheck & Improve"
+   },
+   {
+    "id": "n8",
+    "label": "8\nRebuilding"
+   },
+   {
+    "id": "n9",
+    "label": "9\nClosing"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n8",
+    "target": "n6",
+    "label": ""
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

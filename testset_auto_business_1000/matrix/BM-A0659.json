@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0659",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0659.png",
+ "source": {
+  "course_id": "7299",
+  "split": "train",
+  "slide": "7299_009",
+  "slide_path": "images/final_images/7299_009.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7299_009_r0.png",
+  "bbox_0_1000": [
+   208,
+   308,
+   845,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Awareness level Intention"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Biology/ Behavior"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Cultural memes"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Structures/ systems"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

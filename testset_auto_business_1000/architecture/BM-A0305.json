@@ -1,0 +1,117 @@
+{
+ "figure_id": "BM-A0305",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0305.png",
+ "source": {
+  "course_id": "3496",
+  "split": "train",
+  "slide": "3496_003",
+  "slide_path": "images/final_images/3496_003.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/3496_003_r0.png",
+  "bbox_0_1000": [
+   45,
+   150,
+   960,
+   880
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Regulated Space (Country where consumed)",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Regulated Space (Country where hosted)",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Software as a service",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Platform as a service",
+    "parent": "g2"
+   },
+   {
+    "id": "g5",
+    "label": "Infrastructure as a service",
+    "parent": "g2"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "End user A",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "End user B",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "End user C",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Internet",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Web URL for Single entry point",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Virtual (or physical) Server and application",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Virtual (or physical) Server and application",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "Primary",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "Disaster Recovery",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

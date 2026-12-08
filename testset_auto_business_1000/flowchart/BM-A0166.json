@@ -1,0 +1,158 @@
+{
+ "figure_id": "BM-A0166",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0166.png",
+ "source": {
+  "course_id": "16347",
+  "split": "train",
+  "slide": "16347_091",
+  "slide_path": "images/final_images/16347_091.jpg",
+  "crop_path": "crops/business_management/flowchart/16347_091_r0.png",
+  "bbox_0_1000": [
+   88,
+   181,
+   950,
+   792
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "ISV",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Vendor",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Partner",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Distributor",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Dealer",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "End Customer",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Facility Management",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Outsourcing",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Managed Hosting",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Hosted Services",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "System Integration",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0774",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0774.png",
+ "source": {
+  "course_id": "6110",
+  "split": "train",
+  "slide": "6110_002",
+  "slide_path": "images/final_images/6110_002.jpg",
+  "crop_path": "crops/business_management/bar_chart/6110_002_r0.png",
+  "bbox_0_1000": [
+   58,
+   292,
+   665,
+   680
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec",
+   "Jan",
+   "Feb"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     13416,
+     16345,
+     13467,
+     13649,
+     13398,
+     12532,
+     12394,
+     12047,
+     12464,
+     12045,
+     15646,
+     11202,
+     11758
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

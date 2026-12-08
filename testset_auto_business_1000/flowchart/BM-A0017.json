@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0017",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0017.png",
+ "source": {
+  "course_id": "2215",
+  "split": "train",
+  "slide": "2215_019",
+  "slide_path": "images/final_images/2215_019.jpg",
+  "crop_path": "crops/business_management/flowchart/2215_019_r0.png",
+  "bbox_0_1000": [
+   62,
+   265,
+   942,
+   720
+  ]
+ },
+ "typeir": {
+  "title": "Inbound Framework",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Strangers",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "Visitors",
+    "shape": "connector"
+   },
+   {
+    "id": "n3",
+    "label": "Leads",
+    "shape": "connector"
+   },
+   {
+    "id": "n4",
+    "label": "Customers",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "Promoters",
+    "shape": "connector"
+   },
+   {
+    "id": "n6",
+    "label": "Attract",
+    "shape": "connector"
+   },
+   {
+    "id": "n7",
+    "label": "Convert",
+    "shape": "connector"
+   },
+   {
+    "id": "n8",
+    "label": "Close",
+    "shape": "connector"
+   },
+   {
+    "id": "n9",
+    "label": "Delight",
+    "shape": "connector"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

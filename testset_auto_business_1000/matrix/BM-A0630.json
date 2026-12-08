@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0630",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0630.png",
+ "source": {
+  "course_id": "5355",
+  "split": "train",
+  "slide": "5355_025",
+  "slide_path": "images/final_images/5355_025.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/5355_025_r0.png",
+  "bbox_0_1000": [
+   208,
+   231,
+   806,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Low Price",
+   "high": "High Price"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Quality",
+   "high": "High Quality"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Mars\nKitKat\nm&m's"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "GREEN & BLACK'S\nLindt\nFERRERO ROCHER"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Cadbury DAIRY MILK"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

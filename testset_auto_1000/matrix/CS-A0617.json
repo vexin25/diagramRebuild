@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0617",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0617.png",
+ "source": {
+  "course_id": "15070",
+  "split": "train",
+  "slide": "15070_003",
+  "slide_path": "images/final_images/15070_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/15070_003_r0.png",
+  "bbox_0_1000": [
+   200,
+   362,
+   802,
+   818
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Technology facing",
+   "low": "AUTOMATED",
+   "high": "MANUAL"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Technology facing",
+   "high": "Business facing"
+  },
+  "row_labels": [
+   "Business facing",
+   "Technology facing"
+  ],
+  "col_labels": [
+   "AUTOMATED",
+   "MANUAL"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "AUTOMATED\nFunctional acceptance tests"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "MANUAL\nShowcases\nUsability testing\nExploratory testing"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Unit tests\nIntegration tests\nSystem tests\nAUTOMATED"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Non-functional acceptance tests\n(performance, scaling, ...)\nMANUAL / AUTOMATED"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

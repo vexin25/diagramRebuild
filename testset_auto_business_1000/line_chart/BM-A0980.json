@@ -1,0 +1,164 @@
+{
+ "figure_id": "BM-A0980",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0980.png",
+ "source": {
+  "course_id": "8162",
+  "split": "train",
+  "slide": "8162_011",
+  "slide_path": "images/final_images/8162_011.jpg",
+  "crop_path": "crops/business_management/line_chart/8162_011_r0.png",
+  "bbox_0_1000": [
+   187,
+   222,
+   700,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Cash-on-Cash Return",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "5",
+    "points": [
+     {
+      "x": "0x",
+      "y": 100
+     },
+     {
+      "x": "1x",
+      "y": 50
+     },
+     {
+      "x": "2x",
+      "y": 30
+     },
+     {
+      "x": "3x",
+      "y": 15
+     },
+     {
+      "x": "4x",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "10",
+    "points": [
+     {
+      "x": "0x",
+      "y": 100
+     },
+     {
+      "x": "1x",
+      "y": 65
+     },
+     {
+      "x": "2x",
+      "y": 45
+     },
+     {
+      "x": "3x",
+      "y": 25
+     },
+     {
+      "x": "4x",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "25",
+    "points": [
+     {
+      "x": "0x",
+      "y": 100
+     },
+     {
+      "x": "1x",
+      "y": 75
+     },
+     {
+      "x": "2x",
+      "y": 60
+     },
+     {
+      "x": "3x",
+      "y": 35
+     },
+     {
+      "x": "4x",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "50",
+    "points": [
+     {
+      "x": "0x",
+      "y": 100
+     },
+     {
+      "x": "1x",
+      "y": 85
+     },
+     {
+      "x": "2x",
+      "y": 75
+     },
+     {
+      "x": "3x",
+      "y": 50
+     },
+     {
+      "x": "4x",
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "100",
+    "points": [
+     {
+      "x": "0x",
+      "y": 100
+     },
+     {
+      "x": "1x",
+      "y": 95
+     },
+     {
+      "x": "2x",
+      "y": 85
+     },
+     {
+      "x": "3x",
+      "y": 60
+     },
+     {
+      "x": "4x",
+      "y": 0
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

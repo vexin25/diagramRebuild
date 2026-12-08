@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0684",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0684.png",
+ "source": {
+  "course_id": "4931",
+  "split": "train",
+  "slide": "4931_013",
+  "slide_path": "images/final_images/4931_013.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/4931_013_r0.png",
+  "bbox_0_1000": [
+   172,
+   238,
+   818,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "INDUSTRY & SCENARIO FORESIGHT\nFuture-forward success drivers"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "MARKET & CUSTOMER INSIGHTS\nArticulated & undiscovered needs, trends, pain points"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "CORE COMPETENCIES, ASSETS & STRENGTHS\nKnown and unrecognized capabilities"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "ORGANIZATIONAL READINESS\nCulture, structure, processes"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

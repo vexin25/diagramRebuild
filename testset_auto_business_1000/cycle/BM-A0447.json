@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0447",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0447.png",
+ "source": {
+  "course_id": "1256",
+  "split": "train",
+  "slide": "1256_042",
+  "slide_path": "images/final_images/1256_042.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/1256_042_r0.png",
+  "bbox_0_1000": [
+   288,
+   235,
+   715,
+   806
+  ]
+ },
+ "typeir": {
+  "title": "Talent Development",
+  "center_label": "Talent Development",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Phase 1\nRecruitment"
+   },
+   {
+    "id": "n2",
+    "label": "Phase 2\nOrientation/Onboarding"
+   },
+   {
+    "id": "n3",
+    "label": "Phase 3\nSkill Development"
+   },
+   {
+    "id": "n4",
+    "label": "Phase 4\nPerformance Evaluation"
+   },
+   {
+    "id": "n5",
+    "label": "Phase 5\nSuccession Planning"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

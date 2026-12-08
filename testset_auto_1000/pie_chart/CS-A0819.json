@@ -1,0 +1,58 @@
+{
+ "figure_id": "CS-A0819",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0819.png",
+ "source": {
+  "course_id": "18238",
+  "split": "train",
+  "slide": "18238_076",
+  "slide_path": "images/final_images/18238_076.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/18238_076_r0.png",
+  "bbox_0_1000": [
+   140,
+   212,
+   541,
+   931
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Android",
+    "value": 12
+   },
+   {
+    "label": "Samsung",
+    "value": 12
+   },
+   {
+    "label": "Chrome",
+    "value": 14
+   },
+   {
+    "label": "Safari iOS8",
+    "value": 35
+   },
+   {
+    "label": "",
+    "value": 3
+   },
+   {
+    "label": "",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 76
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

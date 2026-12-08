@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0522",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0522.png",
+ "source": {
+  "course_id": "6673",
+  "split": "train",
+  "slide": "6673_019",
+  "slide_path": "images/final_images/6673_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/6673_019_r0.png",
+  "bbox_0_1000": [
+   48,
+   52,
+   953,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Robot dispatch And 911 EHR Home Monitor Data logger PCP Cloud",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "2\nRobot: Randall needs\nMedical help\nalerts 911"
+   },
+   {
+    "id": "n2",
+    "label": "3\nER - Smart alarms\nutilize cloud data\nand EHR"
+   },
+   {
+    "id": "n3",
+    "label": "4\nSurgery –\nall data available"
+   },
+   {
+    "id": "n4",
+    "label": "6\nSafety\nCertification\ninteroperab"
+   },
+   {
+    "id": "n5",
+    "label": "7\nReal-time\nblue butt"
+   },
+   {
+    "id": "n6",
+    "label": "8\nDevice/Genomic\nPrescription CDS"
+   },
+   {
+    "id": "n7",
+    "label": "9\nDischarge"
+   },
+   {
+    "id": "n8",
+    "label": "5\nPain meds:\nReduce risk of injury\nand false alarms"
+   },
+   {
+    "id": "n9",
+    "label": "1\nFall Detected at home\nRandall doesn't get up"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

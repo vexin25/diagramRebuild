@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0122",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0122.png",
+ "source": {
+  "course_id": "17273",
+  "split": "train",
+  "slide": "17273_020",
+  "slide_path": "images/final_images/17273_020.jpg",
+  "crop_path": "crops/business_management/flowchart/17273_020_r0.png",
+  "bbox_0_1000": [
+   42,
+   22,
+   248,
+   278
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Establish Context",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Identify",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Analyze",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Evaluate",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Treat",
+    "shape": "start_end"
+   },
+   {
+    "id": "n6",
+    "label": "Assess Risk",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Monitor & Review",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

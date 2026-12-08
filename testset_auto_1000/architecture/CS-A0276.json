@@ -1,0 +1,323 @@
+{
+ "figure_id": "CS-A0276",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0276.png",
+ "source": {
+  "course_id": "25251",
+  "split": "val",
+  "slide": "25251_017",
+  "slide_path": "images/final_images/25251_017.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/25251_017_r0.png",
+  "bbox_0_1000": [
+   0,
+   148,
+   1000,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "How to get familiar with all SW-GUIs?",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "VLAN1",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "VLAN2",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "VLAN3",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "VLAN1",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "VLAN2",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "VLAN3",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "VLAN1",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "VLAN2",
+    "parent": ""
+   },
+   {
+    "id": "g9",
+    "label": "VLAN3",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Internet",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Router",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "RADIUS Server",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Gateway",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Database",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "GUI",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "SW-GUI1",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Switch1",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "SW-GUI2",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Switch2",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "SW-GUI3",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Switch3",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "AP1",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "AP2",
+    "group": "g1"
+   },
+   {
+    "id": "n15",
+    "label": "AP3",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "AP4",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "AP5",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "AP6",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "AP7",
+    "group": "g5"
+   },
+   {
+    "id": "n20",
+    "label": "AP8",
+    "group": "g6"
+   },
+   {
+    "id": "n21",
+    "label": "AP9",
+    "group": "g6"
+   },
+   {
+    "id": "n22",
+    "label": "AP10",
+    "group": "g7"
+   },
+   {
+    "id": "n23",
+    "label": "AP11",
+    "group": "g8"
+   },
+   {
+    "id": "n24",
+    "label": "AP12",
+    "group": "g9"
+   },
+   {
+    "id": "n25",
+    "label": "AP13",
+    "group": "g9"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "g3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "g4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "g6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "g7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "g8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "g9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

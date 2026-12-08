@@ -1,0 +1,502 @@
+{
+ "figure_id": "BM-A0245",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0245.png",
+ "source": {
+  "course_id": "4387",
+  "split": "train",
+  "slide": "4387_042",
+  "slide_path": "images/final_images/4387_042.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4387_042_r0.png",
+  "bbox_0_1000": [
+   75,
+   252,
+   915,
+   882
+  ]
+ },
+ "typeir": {
+  "title": "BI 2.0 Platform",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Real Time",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Predictive Scale",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Logical DW",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Data Sources",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Data Extraction and Norm",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Data Distribution",
+    "parent": ""
+   },
+   {
+    "id": "g7",
+    "label": "Data Aggregation",
+    "parent": ""
+   },
+   {
+    "id": "g8",
+    "label": "Data Analysis",
+    "parent": ""
+   },
+   {
+    "id": "g9",
+    "label": "Data Consumption",
+    "parent": ""
+   },
+   {
+    "id": "g10",
+    "label": "Metadata",
+    "parent": ""
+   },
+   {
+    "id": "g11",
+    "label": "Infrastructure and Security",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SubCenter",
+    "group": "g4"
+   },
+   {
+    "id": "n2",
+    "label": "Siebel",
+    "group": "g4"
+   },
+   {
+    "id": "n3",
+    "label": "Oxygen",
+    "group": "g4"
+   },
+   {
+    "id": "n4",
+    "label": "Portal",
+    "group": "g4"
+   },
+   {
+    "id": "n5",
+    "label": "PLM360",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "Aprimo",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "86 Other Systems",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "SAP",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Real-Time QoS (TIBCO EB, Custom)",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Common Data Model (TIBCO, Custom)",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Real-Time Delivery (Kafka/Cassandra)",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "Pub-Sub Messaging (Kafka) [Millisecond]",
+    "group": "g1"
+   },
+   {
+    "id": "n13",
+    "label": "Message Processing and Analysis (Storm)",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "Monitoring and Discovery (Splunk)",
+    "group": "g1"
+   },
+   {
+    "id": "n15",
+    "label": "Real Time Interfaces (Camel/REST)",
+    "group": "g1"
+   },
+   {
+    "id": "n16",
+    "label": "Persistence/XDR (Cassandra)",
+    "group": "g1"
+   },
+   {
+    "id": "n17",
+    "label": "Batch QoS (Enterprise Snoop)",
+    "group": "g5"
+   },
+   {
+    "id": "n18",
+    "label": "Common Data Model (Hive)",
+    "group": "g5"
+   },
+   {
+    "id": "n19",
+    "label": "Analytics/DW (Hadoop/Redshift)",
+    "group": "g2"
+   },
+   {
+    "id": "n20",
+    "label": "Derivation (Hive)",
+    "group": "g2"
+   },
+   {
+    "id": "n21",
+    "label": "Aggregation, Deduplication (Map/Reduce)",
+    "group": "g2"
+   },
+   {
+    "id": "n22",
+    "label": "Machine Learning (Mahout)",
+    "group": "g2"
+   },
+   {
+    "id": "n23",
+    "label": "Discovery, Extraction (Hive/Mapr)",
+    "group": "g2"
+   },
+   {
+    "id": "n24",
+    "label": "Distributed Analytics (MapReduce, Pig.)",
+    "group": "g2"
+   },
+   {
+    "id": "n25",
+    "label": "Decision Support (Hadoop App)",
+    "group": "g3"
+   },
+   {
+    "id": "n26",
+    "label": "Native Hadoop Tools (Tableau, ...)",
+    "group": "g3"
+   },
+   {
+    "id": "n27",
+    "label": "Analytics/DW Interfaces (Mapr, REST)",
+    "group": "g3"
+   },
+   {
+    "id": "n28",
+    "label": "Dashboards, Reporting (QlikView)",
+    "group": "g3"
+   },
+   {
+    "id": "n29",
+    "label": "883 Other Tools",
+    "group": "g3"
+   },
+   {
+    "id": "n30",
+    "label": "Reporting (Lumira/ Crystal Reports)",
+    "group": "g3"
+   },
+   {
+    "id": "n31",
+    "label": "Batch QoS (SAP Application Server)",
+    "group": "g6"
+   },
+   {
+    "id": "n32",
+    "label": "Common Data Model (TDB)",
+    "group": "g6"
+   },
+   {
+    "id": "n33",
+    "label": "Finance DW (SAP)",
+    "group": "g6"
+   },
+   {
+    "id": "n34",
+    "label": "Financial Dimensions (SQL)",
+    "group": "g7"
+   },
+   {
+    "id": "n35",
+    "label": "Financial OLAP (SQL)",
+    "group": "g8"
+   },
+   {
+    "id": "n36",
+    "label": "Data Lake (S3)",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n31",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "n22",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n22",
+    "target": "n23",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n24",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n25",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n26",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n27",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n28",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n29",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n30",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n31",
+    "target": "n32",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n32",
+    "target": "n33",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n33",
+    "target": "n34",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n34",
+    "target": "n35",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n36",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n36",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "n36",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n22",
+    "target": "n36",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n23",
+    "target": "n36",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n24",
+    "target": "n36",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

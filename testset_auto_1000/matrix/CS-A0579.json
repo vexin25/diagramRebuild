@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0579",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0579.png",
+ "source": {
+  "course_id": "6923",
+  "split": "train",
+  "slide": "6923_001",
+  "slide_path": "images/final_images/6923_001.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/6923_001_r0.png",
+  "bbox_0_1000": [
+   188,
+   207,
+   720,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Dedicated",
+   "high": "Shared"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "IT-Controlled",
+   "high": "Self-Service"
+  },
+  "row_labels": [
+   "Self-Service",
+   "IT-Controlled"
+  ],
+  "col_labels": [
+   "Dedicated",
+   "Shared"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "\"Rogue\" IT"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Cloud Computing"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Managed Infrastructure"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Virtual Infrastructure"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

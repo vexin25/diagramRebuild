@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0437",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0437.png",
+ "source": {
+  "course_id": "11181",
+  "split": "train",
+  "slide": "11181_002",
+  "slide_path": "images/final_images/11181_002.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11181_002_r1.png",
+  "bbox_0_1000": [
+   408,
+   508,
+   608,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Continuous Performance Optimization",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "HUB"
+   },
+   {
+    "id": "n2",
+    "label": "CREATE & CURATE"
+   },
+   {
+    "id": "n3",
+    "label": "DISTRIBUTE"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

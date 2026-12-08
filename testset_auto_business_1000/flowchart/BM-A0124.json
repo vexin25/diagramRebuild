@@ -1,0 +1,63 @@
+{
+ "figure_id": "BM-A0124",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0124.png",
+ "source": {
+  "course_id": "13224",
+  "split": "train",
+  "slide": "13224_008",
+  "slide_path": "images/final_images/13224_008.jpg",
+  "crop_path": "crops/business_management/flowchart/13224_008_r0.png",
+  "bbox_0_1000": [
+   48,
+   180,
+   950,
+   700
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Estimation and scheduling of tasks\n\n• Prepare cost and time estimates for implementation: to make a decision about the appropriateness of the change and to set the target (control) indicators of costs, benefits and terms of implementation",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "An example of the implementation in Accenture projects\n\n• Automated methods for express estimation of benefits and costs\n• Automation of process in which business users evaluate the business benefits and the IT system developers evaluate the costs",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Prioritisation of RFC and Projects\n\n• Allocation of IT professionals on the implementation of the tasks that bring the maximum business benefits per unit of cost",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "• End-to-end automated prioritization of all incoming requests for IT development – either projects or individual RFC, with the possibility for a business owner to justify manual adjustment the priority of requests\n• Automatic preparation of a list of tasks, candidates for inclusion in the next release, iteration, or sprint",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "figure_id": "CS-A0290",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0290.png",
+ "source": {
+  "course_id": "1038",
+  "split": "train",
+  "slide": "1038_001",
+  "slide_path": "images/final_images/1038_001.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/1038_001_r0.png",
+  "bbox_0_1000": [
+   1,
+   152,
+   1000,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "SA Application Manager",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Automation Control for z/OS",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "z Systems (Monoplex)",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "SA for Multiplatforms",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "System p/x/z (HA Cluster)",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "SA for Multiplatforms",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "SA z/OS",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "z Systems (Parallel Sysplex)",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "agentless adapter",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

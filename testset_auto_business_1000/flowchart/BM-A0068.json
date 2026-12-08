@@ -1,0 +1,128 @@
+{
+ "figure_id": "BM-A0068",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0068.png",
+ "source": {
+  "course_id": "2279",
+  "split": "train",
+  "slide": "2279_006",
+  "slide_path": "images/final_images/2279_006.jpg",
+  "crop_path": "crops/business_management/flowchart/2279_006_r0.png",
+  "bbox_0_1000": [
+   288,
+   202,
+   868,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Business Environment Trends and Critical Themes",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Supplier Industry Intelligence",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Industry Intelligence",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Customer Industry Intelligence",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Supplier Intelligence",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Competitor Intelligence",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Customer Intelligence",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Interest Groups and Other Market Players",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

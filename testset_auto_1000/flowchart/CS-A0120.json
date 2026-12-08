@@ -1,0 +1,123 @@
+{
+ "figure_id": "CS-A0120",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0120.png",
+ "source": {
+  "course_id": "19296",
+  "split": "train",
+  "slide": "19296_016",
+  "slide_path": "images/final_images/19296_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/19296_016_r0.png",
+  "bbox_0_1000": [
+   198,
+   207,
+   872,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "raw data",
+    "shape": "connector"
+   },
+   {
+    "id": "n2",
+    "label": "selection",
+    "shape": "connector"
+   },
+   {
+    "id": "n3",
+    "label": "cleaning",
+    "shape": "connector"
+   },
+   {
+    "id": "n4",
+    "label": "transformation",
+    "shape": "connector"
+   },
+   {
+    "id": "n5",
+    "label": "mining",
+    "shape": "connector"
+   },
+   {
+    "id": "n6",
+    "label": "patterns",
+    "shape": "connector"
+   },
+   {
+    "id": "n7",
+    "label": "knowledge",
+    "shape": "connector"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "evaluation"
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "condition": "feedback"
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": "feedback"
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": "feedback"
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "condition": "feedback"
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": "feedback"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

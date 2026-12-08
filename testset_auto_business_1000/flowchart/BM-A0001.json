@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0001",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0001.png",
+ "source": {
+  "course_id": "6713",
+  "split": "train",
+  "slide": "6713_634",
+  "slide_path": "images/final_images/6713_634.jpg",
+  "crop_path": "crops/business_management/flowchart/6713_634_r0.png",
+  "bbox_0_1000": [
+   402,
+   208,
+   600,
+   960
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Plan Communications Management",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Manage Communications",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Control Communications",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

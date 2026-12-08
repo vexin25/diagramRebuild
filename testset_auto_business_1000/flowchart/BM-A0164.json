@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0164",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0164.png",
+ "source": {
+  "course_id": "10009",
+  "split": "train",
+  "slide": "10009_050",
+  "slide_path": "images/final_images/10009_050.jpg",
+  "crop_path": "crops/business_management/flowchart/10009_050_r0.png",
+  "bbox_0_1000": [
+   0,
+   520,
+   232,
+   922
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "initiation",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "planning",
+    "shape": "start_end"
+   },
+   {
+    "id": "n3",
+    "label": "execution",
+    "shape": "start_end"
+   },
+   {
+    "id": "n4",
+    "label": "closure",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

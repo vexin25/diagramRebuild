@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0692",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0692.png",
+ "source": {
+  "course_id": "2278",
+  "split": "train",
+  "slide": "2278_007",
+  "slide_path": "images/final_images/2278_007.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2278_007_r0.png",
+  "bbox_0_1000": [
+   1,
+   171,
+   998,
+   981
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Expensive",
+   "high": "Affordable"
+  },
+  "y_axis": {
+   "label": "Time-to-Market",
+   "low": "Slow",
+   "high": "Fast"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Consultants\nChannel Company\nUBM"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "elio"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Relayware\nzymesolutions\nIndirect Competition"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "LinkedIn\nDirectories & Platforms"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

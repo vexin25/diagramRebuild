@@ -1,0 +1,163 @@
+{
+ "figure_id": "BM-A0938",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0938.png",
+ "source": {
+  "course_id": "3776",
+  "split": "train",
+  "slide": "3776_024",
+  "slide_path": "images/final_images/3776_024.jpg",
+  "crop_path": "crops/business_management/line_chart/3776_024_r0.png",
+  "bbox_0_1000": [
+   125,
+   192,
+   853,
+   815
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "Years from Start",
+   "unit": "",
+   "scale": "numeric"
+  },
+  "y_axis": {
+   "label": "Companies Remaining in List",
+   "unit": "number of companies"
+  },
+  "series": [
+   {
+    "name": "1955",
+    "points": [
+     {
+      "x": "0",
+      "y": 500
+     },
+     {
+      "x": "5",
+      "y": 400
+     },
+     {
+      "x": "10",
+      "y": 350
+     },
+     {
+      "x": "15",
+      "y": 290
+     },
+     {
+      "x": "20",
+      "y": 275
+     },
+     {
+      "x": "25",
+      "y": 275
+     },
+     {
+      "x": "30",
+      "y": 230
+     },
+     {
+      "x": "35",
+      "y": 180
+     },
+     {
+      "x": "38",
+      "y": 160
+     }
+    ]
+   },
+   {
+    "name": "1965",
+    "points": [
+     {
+      "x": "0",
+      "y": 500
+     },
+     {
+      "x": "5",
+      "y": 400
+     },
+     {
+      "x": "10",
+      "y": 375
+     },
+     {
+      "x": "15",
+      "y": 325
+     },
+     {
+      "x": "20",
+      "y": 275
+     },
+     {
+      "x": "25",
+      "y": 225
+     },
+     {
+      "x": "27",
+      "y": 205
+     }
+    ]
+   },
+   {
+    "name": "1975",
+    "points": [
+     {
+      "x": "0",
+      "y": 500
+     },
+     {
+      "x": "5",
+      "y": 400
+     },
+     {
+      "x": "10",
+      "y": 350
+     },
+     {
+      "x": "15",
+      "y": 250
+     },
+     {
+      "x": "16",
+      "y": 245
+     }
+    ]
+   },
+   {
+    "name": "1995",
+    "points": [
+     {
+      "x": "0",
+      "y": 500
+     },
+     {
+      "x": "5",
+      "y": 350
+     },
+     {
+      "x": "10",
+      "y": 275
+     },
+     {
+      "x": "15",
+      "y": 225
+     },
+     {
+      "x": "14",
+      "y": 230
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

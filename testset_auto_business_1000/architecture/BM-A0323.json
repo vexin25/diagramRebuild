@@ -1,0 +1,258 @@
+{
+ "figure_id": "BM-A0323",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0323.png",
+ "source": {
+  "course_id": "1703",
+  "split": "train",
+  "slide": "1703_024",
+  "slide_path": "images/final_images/1703_024.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1703_024_r0.png",
+  "bbox_0_1000": [
+   315,
+   85,
+   952,
+   670
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "env",
+    "label": "ENVIRONMENT",
+    "parent": ""
+   },
+   {
+    "id": "session",
+    "label": "SESSION",
+    "parent": ""
+   },
+   {
+    "id": "schedule",
+    "label": "SCHEDULE",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "env_res",
+    "label": "Resources",
+    "group": "env"
+   },
+   {
+    "id": "env_cal",
+    "label": "Calendars",
+    "group": "env"
+   },
+   {
+    "id": "env_down",
+    "label": "Downtimes",
+    "group": "env"
+   },
+   {
+    "id": "env_cap",
+    "label": "Capacity changes",
+    "group": "env"
+   },
+   {
+    "id": "env_prop",
+    "label": "Properties",
+    "group": "env"
+   },
+   {
+    "id": "env_trans",
+    "label": "Transition table",
+    "group": "env"
+   },
+   {
+    "id": "env_conf",
+    "label": "Configuration of indicators",
+    "group": "env"
+   },
+   {
+    "id": "ses_res",
+    "label": "Resources",
+    "group": "session"
+   },
+   {
+    "id": "ses_cal",
+    "label": "Calendars",
+    "group": "session"
+   },
+   {
+    "id": "ses_down",
+    "label": "Downtimes",
+    "group": "session"
+   },
+   {
+    "id": "ses_cap",
+    "label": "Capacity changes",
+    "group": "session"
+   },
+   {
+    "id": "ses_prop",
+    "label": "Properties",
+    "group": "session"
+   },
+   {
+    "id": "ses_trans",
+    "label": "Transition tables",
+    "group": "session"
+   },
+   {
+    "id": "ses_conf",
+    "label": "Configuration of indicators",
+    "group": "session"
+   },
+   {
+    "id": "ses_prod",
+    "label": "Production orders",
+    "group": "session"
+   },
+   {
+    "id": "sch_res",
+    "label": "Resources",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_cal",
+    "label": "Calendars",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_down",
+    "label": "Downtimes",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_cap",
+    "label": "Capacity changes",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_prop",
+    "label": "Properties",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_trans",
+    "label": "Transition tables",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_conf",
+    "label": "Configuration of indicators",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_ind",
+    "label": "Indicators",
+    "group": "schedule"
+   },
+   {
+    "id": "sch_prod",
+    "label": "Production orders",
+    "group": "schedule"
+   }
+  ],
+  "connections": [
+   {
+    "source": "env_res",
+    "target": "ses_res",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "env_cal",
+    "target": "ses_cal",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "env_down",
+    "target": "ses_down",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "env_cap",
+    "target": "ses_cap",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "env_prop",
+    "target": "ses_prop",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "env_trans",
+    "target": "ses_trans",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "env_conf",
+    "target": "ses_conf",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_res",
+    "target": "sch_res",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_cal",
+    "target": "sch_cal",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_down",
+    "target": "sch_down",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_cap",
+    "target": "sch_cap",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_prop",
+    "target": "sch_prop",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_trans",
+    "target": "sch_trans",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_conf",
+    "target": "sch_conf",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "ses_prod",
+    "target": "sch_prod",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

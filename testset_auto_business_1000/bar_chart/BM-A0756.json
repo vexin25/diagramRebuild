@@ -1,0 +1,57 @@
+{
+ "figure_id": "BM-A0756",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0756.png",
+ "source": {
+  "course_id": "4633",
+  "split": "train",
+  "slide": "4633_008",
+  "slide_path": "images/final_images/4633_008.jpg",
+  "crop_path": "crops/business_management/bar_chart/4633_008_r0.png",
+  "bbox_0_1000": [
+   21,
+   326,
+   382,
+   832
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Mobile websites contain more information",
+   "Mobile websites are simpler to navigate than apps",
+   "Opening the mobile website would be faster than loading an app",
+   "I'd be worried that I would have to log in to the app",
+   "I'd be worried it wouldn't take me to the right page in the app"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     46,
+     31,
+     29,
+     15,
+     2
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

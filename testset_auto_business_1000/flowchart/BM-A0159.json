@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0159",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0159.png",
+ "source": {
+  "course_id": "3022",
+  "split": "train",
+  "slide": "3022_012",
+  "slide_path": "images/final_images/3022_012.jpg",
+  "crop_path": "crops/business_management/flowchart/3022_012_r0.png",
+  "bbox_0_1000": [
+   168,
+   542,
+   810,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Step 1\nVA\n15 minutes",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Step 2\nVA\n3 minutes",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Step 3\nNon-VA\n24 minutes",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "3.4 hours"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "2.2 hours"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

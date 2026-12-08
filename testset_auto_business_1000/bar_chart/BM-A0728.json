@@ -1,0 +1,57 @@
+{
+ "figure_id": "BM-A0728",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0728.png",
+ "source": {
+  "course_id": "13031",
+  "split": "train",
+  "slide": "13031_071",
+  "slide_path": "images/final_images/13031_071.jpg",
+  "crop_path": "crops/business_management/bar_chart/13031_071_r0.png",
+  "bbox_0_1000": [
+   285,
+   533,
+   837,
+   884
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "continue to grow rapidly",
+   "continue to grow",
+   "grow more slow ly",
+   "start to decline",
+   "end, it is over-hyped"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     20,
+     40,
+     0,
+     40,
+     0
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

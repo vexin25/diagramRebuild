@@ -1,0 +1,187 @@
+{
+ "figure_id": "CS-A0364",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0364.png",
+ "source": {
+  "course_id": "24685",
+  "split": "train",
+  "slide": "24685_006",
+  "slide_path": "images/final_images/24685_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24685_006_r0.png",
+  "bbox_0_1000": [
+   398,
+   268,
+   682,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "PICMG 3.x Specifications Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "PICMG 3.x Specifications",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Modular Platform Design Guide",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "Base Interconnect Fabric Interconnect",
+    "parent": "g2"
+   },
+   {
+    "id": "g4",
+    "label": "Drivers",
+    "parent": "g3"
+   },
+   {
+    "id": "g5",
+    "label": "Hardware Abstraction Layer",
+    "parent": "g4"
+   },
+   {
+    "id": "g6",
+    "label": "Protocol Stacks",
+    "parent": "g5"
+   },
+   {
+    "id": "g7",
+    "label": "Operating System",
+    "parent": "g6"
+   },
+   {
+    "id": "g8",
+    "label": "Management & Instrumentation Framework & SDKs",
+    "parent": "g7"
+   },
+   {
+    "id": "g9",
+    "label": "OAMP Applications",
+    "parent": "g8"
+   },
+   {
+    "id": "g10",
+    "label": "Service Applications",
+    "parent": "g9"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Service Applications",
+    "group": "g10"
+   },
+   {
+    "id": "n2",
+    "label": "OAMP Applications",
+    "group": "g9"
+   },
+   {
+    "id": "n3",
+    "label": "Management & Instrumentation Framework & SDKs",
+    "group": "g8"
+   },
+   {
+    "id": "n4",
+    "label": "Operating System",
+    "group": "g7"
+   },
+   {
+    "id": "n5",
+    "label": "Protocol Stacks",
+    "group": "g6"
+   },
+   {
+    "id": "n6",
+    "label": "Hardware Abstraction Layer",
+    "group": "g5"
+   },
+   {
+    "id": "n7",
+    "label": "Drivers",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Base Interconnect Fabric Interconnect",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Modular Platform Design Guide",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "PICMG 3.x Specifications",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

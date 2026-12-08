@@ -1,0 +1,143 @@
+{
+ "figure_id": "BM-A0088",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0088.png",
+ "source": {
+  "course_id": "3910",
+  "split": "train",
+  "slide": "3910_047",
+  "slide_path": "images/final_images/3910_047.jpg",
+  "crop_path": "crops/business_management/flowchart/3910_047_r0.png",
+  "bbox_0_1000": [
+   200,
+   185,
+   855,
+   725
+  ]
+ },
+ "typeir": {
+  "title": "BLOG POST COMMENT",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "NEW BLOG POST FOUND\nIs the post positive?",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "FINAL EVALUATION\nYou can agree with post, or stand for and provide a positive review.\nWill you respond?",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "AGGRESSIVE\nIs the site overly negative or dedicated to ridiculing others?",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "MISGUIDED\nDoes the post have the facts wrong?",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "ACTIONABLE ISSUE\nDoes the post detail an unresolved customer issue?",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "FINAL EVALUATION\nBase response on present circumstances, site influence and stakeholder prominence.\nWill you respond?",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "NO RESPONSE\nLet the post stand.",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "NO RESPONSE\nLet the post stand.",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "MONITOR ONLY\nAvoid flame wars. Monitor the site for relevant information and comments.",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "CORRECT THE FACTS\nComment with factual information in comment field.",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "SUPPORT\nRectify the situation. Respond and act upon a reasonable solution. e.g. Escalate the issue internally.",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "YES"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "NO"
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": "YES"
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "condition": "NO"
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "condition": "YES"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "NO"
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "condition": "YES"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "NO"
+   },
+   {
+    "source": "n5",
+    "target": "n11",
+    "condition": "YES"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "NO"
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": "NO"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

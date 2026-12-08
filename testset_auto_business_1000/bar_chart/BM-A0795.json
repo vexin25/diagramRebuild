@@ -1,0 +1,87 @@
+{
+ "figure_id": "BM-A0795",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0795.png",
+ "source": {
+  "course_id": "11451",
+  "split": "train",
+  "slide": "11451_128",
+  "slide_path": "images/final_images/11451_128.jpg",
+  "crop_path": "crops/business_management/bar_chart/11451_128_r0.png",
+  "bbox_0_1000": [
+   18,
+   258,
+   550,
+   950
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014"
+  ],
+  "series": [
+   {
+    "name": "Apple",
+    "values": [
+     2.0,
+     1.6,
+     1.5,
+     1.7,
+     1.1
+    ]
+   },
+   {
+    "name": "Samsung",
+    "values": [
+     1.55,
+     1.6,
+     1.85,
+     2.15,
+     2.2
+    ]
+   },
+   {
+    "name": "Nokia",
+    "values": [
+     1.55,
+     1.45,
+     1.4,
+     1.45,
+     1.85
+    ]
+   },
+   {
+    "name": "Motorola",
+    "values": [
+     1.95,
+     2.3,
+     2.2,
+     2.15,
+     3.05
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "figure_id": "BM-A0173",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0173.png",
+ "source": {
+  "course_id": "20464",
+  "split": "train",
+  "slide": "20464_035",
+  "slide_path": "images/final_images/20464_035.jpg",
+  "crop_path": "crops/business_management/flowchart/20464_035_r0.png",
+  "bbox_0_1000": [
+   172,
+   452,
+   792,
+   815
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "INPUT\nKR",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Blockbuster\nVideo\nPROCESSOR\nKA",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "OUTPUT\nVP",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "R$",
+    "shape": "decision"
+   },
+   {
+    "id": "n5",
+    "label": "C$",
+    "shape": "decision"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "condition": "Learn (Strategy/Tactics)"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 2
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

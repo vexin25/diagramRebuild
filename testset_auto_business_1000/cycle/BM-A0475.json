@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0475",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0475.png",
+ "source": {
+  "course_id": "21699",
+  "split": "train",
+  "slide": "21699_013",
+  "slide_path": "images/final_images/21699_013.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/21699_013_r0.png",
+  "bbox_0_1000": [
+   248,
+   281,
+   626,
+   921
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "CUSTOMERS"
+   },
+   {
+    "id": "n2",
+    "label": "PURCHASE PRODUCTS"
+   },
+   {
+    "id": "n3",
+    "label": "CREATE PROFITS"
+   },
+   {
+    "id": "n4",
+    "label": "SPEND MILLIONS IN ADVERTISING"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

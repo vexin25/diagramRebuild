@@ -1,0 +1,227 @@
+{
+ "figure_id": "CS-A0239",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0239.png",
+ "source": {
+  "course_id": "25288",
+  "split": "val",
+  "slide": "25288_010",
+  "slide_path": "images/final_images/25288_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/25288_010_r0.png",
+  "bbox_0_1000": [
+   1,
+   275,
+   995,
+   892
+  ]
+ },
+ "typeir": {
+  "title": "Data in Motion and Data at Rest Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "DATASTREAM",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Data at Rest",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Weather",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Stock Feed",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Linux",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "NonStop",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Real-time Analytics",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "FAST ODS",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Ingest",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Decide",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Passthru",
+    "group": "g1"
+   },
+   {
+    "id": "n10",
+    "label": "Data in Motion",
+    "group": "g1"
+   },
+   {
+    "id": "n11",
+    "label": "Autonomy IDOL",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Vertica",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Hadoop",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "DATA LAKE",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "NoSQL",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "EDW",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "CRM",
+    "group": "g2"
+   },
+   {
+    "id": "n18",
+    "label": "ERP",
+    "group": "g2"
+   },
+   {
+    "id": "n19",
+    "label": "MES",
+    "group": "g2"
+   },
+   {
+    "id": "n20",
+    "label": "ETL",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "label": "SQ",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n14",
+    "label": "SQ",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

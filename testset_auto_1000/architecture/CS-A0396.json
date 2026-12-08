@@ -1,0 +1,243 @@
+{
+ "figure_id": "CS-A0396",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0396.png",
+ "source": {
+  "course_id": "13092",
+  "split": "train",
+  "slide": "13092_026",
+  "slide_path": "images/final_images/13092_026.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13092_026_r0.png",
+  "bbox_0_1000": [
+   150,
+   60,
+   850,
+   856
+  ]
+ },
+ "typeir": {
+  "title": "Presentation, Front-end Logic and Control, Proxy Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Presentation",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Front-end Logic and Control",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Proxy",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "GUI element",
+    "parent": "g1"
+   },
+   {
+    "id": "g5",
+    "label": "Panel",
+    "parent": "g4"
+   },
+   {
+    "id": "g6",
+    "label": "Channel",
+    "parent": "g4"
+   },
+   {
+    "id": "g7",
+    "label": "GUI element logic",
+    "parent": "g2"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Limbo",
+    "group": "g5"
+   },
+   {
+    "id": "n2",
+    "label": "Transit",
+    "group": "g5"
+   },
+   {
+    "id": "n3",
+    "label": "People",
+    "group": "g5"
+   },
+   {
+    "id": "n4",
+    "label": "...",
+    "group": "g5"
+   },
+   {
+    "id": "n5",
+    "label": "Home",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "Venue",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Messages",
+    "group": "g6"
+   },
+   {
+    "id": "n8",
+    "label": "Contacts",
+    "group": "g6"
+   },
+   {
+    "id": "n9",
+    "label": "Media",
+    "group": "g6"
+   },
+   {
+    "id": "n10",
+    "label": "...",
+    "group": "g6"
+   },
+   {
+    "id": "n11",
+    "label": "L",
+    "group": "g7"
+   },
+   {
+    "id": "n12",
+    "label": "T",
+    "group": "g7"
+   },
+   {
+    "id": "n13",
+    "label": "P",
+    "group": "g7"
+   },
+   {
+    "id": "n14",
+    "label": ".",
+    "group": "g7"
+   },
+   {
+    "id": "n15",
+    "label": "Home",
+    "group": "g7"
+   },
+   {
+    "id": "n16",
+    "label": "Venue",
+    "group": "g7"
+   },
+   {
+    "id": "n17",
+    "label": "M",
+    "group": "g7"
+   },
+   {
+    "id": "n18",
+    "label": "C",
+    "group": "g7"
+   },
+   {
+    "id": "n19",
+    "label": "M",
+    "group": "g7"
+   },
+   {
+    "id": "n20",
+    "label": ".",
+    "group": "g7"
+   },
+   {
+    "id": "n21",
+    "label": "Cache",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "Back end proxy",
+    "group": "g3"
+   },
+   {
+    "id": "n23",
+    "label": "Event Dispatcher",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

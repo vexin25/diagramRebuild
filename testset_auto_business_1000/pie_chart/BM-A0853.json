@@ -1,0 +1,50 @@
+{
+ "figure_id": "BM-A0853",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0853.png",
+ "source": {
+  "course_id": "10094",
+  "split": "train",
+  "slide": "10094_005",
+  "slide_path": "images/final_images/10094_005.jpg",
+  "crop_path": "crops/business_management/pie_chart/10094_005_r0.png",
+  "bbox_0_1000": [
+   63,
+   270,
+   432,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "donut",
+  "unit": "",
+  "slices": [
+   {
+    "label": "",
+    "value": 2.7
+   },
+   {
+    "label": "",
+    "value": 48.6
+   },
+   {
+    "label": "",
+    "value": 37.8
+   },
+   {
+    "label": "",
+    "value": 10.8
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 99.9
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

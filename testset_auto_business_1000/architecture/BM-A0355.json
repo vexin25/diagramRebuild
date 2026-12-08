@@ -1,0 +1,120 @@
+{
+ "figure_id": "BM-A0355",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0355.png",
+ "source": {
+  "course_id": "6369",
+  "split": "train",
+  "slide": "6369_010",
+  "slide_path": "images/final_images/6369_010.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/6369_010_r0.png",
+  "bbox_0_1000": [
+   108,
+   208,
+   825,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "FT",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "FT",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "FT",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "FT",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Operator",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Dispatcher",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

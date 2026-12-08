@@ -1,0 +1,184 @@
+{
+ "figure_id": "BM-A0560",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0560.png",
+ "source": {
+  "course_id": "18981",
+  "split": "train",
+  "slide": "18981_022",
+  "slide_path": "images/final_images/18981_022.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/18981_022_r0.png",
+  "bbox_0_1000": [
+   70,
+   110,
+   550,
+   890
+  ]
+ },
+ "typeir": {
+  "title": "5x5 Curriculum Design Matrix",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "5 Competencies",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "5 Staff Levels",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Staff / Analyst",
+   "Senior Staff",
+   "Manager",
+   "Senior Manager / Controller",
+   "Principal / Director / CEO / CFO"
+  ],
+  "col_labels": [
+   "Leadership & Stewardship",
+   "Strategic Critical Thinking",
+   "Collaboration & Synthesis",
+   "Technologically Savvy",
+   "Corporate / Finance Specialty"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "●"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "●"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "●"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "●"
+   },
+   {
+    "row": 0,
+    "col": 4,
+    "text": "●"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "●"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "●"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "●"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "●"
+   },
+   {
+    "row": 1,
+    "col": 4,
+    "text": "●"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "●"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "●"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "●"
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "●"
+   },
+   {
+    "row": 2,
+    "col": 4,
+    "text": "●"
+   },
+   {
+    "row": 3,
+    "col": 0,
+    "text": "●"
+   },
+   {
+    "row": 3,
+    "col": 1,
+    "text": "●"
+   },
+   {
+    "row": 3,
+    "col": 2,
+    "text": "●"
+   },
+   {
+    "row": 3,
+    "col": 3,
+    "text": "●"
+   },
+   {
+    "row": 3,
+    "col": 4,
+    "text": "●"
+   },
+   {
+    "row": 4,
+    "col": 0,
+    "text": "●"
+   },
+   {
+    "row": 4,
+    "col": 1,
+    "text": "●"
+   },
+   {
+    "row": 4,
+    "col": 2,
+    "text": "●"
+   },
+   {
+    "row": 4,
+    "col": 3,
+    "text": "●"
+   },
+   {
+    "row": 4,
+    "col": 4,
+    "text": "●"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   5,
+   5
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

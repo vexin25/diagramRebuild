@@ -1,0 +1,110 @@
+{
+ "figure_id": "CS-A0324",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0324.png",
+ "source": {
+  "course_id": "7515",
+  "split": "train",
+  "slide": "7515_015",
+  "slide_path": "images/final_images/7515_015.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7515_015_r0.png",
+  "bbox_0_1000": [
+   342,
+   368,
+   678,
+   552
+  ]
+ },
+ "typeir": {
+  "title": "WEP Encryption Block",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "WEP Encryption Block",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "RC4",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "+1",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "XOR gate",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "N",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "CipherText",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "crc32",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

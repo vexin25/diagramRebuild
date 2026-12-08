@@ -1,0 +1,78 @@
+{
+ "figure_id": "BM-A0099",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0099.png",
+ "source": {
+  "course_id": "24156",
+  "split": "train",
+  "slide": "24156_012",
+  "slide_path": "images/final_images/24156_012.jpg",
+  "crop_path": "crops/business_management/flowchart/24156_012_r0.png",
+  "bbox_0_1000": [
+   83,
+   300,
+   905,
+   800
+  ]
+ },
+ "typeir": {
+  "title": "Checkpoint Analysis",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Total Visits\n59% Continued\n41% Lost",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "http://www.daveramsey.com\n3% Continued\n97% Lost",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "http://www.daveramsey.com/ets/raletestcenter\n3% Continued\n97% Lost",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "http://www.daveramsey.com/ets/stupid_tax/index.cfm",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Total Conversion = 18 (0.1%)",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Total Fall-out = 32,307 (99.9%)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

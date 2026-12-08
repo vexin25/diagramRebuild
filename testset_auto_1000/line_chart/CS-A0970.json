@@ -1,0 +1,90 @@
+{
+ "figure_id": "CS-A0970",
+ "type": "line_chart",
+ "image": "testset_auto_1000/line_chart/CS-A0970.png",
+ "source": {
+  "course_id": "24450",
+  "split": "train",
+  "slide": "24450_006",
+  "slide_path": "images/final_images/24450_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/line_chart/24450_006_r3.png",
+  "bbox_0_1000": [
+   1,
+   396,
+   255,
+   742
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "D",
+   "unit": "In PaP on EQ",
+   "scale": "numeric"
+  },
+  "y_axis": {
+   "label": "Cumulative distribution, P(d > D)",
+   "unit": "In PaP on EQ"
+  },
+  "series": [
+   {
+    "name": "Dec 10, 2009",
+    "points": [
+     {
+      "x": "1",
+      "y": 1
+     },
+     {
+      "x": "10",
+      "y": 0.1
+     },
+     {
+      "x": "100",
+      "y": 0.01
+     }
+    ]
+   },
+   {
+    "name": "Jan 20, 2010",
+    "points": [
+     {
+      "x": "1",
+      "y": 1
+     },
+     {
+      "x": "10",
+      "y": 0.1
+     },
+     {
+      "x": "100",
+      "y": 0.01
+     }
+    ]
+   },
+   {
+    "name": "Oct 1, 2010",
+    "points": [
+     {
+      "x": "1",
+      "y": 1
+     },
+     {
+      "x": "10",
+      "y": 0.1
+     },
+     {
+      "x": "100",
+      "y": 0.01
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "figure_id": "BM-A0842",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0842.png",
+ "source": {
+  "course_id": "6378",
+  "split": "train",
+  "slide": "6378_009",
+  "slide_path": "images/final_images/6378_009.jpg",
+  "crop_path": "crops/business_management/pie_chart/6378_009_r0.png",
+  "bbox_0_1000": [
+   48,
+   200,
+   285,
+   780
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "",
+  "slices": [
+   {
+    "label": "United States",
+    "value": null
+   },
+   {
+    "label": "China",
+    "value": null
+   },
+   {
+    "label": "India",
+    "value": null
+   },
+   {
+    "label": "Germany",
+    "value": null
+   },
+   {
+    "label": "France",
+    "value": null
+   },
+   {
+    "label": "UK",
+    "value": null
+   },
+   {
+    "label": "Japan",
+    "value": null
+   },
+   {
+    "label": "Italy",
+    "value": null
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

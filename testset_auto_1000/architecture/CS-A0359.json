@@ -1,0 +1,222 @@
+{
+ "figure_id": "CS-A0359",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0359.png",
+ "source": {
+  "course_id": "5414",
+  "split": "train",
+  "slide": "5414_013",
+  "slide_path": "images/final_images/5414_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5414_013_r0.png",
+  "bbox_0_1000": [
+   218,
+   248,
+   821,
+   856
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Reactor/Proactor",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Memento",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Singleton",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Streams",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Active Object",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Strategy",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "I/O Strategy Framework",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Asynchronous Completion Token",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Cached Virtual FileSystem",
+    "group": "g3"
+   },
+   {
+    "id": "n4",
+    "label": "Tilde Expander",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "Event Dispatcher",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Concurrency Strategy Framework",
+    "group": "g5"
+   },
+   {
+    "id": "n7",
+    "label": "Protocol Handler",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Protocol Filter",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Service Configurator",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "Protocol Pipeline Framework",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "Strategy",
+    "group": "g1"
+   },
+   {
+    "id": "n12",
+    "label": "Strategy",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Acceptor",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Adapter",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "Service Configurator State",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

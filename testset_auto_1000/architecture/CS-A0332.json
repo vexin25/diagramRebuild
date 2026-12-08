@@ -1,0 +1,124 @@
+{
+ "figure_id": "CS-A0332",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0332.png",
+ "source": {
+  "course_id": "21478",
+  "split": "train",
+  "slide": "21478_009",
+  "slide_path": "images/final_images/21478_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/21478_009_r0.png",
+  "bbox_0_1000": [
+   98,
+   112,
+   708,
+   963
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Java",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "open mini blogger",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "ATOM",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "open mini chatter",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "XMPP",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "open mini browser",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "HTML",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "widget",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "b",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "talk",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "<HTML> <ATOMS>",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0632",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0632.png",
+ "source": {
+  "course_id": "19642",
+  "split": "train",
+  "slide": "19642_023",
+  "slide_path": "images/final_images/19642_023.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/19642_023_r3.png",
+  "bbox_0_1000": [
+   42,
+   372,
+   300,
+   698
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Observations (Contexts) - Solutions (Experiences)",
+   "low": "Observations (Contexts)",
+   "high": "Solutions (Experiences)"
+  },
+  "y_axis": {
+   "label": "Frameworks (Insights) - Imperatives (Ideas)",
+   "low": "Imperatives (Ideas)",
+   "high": "Frameworks (Insights)"
+  },
+  "row_labels": [
+   "Frameworks (Insights)",
+   "Imperatives (Ideas)"
+  ],
+  "col_labels": [
+   "Observations (Contexts)",
+   "Solutions (Experiences)"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Assimilating\nGood at understanding a wide range of information and putting it in concise, logical form"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Converging\nGood at finding practical uses for ideas and theories; solving problems"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Diverging\nGood at seeing concrete situations from multiple viewpoints"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Accommodating\nGood at learning from hands-on experience"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

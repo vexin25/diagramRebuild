@@ -1,0 +1,118 @@
+{
+ "figure_id": "BM-A0135",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0135.png",
+ "source": {
+  "course_id": "22557",
+  "split": "train",
+  "slide": "22557_010",
+  "slide_path": "images/final_images/22557_010.jpg",
+  "crop_path": "crops/business_management/flowchart/22557_010_r0.png",
+  "bbox_0_1000": [
+   392,
+   305,
+   820,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Program Leadership",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Company Leadership",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Project/Program Status Reports",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Dashboard of Projects & Programs",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Actions/Issues, Decisions, Risks, & Assumptions Log (ADRA)",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Integrated Project/Program Schedule",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Meeting Notes",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Discussions",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

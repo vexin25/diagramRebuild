@@ -1,0 +1,44 @@
+{
+ "figure_id": "CS-A0434",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0434.png",
+ "source": {
+  "course_id": "3188",
+  "split": "train",
+  "slide": "3188_043",
+  "slide_path": "images/final_images/3188_043.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/3188_043_r0.png",
+  "bbox_0_1000": [
+   260,
+   80,
+   740,
+   550
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Paper"
+   },
+   {
+    "id": "n2",
+    "label": "Stone"
+   },
+   {
+    "id": "n3",
+    "label": "Scissors"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

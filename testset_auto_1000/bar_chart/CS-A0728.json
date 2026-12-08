@@ -1,0 +1,63 @@
+{
+ "figure_id": "CS-A0728",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0728.png",
+ "source": {
+  "course_id": "12459",
+  "split": "train",
+  "slide": "12459_012",
+  "slide_path": "images/final_images/12459_012.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/12459_012_r0.png",
+  "bbox_0_1000": [
+   68,
+   258,
+   900,
+   808
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "% of developers planning to use each platform (normalised)",
+   "unit": "% of developers planning to use each platform (normalised)"
+  },
+  "categories": [
+   "Android",
+   "Windows Phone",
+   "Chrome OS",
+   "iOS (iPhone)",
+   "MeeGo",
+   "Qt",
+   "BlackBerry",
+   "HP/Palm webOS"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     35,
+     31,
+     28,
+     27,
+     27,
+     25,
+     24,
+     22
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0698",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0698.png",
+ "source": {
+  "course_id": "7124",
+  "split": "train",
+  "slide": "7124_036",
+  "slide_path": "images/final_images/7124_036.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7124_036_r0.png",
+  "bbox_0_1000": [
+   68,
+   333,
+   390,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Trailing Product",
+   "high": "Leading Product"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": "Leading Vendor"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Innovator\nTableau\nJasperSoft"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Champion\nMicrosoft\nIBM"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Emerging Player\nLogiXML\nBirt\nTargit\nPivotLink"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Market Pillar"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

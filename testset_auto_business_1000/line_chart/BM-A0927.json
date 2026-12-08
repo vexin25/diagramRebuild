@@ -1,0 +1,60 @@
+{
+ "figure_id": "BM-A0927",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0927.png",
+ "source": {
+  "course_id": "1430",
+  "split": "train",
+  "slide": "1430_010",
+  "slide_path": "images/final_images/1430_010.jpg",
+  "crop_path": "crops/business_management/line_chart/1430_010_r0.png",
+  "bbox_0_1000": [
+   213,
+   418,
+   878,
+   762
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Number of digital banking clients",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Number of digital banking clients",
+    "points": [
+     {
+      "x": "2007",
+      "y": 10
+     },
+     {
+      "x": "2010",
+      "y": 20
+     },
+     {
+      "x": "2014",
+      "y": 30
+     },
+     {
+      "x": "2020",
+      "y": 80
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

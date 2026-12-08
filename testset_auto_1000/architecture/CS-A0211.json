@@ -1,0 +1,177 @@
+{
+ "figure_id": "CS-A0211",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0211.png",
+ "source": {
+  "course_id": "14173",
+  "split": "train",
+  "slide": "14173_030",
+  "slide_path": "images/final_images/14173_030.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/14173_030_r0.png",
+  "bbox_0_1000": [
+   38,
+   173,
+   945,
+   978
+  ]
+ },
+ "typeir": {
+  "title": "ICMP Echo Attack Diagram",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Network A",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Network B",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Network C",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Attacker",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Broadcast Address",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Broadcast Address",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Broadcast Address",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Computer",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Computer",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Computer",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Workstation",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Workstation",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Workstation",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Laptop",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Computer",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Computer",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Workstation",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Target system",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "ICMP Echo",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "ICMP Echo",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "ICMP Echo",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "ICMP Echo",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g2",
+    "label": "ICMP Echo",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g3",
+    "label": "ICMP Echo",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n15",
+    "label": "Replies from every terminal in the Network",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n15",
+    "label": "Replies from every terminal in the Network",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n15",
+    "label": "Replies from every terminal in the Network",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

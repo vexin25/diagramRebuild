@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0680",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0680.png",
+ "source": {
+  "course_id": "17206",
+  "split": "train",
+  "slide": "17206_027",
+  "slide_path": "images/final_images/17206_027.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/17206_027_r0.png",
+  "bbox_0_1000": [
+   63,
+   281,
+   900,
+   876
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "System quality",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Business value",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "High business value",
+   "Low business value"
+  ],
+  "col_labels": [
+   "Low quality",
+   "High quality"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "High business value\nLow quality\n9\n10"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "High business value\nHigh quality\n6\n7\n8"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Low business value\nLow quality\n1\n2\n3"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Low business value\nHigh quality\n4\n5"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

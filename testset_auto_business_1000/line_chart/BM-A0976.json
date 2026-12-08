@@ -1,0 +1,155 @@
+{
+ "figure_id": "BM-A0976",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0976.png",
+ "source": {
+  "course_id": "5724",
+  "split": "train",
+  "slide": "5724_041",
+  "slide_path": "images/final_images/5724_041.jpg",
+  "crop_path": "crops/business_management/line_chart/5724_041_r0.png",
+  "bbox_0_1000": [
+   218,
+   212,
+   821,
+   912
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "v",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "E",
+   "unit": "eV"
+  },
+  "series": [
+   {
+    "name": "AP",
+    "points": [
+     {
+      "x": "0",
+      "y": 3.1
+     },
+     {
+      "x": "1",
+      "y": 4.8
+     },
+     {
+      "x": "2",
+      "y": 6.3
+     },
+     {
+      "x": "4",
+      "y": 8.4
+     },
+     {
+      "x": "8",
+      "y": 10.8
+     },
+     {
+      "x": "30",
+      "y": 12.1
+     }
+    ]
+   },
+   {
+    "name": "APwR",
+    "points": [
+     {
+      "x": "0",
+      "y": 1.5
+     },
+     {
+      "x": "1",
+      "y": 3.3
+     },
+     {
+      "x": "2",
+      "y": 4.5
+     },
+     {
+      "x": "4",
+      "y": 6.2
+     },
+     {
+      "x": "8",
+      "y": 8.5
+     },
+     {
+      "x": "30",
+      "y": 10.1
+     }
+    ]
+   },
+   {
+    "name": "ALP/AP-roll",
+    "points": [
+     {
+      "x": "0",
+      "y": 1.4
+     },
+     {
+      "x": "1",
+      "y": 2.7
+     },
+     {
+      "x": "2",
+      "y": 3.6
+     },
+     {
+      "x": "4",
+      "y": 5.2
+     },
+     {
+      "x": "8",
+      "y": 6.5
+     },
+     {
+      "x": "30",
+      "y": 7.1
+     }
+    ]
+   },
+   {
+    "name": "AP-roll",
+    "points": [
+     {
+      "x": "0",
+      "y": 1.4
+     },
+     {
+      "x": "1",
+      "y": 2.8
+     },
+     {
+      "x": "2",
+      "y": 3.7
+     },
+     {
+      "x": "4",
+      "y": 5.4
+     },
+     {
+      "x": "8",
+      "y": 7.0
+     },
+     {
+      "x": "30",
+      "y": 7.2
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

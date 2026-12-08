@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0055",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0055.png",
+ "source": {
+  "course_id": "17737",
+  "split": "train",
+  "slide": "17737_015",
+  "slide_path": "images/final_images/17737_015.jpg",
+  "crop_path": "crops/business_management/flowchart/17737_015_r0.png",
+  "bbox_0_1000": [
+   68,
+   255,
+   950,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Offensive diversification\neither by adapting the existing\nproduct to a new market or by\ndevelop opp a new product for\nthe existing market",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Defensive Diversification\nwhen facing the risk of market\ncontraction, or when current\nproduct seems to provide no\nfurther opportunities for\ngrowth",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "In search on a new\nbusiness model\nfrom a \"high-tech custom\nproduct designer\" to \"a owned\ncommercial product provider\"",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "- Review and update of the growth strategy\n- Business plan\n\n- Understanding of end-user markets and trends\n- MRD & PRD of new and existing products\n- Investigation of new markets\n- Market entry strategy and roadmaps\n\n- Introduction to the specific marketing methods\napplicable to high-tech BtoB technologies\n- Competitive intelligence and benchmark\n- Market monitoring methods\n\n- Qualified networks and contacts\n- Pre-commercial prospection\n- Identification of target companies to be acquired",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

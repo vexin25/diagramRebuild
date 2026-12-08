@@ -1,0 +1,205 @@
+{
+ "figure_id": "CS-A0297",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0297.png",
+ "source": {
+  "course_id": "20911",
+  "split": "train",
+  "slide": "20911_046",
+  "slide_path": "images/final_images/20911_046.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/20911_046_r0.png",
+  "bbox_0_1000": [
+   15,
+   10,
+   985,
+   858
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Photo Storage",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Database",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Node Service",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Application Logic",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Page Logic",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "API",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Templates",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Endpoints",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Email",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Flickr.com",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "3rd Party Apps",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Flickr Apps",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Users",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

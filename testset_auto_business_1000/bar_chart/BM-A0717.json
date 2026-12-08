@@ -1,0 +1,71 @@
+{
+ "figure_id": "BM-A0717",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0717.png",
+ "source": {
+  "course_id": "11110",
+  "split": "train",
+  "slide": "11110_004",
+  "slide_path": "images/final_images/11110_004.jpg",
+  "crop_path": "crops/business_management/bar_chart/11110_004_r0.png",
+  "bbox_0_1000": [
+   262,
+   282,
+   900,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "stacked",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "INDIA",
+   "PORTUGAL",
+   "AUSTRALIA",
+   "ITALY",
+   "CHINA",
+   "THE NETHERLANDS",
+   "SWITZERLAND",
+   "FRANCE",
+   "ROMANIA",
+   "HUNGARY",
+   "RUSSIA",
+   "GERMANY"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     85,
+     75,
+     65,
+     60,
+     55,
+     50,
+     48,
+     45,
+     42,
+     40,
+     38,
+     35
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

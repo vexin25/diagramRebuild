@@ -1,0 +1,152 @@
+{
+ "figure_id": "BM-A0309",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0309.png",
+ "source": {
+  "course_id": "9570",
+  "split": "train",
+  "slide": "9570_028",
+  "slide_path": "images/final_images/9570_028.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/9570_028_r0.png",
+  "bbox_0_1000": [
+   298,
+   192,
+   720,
+   878
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Input",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "Output",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Data management and DBMS",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Knowledge-based subsystem",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Model management and MBMS",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "User interface management system (UIMS)",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Natural Language processor",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Action languages",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Display languages",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "PC display",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Printers, plotters",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Users",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

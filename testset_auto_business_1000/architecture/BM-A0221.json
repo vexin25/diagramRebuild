@@ -1,0 +1,167 @@
+{
+ "figure_id": "BM-A0221",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0221.png",
+ "source": {
+  "course_id": "21950",
+  "split": "train",
+  "slide": "21950_012",
+  "slide_path": "images/final_images/21950_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21950_012_r0.png",
+  "bbox_0_1000": [
+   190,
+   210,
+   810,
+   905
+  ]
+ },
+ "typeir": {
+  "title": "Performance Management Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Business Intelligence",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Performance Management",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Specific Solutions",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Data Sources",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Scorecarding",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Dashboard",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Reporting",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Analysis",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Budgeting, Planning & Forecasting",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Strategy Management",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Financial Consolidation",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Profitability Analysis",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Supply Chain",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Operations",
+    "group": "g3"
+   },
+   {
+    "id": "n11",
+    "label": "Finance",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Sales",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "ERP, CRM Legacy system",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "Data Warehouse",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "OLAP Cubes",
+    "group": "g4"
+   },
+   {
+    "id": "n16",
+    "label": "Relational Database",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "Excel, TXT",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "board",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "g4",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

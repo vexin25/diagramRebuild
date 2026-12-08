@@ -1,0 +1,130 @@
+{
+ "figure_id": "BM-A0284",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0284.png",
+ "source": {
+  "course_id": "19816",
+  "split": "train",
+  "slide": "19816_020",
+  "slide_path": "images/final_images/19816_020.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/19816_020_r0.png",
+  "bbox_0_1000": [
+   170,
+   362,
+   910,
+   830
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Back End",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Front End",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Mechanism",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Back End",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "CU BOM / Articulation",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "CU Type",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "CU Ref.",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "CU BOM",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Product Configuration Table",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "Library",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

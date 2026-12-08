@@ -1,0 +1,173 @@
+{
+ "figure_id": "CS-A0010",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0010.png",
+ "source": {
+  "course_id": "22309",
+  "split": "train",
+  "slide": "22309_009",
+  "slide_path": "images/final_images/22309_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/22309_009_r0.png",
+  "bbox_0_1000": [
+   45,
+   208,
+   955,
+   688
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "E233",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "44B2",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "BBA8",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "1B22",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "DB18",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "ODE3",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "44B2",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "5DE2",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "22CB",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "6C7A",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "55D2",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "922A",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "87A4",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "11F6",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "362E",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "C7D5",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "K1"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "K2"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "K3"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "K1"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "K2"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "K3"
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": "K1"
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": "K2"
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": "K3"
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": "K1"
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": "K2"
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": "K3"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

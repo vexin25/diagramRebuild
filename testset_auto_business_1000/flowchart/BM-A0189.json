@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0189",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0189.png",
+ "source": {
+  "course_id": "22566",
+  "split": "train",
+  "slide": "22566_007",
+  "slide_path": "images/final_images/22566_007.jpg",
+  "crop_path": "crops/business_management/flowchart/22566_007_r1.png",
+  "bbox_0_1000": [
+   88,
+   785,
+   840,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "S",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Specify needs\n1",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Develop a solution design\n2",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Model\n3",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Collect\n4",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Process\n5",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Analyse\n6",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Disseminate\n7",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

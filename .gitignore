@@ -6,6 +6,11 @@ images/
 images.tar.gz
 crops/
 
+# Figure images are not uploaded (test-set PNGs can be re-cropped from the slides)
+*.png
+*.jpg
+*.jpeg
+
 # LecSlides datasets and any other oversized data are local-only
 LecSlides-*
 

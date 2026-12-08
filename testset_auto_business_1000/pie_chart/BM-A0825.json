@@ -1,0 +1,46 @@
+{
+ "figure_id": "BM-A0825",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0825.png",
+ "source": {
+  "course_id": "21465",
+  "split": "train",
+  "slide": "21465_004",
+  "slide_path": "images/final_images/21465_004.jpg",
+  "crop_path": "crops/business_management/pie_chart/21465_004_r1.png",
+  "bbox_0_1000": [
+   598,
+   410,
+   822,
+   720
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "",
+    "value": 7.0
+   },
+   {
+    "label": "",
+    "value": null
+   },
+   {
+    "label": "",
+    "value": 89.0
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 96.0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

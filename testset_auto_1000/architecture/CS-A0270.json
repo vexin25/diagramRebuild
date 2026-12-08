@@ -1,0 +1,82 @@
+{
+ "figure_id": "CS-A0270",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0270.png",
+ "source": {
+  "course_id": "16920",
+  "split": "train",
+  "slide": "16920_013",
+  "slide_path": "images/final_images/16920_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/16920_013_r2.png",
+  "bbox_0_1000": [
+   44,
+   622,
+   708,
+   946
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Sawzall",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Dremel",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Evenflow",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Evenflow",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Dremel",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "MySQL Gateway",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Sawzall",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "MapReduce / GFS",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Bigtable",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Chubby",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0591",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0591.png",
+ "source": {
+  "course_id": "17977",
+  "split": "train",
+  "slide": "17977_007",
+  "slide_path": "images/final_images/17977_007.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/17977_007_r0.png",
+  "bbox_0_1000": [
+   588,
+   333,
+   925,
+   725
+  ]
+ },
+ "typeir": {
+  "title": "Classifications of Help Desk Software",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Software Not Used",
+   "high": "Software Not Used"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "End-User Unaware of Issue",
+   "high": "End-User Aware of Issue"
+  },
+  "row_labels": [
+   "End-User Unaware of Issue",
+   "End-User Aware of Issue"
+  ],
+  "col_labels": [
+   "Software Not Used",
+   "Software Not Used"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Undetected Issues \"Latent Problems\""
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Undetected Opportunities \"Business as Usual\""
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Reported Errors \"Tickets\""
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Detected Opportunities \"Pain Points\""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

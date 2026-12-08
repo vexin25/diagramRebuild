@@ -1,0 +1,232 @@
+{
+ "figure_id": "CS-A0409",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0409.png",
+ "source": {
+  "course_id": "18454",
+  "split": "train",
+  "slide": "18454_058",
+  "slide_path": "images/final_images/18454_058.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/18454_058_r1.png",
+  "bbox_0_1000": [
+   158,
+   385,
+   905,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Build windows",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Build windows",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Build windows",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Build windows",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Build windows",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Convolute",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Convolute",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Convolute",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Convolute",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Convolute",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

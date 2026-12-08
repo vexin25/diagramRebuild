@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0568",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0568.png",
+ "source": {
+  "course_id": "432",
+  "split": "test",
+  "slide": "432_010",
+  "slide_path": "images/final_images/432_010.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/432_010_r0.png",
+  "bbox_0_1000": [
+   218,
+   304,
+   803,
+   706
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Killers\nDefined by:\nA focus on winning, rank, and direct peer to peer competition.\nEngaged by:\nLeaderboards, Ranks"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Achievers\nDefined by:\nA focus on attaining status and achieving preset goals quickly and/or completely.\nEngaged by:\nAchievements"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Socialites\nDefined by:\nA focus on socializing and a drive to develop a network of friends and contacts.\nEngaged by:\nNews/feeds, Friends Lists, Chat"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Explorers\nDefined by:\nA focus on exploring and a drive to uncover the unknown.\nEngaged by:\nObscured Achievements"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

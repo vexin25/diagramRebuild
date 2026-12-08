@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0065",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0065.png",
+ "source": {
+  "course_id": "2171",
+  "split": "train",
+  "slide": "2171_054",
+  "slide_path": "images/final_images/2171_054.jpg",
+  "crop_path": "crops/business_management/flowchart/2171_054_r0.png",
+  "bbox_0_1000": [
+   25,
+   245,
+   985,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Leadership",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Person",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Process",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Environment",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Product\n(e.g., theories,\nsolutions to\nproblems, ideas,\nservices,\ninventions,etc.)",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Creative Change\n(e.g., social\nchange, personal\nchange, innovation\netc.)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": "Interaction\nleads to"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "Interaction\nleads to"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "Interaction\nleads to"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "Adoption\nleads to"
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "condition": "CHANGE THAT STICKS"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

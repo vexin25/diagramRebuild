@@ -1,0 +1,72 @@
+{
+ "figure_id": "BM-A0983",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0983.png",
+ "source": {
+  "course_id": "16675",
+  "split": "train",
+  "slide": "16675_064",
+  "slide_path": "images/final_images/16675_064.jpg",
+  "crop_path": "crops/business_management/line_chart/16675_064_r0.png",
+  "bbox_0_1000": [
+   202,
+   133,
+   790,
+   794
+  ]
+ },
+ "typeir": {
+  "title": "Views by Day of Week",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": "views"
+  },
+  "series": [
+   {
+    "name": "Views",
+    "points": [
+     {
+      "x": "Mon",
+      "y": 28
+     },
+     {
+      "x": "Tue",
+      "y": 15
+     },
+     {
+      "x": "Wed",
+      "y": 17
+     },
+     {
+      "x": "Thu",
+      "y": 14
+     },
+     {
+      "x": "Fri",
+      "y": 16
+     },
+     {
+      "x": "Sat",
+      "y": 79
+     },
+     {
+      "x": "Sun",
+      "y": 90
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

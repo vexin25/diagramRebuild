@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0273",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0273.png",
+ "source": {
+  "course_id": "21153",
+  "split": "train",
+  "slide": "21153_016",
+  "slide_path": "images/final_images/21153_016.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/21153_016_r1.png",
+  "bbox_0_1000": [
+   538,
+   488,
+   790,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "To-Be",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Cyber Customer Center System",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "JBoss",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "DB(Oracle, MySQL, Ingres etc)",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Linux (x86)",
+    "group": "n1"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

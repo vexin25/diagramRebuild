@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0614",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0614.png",
+ "source": {
+  "course_id": "9474",
+  "split": "train",
+  "slide": "9474_025",
+  "slide_path": "images/final_images/9474_025.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/9474_025_r0.png",
+  "bbox_0_1000": [
+   257,
+   275,
+   781,
+   630
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Low Frequency",
+   "high": "High Frequency"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Impact",
+   "high": "High Impact"
+  },
+  "row_labels": [
+   "High Impact",
+   "Low Impact"
+  ],
+  "col_labels": [
+   "Low Frequency",
+   "High Frequency"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Low Frequency High Impact"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "PAIN"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Low Frequency Low Impact"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "High Frequency Low Impact"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "figure_id": "CS-A0235",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0235.png",
+ "source": {
+  "course_id": "13075",
+  "split": "train",
+  "slide": "13075_022",
+  "slide_path": "images/final_images/13075_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13075_022_r0.png",
+  "bbox_0_1000": [
+   108,
+   525,
+   920,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "Global Data Space",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Global Data Space",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Distributed Node",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "SQL",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "DDS",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Distributed Node",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "WSDL",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Distributed Node",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "SQL",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Distributed Node",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "JMS",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Distributed Node",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "DDS",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Distributed Node",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "DBMS",
+    "group": "g1"
+   },
+   {
+    "id": "n14",
+    "label": "DBMS",
+    "group": "g1"
+   },
+   {
+    "id": "n15",
+    "label": "DBMS",
+    "group": "g1"
+   },
+   {
+    "id": "n16",
+    "label": "D",
+    "group": "g1"
+   },
+   {
+    "id": "n17",
+    "label": "T",
+    "group": "g1"
+   },
+   {
+    "id": "n18",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n19",
+    "label": "",
+    "group": "g1"
+   },
+   {
+    "id": "n20",
+    "label": "",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

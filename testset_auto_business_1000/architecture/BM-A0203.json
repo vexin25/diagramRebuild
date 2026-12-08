@@ -1,0 +1,118 @@
+{
+ "figure_id": "BM-A0203",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0203.png",
+ "source": {
+  "course_id": "23653",
+  "split": "train",
+  "slide": "23653_067",
+  "slide_path": "images/final_images/23653_067.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/23653_067_r0.png",
+  "bbox_0_1000": [
+   262,
+   285,
+   875,
+   865
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Personal/Individual Economics",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Social Economics",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Product/Platform",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Transaction",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Transaction",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Transaction",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Transaction",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Transaction",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Transaction",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Value Creation Freedom",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Value Creation Freedom",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "figure_id": "CS-A0273",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0273.png",
+ "source": {
+  "course_id": "16656",
+  "split": "train",
+  "slide": "16656_145",
+  "slide_path": "images/final_images/16656_145.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/16656_145_r0.png",
+  "bbox_0_1000": [
+   112,
+   298,
+   888,
+   933
+  ]
+ },
+ "typeir": {
+  "title": "Dashboard Connector Links",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Dashboard Connector Links",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Global Leadership: D.1\nMarketing: S.1\nFinance: S.2\nProducts: S.3\nSupply Chain: S.4",
+    "group": "g2"
+   },
+   {
+    "id": "n2",
+    "label": "Regional Leadership: D.2\nMarketing: S.1\nFinance: S.2\nProducts: S.3\nSupply Chain: S.4",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "Human Resources: D.5\nWorkforce Profile: S.15\nCompensation: S.16\nDemographics: S.17\nRecruiting: S.18",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Product Development: D.4\nProduct Maturity: S.10\nProduct Concepts: S.11\nDevelopment Teams: S.12\nPipeline Metrics: S.13\nCompetitor Pipelines: S.14",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Supply Chain: D.3\nInventories: S.5\nPurchasing: S.6\nManufacturing: S.7\nPrivate Marketplaces: S.8",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Knowledge Capital: D.6\nIP Assets: S.19\nPortfolio Performance: S.20\nInfrastructure: S.21",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Finance: D.7\nRevenue: S.22\nProfitability: S.23\nCapital Investments: S.24\nMajor Shareholders: S.25\nMergers & Acquisitions: S.26\nAuditing: S.27",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "D.2",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "D.5",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "D.4",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "D.3",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "D.6",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "D.7",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

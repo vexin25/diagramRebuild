@@ -1,0 +1,167 @@
+{
+ "figure_id": "BM-A0348",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0348.png",
+ "source": {
+  "course_id": "15741",
+  "split": "train",
+  "slide": "15741_026",
+  "slide_path": "images/final_images/15741_026.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/15741_026_r0.png",
+  "bbox_0_1000": [
+   63,
+   142,
+   920,
+   960
+  ]
+ },
+ "typeir": {
+  "title": "Integration orchestration and security layer",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Integration orchestration and security layer",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Data Center",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "External Data Center A",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "IaaS Vendor B",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "SaaS Solution A",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "External Data Center B",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "IaaS Vendor A",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "SaaS Solution B",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "PaaS Vendor A",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "SaaS Solution C",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "Integrate with service integration",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "g1",
+    "label": "Integrate with service integration",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

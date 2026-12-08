@@ -11,6 +11,7 @@ Procedure (for the paper's dataset section):
                (over_cap=1) and are used only if a class runs out.
 
   .venv/bin/python scripts/make_testset.py sample           # -> index/testset/candidates.csv + testset_review.html
+  .venv/bin/python scripts/make_testset.py sample --domain business   # -> index/testset_business/candidates.csv
   (screen in the browser, Export CSV -> index/testset/screening.csv)
   .venv/bin/python scripts/make_testset.py status           # per-class progress, shortfall
   .venv/bin/python scripts/make_testset.py supplement       # shortfall -> next reserve candidates into the page
@@ -48,9 +49,14 @@ def write_csv(p, rows, cols):
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore"); w.writeheader(); w.writerows(rows)
 
 
-def sample():
-    os.makedirs(TS, exist_ok=True)
-    pop = read_csv(os.path.join(IDX, "target_figures_cs.csv"))
+DOMAIN_TS = {"cs": TS, "business": os.path.join(IDX, "testset_business")}  # candidate list per domain
+
+
+def sample(domain="cs"):
+    """per-domain candidate order; the manual review page is only built for CS"""
+    ts = DOMAIN_TS[domain]
+    os.makedirs(ts, exist_ok=True)
+    pop = read_csv(os.path.join(IDX, f"target_figures_{domain}.csv"))
     rnd = random.Random(SEED)
     out = []
     for t in TYPES:
@@ -68,8 +74,9 @@ def sample():
             out.append(r)
         print(f"{t:13s} quota {QUOTA[t]:4d} screen {min(n_screen, len(ordered)):4d} reserve {max(0, len(ordered) - n_screen):5d}")
     cols = ["target_type", "order", "batch", "over_cap"] + [c for c in pop[0] if c != "target_type"]
-    write_csv(os.path.join(TS, "candidates.csv"), out, cols)
-    build_page()
+    write_csv(os.path.join(ts, "candidates.csv"), out, cols)
+    if domain == "cs":
+        build_page()
 
 
 def build_page():
@@ -241,5 +248,9 @@ def finalize():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["sample", "status", "supplement", "finalize"])
+    ap.add_argument("--domain", choices=list(DOMAIN_TS), default="cs", help="sample only; the manual steps are CS only")
     a = ap.parse_args()
-    {"sample": sample, "status": status, "supplement": supplement, "finalize": finalize}[a.cmd]()
+    if a.cmd == "sample":
+        sample(a.domain)
+    else:
+        {"status": status, "supplement": supplement, "finalize": finalize}[a.cmd]()

@@ -1,0 +1,147 @@
+{
+ "figure_id": "BM-A0220",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0220.png",
+ "source": {
+  "course_id": "7018",
+  "split": "train",
+  "slide": "7018_009",
+  "slide_path": "images/final_images/7018_009.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/7018_009_r0.png",
+  "bbox_0_1000": [
+   1,
+   188,
+   488,
+   988
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "HILL",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": "g1"
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": "g1"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Sportsbook",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Casino",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Payments",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Trading",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Mobile",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "International",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Programme Manager",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Products",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Key Observations",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

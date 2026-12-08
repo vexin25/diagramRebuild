@@ -1,0 +1,60 @@
+{
+ "figure_id": "BM-A0497",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0497.png",
+ "source": {
+  "course_id": "19725",
+  "split": "train",
+  "slide": "19725_016",
+  "slide_path": "images/final_images/19725_016.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/19725_016_r0.png",
+  "bbox_0_1000": [
+   285,
+   148,
+   775,
+   836
+  ]
+ },
+ "typeir": {
+  "title": "Quarterly Portfolio Hopper Review",
+  "center_label": "Quarterly Portfolio Hopper Review",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Prioritise"
+   },
+   {
+    "id": "n2",
+    "label": "Select"
+   },
+   {
+    "id": "n3",
+    "label": "Launch"
+   },
+   {
+    "id": "n4",
+    "label": "Baseline"
+   },
+   {
+    "id": "n5",
+    "label": "Multi-Year Assessment"
+   },
+   {
+    "id": "n6",
+    "label": "Year-End Review"
+   },
+   {
+    "id": "n7",
+    "label": "Qualify"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "figure_id": "BM-A0432",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0432.png",
+ "source": {
+  "course_id": "20545",
+  "split": "train",
+  "slide": "20545_002",
+  "slide_path": "images/final_images/20545_002.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/20545_002_r0.png",
+  "bbox_0_1000": [
+   168,
+   73,
+   832,
+   928
+  ]
+ },
+ "typeir": {
+  "title": "Change Suite",
+  "center_label": "Change Suite",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Change Governance Planning & Coaching"
+   },
+   {
+    "id": "n2",
+    "label": "Communications Strategy & Planning"
+   },
+   {
+    "id": "n3",
+    "label": "Stakeholder Engagement & Awareness"
+   },
+   {
+    "id": "n4",
+    "label": "People Transition Management"
+   },
+   {
+    "id": "n5",
+    "label": "Change Performance Measurement"
+   },
+   {
+    "id": "n6",
+    "label": "Training Development & Delivery"
+   },
+   {
+    "id": "n7",
+    "label": "Change Risk Management"
+   },
+   {
+    "id": "n8",
+    "label": "Organizational & Business Realignment"
+   },
+   {
+    "id": "n9",
+    "label": "Change Impact Analysis"
+   },
+   {
+    "id": "n10",
+    "label": "Leadership Alignment Executive Sponsorship"
+   },
+   {
+    "id": "n11",
+    "label": "Change Management Strategy & Planning"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

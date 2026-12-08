@@ -1,0 +1,82 @@
+{
+ "figure_id": "CS-A0860",
+ "type": "pie_chart",
+ "image": "testset_auto_1000/pie_chart/CS-A0860.png",
+ "source": {
+  "course_id": "15303",
+  "split": "train",
+  "slide": "15303_032",
+  "slide_path": "images/final_images/15303_032.jpg",
+  "crop_path": "crops/computer_science_information_technology/pie_chart/15303_032_r0.png",
+  "bbox_0_1000": [
+   88,
+   248,
+   568,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "",
+    "value": 14.5
+   },
+   {
+    "label": "",
+    "value": 13.8
+   },
+   {
+    "label": "",
+    "value": 13.8
+   },
+   {
+    "label": "",
+    "value": 10.1
+   },
+   {
+    "label": "",
+    "value": 8.7
+   },
+   {
+    "label": "",
+    "value": 7.2
+   },
+   {
+    "label": "",
+    "value": 5.8
+   },
+   {
+    "label": "",
+    "value": 5.8
+   },
+   {
+    "label": "",
+    "value": 5.1
+   },
+   {
+    "label": "",
+    "value": 5.1
+   },
+   {
+    "label": "",
+    "value": 4.3
+   },
+   {
+    "label": "",
+    "value": 2.9
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 97.1
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

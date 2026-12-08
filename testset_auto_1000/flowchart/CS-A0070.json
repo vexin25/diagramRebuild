@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0070",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0070.png",
+ "source": {
+  "course_id": "21552",
+  "split": "train",
+  "slide": "21552_006",
+  "slide_path": "images/final_images/21552_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/21552_006_r1.png",
+  "bbox_0_1000": [
+   35,
+   535,
+   935,
+   675
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Phase 1\nPerforming hacking\nDeveloping malware",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Phase 2\nPerform ID-theft\nCollect Personal Info",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Phase 3\nExecute e-crimes\ne-banking",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Phase 4\nGet the proceeds\nSetup e-laundering net",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

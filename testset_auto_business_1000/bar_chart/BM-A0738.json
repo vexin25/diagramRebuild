@@ -1,0 +1,85 @@
+{
+ "figure_id": "BM-A0738",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0738.png",
+ "source": {
+  "course_id": "24515",
+  "split": "train",
+  "slide": "24515_016",
+  "slide_path": "images/final_images/24515_016.jpg",
+  "crop_path": "crops/business_management/bar_chart/24515_016_r0.png",
+  "bbox_0_1000": [
+   125,
+   285,
+   862,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Our company has no plans to do this",
+   "Our company does this today",
+   "Our company does not do this today, but will by 2015"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     63,
+     24,
+     13
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     55,
+     34,
+     11
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     66,
+     28,
+     5
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     71,
+     21,
+     7
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     71,
+     24,
+     5
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

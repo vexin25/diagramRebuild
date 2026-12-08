@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0467",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0467.png",
+ "source": {
+  "course_id": "5893",
+  "split": "train",
+  "slide": "5893_036",
+  "slide_path": "images/final_images/5893_036.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/5893_036_r0.png",
+  "bbox_0_1000": [
+   188,
+   148,
+   812,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Customers Purchase Your Products and Services"
+   },
+   {
+    "id": "n2",
+    "label": "Affiliates Paid for increasing Your Online Sales"
+   },
+   {
+    "id": "n3",
+    "label": "Affiliates Create Relationships with Businesses Like Yours"
+   },
+   {
+    "id": "n4",
+    "label": "Advertise Your Products and Services"
+   },
+   {
+    "id": "n5",
+    "label": "Internet Users Interact with Advertisements"
+   },
+   {
+    "id": "n6",
+    "label": "Your Website Receives Interested Internet Users"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

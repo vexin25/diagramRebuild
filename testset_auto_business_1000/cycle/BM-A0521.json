@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0521",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0521.png",
+ "source": {
+  "course_id": "8828",
+  "split": "train",
+  "slide": "8828_017",
+  "slide_path": "images/final_images/8828_017.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/8828_017_r0.png",
+  "bbox_0_1000": [
+   148,
+   208,
+   440,
+   608
+  ]
+ },
+ "typeir": {
+  "title": "Typical Viral Flow",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Someone shares new apps and links in"
+   },
+   {
+    "id": "n2",
+    "label": "That person creates something"
+   },
+   {
+    "id": "n3",
+    "label": "That person shares their creation"
+   },
+   {
+    "id": "n4",
+    "label": "It appears in social media"
+   },
+   {
+    "id": "n5",
+    "label": "Friends view it and click on link"
+   },
+   {
+    "id": "n6",
+    "label": "Friends get new apps"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

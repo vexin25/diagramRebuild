@@ -1,0 +1,48 @@
+{
+ "figure_id": "CS-A0497",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0497.png",
+ "source": {
+  "course_id": "19927",
+  "split": "train",
+  "slide": "19927_022",
+  "slide_path": "images/final_images/19927_022.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/19927_022_r0.png",
+  "bbox_0_1000": [
+   215,
+   240,
+   785,
+   670
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Write a Failing Acceptance Test"
+   },
+   {
+    "id": "n2",
+    "label": "Write a Failing Unit Test"
+   },
+   {
+    "id": "n3",
+    "label": "Make the Test Pass"
+   },
+   {
+    "id": "n4",
+    "label": "Refactor"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

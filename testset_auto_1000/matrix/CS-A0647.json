@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0647",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0647.png",
+ "source": {
+  "course_id": "12988",
+  "split": "train",
+  "slide": "12988_005",
+  "slide_path": "images/final_images/12988_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/12988_005_r0.png",
+  "bbox_0_1000": [
+   180,
+   170,
+   845,
+   792
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Degree of Information Connectivity",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Artificial Intelligence\nPersonal Assistants\nIntelligent Agents\nSemantic Webs\nSemantic Web\nConnects Knowledge\nOntologies\nKnowledge Bases\nKnowledge Management\nTaxonomies\nSearch Engines\nEnterprise Portals\nThe Web\nConnects Information\nContent Portals\nWeb sites\nDatabases\n\"Push\" Pub-Sub\nPIM's\nFile Servers"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Enterprise Minds\nGroup Minds\nLifelogs\nKnowledge Networks\nThe Global Brain\nSmart Marketplaces\nThe Metaweb\nConnects Intelligence\n\"The Relationship Web\"\nSemantic Weblogs\nDecentralized Communities"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Marketplaces Auctions\nWikis\nWeblogs RSS\nCommunity Portals\nSocial Software\nConnects People\nGroupware\nE-Mail\nSocial Networks\nConferencing\nIM\nP2P File-sharing"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

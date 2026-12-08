@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0451",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0451.png",
+ "source": {
+  "course_id": "24648",
+  "split": "train",
+  "slide": "24648_041",
+  "slide_path": "images/final_images/24648_041.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/24648_041_r0.png",
+  "bbox_0_1000": [
+   100,
+   255,
+   880,
+   870
+  ]
+ },
+ "typeir": {
+  "title": "Physical Distribution Functions",
+  "center_label": "Physical Distribution Functions",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Order Processing\nReceived\nProcessed\nShipped"
+   },
+   {
+    "id": "n2",
+    "label": "Warehousing\nNumber Needed\nWhere\nWhat Type"
+   },
+   {
+    "id": "n3",
+    "label": "Materials Handling\nMoving Products Into,\nWithin, and\nOut of Warehouses"
+   },
+   {
+    "id": "n4",
+    "label": "Transportation\nRail, Water, Trucks,\nAir, Pipeline,\nInternet"
+   },
+   {
+    "id": "n5",
+    "label": "Inventory Control\nWhen to order\nHow much to order"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

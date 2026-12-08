@@ -1,0 +1,114 @@
+{
+ "figure_id": "CS-A0341",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0341.png",
+ "source": {
+  "course_id": "24078",
+  "split": "train",
+  "slide": "24078_016",
+  "slide_path": "images/final_images/24078_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24078_016_r2.png",
+  "bbox_0_1000": [
+   235,
+   722,
+   826,
+   967
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "IPv4-Only Network",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "IPv4",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "IPv6",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Peering",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Peering",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "D MZ",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Switching",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "SLB",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "IPv4 only Servers",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

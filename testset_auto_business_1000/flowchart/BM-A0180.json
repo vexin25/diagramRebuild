@@ -1,0 +1,123 @@
+{
+ "figure_id": "BM-A0180",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0180.png",
+ "source": {
+  "course_id": "19725",
+  "split": "train",
+  "slide": "19725_025",
+  "slide_path": "images/final_images/19725_025.jpg",
+  "crop_path": "crops/business_management/flowchart/19725_025_r0.png",
+  "bbox_0_1000": [
+   128,
+   152,
+   858,
+   881
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Idea\nNew and On-going\nProjects (for\nsubsequent years)",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "SUBMISSION\nLoad Project\nrequirements into\nForumPass EIC Portfolio\nHopper",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "QUALIFICATION\nPMO Quality validation,\nprioritisation, alignment to\nHorizontals / Verticals",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "THEME REVIEW\nStrategic review and\nprioritisation / shortlist",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "EIC EXECUTIVE REVIEW\nFinal joint approval of\nproject portfolio to be\nplanned and delivered",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Rejected Projects either\nNo-Go or 'holding' as\nreserve projects",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "LAUNCH\nFinal projects budgeted as\nWork Centre level and\nLaunch requirements\ncreated",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "BASELINE\nDetailed planning and\nbudgeting completed\n(minimum @ Work\nCentre level)",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "LIVE PROJECTS\nActive Projects loaded\nand managed for delivery",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n1",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

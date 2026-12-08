@@ -1,0 +1,237 @@
+{
+ "figure_id": "BM-A0390",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0390.png",
+ "source": {
+  "course_id": "7972",
+  "split": "train",
+  "slide": "7972_009",
+  "slide_path": "images/final_images/7972_009.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/7972_009_r0.png",
+  "bbox_0_1000": [
+   73,
+   235,
+   925,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "Programmatic Advertising Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Buy-Side",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Sell-Side",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Advertiser",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Agency Trading Desk or In-house Team",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Ad Network (working for a buyer)",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Advertiser Ad Server",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Demand-Side Platform",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "OpenRTB Client",
+    "group": "g1"
+   },
+   {
+    "id": "n7",
+    "label": "Bidder Service",
+    "group": "g1"
+   },
+   {
+    "id": "n8",
+    "label": "Data Management Platform",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Sell-Side Platform (or Exchange)",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "OpenRTB Server",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Auction Service",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Data Broker",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Ad Network (working for a pub)",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "Publisher Ad Server",
+    "group": "g2"
+   },
+   {
+    "id": "n15",
+    "label": "Publisher",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Consumer",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

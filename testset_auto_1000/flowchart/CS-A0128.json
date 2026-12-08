@@ -1,0 +1,68 @@
+{
+ "figure_id": "CS-A0128",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0128.png",
+ "source": {
+  "course_id": "13909",
+  "split": "train",
+  "slide": "13909_016",
+  "slide_path": "images/final_images/13909_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/13909_016_r0.png",
+  "bbox_0_1000": [
+   31,
+   382,
+   968,
+   668
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Batch-1\n• Assign Job ID\n• Assign action & Status",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Batch-2\n• Pick 'Insert' and given Job ID\n• Insert into Group Member",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Batch-3\n• Pick 'Delete' and given Job ID\n• Delete from Group Member",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Batch-4\n• 'Delete' from Custom Obj.\n• Mark status as 'Complete'",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

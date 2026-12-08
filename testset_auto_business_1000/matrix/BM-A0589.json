@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0589",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0589.png",
+ "source": {
+  "course_id": "2171",
+  "split": "train",
+  "slide": "2171_060",
+  "slide_path": "images/final_images/2171_060.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/2171_060_r0.png",
+  "bbox_0_1000": [
+   588,
+   483,
+   943,
+   824
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Predicament"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Opportunity"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Formulaic"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Maintenance"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

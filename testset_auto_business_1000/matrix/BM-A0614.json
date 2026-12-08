@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0614",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0614.png",
+ "source": {
+  "course_id": "15160",
+  "split": "train",
+  "slide": "15160_009",
+  "slide_path": "images/final_images/15160_009.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/15160_009_r0.png",
+  "bbox_0_1000": [
+   222,
+   217,
+   780,
+   617
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Subscription\n* Beat - Free, restricted to 5 messages a month\n* Beat+other - $100 with unlimited number of messages"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Advertisement*\n* Display Banners\n* Digital Video\n* Rich Media\n* Mobile"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Ticket sale\n* eTicket solo\n* eTicket group - by ordering at least 2 eTickets preferred price is offered"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Transaction fees\n* Music purchasing\n* Mobile Music Streaming"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "figure_id": "CS-A0238",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0238.png",
+ "source": {
+  "course_id": "7535",
+  "split": "train",
+  "slide": "7535_004",
+  "slide_path": "images/final_images/7535_004.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7535_004_r0.png",
+  "bbox_0_1000": [
+   10,
+   228,
+   555,
+   570
+  ]
+ },
+ "typeir": {
+  "title": "RAID1",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "RAID1",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "HDD",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "HDD",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Input Replication",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Output Comparison",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "I/O Bus",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

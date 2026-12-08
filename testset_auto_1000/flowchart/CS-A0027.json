@@ -1,0 +1,118 @@
+{
+ "figure_id": "CS-A0027",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0027.png",
+ "source": {
+  "course_id": "14504",
+  "split": "train",
+  "slide": "14504_033",
+  "slide_path": "images/final_images/14504_033.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/14504_033_r0.png",
+  "bbox_0_1000": [
+   182,
+   410,
+   855,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "F1",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "F1'",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "G1",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "G1'",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "P2",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "P2'",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "G2",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "G2'",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "T4"
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": "T4"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "T4"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "ΔG"
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": "Tb"
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "condition": "T4"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "T4"
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": "T4"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "ΔG"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

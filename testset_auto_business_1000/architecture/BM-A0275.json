@@ -1,0 +1,131 @@
+{
+ "figure_id": "BM-A0275",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0275.png",
+ "source": {
+  "course_id": "4387",
+  "split": "train",
+  "slide": "4387_022",
+  "slide_path": "images/final_images/4387_022.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4387_022_r0.png",
+  "bbox_0_1000": [
+   58,
+   198,
+   935,
+   925
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Hadoop",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Any Data Sources",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Streaming",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Hadoop",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Data Science Workbench",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "SQL Datawarehouse",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "In-Memory Datawarehouse",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Application",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

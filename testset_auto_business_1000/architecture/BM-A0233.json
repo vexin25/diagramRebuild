@@ -1,0 +1,212 @@
+{
+ "figure_id": "BM-A0233",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0233.png",
+ "source": {
+  "course_id": "13998",
+  "split": "train",
+  "slide": "13998_013",
+  "slide_path": "images/final_images/13998_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/13998_013_r0.png",
+  "bbox_0_1000": [
+   68,
+   148,
+   862,
+   752
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Core Infrastructure",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Business Productivity",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Application Platform",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Cross Platform Solutions",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "CRM & ERP",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Small and Medium Business",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "System Management",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Identity and Security",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Desktop Platform",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Virtualization",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Server Platform",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Business Intelligence",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Unified Communications",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Contact Management",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Search",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Portals and Collaboration",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Data Platform",
+    "group": "g3"
+   },
+   {
+    "id": "n12",
+    "label": "Web Development",
+    "group": "g3"
+   },
+   {
+    "id": "n13",
+    "label": "Application Integration",
+    "group": "g3"
+   },
+   {
+    "id": "n14",
+    "label": "Application Server Management",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "Software Development",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Digital Home",
+    "group": "g4"
+   },
+   {
+    "id": "n17",
+    "label": "Digital Marketing",
+    "group": "g4"
+   },
+   {
+    "id": "n18",
+    "label": "Volume Licensing",
+    "group": "g4"
+   },
+   {
+    "id": "n19",
+    "label": "OEM",
+    "group": "g4"
+   },
+   {
+    "id": "n20",
+    "label": "Project & Portfolio Management",
+    "group": "g4"
+   },
+   {
+    "id": "n21",
+    "label": "Authorized Distributor",
+    "group": "g4"
+   },
+   {
+    "id": "n22",
+    "label": "Hosting Platform",
+    "group": "g4"
+   },
+   {
+    "id": "n23",
+    "label": "Licensing",
+    "group": "g4"
+   },
+   {
+    "id": "n24",
+    "label": "ISV",
+    "group": "g4"
+   },
+   {
+    "id": "n25",
+    "label": "Software Asset Management",
+    "group": "g4"
+   },
+   {
+    "id": "n26",
+    "label": "Mobility",
+    "group": "g4"
+   },
+   {
+    "id": "n27",
+    "label": "Customer Relationship Management",
+    "group": "g5"
+   },
+   {
+    "id": "n28",
+    "label": "Enterprise Resource Planning",
+    "group": "g5"
+   },
+   {
+    "id": "n29",
+    "label": "Small Business",
+    "group": "g6"
+   },
+   {
+    "id": "n30",
+    "label": "Medium Business Solution Provider",
+    "group": "g6"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

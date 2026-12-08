@@ -1,0 +1,198 @@
+{
+ "figure_id": "BM-A0128",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0128.png",
+ "source": {
+  "course_id": "21453",
+  "split": "train",
+  "slide": "21453_002",
+  "slide_path": "images/final_images/21453_002.jpg",
+  "crop_path": "crops/business_management/flowchart/21453_002_r0.png",
+  "bbox_0_1000": [
+   148,
+   62,
+   838,
+   975
+  ]
+ },
+ "typeir": {
+  "title": "SEO Process Flow",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "www.YOUR-WBSITE.com",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Meta Tags",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Sitemap",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Links",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Content",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "H1-H6 Tag",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "ALT Text",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Anchor Text",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Site Structure",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "W3C Validation",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "SETUP",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "GET EXPOSURE",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Social Community",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Social Bookmarking",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Forums",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Blogs",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Article Marketing",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Advertorial Marketing",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "RETAIN PROSPECTS",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "Video",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Download",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "EZINE",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Webminar",
+    "shape": "process"
+   },
+   {
+    "id": "n24",
+    "label": "CONVERSION",
+    "shape": "process"
+   },
+   {
+    "id": "n25",
+    "label": "100s Online Strategies",
+    "shape": "process"
+   },
+   {
+    "id": "n26",
+    "label": "REVIEW",
+    "shape": "process"
+   },
+   {
+    "id": "n27",
+    "label": "Google Analytics",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n19",
+    "condition": ""
+   },
+   {
+    "source": "n19",
+    "target": "n24",
+    "condition": ""
+   },
+   {
+    "source": "n24",
+    "target": "n26",
+    "condition": ""
+   },
+   {
+    "source": "n26",
+    "target": "n27",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

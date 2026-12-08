@@ -1,0 +1,174 @@
+{
+ "figure_id": "CS-A0312",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0312.png",
+ "source": {
+  "course_id": "13450",
+  "split": "train",
+  "slide": "13450_007",
+  "slide_path": "images/final_images/13450_007.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/13450_007_r0.png",
+  "bbox_0_1000": [
+   83,
+   248,
+   978,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "WEB",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "SERVICES",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "DATA",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "STORAGE",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Service Orchestration",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Encryption Accelerator",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Content Compression",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Monitoring & Mediation",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Sun X4200 Cluster",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Java Enterprise Edition",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Search",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "Content",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "Workflow",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "Users & Profile",
+    "group": "g2"
+   },
+   {
+    "id": "n11",
+    "label": "Reporting",
+    "group": "g2"
+   },
+   {
+    "id": "n12",
+    "label": "Notifications",
+    "group": "g2"
+   },
+   {
+    "id": "n13",
+    "label": "Sun T3, T4, X6270 Clusters",
+    "group": "g2"
+   },
+   {
+    "id": "n14",
+    "label": "File Processing",
+    "group": "g3"
+   },
+   {
+    "id": "n15",
+    "label": "NFS Content",
+    "group": "g3"
+   },
+   {
+    "id": "n16",
+    "label": "Full Text Search Index",
+    "group": "g3"
+   },
+   {
+    "id": "n17",
+    "label": "Sun M3000 Cluster",
+    "group": "g3"
+   },
+   {
+    "id": "n18",
+    "label": "Oracle",
+    "group": "g3"
+   },
+   {
+    "id": "n19",
+    "label": "Database Meta-Data",
+    "group": "g3"
+   },
+   {
+    "id": "n20",
+    "label": "Database Reporting",
+    "group": "g3"
+   },
+   {
+    "id": "n21",
+    "label": "Exadata 1/4",
+    "group": "g3"
+   },
+   {
+    "id": "n22",
+    "label": "Sun Unified Storage 7400 Cluster",
+    "group": "g4"
+   },
+   {
+    "id": "n23",
+    "label": "Mirror Site",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g4",
+    "target": "n23",
+    "label": "Data Replication",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

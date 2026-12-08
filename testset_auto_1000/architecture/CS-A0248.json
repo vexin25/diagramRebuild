@@ -1,0 +1,157 @@
+{
+ "figure_id": "CS-A0248",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0248.png",
+ "source": {
+  "course_id": "24951",
+  "split": "train",
+  "slide": "24951_100",
+  "slide_path": "images/final_images/24951_100.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/24951_100_r0.png",
+  "bbox_0_1000": [
+   150,
+   298,
+   860,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Rules",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Modeling Tool",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Formulas",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Traversals",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Library for risk assessment\n- formulas\n- rules\n- profiles",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Computation Module",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Display Results\n- visualization",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Ontology-based Data Integration",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "ontology instances",
+    "group": "g2"
+   },
+   {
+    "id": "n9",
+    "label": "ontology schema",
+    "group": "g2"
+   },
+   {
+    "id": "n10",
+    "label": "FDD\n(Database)",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "XML Data\ni.e., ChoicePoint",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Other Data\n(i.e., Credit\nReports)",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n4",
+    "label": "Stored at,",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

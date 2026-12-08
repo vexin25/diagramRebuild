@@ -1,0 +1,164 @@
+{
+ "figure_id": "BM-A0949",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0949.png",
+ "source": {
+  "course_id": "11451",
+  "split": "train",
+  "slide": "11451_058",
+  "slide_path": "images/final_images/11451_058.jpg",
+  "crop_path": "crops/business_management/line_chart/11451_058_r0.png",
+  "bbox_0_1000": [
+   59,
+   210,
+   927,
+   957
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "Price in US dollars",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Apple",
+    "points": [
+     {
+      "x": "2010",
+      "y": 315.27
+     },
+     {
+      "x": "2011",
+      "y": 382.94
+     },
+     {
+      "x": "2012",
+      "y": 583.65
+     },
+     {
+      "x": "2013",
+      "y": 558
+     },
+     {
+      "x": "2014",
+      "y": 118.81
+     }
+    ]
+   },
+   {
+    "name": "Samsung",
+    "points": [
+     {
+      "x": "2010",
+      "y": 831.41
+     },
+     {
+      "x": "2011",
+      "y": 1220.96
+     },
+     {
+      "x": "2012",
+      "y": 1290.27
+     },
+     {
+      "x": "2013",
+      "y": 1362.96
+     },
+     {
+      "x": "2014",
+      "y": 1175.78
+     }
+    ]
+   },
+   {
+    "name": "Nokia",
+    "points": [
+     {
+      "x": "2010",
+      "y": 8.33
+     },
+     {
+      "x": "2011",
+      "y": 15.8
+     },
+     {
+      "x": "2012",
+      "y": 3.29
+     },
+     {
+      "x": "2013",
+      "y": 8
+     },
+     {
+      "x": "2014",
+      "y": 8.06
+     }
+    ]
+   },
+   {
+    "name": "Motorola",
+    "points": [
+     {
+      "x": "2010",
+      "y": 8.33
+     },
+     {
+      "x": "2011",
+      "y": 46.49
+     },
+     {
+      "x": "2012",
+      "y": 54.63
+     },
+     {
+      "x": "2013",
+      "y": 65.75
+     },
+     {
+      "x": "2014",
+      "y": 78.89
+     }
+    ]
+   },
+   {
+    "name": "S&P",
+    "points": [
+     {
+      "x": "2010",
+      "y": 1186.6
+     },
+     {
+      "x": "2011",
+      "y": 1346.81
+     },
+     {
+      "x": "2012",
+      "y": 1416.34
+     },
+     {
+      "x": "2013",
+      "y": 1806.55
+     },
+     {
+      "x": "2014",
+      "y": 2065.78
+     }
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

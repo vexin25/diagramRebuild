@@ -1,0 +1,86 @@
+{
+ "figure_id": "BM-A0623",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0623.png",
+ "source": {
+  "course_id": "10727",
+  "split": "train",
+  "slide": "10727_020",
+  "slide_path": "images/final_images/10727_020.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/10727_020_r0.png",
+  "bbox_0_1000": [
+   522,
+   88,
+   888,
+   608
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Strategy",
+   "low": "Weak",
+   "high": "Strong"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Weak",
+   "high": "Strong"
+  },
+  "row_labels": [
+   "Strong",
+   "Current offering",
+   "Weak"
+  ],
+  "col_labels": [
+   "Risky Bets",
+   "Contenders",
+   "Strong Performers",
+   "Leaders"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Oracle"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Adobe IBM CallidoCloud"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Marketo Silverpop salesforce.com"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Act-On Vision"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "We're Here!"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Market presence"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   4
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

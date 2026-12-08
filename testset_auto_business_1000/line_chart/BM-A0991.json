@@ -1,0 +1,76 @@
+{
+ "figure_id": "BM-A0991",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0991.png",
+ "source": {
+  "course_id": "24422",
+  "split": "train",
+  "slide": "24422_004",
+  "slide_path": "images/final_images/24422_004.jpg",
+  "crop_path": "crops/business_management/line_chart/24422_004_r2.png",
+  "bbox_0_1000": [
+   578,
+   608,
+   962,
+   888
+  ]
+ },
+ "typeir": {
+  "title": "Annual Capital Expenditures - 15 Publicly-Traded Gas Utilities",
+  "x_axis": {
+   "label": "Year",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "Median",
+    "points": [
+     {
+      "x": "2005",
+      "y": 100
+     },
+     {
+      "x": "2006",
+      "y": 100
+     },
+     {
+      "x": "2007",
+      "y": 100
+     },
+     {
+      "x": "2008",
+      "y": 100
+     },
+     {
+      "x": "2009",
+      "y": 100
+     },
+     {
+      "x": "2010",
+      "y": 100
+     },
+     {
+      "x": "2011",
+      "y": 100
+     },
+     {
+      "x": "2012",
+      "y": 100
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

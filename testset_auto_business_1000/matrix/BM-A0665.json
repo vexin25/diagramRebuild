@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0665",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0665.png",
+ "source": {
+  "course_id": "11920",
+  "split": "train",
+  "slide": "11920_024",
+  "slide_path": "images/final_images/11920_024.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/11920_024_r0.png",
+  "bbox_0_1000": [
+   75,
+   218,
+   882,
+   805
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "All Product People",
+   "high": "Designers"
+  },
+  "y_axis": {
+   "label": "Design Fidelity",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "All Product People",
+   "Designers"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "2 Balsamiq"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "3 Sketch"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "1 Hand sketch"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

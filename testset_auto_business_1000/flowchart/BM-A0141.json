@@ -1,0 +1,258 @@
+{
+ "figure_id": "BM-A0141",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0141.png",
+ "source": {
+  "course_id": "23551",
+  "split": "train",
+  "slide": "23551_030",
+  "slide_path": "images/final_images/23551_030.jpg",
+  "crop_path": "crops/business_management/flowchart/23551_030_r0.png",
+  "bbox_0_1000": [
+   100,
+   207,
+   900,
+   975
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Accessible and shared in group",
+    "shape": "data"
+   },
+   {
+    "id": "n2",
+    "label": "Personal",
+    "shape": "data"
+   },
+   {
+    "id": "n3",
+    "label": "Organiza",
+    "shape": "data"
+   },
+   {
+    "id": "n4",
+    "label": "WORLD 3\nExplicit\nknowledge",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "WORLD 3\nCommon\nknowledge",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "WORLD 3\nFormal\nknowledge",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Impact testing and analysis\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Peer review\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Committee review\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Expert group review\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Team review\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Community of practice review\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Supervisor review\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Editor review\nW1 W2 W3",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Review\nprocessing",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Knowledge exchange",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Knowledge quality assurance through criticism and reality testing",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "Error reduction in new knowledge claims",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n17",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n16",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n18",
+    "condition": ""
+   },
+   {
+    "source": "n18",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

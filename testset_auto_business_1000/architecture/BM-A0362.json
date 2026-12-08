@@ -1,0 +1,155 @@
+{
+ "figure_id": "BM-A0362",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0362.png",
+ "source": {
+  "course_id": "16347",
+  "split": "train",
+  "slide": "16347_047",
+  "slide_path": "images/final_images/16347_047.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/16347_047_r0.png",
+  "bbox_0_1000": [
+   132,
+   192,
+   870,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Perpetual",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Dedicated Hosting",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Perpetual",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Local infrastructure",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Subscription",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "Dedicated Hosting",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "Subscription",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "Multi-tenant Hosting",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Subscription",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "Local Infrastructure",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "Application Streaming Subscription",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "Local Infrastructure",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

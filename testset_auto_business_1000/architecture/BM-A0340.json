@@ -1,0 +1,143 @@
+{
+ "figure_id": "BM-A0340",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0340.png",
+ "source": {
+  "course_id": "9588",
+  "split": "train",
+  "slide": "9588_013",
+  "slide_path": "images/final_images/9588_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/9588_013_r0.png",
+  "bbox_0_1000": [
+   105,
+   281,
+   905,
+   775
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Hadoop CAPTURE STORE REFINE",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Aster Discovery Platform",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Create Predictive Model",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Teradata",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Aircraft Sensor Data",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Maintenance Records",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Preventative Maintenance",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Predictive Safety Warnings",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Predictive part lifespan analysis & optimization",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Hadoop",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n4",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "label": "SQLH",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n3",
+    "label": "SQLH",
+    "directed": true
+   },
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Identify event paths that lead to part failure and safety issues over time",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Define event-based scores patterns",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "Operational analysis",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "Access Hadoop data using SQL to join the data with Teradata tables",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

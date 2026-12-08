@@ -1,0 +1,141 @@
+{
+ "figure_id": "CS-A0412",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0412.png",
+ "source": {
+  "course_id": "9854",
+  "split": "train",
+  "slide": "9854_012",
+  "slide_path": "images/final_images/9854_012.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/9854_012_r0.png",
+  "bbox_0_1000": [
+   63,
+   235,
+   948,
+   905
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Selenium Test Suite",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Selenium Server",
+    "parent": "g3"
+   },
+   {
+    "id": "g3",
+    "label": "Remote (possibly)",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Browser",
+    "parent": "g3"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "rake selenium:test",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "rake selenium:server",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "def test_foo\n  click \"submit\"\nend",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Webrick running app\n(in \"test\" mode)",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Database",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Selenium\nInterpreter",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Proxy",
+    "group": "g2"
+   },
+   {
+    "id": "n8",
+    "label": "DOM/JS",
+    "group": "g4"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "Launch",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "g2",
+    "label": "Launch",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "click 'submit'",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "click 'submit'",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n7",
+    "label": "HTTP",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "label": "HTTP",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

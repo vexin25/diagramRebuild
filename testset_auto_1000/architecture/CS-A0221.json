@@ -1,0 +1,799 @@
+{
+ "figure_id": "CS-A0221",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0221.png",
+ "source": {
+  "course_id": "8030",
+  "split": "train",
+  "slide": "8030_008",
+  "slide_path": "images/final_images/8030_008.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/8030_008_r2.png",
+  "bbox_0_1000": [
+   332,
+   152,
+   950,
+   520
+  ]
+ },
+ "typeir": {
+  "title": "Data Architecture Diagram",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Application User",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "App",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "GG",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Sys Admin",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "ETL Developer",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Data Steward",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Hadoop Data Lake",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "BI Dashboards",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "BI Developer",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Executive",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "ETL",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "CDC",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "ETL",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "ETL",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "ETL",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Database 1",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Database 2",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "Database 3",
+    "group": ""
+   },
+   {
+    "id": "n19",
+    "label": "Database 4",
+    "group": ""
+   },
+   {
+    "id": "n20",
+    "label": "Database 5",
+    "group": ""
+   },
+   {
+    "id": "n21",
+    "label": "Database 6",
+    "group": ""
+   },
+   {
+    "id": "n22",
+    "label": "Database 7",
+    "group": ""
+   },
+   {
+    "id": "n23",
+    "label": "Database 8",
+    "group": ""
+   },
+   {
+    "id": "n24",
+    "label": "Database 9",
+    "group": ""
+   },
+   {
+    "id": "n25",
+    "label": "Database 10",
+    "group": ""
+   },
+   {
+    "id": "n26",
+    "label": "Database 11",
+    "group": ""
+   },
+   {
+    "id": "n27",
+    "label": "Database 12",
+    "group": ""
+   },
+   {
+    "id": "n28",
+    "label": "Database 13",
+    "group": ""
+   },
+   {
+    "id": "n29",
+    "label": "Database 14",
+    "group": ""
+   },
+   {
+    "id": "n30",
+    "label": "Database 15",
+    "group": ""
+   },
+   {
+    "id": "n31",
+    "label": "Database 16",
+    "group": ""
+   },
+   {
+    "id": "n32",
+    "label": "Database 17",
+    "group": ""
+   },
+   {
+    "id": "n33",
+    "label": "Database 18",
+    "group": ""
+   },
+   {
+    "id": "n34",
+    "label": "Database 19",
+    "group": ""
+   },
+   {
+    "id": "n35",
+    "label": "Database 20",
+    "group": ""
+   },
+   {
+    "id": "n36",
+    "label": "Database 21",
+    "group": ""
+   },
+   {
+    "id": "n37",
+    "label": "Database 22",
+    "group": ""
+   },
+   {
+    "id": "n38",
+    "label": "Database 23",
+    "group": ""
+   },
+   {
+    "id": "n39",
+    "label": "Database 24",
+    "group": ""
+   },
+   {
+    "id": "n40",
+    "label": "Database 25",
+    "group": ""
+   },
+   {
+    "id": "n41",
+    "label": "Database 26",
+    "group": ""
+   },
+   {
+    "id": "n42",
+    "label": "Database 27",
+    "group": ""
+   },
+   {
+    "id": "n43",
+    "label": "Database 28",
+    "group": ""
+   },
+   {
+    "id": "n44",
+    "label": "Database 29",
+    "group": ""
+   },
+   {
+    "id": "n45",
+    "label": "Database 30",
+    "group": ""
+   },
+   {
+    "id": "n46",
+    "label": "Database 31",
+    "group": ""
+   },
+   {
+    "id": "n47",
+    "label": "Database 32",
+    "group": ""
+   },
+   {
+    "id": "n48",
+    "label": "Database 33",
+    "group": ""
+   },
+   {
+    "id": "n49",
+    "label": "Database 34",
+    "group": ""
+   },
+   {
+    "id": "n50",
+    "label": "Database 35",
+    "group": ""
+   },
+   {
+    "id": "n51",
+    "label": "Database 36",
+    "group": ""
+   },
+   {
+    "id": "n52",
+    "label": "Database 37",
+    "group": ""
+   },
+   {
+    "id": "n53",
+    "label": "Database 38",
+    "group": ""
+   },
+   {
+    "id": "n54",
+    "label": "Database 39",
+    "group": ""
+   },
+   {
+    "id": "n55",
+    "label": "Database 40",
+    "group": ""
+   },
+   {
+    "id": "n56",
+    "label": "Database 41",
+    "group": ""
+   },
+   {
+    "id": "n57",
+    "label": "Database 42",
+    "group": ""
+   },
+   {
+    "id": "n58",
+    "label": "Database 43",
+    "group": ""
+   },
+   {
+    "id": "n59",
+    "label": "Database 44",
+    "group": ""
+   },
+   {
+    "id": "n60",
+    "label": "Database 45",
+    "group": ""
+   },
+   {
+    "id": "n61",
+    "label": "Database 46",
+    "group": ""
+   },
+   {
+    "id": "n62",
+    "label": "Database 47",
+    "group": ""
+   },
+   {
+    "id": "n63",
+    "label": "Database 48",
+    "group": ""
+   },
+   {
+    "id": "n64",
+    "label": "Database 49",
+    "group": ""
+   },
+   {
+    "id": "n65",
+    "label": "Database 50",
+    "group": ""
+   },
+   {
+    "id": "n66",
+    "label": "Database 51",
+    "group": ""
+   },
+   {
+    "id": "n67",
+    "label": "Database 52",
+    "group": ""
+   },
+   {
+    "id": "n68",
+    "label": "Database 53",
+    "group": ""
+   },
+   {
+    "id": "n69",
+    "label": "Database 54",
+    "group": ""
+   },
+   {
+    "id": "n70",
+    "label": "Database 55",
+    "group": ""
+   },
+   {
+    "id": "n71",
+    "label": "Database 56",
+    "group": ""
+   },
+   {
+    "id": "n72",
+    "label": "Database 57",
+    "group": ""
+   },
+   {
+    "id": "n73",
+    "label": "Database 58",
+    "group": ""
+   },
+   {
+    "id": "n74",
+    "label": "Database 59",
+    "group": ""
+   },
+   {
+    "id": "n75",
+    "label": "Database 60",
+    "group": ""
+   },
+   {
+    "id": "n76",
+    "label": "Database 61",
+    "group": ""
+   },
+   {
+    "id": "n77",
+    "label": "Database 62",
+    "group": ""
+   },
+   {
+    "id": "n78",
+    "label": "Database 63",
+    "group": ""
+   },
+   {
+    "id": "n79",
+    "label": "Database 64",
+    "group": ""
+   },
+   {
+    "id": "n80",
+    "label": "Database 65",
+    "group": ""
+   },
+   {
+    "id": "n81",
+    "label": "Database 66",
+    "group": ""
+   },
+   {
+    "id": "n82",
+    "label": "Database 67",
+    "group": ""
+   },
+   {
+    "id": "n83",
+    "label": "Database 68",
+    "group": ""
+   },
+   {
+    "id": "n84",
+    "label": "Database 69",
+    "group": ""
+   },
+   {
+    "id": "n85",
+    "label": "Database 70",
+    "group": ""
+   },
+   {
+    "id": "n86",
+    "label": "Database 71",
+    "group": ""
+   },
+   {
+    "id": "n87",
+    "label": "Database 72",
+    "group": ""
+   },
+   {
+    "id": "n88",
+    "label": "Database 73",
+    "group": ""
+   },
+   {
+    "id": "n89",
+    "label": "Database 74",
+    "group": ""
+   },
+   {
+    "id": "n90",
+    "label": "Database 75",
+    "group": ""
+   },
+   {
+    "id": "n91",
+    "label": "Database 76",
+    "group": ""
+   },
+   {
+    "id": "n92",
+    "label": "Database 77",
+    "group": ""
+   },
+   {
+    "id": "n93",
+    "label": "Database 78",
+    "group": ""
+   },
+   {
+    "id": "n94",
+    "label": "Database 79",
+    "group": ""
+   },
+   {
+    "id": "n95",
+    "label": "Database 80",
+    "group": ""
+   },
+   {
+    "id": "n96",
+    "label": "Database 81",
+    "group": ""
+   },
+   {
+    "id": "n97",
+    "label": "Database 82",
+    "group": ""
+   },
+   {
+    "id": "n98",
+    "label": "Database 83",
+    "group": ""
+   },
+   {
+    "id": "n99",
+    "label": "Database 84",
+    "group": ""
+   },
+   {
+    "id": "n100",
+    "label": "Database 85",
+    "group": ""
+   },
+   {
+    "id": "n101",
+    "label": "Database 86",
+    "group": ""
+   },
+   {
+    "id": "n102",
+    "label": "Database 87",
+    "group": ""
+   },
+   {
+    "id": "n103",
+    "label": "Database 88",
+    "group": ""
+   },
+   {
+    "id": "n104",
+    "label": "Database 89",
+    "group": ""
+   },
+   {
+    "id": "n105",
+    "label": "Database 90",
+    "group": ""
+   },
+   {
+    "id": "n106",
+    "label": "Database 91",
+    "group": ""
+   },
+   {
+    "id": "n107",
+    "label": "Database 92",
+    "group": ""
+   },
+   {
+    "id": "n108",
+    "label": "Database 93",
+    "group": ""
+   },
+   {
+    "id": "n109",
+    "label": "Database 94",
+    "group": ""
+   },
+   {
+    "id": "n110",
+    "label": "Database 95",
+    "group": ""
+   },
+   {
+    "id": "n111",
+    "label": "Database 96",
+    "group": ""
+   },
+   {
+    "id": "n112",
+    "label": "Database 97",
+    "group": ""
+   },
+   {
+    "id": "n113",
+    "label": "Database 98",
+    "group": ""
+   },
+   {
+    "id": "n114",
+    "label": "Database 99",
+    "group": ""
+   },
+   {
+    "id": "n115",
+    "label": "Database 100",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n17",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n18",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n19",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n19",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n20",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n20",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n15",
+    "target": "n21",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n21",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n11",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n13",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n12",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n14",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n15",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n16",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n17",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n18",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n19",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n20",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n21",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

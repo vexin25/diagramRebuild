@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0586",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0586.png",
+ "source": {
+  "course_id": "22321",
+  "split": "train",
+  "slide": "22321_006",
+  "slide_path": "images/final_images/22321_006.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/22321_006_r1.png",
+  "bbox_0_1000": [
+   535,
+   218,
+   925,
+   785
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Quality",
+   "high": "Changeability"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "have all",
+   "high": "Cost"
+  },
+  "row_labels": [
+   "Cost",
+   "have all"
+  ],
+  "col_labels": [
+   "Quality",
+   "Changeability"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Cost"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Fun"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Quality"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Changeability"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

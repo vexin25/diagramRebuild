@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0657",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0657.png",
+ "source": {
+  "course_id": "13295",
+  "split": "train",
+  "slide": "13295_090",
+  "slide_path": "images/final_images/13295_090.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/13295_090_r0.png",
+  "bbox_0_1000": [
+   328,
+   308,
+   688,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Complex",
+   "high": "Simple"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Chaotic",
+   "high": "Complicated"
+  },
+  "row_labels": [
+   "Complicated",
+   "Chaotic"
+  ],
+  "col_labels": [
+   "Complex",
+   "Simple"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Complex\nProbe\nSense\nRespond\nEmergent"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Complicated\nSense\nAnalyse\nRespond\nGood practice"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Chaotic\nAct\nSense\nRespond\nNovel"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Simple\nSense\nCategorise\nRespond\nBest practice"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

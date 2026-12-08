@@ -1,0 +1,81 @@
+{
+ "figure_id": "CS-A0280",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0280.png",
+ "source": {
+  "course_id": "19920",
+  "split": "train",
+  "slide": "19920_029",
+  "slide_path": "images/final_images/19920_029.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/19920_029_r0.png",
+  "bbox_0_1000": [
+   30,
+   362,
+   950,
+   652
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Sub-system 1",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Sub-system 2",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Sub-system 3",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Sub-system 4",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Event and message handler",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

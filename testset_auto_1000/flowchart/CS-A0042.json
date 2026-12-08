@@ -1,0 +1,203 @@
+{
+ "figure_id": "CS-A0042",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0042.png",
+ "source": {
+  "course_id": "22321",
+  "split": "train",
+  "slide": "22321_077",
+  "slide_path": "images/final_images/22321_077.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/22321_077_r0.png",
+  "bbox_0_1000": [
+   12,
+   38,
+   990,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "EC2 Install repository",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Retry Install",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "React on err. repository not found!",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Install SW if needed",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Extract EC2 instance FQDN",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Read EC2 Instance Information",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Install SW on Linux",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Set EC2 AMI ID CentOS",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Shutdown unused EC2 instances",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Start EC2 Instance",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Check is engine installed",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Run Simple AutoPilot CLI Test",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Check AutoPilot CLI",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Start tests if precond. are OK",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Start some test with EC2 instance",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n13",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

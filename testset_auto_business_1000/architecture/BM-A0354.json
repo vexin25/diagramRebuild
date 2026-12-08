@@ -1,0 +1,192 @@
+{
+ "figure_id": "BM-A0354",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0354.png",
+ "source": {
+  "course_id": "6711",
+  "split": "train",
+  "slide": "6711_013",
+  "slide_path": "images/final_images/6711_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/6711_013_r0.png",
+  "bbox_0_1000": [
+   1,
+   185,
+   998,
+   998
+  ]
+ },
+ "typeir": {
+  "title": "Spectrum Server-Based Solutions Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Global Data Portfolio",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "GIS Solutions",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Spectrum Server-Based Solutions",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Spectrum Data Profiling / Quality",
+    "parent": "g3"
+   },
+   {
+    "id": "g5",
+    "label": "Spectrum Data Integration",
+    "parent": "g3"
+   },
+   {
+    "id": "g6",
+    "label": "Spectrum Data Governance",
+    "parent": "g3"
+   },
+   {
+    "id": "g7",
+    "label": "Spectrum Master Data Mgmt",
+    "parent": "g3"
+   },
+   {
+    "id": "g8",
+    "label": "Spectrum Spatial",
+    "parent": "g3"
+   },
+   {
+    "id": "g9",
+    "label": "Spectrum Business Services",
+    "parent": "g3"
+   },
+   {
+    "id": "g10",
+    "label": "Geocoding Solutions",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Location Data",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Demographic Data",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Industry-Specific Data",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "MapInfo Professional",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Desktop Mapping Solutions",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Data Discovery",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Universal Address",
+    "group": "g4"
+   },
+   {
+    "id": "n8",
+    "label": "Universal Naming",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "Advanced Matching",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "Data Normalization",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "EDI",
+    "group": "g5"
+   },
+   {
+    "id": "n12",
+    "label": "BSM",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "Data Hub",
+    "group": "g7"
+   },
+   {
+    "id": "n14",
+    "label": "Location Intelligence",
+    "group": "g8"
+   },
+   {
+    "id": "n15",
+    "label": "Enterprise Routing",
+    "group": "g8"
+   },
+   {
+    "id": "n16",
+    "label": "Spectrum Spatial for BI",
+    "group": "g8"
+   },
+   {
+    "id": "n17",
+    "label": "Enterprise Geocoding",
+    "group": "g8"
+   },
+   {
+    "id": "n18",
+    "label": "Spectrum Spatial Analyst",
+    "group": "g8"
+   },
+   {
+    "id": "n19",
+    "label": "Enterprise Tax",
+    "group": "g9"
+   },
+   {
+    "id": "n20",
+    "label": "DQ Connector mySAP",
+    "group": "g9"
+   },
+   {
+    "id": "n21",
+    "label": "DQ Connector Siebel",
+    "group": "g9"
+   },
+   {
+    "id": "n22",
+    "label": "Global Sentry",
+    "group": "g9"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

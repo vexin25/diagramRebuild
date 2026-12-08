@@ -1,0 +1,129 @@
+{
+ "figure_id": "CS-A0413",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0413.png",
+ "source": {
+  "course_id": "5755",
+  "split": "train",
+  "slide": "5755_096",
+  "slide_path": "images/final_images/5755_096.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/5755_096_r0.png",
+  "bbox_0_1000": [
+   218,
+   345,
+   470,
+   700
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Application 1",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Application 2",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Application 3",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "processes",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "structures",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "127.0.0.1",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "processes",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "structures",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "127.0.0.2",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "processes",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "structures",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "127.0.0.3",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

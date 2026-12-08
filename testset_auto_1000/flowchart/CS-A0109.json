@@ -1,0 +1,148 @@
+{
+ "figure_id": "CS-A0109",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0109.png",
+ "source": {
+  "course_id": "12725",
+  "split": "train",
+  "slide": "12725_012",
+  "slide_path": "images/final_images/12725_012.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/12725_012_r0.png",
+  "bbox_0_1000": [
+   165,
+   181,
+   935,
+   925
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Monitor input data",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Analyse input data with optimization algorithms",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Meet the targets?",
+    "shape": "decision"
+   },
+   {
+    "id": "n4",
+    "label": "Execute corrective actions",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "System state better after the corrective actions execution?",
+    "shape": "decision"
+   },
+   {
+    "id": "n6",
+    "label": "One time self-optimization procedure ends",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Fallback mechanism",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Keep monitoring",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "UE measurements\nUE signaling (e.g. RLF)\nCell global counters",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Apply optimization algorithm and parameter adaptation",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Restore the system to the previous state (before the corrective actions were executed)",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "condition": "Yes"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "No"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "Yes"
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": "No"
+   },
+   {
+    "source": "n7",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n1",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 2
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

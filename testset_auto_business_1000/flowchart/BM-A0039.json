@@ -1,0 +1,273 @@
+{
+ "figure_id": "BM-A0039",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0039.png",
+ "source": {
+  "course_id": "22338",
+  "split": "train",
+  "slide": "22338_030",
+  "slide_path": "images/final_images/22338_030.jpg",
+  "crop_path": "crops/business_management/flowchart/22338_030_r0.png",
+  "bbox_0_1000": [
+   198,
+   392,
+   821,
+   851
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Does it suck?",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Is it political?",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Is it shrill?",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Is it funny?",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Is it REALLY funny?",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Kittens, puppies, babies, celebs, or Harlem Shake?",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Heart-warming?",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "I doubt it. Maybe?",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Good luck with that.",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Do you have a huge PR budget?",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "You ask to share?",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Are you lucky?",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Easy to share?",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Does it end well?",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "You sure it's good?",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Hero & villain?",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "We'll See",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "YES!",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "No"
+   },
+   {
+    "source": "n1",
+    "target": "n10",
+    "condition": "Yes"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": "Yes"
+   },
+   {
+    "source": "n2",
+    "target": "n9",
+    "condition": "No"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Yes"
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": "No"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "Yes"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "No"
+   },
+   {
+    "source": "n5",
+    "target": "n18",
+    "condition": "Yes"
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": "No"
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "condition": "Yes"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": "No"
+   },
+   {
+    "source": "n7",
+    "target": "n16",
+    "condition": "Yes"
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": "No"
+   },
+   {
+    "source": "n8",
+    "target": "n14",
+    "condition": "Yes"
+   },
+   {
+    "source": "n8",
+    "target": "n15",
+    "condition": "No"
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": "Yes"
+   },
+   {
+    "source": "n10",
+    "target": "n12",
+    "condition": "No"
+   },
+   {
+    "source": "n11",
+    "target": "n13",
+    "condition": "Yes"
+   },
+   {
+    "source": "n11",
+    "target": "n17",
+    "condition": "No"
+   },
+   {
+    "source": "n12",
+    "target": "n17",
+    "condition": "Yes"
+   },
+   {
+    "source": "n12",
+    "target": "n13",
+    "condition": "No"
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": "Yes"
+   },
+   {
+    "source": "n13",
+    "target": "n15",
+    "condition": "No"
+   },
+   {
+    "source": "n14",
+    "target": "n15",
+    "condition": "Yes"
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "condition": "No"
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": "Yes"
+   },
+   {
+    "source": "n15",
+    "target": "n17",
+    "condition": "No"
+   },
+   {
+    "source": "n16",
+    "target": "n18",
+    "condition": "Yes"
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "condition": "No"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "figure_id": "BM-A0250",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0250.png",
+ "source": {
+  "course_id": "3637",
+  "split": "train",
+  "slide": "3637_029",
+  "slide_path": "images/final_images/3637_029.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/3637_029_r0.png",
+  "bbox_0_1000": [
+   12,
+   48,
+   978,
+   395
+  ]
+ },
+ "typeir": {
+  "title": "Digital Enterprise Architecture Evolution 2013-2017",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Analysis & Concept design",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Digital Enterprise model and IT Architecture",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Digital Experience",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Digital Build",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Digital Roll out",
+    "parent": ""
+   },
+   {
+    "id": "g6",
+    "label": "Governance model",
+    "parent": "g2"
+   },
+   {
+    "id": "g7",
+    "label": "Centers of Excellence",
+    "parent": "g2"
+   },
+   {
+    "id": "g8",
+    "label": "Cloud",
+    "parent": "g4"
+   },
+   {
+    "id": "g9",
+    "label": "Cloud access",
+    "parent": "g5"
+   },
+   {
+    "id": "g10",
+    "label": "Distribution",
+    "parent": "g5"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Digital requirements",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Competitor Information",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Field results",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Digital Expert views",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Lessons learned",
+    "group": "g1"
+   },
+   {
+    "id": "n6",
+    "label": "Organizational model",
+    "group": "g6"
+   },
+   {
+    "id": "n7",
+    "label": "HR model",
+    "group": "g6"
+   },
+   {
+    "id": "n8",
+    "label": "Process model",
+    "group": "g6"
+   },
+   {
+    "id": "n9",
+    "label": "Sourcing model",
+    "group": "g6"
+   },
+   {
+    "id": "n10",
+    "label": "IT Architecture",
+    "group": "g6"
+   },
+   {
+    "id": "n11",
+    "label": "Service portfolio",
+    "group": "g6"
+   },
+   {
+    "id": "n12",
+    "label": "Product model",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "Distribution model",
+    "group": "g6"
+   },
+   {
+    "id": "n14",
+    "label": "Marketing & Distribution",
+    "group": "g7"
+   },
+   {
+    "id": "n15",
+    "label": "Product management",
+    "group": "g7"
+   },
+   {
+    "id": "n16",
+    "label": "IT",
+    "group": "g7"
+   },
+   {
+    "id": "n17",
+    "label": "Operations",
+    "group": "g7"
+   },
+   {
+    "id": "n18",
+    "label": "Infrastructure",
+    "group": "g8"
+   },
+   {
+    "id": "n19",
+    "label": "SaaS",
+    "group": "g8"
+   },
+   {
+    "id": "n20",
+    "label": "Integration",
+    "group": "g8"
+   },
+   {
+    "id": "n21",
+    "label": "Applications",
+    "group": "g8"
+   },
+   {
+    "id": "n22",
+    "label": "Mobile model",
+    "group": "g8"
+   },
+   {
+    "id": "n23",
+    "label": "Big data analytics",
+    "group": "g8"
+   },
+   {
+    "id": "n24",
+    "label": "Connected enterprise",
+    "group": "g8"
+   },
+   {
+    "id": "n25",
+    "label": "SMO/CMO",
+    "group": "g8"
+   },
+   {
+    "id": "n26",
+    "label": "Security",
+    "group": "g8"
+   },
+   {
+    "id": "n27",
+    "label": "Apps store availability",
+    "group": "g9"
+   },
+   {
+    "id": "n28",
+    "label": "Trial simulation",
+    "group": "g9"
+   },
+   {
+    "id": "n29",
+    "label": "Marketing",
+    "group": "g10"
+   },
+   {
+    "id": "n30",
+    "label": "Product",
+    "group": "g10"
+   },
+   {
+    "id": "n31",
+    "label": "Services",
+    "group": "g10"
+   },
+   {
+    "id": "n32",
+    "label": "Processes",
+    "group": "g10"
+   },
+   {
+    "id": "n33",
+    "label": "Training",
+    "group": "g10"
+   },
+   {
+    "id": "n34",
+    "label": "Analytics",
+    "group": "g10"
+   },
+   {
+    "id": "n35",
+    "label": "Reporting",
+    "group": "g10"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g2",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

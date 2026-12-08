@@ -1,0 +1,210 @@
+{
+ "figure_id": "BM-A0909",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0909.png",
+ "source": {
+  "course_id": "16923",
+  "split": "train",
+  "slide": "16923_018",
+  "slide_path": "images/final_images/16923_018.jpg",
+  "crop_path": "crops/business_management/line_chart/16923_018_r0.png",
+  "bbox_0_1000": [
+   107,
+   277,
+   848,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "Top performing Mother's Day categories in 2013",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "series": [
+   {
+    "name": "deals",
+    "points": [
+     {
+      "x": "1-Dec",
+      "y": 0.5
+     },
+     {
+      "x": "1-Jan",
+      "y": 0.4
+     },
+     {
+      "x": "1-Feb",
+      "y": 0.4
+     },
+     {
+      "x": "1-Mar",
+      "y": 0.4
+     },
+     {
+      "x": "1-Apr",
+      "y": 0.5
+     },
+     {
+      "x": "1-May",
+      "y": 0.8
+     },
+     {
+      "x": "1-Jun",
+      "y": 0.4
+     },
+     {
+      "x": "1-Jul",
+      "y": 0.4
+     },
+     {
+      "x": "1-Aug",
+      "y": 0.4
+     },
+     {
+      "x": "1-Sep",
+      "y": 0.4
+     },
+     {
+      "x": "1-Oct",
+      "y": 0.4
+     },
+     {
+      "x": "1-Nov",
+      "y": 0.4
+     },
+     {
+      "x": "1-Dec",
+      "y": 0.5
+     }
+    ]
+   },
+   {
+    "name": "flowers",
+    "points": [
+     {
+      "x": "1-Dec",
+      "y": 1.5
+     },
+     {
+      "x": "1-Jan",
+      "y": 1.5
+     },
+     {
+      "x": "1-Feb",
+      "y": 2.5
+     },
+     {
+      "x": "1-Mar",
+      "y": 1.5
+     },
+     {
+      "x": "1-Apr",
+      "y": 3.5
+     },
+     {
+      "x": "1-May",
+      "y": 5.0
+     },
+     {
+      "x": "1-Jun",
+      "y": 4.5
+     },
+     {
+      "x": "1-Jul",
+      "y": 2.5
+     },
+     {
+      "x": "1-Aug",
+      "y": 2.0
+     },
+     {
+      "x": "1-Sep",
+      "y": 2.0
+     },
+     {
+      "x": "1-Oct",
+      "y": 2.0
+     },
+     {
+      "x": "1-Nov",
+      "y": 1.5
+     },
+     {
+      "x": "1-Dec",
+      "y": 1.5
+     }
+    ]
+   },
+   {
+    "name": "General",
+    "points": [
+     {
+      "x": "1-Dec",
+      "y": 0.5
+     },
+     {
+      "x": "1-Jan",
+      "y": 0.4
+     },
+     {
+      "x": "1-Feb",
+      "y": 0.4
+     },
+     {
+      "x": "1-Mar",
+      "y": 0.4
+     },
+     {
+      "x": "1-Apr",
+      "y": 1.5
+     },
+     {
+      "x": "1-May",
+      "y": 3.0
+     },
+     {
+      "x": "1-Jun",
+      "y": 0.5
+     },
+     {
+      "x": "1-Jul",
+      "y": 0.4
+     },
+     {
+      "x": "1-Aug",
+      "y": 0.4
+     },
+     {
+      "x": "1-Sep",
+      "y": 0.4
+     },
+     {
+      "x": "1-Oct",
+      "y": 0.4
+     },
+     {
+      "x": "1-Nov",
+      "y": 0.4
+     },
+     {
+      "x": "1-Dec",
+      "y": 0.5
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

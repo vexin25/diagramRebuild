@@ -1,0 +1,89 @@
+{
+ "figure_id": "CS-A0411",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0411.png",
+ "source": {
+  "course_id": "3241",
+  "split": "train",
+  "slide": "3241_018",
+  "slide_path": "images/final_images/3241_018.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/3241_018_r0.png",
+  "bbox_0_1000": [
+   40,
+   175,
+   985,
+   430
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "DC NY1",
+    "parent": ""
+   },
+   {
+    "id": "n6",
+    "label": "DC LDN2",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "App",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "App",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "App",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "App",
+    "group": "n1"
+   },
+   {
+    "id": "n7",
+    "label": "App",
+    "group": "n6"
+   },
+   {
+    "id": "n8",
+    "label": "App",
+    "group": "n6"
+   },
+   {
+    "id": "n9",
+    "label": "App",
+    "group": "n6"
+   },
+   {
+    "id": "n10",
+    "label": "App",
+    "group": "n6"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

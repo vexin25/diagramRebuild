@@ -1,0 +1,125 @@
+{
+ "figure_id": "BM-A0315",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0315.png",
+ "source": {
+  "course_id": "22181",
+  "split": "train",
+  "slide": "22181_006",
+  "slide_path": "images/final_images/22181_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/22181_006_r0.png",
+  "bbox_0_1000": [
+   63,
+   162,
+   935,
+   831
+  ]
+ },
+ "typeir": {
+  "title": "Criterion Platform Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Customer Satisfaction",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Customer Analytics",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Business Rules",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Campaigns",
+    "parent": ""
+   },
+   {
+    "id": "g5",
+    "label": "Opinions",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "www.corporate*.com\nCorporate portal\nIntegrated, Intelligent\nMicro-surveys delivered upon session\nevents and interaction scenarios\nhttp://",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Sales Network\nCustomer experience\ngathering process directed from agents/\npersonnel, or through self-service\nprocess dues (through info kiosks)",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Call Center\nFeedback Management\nServing the next best intro-\nquestionnaire to the customer based on\nthe inbound or outbound sessions",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Mobile\nIntelligent Micro-Surveys\nMini Application framework\nfor smart phones for intelligent feedback\ncapture",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Criterion Platform\nCustomer\nInteraction\ndatabase",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g5",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g4",
+    "target": "n5",
+    "label": "Data Mining\nmodels",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

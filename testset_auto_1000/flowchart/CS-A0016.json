@@ -1,0 +1,103 @@
+{
+ "figure_id": "CS-A0016",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0016.png",
+ "source": {
+  "course_id": "6489",
+  "split": "train",
+  "slide": "6489_007",
+  "slide_path": "images/final_images/6489_007.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/6489_007_r0.png",
+  "bbox_0_1000": [
+   58,
+   270,
+   920,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "QA Team",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Setup\nEnvironment\nInfrastructure\nData",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Deploy\nInstall packages\nHealth check",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Testing\nManual\nExploratory",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "UAT",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Setup\nEnvironment\nInfrastructure\nData",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Deploy\nInstall packages\nHealth check",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "User Acceptance\nConsumer Preview\nDemonstrations\nBeta testing",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

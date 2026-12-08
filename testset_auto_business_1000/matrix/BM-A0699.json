@@ -1,0 +1,116 @@
+{
+ "figure_id": "BM-A0699",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0699.png",
+ "source": {
+  "course_id": "24107",
+  "split": "train",
+  "slide": "24107_036",
+  "slide_path": "images/final_images/24107_036.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24107_036_r0.png",
+  "bbox_0_1000": [
+   10,
+   200,
+   990,
+   980
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Cloud"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "A disjointed, siloed security environment"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Explosive data growth"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "Insufficient visibility and counter measures"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Limited expertise and budgets"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "BYOD"
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": "Legacy systems"
+   },
+   {
+    "row": 1,
+    "col": 3,
+    "text": "Virtualization"
+   },
+   {
+    "row": 2,
+    "col": 0,
+    "text": "Compliance"
+   },
+   {
+    "row": 2,
+    "col": 1,
+    "text": "Advanced persistent threats"
+   },
+   {
+    "row": 2,
+    "col": 2,
+    "text": "New technologies"
+   },
+   {
+    "row": 2,
+    "col": 3,
+    "text": "Management complexity"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   3,
+   4
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

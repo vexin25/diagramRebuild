@@ -1,0 +1,83 @@
+{
+ "figure_id": "CS-A0076",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0076.png",
+ "source": {
+  "course_id": "13294",
+  "split": "train",
+  "slide": "13294_025",
+  "slide_path": "images/final_images/13294_025.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/13294_025_r0.png",
+  "bbox_0_1000": [
+   43,
+   331,
+   973,
+   745
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Requirements",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Informal Communications",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "TEAM",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Formal Language",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "SCM PUPPET",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "UPDATE"
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "condition": "READ"
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "figure_id": "BM-A0247",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0247.png",
+ "source": {
+  "course_id": "8206",
+  "split": "train",
+  "slide": "8206_009",
+  "slide_path": "images/final_images/8206_009.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/8206_009_r3.png",
+  "bbox_0_1000": [
+   70,
+   710,
+   330,
+   850
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "User",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Relying Party",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Digital ID Provider",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Digital ID Provider",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0412",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0412.png",
+ "source": {
+  "course_id": "2534",
+  "split": "train",
+  "slide": "2534_018",
+  "slide_path": "images/final_images/2534_018.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/2534_018_r0.png",
+  "bbox_0_1000": [
+   35,
+   262,
+   968,
+   802
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "CRM",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Know\nYour\nCustomer"
+   },
+   {
+    "id": "n2",
+    "label": "Talk to\nYour\nCustomer"
+   },
+   {
+    "id": "n3",
+    "label": "Analyse\nYour\nCustomer"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

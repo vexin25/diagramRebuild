@@ -1,0 +1,60 @@
+{
+ "figure_id": "BM-A0478",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0478.png",
+ "source": {
+  "course_id": "6782",
+  "split": "train",
+  "slide": "6782_072",
+  "slide_path": "images/final_images/6782_072.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/6782_072_r0.png",
+  "bbox_0_1000": [
+   305,
+   265,
+   645,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "THE WHEEL OF CHANGE",
+  "center_label": "THE WHEEL OF CHANGE",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Glass House"
+   },
+   {
+    "id": "n2",
+    "label": "Package"
+   },
+   {
+    "id": "n3",
+    "label": "Frog"
+   },
+   {
+    "id": "n4",
+    "label": "Gatekeeper"
+   },
+   {
+    "id": "n5",
+    "label": "Traveller"
+   },
+   {
+    "id": "n6",
+    "label": "Participant"
+   },
+   {
+    "id": "n7",
+    "label": "Cyborg"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

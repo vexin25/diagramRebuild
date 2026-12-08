@@ -1,0 +1,76 @@
+{
+ "figure_id": "BM-A0547",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0547.png",
+ "source": {
+  "course_id": "15726",
+  "split": "train",
+  "slide": "15726_001",
+  "slide_path": "images/final_images/15726_001.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/15726_001_r0.png",
+  "bbox_0_1000": [
+   408,
+   245,
+   915,
+   905
+  ]
+ },
+ "typeir": {
+  "title": "N° 1 worldwide in the entire nuclear cycle",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "FUEL FABRICATION"
+   },
+   {
+    "id": "n2",
+    "label": "REACTORS"
+   },
+   {
+    "id": "n3",
+    "label": "SERVICES"
+   },
+   {
+    "id": "n4",
+    "label": "USED FUEL RECYCLING"
+   },
+   {
+    "id": "n5",
+    "label": "ENRICHMENT"
+   },
+   {
+    "id": "n6",
+    "label": "CHEMISTRY"
+   },
+   {
+    "id": "n7",
+    "label": "MINING"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": ""
+   },
+   {
+    "source": "n4",
+    "target": "n3",
+    "label": ""
+   },
+   {
+    "source": "n3",
+    "target": "n1",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

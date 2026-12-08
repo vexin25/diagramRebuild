@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0423",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0423.png",
+ "source": {
+  "course_id": "3768",
+  "split": "train",
+  "slide": "3768_003",
+  "slide_path": "images/final_images/3768_003.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/3768_003_r0.png",
+  "bbox_0_1000": [
+   648,
+   285,
+   953,
+   895
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "Motivation",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Potential"
+   },
+   {
+    "id": "n2",
+    "label": "Expertise"
+   },
+   {
+    "id": "n3",
+    "label": "Results"
+   },
+   {
+    "id": "n4",
+    "label": "Focus"
+   },
+   {
+    "id": "n5",
+    "label": "Opportunity"
+   },
+   {
+    "id": "n6",
+    "label": "Resources"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

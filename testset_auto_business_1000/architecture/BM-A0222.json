@@ -1,0 +1,107 @@
+{
+ "figure_id": "BM-A0222",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0222.png",
+ "source": {
+  "course_id": "16347",
+  "split": "train",
+  "slide": "16347_095",
+  "slide_path": "images/final_images/16347_095.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/16347_095_r0.png",
+  "bbox_0_1000": [
+   1,
+   142,
+   998,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Customer",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Hosted Services Production",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Reseller",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Off-line channel",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "On-line channel",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Portal",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Software Vendor",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Hardware Vendor",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Software Vendor",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Hardware Vendor",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n2",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "figure_id": "BM-A0713",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0713.png",
+ "source": {
+  "course_id": "16175",
+  "split": "train",
+  "slide": "16175_009",
+  "slide_path": "images/final_images/16175_009.jpg",
+  "crop_path": "crops/business_management/bar_chart/16175_009_r0.png",
+  "bbox_0_1000": [
+   100,
+   240,
+   900,
+   910
+  ]
+ },
+ "typeir": {
+  "title": "Priority Country",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "No. of Unique Records",
+   "unit": ""
+  },
+  "categories": [
+   "CEMALT0",
+   "QUALCOMM",
+   "ZTE CORP",
+   "PHILIPS",
+   "SAMSUNG",
+   "SONY ERICSSON",
+   "NOKIA",
+   "RESEARCH IN MOTION",
+   "NEC",
+   "SONY"
+  ],
+  "series": [
+   {
+    "name": "IN",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     30,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "CN",
+    "values": [
+     null,
+     65,
+     null,
+     13,
+     null,
+     137,
+     97,
+     70,
+     21,
+     17
+    ]
+   },
+   {
+    "name": "TW",
+    "values": [
+     4,
+     null,
+     68,
+     5,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "KR",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     100,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "JP",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     7,
+     null,
+     null,
+     null,
+     150
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

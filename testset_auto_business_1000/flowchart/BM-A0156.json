@@ -1,0 +1,98 @@
+{
+ "figure_id": "BM-A0156",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0156.png",
+ "source": {
+  "course_id": "22588",
+  "split": "train",
+  "slide": "22588_040",
+  "slide_path": "images/final_images/22588_040.jpg",
+  "crop_path": "crops/business_management/flowchart/22588_040_r0.png",
+  "bbox_0_1000": [
+   144,
+   198,
+   802,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Analyst / Data Scientist",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Acquisition",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Merchandising",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Retention",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Development",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Agency",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

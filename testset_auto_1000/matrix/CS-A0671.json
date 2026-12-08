@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0671",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0671.png",
+ "source": {
+  "course_id": "2589",
+  "split": "train",
+  "slide": "2589_010",
+  "slide_path": "images/final_images/2589_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/2589_010_r0.png",
+  "bbox_0_1000": [
+   418,
+   48,
+   959,
+   848
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "Skill level",
+   "low": "Low",
+   "high": "High"
+  },
+  "y_axis": {
+   "label": "Challenge level",
+   "low": "Low",
+   "high": "High"
+  },
+  "row_labels": [
+   "High",
+   "Low"
+  ],
+  "col_labels": [
+   "Low",
+   "High"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Anxiety\nWorry\nApathy"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Arousal\nFlow\nControl\nRelaxation"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Boredom"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

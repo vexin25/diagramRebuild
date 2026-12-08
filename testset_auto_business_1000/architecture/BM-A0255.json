@@ -1,0 +1,137 @@
+{
+ "figure_id": "BM-A0255",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0255.png",
+ "source": {
+  "course_id": "17656",
+  "split": "train",
+  "slide": "17656_009",
+  "slide_path": "images/final_images/17656_009.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/17656_009_r0.png",
+  "bbox_0_1000": [
+   18,
+   270,
+   650,
+   720
+  ]
+ },
+ "typeir": {
+  "title": "Enterprise IT Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Enterprise IT (Powered by Gravitant Broker Software Suite)",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Private Clouds",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "IaaS Public Clouds",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "ITO",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "SaaS",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Managed Services",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Existing Data Center",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Business Unit",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Business Unit",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "Business Unit",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "g1",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

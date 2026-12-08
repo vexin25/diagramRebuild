@@ -1,0 +1,173 @@
+{
+ "figure_id": "CS-A0046",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0046.png",
+ "source": {
+  "course_id": "22309",
+  "split": "train",
+  "slide": "22309_013",
+  "slide_path": "images/final_images/22309_013.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/22309_013_r0.png",
+  "bbox_0_1000": [
+   63,
+   321,
+   940,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "Cards responding with a valid DES signature are vulnerable",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "CC length",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "No response",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "0 Bytes",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "8 Bytes",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "CC content",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "All zero or other fixed pattern",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Valid signature (random pattern)",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "DES crack",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "No",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Yes",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "DES downgrade",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "No",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Yes",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Vulnerable",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Not to this attack",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "Yes",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n15",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n16",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

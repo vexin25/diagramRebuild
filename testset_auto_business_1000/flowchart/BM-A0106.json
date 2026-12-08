@@ -1,0 +1,148 @@
+{
+ "figure_id": "BM-A0106",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0106.png",
+ "source": {
+  "course_id": "743",
+  "split": "val",
+  "slide": "743_019",
+  "slide_path": "images/final_images/743_019.jpg",
+  "crop_path": "crops/business_management/flowchart/743_019_r0.png",
+  "bbox_0_1000": [
+   73,
+   117,
+   945,
+   950
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Driver rights for transportation of ADR goods",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Transport means features enabling transportation of ADR goods",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Exclusion rules",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Transportation categories",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Tracing of ADR dispatch order execution",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Calculation of ADR points",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Classification of transport as ADR",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Presentation of ADR points for routes",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Routes tests in terms of ADR non-conformance",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Lack of driver's rights",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "ADR goods – breaking exclusion rules",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "ADR goods belonging to different transportation categories",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": "Configuration"
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": "Action"
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

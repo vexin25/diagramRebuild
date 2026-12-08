@@ -1,0 +1,109 @@
+{
+ "figure_id": "BM-A0310",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0310.png",
+ "source": {
+  "course_id": "5949",
+  "split": "train",
+  "slide": "5949_025",
+  "slide_path": "images/final_images/5949_025.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5949_025_r0.png",
+  "bbox_0_1000": [
+   30,
+   152,
+   400,
+   920
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Node - 1",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Oracle Database",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "EBS",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Discoverer",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "BI Publisher",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "QlikView",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Oracle Net Services Client Access",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Instance- 1",
+    "group": "g1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "g1",
+    "label": "EBS\nDiscoverer\nBI Publisher\nQlikView",
+    "directed": false
+   },
+   {
+    "source": "g1",
+    "target": "g2",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

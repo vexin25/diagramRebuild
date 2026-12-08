@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0593",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0593.png",
+ "source": {
+  "course_id": "8062",
+  "split": "train",
+  "slide": "8062_017",
+  "slide_path": "images/final_images/8062_017.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/8062_017_r0.png",
+  "bbox_0_1000": [
+   33,
+   222,
+   965,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Information Security\nOrganizational Engagement"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "CISO Impact"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Technical Infrastructure\nInformation Security\nControl Strength"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Assessment Standards:\n• ISO 27001\n• NIST\n• COBIT 5\n• ..."
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

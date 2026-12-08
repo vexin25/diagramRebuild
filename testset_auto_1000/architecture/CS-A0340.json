@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0340",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0340.png",
+ "source": {
+  "course_id": "7403",
+  "split": "train",
+  "slide": "7403_029",
+  "slide_path": "images/final_images/7403_029.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/7403_029_r0.png",
+  "bbox_0_1000": [
+   50,
+   420,
+   945,
+   680
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Service",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Service",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Pre-fetch",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Cache",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Repository",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Relational Database",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

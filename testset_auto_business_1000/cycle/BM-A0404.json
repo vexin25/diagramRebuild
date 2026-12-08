@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0404",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0404.png",
+ "source": {
+  "course_id": "11977",
+  "split": "train",
+  "slide": "11977_001",
+  "slide_path": "images/final_images/11977_001.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/11977_001_r0.png",
+  "bbox_0_1000": [
+   38,
+   528,
+   252,
+   826
+  ]
+ },
+ "typeir": {
+  "title": "ERP SYSTEM",
+  "center_label": "ERP SYSTEM",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Financial Management"
+   },
+   {
+    "id": "n2",
+    "label": "Human Resource Management"
+   },
+   {
+    "id": "n3",
+    "label": "Manufacturing Planning"
+   },
+   {
+    "id": "n4",
+    "label": "Service Management"
+   },
+   {
+    "id": "n5",
+    "label": "Customer Relationship Management"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

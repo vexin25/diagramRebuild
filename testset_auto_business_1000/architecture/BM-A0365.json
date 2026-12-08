@@ -1,0 +1,320 @@
+{
+ "figure_id": "BM-A0365",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0365.png",
+ "source": {
+  "course_id": "18349",
+  "split": "train",
+  "slide": "18349_013",
+  "slide_path": "images/final_images/18349_013.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18349_013_r0.png",
+  "bbox_0_1000": [
+   88,
+   231,
+   908,
+   812
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Demand Side",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Supply Side",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Trading Desk",
+    "parent": "g1"
+   },
+   {
+    "id": "g4",
+    "label": "DSP",
+    "parent": "g1"
+   },
+   {
+    "id": "g5",
+    "label": "AD Network",
+    "parent": "g1"
+   },
+   {
+    "id": "g6",
+    "label": "Data Provider",
+    "parent": "g1"
+   },
+   {
+    "id": "g7",
+    "label": "Private Exchange",
+    "parent": "g2"
+   },
+   {
+    "id": "g8",
+    "label": "None-RTB CPC Platform",
+    "parent": "g2"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "4A",
+    "group": "g3"
+   },
+   {
+    "id": "n2",
+    "label": "groupm",
+    "group": "g3"
+   },
+   {
+    "id": "n3",
+    "label": "X",
+    "group": "g3"
+   },
+   {
+    "id": "n4",
+    "label": "ON DEMAND",
+    "group": "g3"
+   },
+   {
+    "id": "n5",
+    "label": "cucen",
+    "group": "g3"
+   },
+   {
+    "id": "n6",
+    "label": "DigitalQ",
+    "group": "g3"
+   },
+   {
+    "id": "n7",
+    "label": "4ce",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "悠易互通",
+    "group": "g4"
+   },
+   {
+    "id": "n9",
+    "label": "淘宝宝网",
+    "group": "g4"
+   },
+   {
+    "id": "n10",
+    "label": "zampdsp",
+    "group": "g4"
+   },
+   {
+    "id": "n11",
+    "label": "ocisome",
+    "group": "g4"
+   },
+   {
+    "id": "n12",
+    "label": "inphoyu",
+    "group": "g4"
+   },
+   {
+    "id": "n13",
+    "label": "Razu",
+    "group": "g4"
+   },
+   {
+    "id": "n14",
+    "label": "uniClick",
+    "group": "g4"
+   },
+   {
+    "id": "n15",
+    "label": "Google",
+    "group": "g2"
+   },
+   {
+    "id": "n16",
+    "label": "adexchange",
+    "group": "g2"
+   },
+   {
+    "id": "n17",
+    "label": "tanx",
+    "group": "g2"
+   },
+   {
+    "id": "n18",
+    "label": "Tencent 腾讯",
+    "group": "g2"
+   },
+   {
+    "id": "n19",
+    "label": "SHANDA 盛大",
+    "group": "g2"
+   },
+   {
+    "id": "n20",
+    "label": "Baidu 百度",
+    "group": "g2"
+   },
+   {
+    "id": "n21",
+    "label": "凤凰网",
+    "group": "g7"
+   },
+   {
+    "id": "n22",
+    "label": "sina 新浪",
+    "group": "g8"
+   },
+   {
+    "id": "n23",
+    "label": "Tencent 腾讯",
+    "group": "g8"
+   },
+   {
+    "id": "n24",
+    "label": "SHANDA 盛大",
+    "group": "g8"
+   },
+   {
+    "id": "n25",
+    "label": "悠易互通",
+    "group": "g5"
+   },
+   {
+    "id": "n26",
+    "label": "ocisome",
+    "group": "g5"
+   },
+   {
+    "id": "n27",
+    "label": "iZP",
+    "group": "g5"
+   },
+   {
+    "id": "n28",
+    "label": "hdtMEDIA",
+    "group": "g5"
+   },
+   {
+    "id": "n29",
+    "label": "EzoNetwork",
+    "group": "g6"
+   },
+   {
+    "id": "n30",
+    "label": "AXIOM",
+    "group": "g6"
+   },
+   {
+    "id": "n31",
+    "label": "Data Exchange",
+    "group": "g1"
+   },
+   {
+    "id": "n32",
+    "label": "SSP",
+    "group": "g2"
+   },
+   {
+    "id": "n33",
+    "label": "adsage!",
+    "group": "g2"
+   },
+   {
+    "id": "n34",
+    "label": "Baidu 百度",
+    "group": "g2"
+   },
+   {
+    "id": "n35",
+    "label": "悠易互通",
+    "group": "g2"
+   },
+   {
+    "id": "n36",
+    "label": "CNZZ",
+    "group": "g2"
+   },
+   {
+    "id": "n37",
+    "label": "ocisome",
+    "group": "g2"
+   },
+   {
+    "id": "n38",
+    "label": "OpenX",
+    "group": "g2"
+   },
+   {
+    "id": "n39",
+    "label": "adsage!",
+    "group": "g2"
+   },
+   {
+    "id": "n40",
+    "label": "ADExchange",
+    "group": "g2"
+   },
+   {
+    "id": "n41",
+    "label": "ADServing",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g4",
+    "target": "n40",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n40",
+    "target": "n32",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n32",
+    "target": "n41",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n31",
+    "target": "g4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n31",
+    "target": "g7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g5",
+    "target": "n31",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g6",
+    "target": "n31",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

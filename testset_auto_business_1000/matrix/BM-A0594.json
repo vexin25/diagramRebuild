@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0594",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0594.png",
+ "source": {
+  "course_id": "21594",
+  "split": "train",
+  "slide": "21594_013",
+  "slide_path": "images/final_images/21594_013.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/21594_013_r0.png",
+  "bbox_0_1000": [
+   73,
+   62,
+   926,
+   938
+  ]
+ },
+ "typeir": {
+  "title": "The duality of culture",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Consisting of:",
+   "Governed through:"
+  ],
+  "col_labels": [
+   "Behaviour-based culture (tayloristic-dull/slow)",
+   "Value-based culture (post-tayloristic/dynamic)"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Behaviour (doing) What you can see and change by decision."
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Values (thinking) What's behind and cannot be changed by decision."
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Control (trivial) Extrinsic motivation to behavior"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Leadership (complex) Intrinsic motivation to thinking"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

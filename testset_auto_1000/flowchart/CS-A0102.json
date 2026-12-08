@@ -1,0 +1,93 @@
+{
+ "figure_id": "CS-A0102",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0102.png",
+ "source": {
+  "course_id": "24575",
+  "split": "train",
+  "slide": "24575_019",
+  "slide_path": "images/final_images/24575_019.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/24575_019_r0.png",
+  "bbox_0_1000": [
+   258,
+   192,
+   740,
+   804
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Send SYNs",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Sniffer",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Flags & SRC port",
+    "shape": "decision"
+   },
+   {
+    "id": "n4",
+    "label": "Open ports",
+    "shape": "data"
+   },
+   {
+    "id": "n5",
+    "label": "Closed ports",
+    "shape": "data"
+   },
+   {
+    "id": "n6",
+    "label": "Send FIN",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "SYN ACK"
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "condition": "RST"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 1
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

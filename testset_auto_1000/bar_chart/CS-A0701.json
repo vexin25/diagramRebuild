@@ -1,0 +1,67 @@
+{
+ "figure_id": "CS-A0701",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0701.png",
+ "source": {
+  "course_id": "22521",
+  "split": "train",
+  "slide": "22521_003",
+  "slide_path": "images/final_images/22521_003.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/22521_003_r0.png",
+  "bbox_0_1000": [
+   202,
+   438,
+   862,
+   812
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Faster on my phone",
+   "Just as quickly on my phone",
+   "Almost as quickly on my phone",
+   "A bit slower",
+   "Much slower on my phone"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     22,
+     25,
+     24,
+     22,
+     7
+    ]
+   },
+   {
+    "name": "",
+    "values": [
+     12,
+     21,
+     25,
+     31,
+     11
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "figure_id": "BM-A0884",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0884.png",
+ "source": {
+  "course_id": "14327",
+  "split": "train",
+  "slide": "14327_031",
+  "slide_path": "images/final_images/14327_031.jpg",
+  "crop_path": "crops/business_management/pie_chart/14327_031_r0.png",
+  "bbox_0_1000": [
+   212,
+   352,
+   744,
+   769
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Spoke",
+    "value": 1
+   },
+   {
+    "label": "JigSaw",
+    "value": 1
+   },
+   {
+    "label": "Manta",
+    "value": 1
+   },
+   {
+    "label": "Unidentifiable Online",
+    "value": 75
+   },
+   {
+    "label": "Other",
+    "value": 7
+   },
+   {
+    "label": "Monster",
+    "value": 6
+   },
+   {
+    "label": "Company Website",
+    "value": 5
+   },
+   {
+    "label": "Linkedin",
+    "value": 4
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 100
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

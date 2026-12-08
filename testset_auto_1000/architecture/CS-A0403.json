@@ -1,0 +1,119 @@
+{
+ "figure_id": "CS-A0403",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0403.png",
+ "source": {
+  "course_id": "648",
+  "split": "test",
+  "slide": "648_026",
+  "slide_path": "images/final_images/648_026.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/648_026_r0.png",
+  "bbox_0_1000": [
+   22,
+   200,
+   975,
+   531
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Contract",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Contract",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Contract",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Connectivity\nSecurity\nQoS\nLA-7 Services\nAPPLICATION\nNETWORK PROFILE",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "OUTSIDE",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "FW\nADC",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "WEB",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "ADC",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "APP",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "DB",
+    "group": "g3"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

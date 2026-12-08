@@ -1,0 +1,98 @@
+{
+ "figure_id": "CS-A0169",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0169.png",
+ "source": {
+  "course_id": "19171",
+  "split": "train",
+  "slide": "19171_036",
+  "slide_path": "images/final_images/19171_036.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/19171_036_r0.png",
+  "bbox_0_1000": [
+   25,
+   382,
+   966,
+   682
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Ethnographic analysis",
+    "shape": "start_end"
+   },
+   {
+    "id": "n2",
+    "label": "Debriefing meetings",
+    "shape": "start_end"
+   },
+   {
+    "id": "n3",
+    "label": "Focused ethnography",
+    "shape": "start_end"
+   },
+   {
+    "id": "n4",
+    "label": "Prototype evaluation",
+    "shape": "start_end"
+   },
+   {
+    "id": "n5",
+    "label": "Generic system development",
+    "shape": "start_end"
+   },
+   {
+    "id": "n6",
+    "label": "System prototyping",
+    "shape": "start_end"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

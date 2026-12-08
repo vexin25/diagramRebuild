@@ -1,0 +1,75 @@
+{
+ "figure_id": "BM-A0598",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0598.png",
+ "source": {
+  "course_id": "10315",
+  "split": "train",
+  "slide": "10315_019",
+  "slide_path": "images/final_images/10315_019.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/10315_019_r1.png",
+  "bbox_0_1000": [
+   568,
+   300,
+   950,
+   426
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "Low Competence",
+   "high": "High Competence"
+  },
+  "y_axis": {
+   "label": "",
+   "low": "Low Commitment",
+   "high": "High Commitment"
+  },
+  "row_labels": [
+   "High Commitment",
+   "Low Commitment"
+  ],
+  "col_labels": [
+   "High Competence",
+   "Medium Competence",
+   "Low Competence",
+   "Low Competence"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "D4\nHigh Competence\nHigh Commitment"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "D3\nModerate-to-High Competence\nVariable Commitment"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "D2\nLow-to-Moderate Competence\nLow Commitment"
+   },
+   {
+    "row": 0,
+    "col": 3,
+    "text": "D1\nLow Competence\nHigh Commitment"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   4
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

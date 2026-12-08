@@ -1,0 +1,44 @@
+{
+ "figure_id": "BM-A0470",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0470.png",
+ "source": {
+  "course_id": "22004",
+  "split": "train",
+  "slide": "22004_006",
+  "slide_path": "images/final_images/22004_006.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/22004_006_r0.png",
+  "bbox_0_1000": [
+   685,
+   268,
+   920,
+   558
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "EcoSystem",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": ""
+   },
+   {
+    "id": "n2",
+    "label": ""
+   },
+   {
+    "id": "n3",
+    "label": ""
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

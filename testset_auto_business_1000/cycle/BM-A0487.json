@@ -1,0 +1,72 @@
+{
+ "figure_id": "BM-A0487",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0487.png",
+ "source": {
+  "course_id": "2778",
+  "split": "train",
+  "slide": "2778_001",
+  "slide_path": "images/final_images/2778_001.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/2778_001_r0.png",
+  "bbox_0_1000": [
+   375,
+   213,
+   885,
+   942
+  ]
+ },
+ "typeir": {
+  "title": "PAY PER CLICK PROCESS",
+  "center_label": "PAY PER CLICK PROCESS",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Keyword Research"
+   },
+   {
+    "id": "n2",
+    "label": "Account Set Up"
+   },
+   {
+    "id": "n3",
+    "label": "Landing Page Development"
+   },
+   {
+    "id": "n4",
+    "label": "Ad Creation"
+   },
+   {
+    "id": "n5",
+    "label": "Tracking Installation & Testing"
+   },
+   {
+    "id": "n6",
+    "label": "Campaign Launch"
+   },
+   {
+    "id": "n7",
+    "label": "AB Split Testing"
+   },
+   {
+    "id": "n8",
+    "label": "Monitor Performance"
+   },
+   {
+    "id": "n9",
+    "label": "Campaign Assessment"
+   },
+   {
+    "id": "n10",
+    "label": "Analysis & Feedback"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

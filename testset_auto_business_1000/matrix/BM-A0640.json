@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0640",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0640.png",
+ "source": {
+  "course_id": "20146",
+  "split": "train",
+  "slide": "20146_020",
+  "slide_path": "images/final_images/20146_020.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/20146_020_r0.png",
+  "bbox_0_1000": [
+   192,
+   165,
+   826,
+   821
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Security\n• Network Security\n• Identity and Access Management"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Data Protection"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Systems Management\n• Client Management\n• Windows Server Management\n• Performance Monitoring\n• Virtualization and Cloud"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Information Management\n• Database Management\n• Business Intelligence/Data Analytics\n• Application Data"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

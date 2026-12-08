@@ -1,0 +1,269 @@
+{
+ "figure_id": "BM-A0208",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0208.png",
+ "source": {
+  "course_id": "18663",
+  "split": "train",
+  "slide": "18663_009",
+  "slide_path": "images/final_images/18663_009.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/18663_009_r0.png",
+  "bbox_0_1000": [
+   107,
+   231,
+   762,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "SAP Manufacturing Execution",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Enterprise",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Plant",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Machines",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "Integration",
+    "parent": "g2"
+   },
+   {
+    "id": "g5",
+    "label": "Processes",
+    "parent": "g2"
+   },
+   {
+    "id": "g6",
+    "label": "User",
+    "parent": "g2"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "PLM",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Enterprise and Supply Network Planning",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "Order",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Fulfillment – Controlling and Financials",
+    "group": "g1"
+   },
+   {
+    "id": "n5",
+    "label": "Bi-directional buffered data transfer",
+    "group": "g4"
+   },
+   {
+    "id": "n6",
+    "label": "Plant Connectivity",
+    "group": "g4"
+   },
+   {
+    "id": "n7",
+    "label": "Fine-granular coordination shop floor processes",
+    "group": "g5"
+   },
+   {
+    "id": "n8",
+    "label": "Product and Process Data (WIP and archive)",
+    "group": "g5"
+   },
+   {
+    "id": "n9",
+    "label": "Real-Time Dashboards",
+    "group": "g6"
+   },
+   {
+    "id": "n10",
+    "label": "Production Reporting",
+    "group": "g6"
+   },
+   {
+    "id": "n11",
+    "label": "3D Visualization",
+    "group": "g6"
+   },
+   {
+    "id": "n12",
+    "label": "Operator UIs",
+    "group": "g6"
+   },
+   {
+    "id": "n13",
+    "label": "Core components",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "MC",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "MC/MII",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "PCo",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n7",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "g3",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "g3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

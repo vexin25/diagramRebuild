@@ -1,0 +1,69 @@
+{
+ "figure_id": "BM-A0532",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0532.png",
+ "source": {
+  "course_id": "14602",
+  "split": "train",
+  "slide": "14602_011",
+  "slide_path": "images/final_images/14602_011.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/14602_011_r0.png",
+  "bbox_0_1000": [
+   18,
+   317,
+   540,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1"
+   },
+   {
+    "id": "n2",
+    "label": "2"
+   },
+   {
+    "id": "n3",
+    "label": "3"
+   },
+   {
+    "id": "n4",
+    "label": "4"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "Sell More"
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "label": "Limit Risks & Costs (bugfixes, migrations)"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "Develop Yourself Satisfy Customers"
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "Get More Visibility"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

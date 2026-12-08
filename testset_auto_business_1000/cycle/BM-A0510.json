@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0510",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0510.png",
+ "source": {
+  "course_id": "22462",
+  "split": "train",
+  "slide": "22462_018",
+  "slide_path": "images/final_images/22462_018.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/22462_018_r0.png",
+  "bbox_0_1000": [
+   400,
+   198,
+   895,
+   838
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Business processes"
+   },
+   {
+    "id": "n2",
+    "label": "Enterprise systems"
+   },
+   {
+    "id": "n3",
+    "label": "Physical locations"
+   },
+   {
+    "id": "n4",
+    "label": "User profiles"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

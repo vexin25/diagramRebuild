@@ -1,0 +1,59 @@
+{
+ "figure_id": "BM-A0541",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0541.png",
+ "source": {
+  "course_id": "14312",
+  "split": "train",
+  "slide": "14312_439",
+  "slide_path": "images/final_images/14312_439.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/14312_439_r0.png",
+  "bbox_0_1000": [
+   218,
+   402,
+   758,
+   802
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Product Quality"
+   },
+   {
+    "id": "n2",
+    "label": "Need to Improve Quality"
+   },
+   {
+    "id": "n3",
+    "label": "Planned Additions To Capacity"
+   },
+   {
+    "id": "n4",
+    "label": "Production Capacity"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n2",
+    "target": "n1",
+    "label": "Quality Standard"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "Delay"
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

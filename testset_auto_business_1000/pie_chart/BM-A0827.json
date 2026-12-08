@@ -1,0 +1,62 @@
+{
+ "figure_id": "BM-A0827",
+ "type": "pie_chart",
+ "image": "testset_auto_business_1000/pie_chart/BM-A0827.png",
+ "source": {
+  "course_id": "23373",
+  "split": "train",
+  "slide": "23373_058",
+  "slide_path": "images/final_images/23373_058.jpg",
+  "crop_path": "crops/business_management/pie_chart/23373_058_r1.png",
+  "bbox_0_1000": [
+   553,
+   362,
+   928,
+   815
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "pie",
+  "unit": "%",
+  "slices": [
+   {
+    "label": "Voice Call",
+    "value": 45
+   },
+   {
+    "label": "SMS",
+    "value": 14
+   },
+   {
+    "label": "E-Mail",
+    "value": 12
+   },
+   {
+    "label": "Music",
+    "value": 10
+   },
+   {
+    "label": "Games",
+    "value": 8
+   },
+   {
+    "label": "Internet",
+    "value": 9
+   },
+   {
+    "label": "Other",
+    "value": 3
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {
+  "value_sum": 101
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

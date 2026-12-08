@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0579",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0579.png",
+ "source": {
+  "course_id": "24051",
+  "split": "train",
+  "slide": "24051_007",
+  "slide_path": "images/final_images/24051_007.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24051_007_r0.png",
+  "bbox_0_1000": [
+   145,
+   188,
+   945,
+   672
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "emotion",
+   "low": "slow",
+   "high": "fast"
+  },
+  "y_axis": {
+   "label": "logic",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "GUARDIAN information people"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "RATIONAL company offer"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "IDEALIST"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "ARTISAN"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

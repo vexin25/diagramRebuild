@@ -1,0 +1,58 @@
+{
+ "figure_id": "BM-A0175",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0175.png",
+ "source": {
+  "course_id": "24648",
+  "split": "train",
+  "slide": "24648_020",
+  "slide_path": "images/final_images/24648_020.jpg",
+  "crop_path": "crops/business_management/flowchart/24648_020_r0.png",
+  "bbox_0_1000": [
+   325,
+   218,
+   845,
+   978
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Corporate\nCommon Ownership at Different\nLevels of the Channel",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Administered\nLeadership is Assumed by One or\na Few Dominant Members",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Contractual\nContractual Agreement Among\nChannel Members",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "figure_id": "BM-A0242",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0242.png",
+ "source": {
+  "course_id": "6689",
+  "split": "train",
+  "slide": "6689_021",
+  "slide_path": "images/final_images/6689_021.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/6689_021_r0.png",
+  "bbox_0_1000": [
+   100,
+   150,
+   905,
+   950
+  ]
+ },
+ "typeir": {
+  "title": "Centralised Marketing Database Architecture",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Social",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Web",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "Messaging",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Social Graph",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Site/Page Visits",
+    "group": "g2"
+   },
+   {
+    "id": "n3",
+    "label": "Video",
+    "group": "g2"
+   },
+   {
+    "id": "n4",
+    "label": "Blog Visits",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Forms",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "File Downloads",
+    "group": "g2"
+   },
+   {
+    "id": "n7",
+    "label": "Email",
+    "group": "g3"
+   },
+   {
+    "id": "n8",
+    "label": "SMS",
+    "group": "g3"
+   },
+   {
+    "id": "n9",
+    "label": "Postal",
+    "group": "g3"
+   },
+   {
+    "id": "n10",
+    "label": "Mobile Apps",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "Check Ins",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Location",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Purchase History",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "Support History",
+    "group": ""
+   },
+   {
+    "id": "n15",
+    "label": "Automation Engine",
+    "group": ""
+   },
+   {
+    "id": "n16",
+    "label": "Centralised Marketing Database",
+    "group": ""
+   },
+   {
+    "id": "n17",
+    "label": "Individualised Content",
+    "group": ""
+   },
+   {
+    "id": "n18",
+    "label": "CRM",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n8",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n9",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n10",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n11",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n12",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n16",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n15",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n17",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n16",
+    "target": "n18",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

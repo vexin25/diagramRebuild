@@ -1,0 +1,72 @@
+{
+ "figure_id": "BM-A0969",
+ "type": "line_chart",
+ "image": "testset_auto_business_1000/line_chart/BM-A0969.png",
+ "source": {
+  "course_id": "21652",
+  "split": "train",
+  "slide": "21652_005",
+  "slide_path": "images/final_images/21652_005.jpg",
+  "crop_path": "crops/business_management/line_chart/21652_005_r0.png",
+  "bbox_0_1000": [
+   132,
+   195,
+   900,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "x_axis": {
+   "label": "",
+   "unit": "",
+   "scale": "categorical"
+  },
+  "y_axis": {
+   "label": "ROCE",
+   "unit": "%"
+  },
+  "series": [
+   {
+    "name": "ROCE",
+    "points": [
+     {
+      "x": "FY04",
+      "y": 7.5
+     },
+     {
+      "x": "FY05",
+      "y": 9
+     },
+     {
+      "x": "FY06",
+      "y": 10.5
+     },
+     {
+      "x": "FY07",
+      "y": 12
+     },
+     {
+      "x": "FY08",
+      "y": 12
+     },
+     {
+      "x": "FY09",
+      "y": 9.5
+     },
+     {
+      "x": "FY10",
+      "y": 15
+     }
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

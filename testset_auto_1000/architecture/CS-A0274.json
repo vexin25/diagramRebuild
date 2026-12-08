@@ -1,0 +1,86 @@
+{
+ "figure_id": "CS-A0274",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0274.png",
+ "source": {
+  "course_id": "12501",
+  "split": "train",
+  "slide": "12501_024",
+  "slide_path": "images/final_images/12501_024.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/12501_024_r0.png",
+  "bbox_0_1000": [
+   56,
+   208,
+   955,
+   655
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Browser",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "ASP.NET Application",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Presentation (+HTML/CSS)",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "UI Behavior (Script)",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "ASP.NET AJAX Service Proxies",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Pages",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Web Services",
+    "group": "g2"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n4",
+    "target": "n1",
+    "label": "Initial Rendering (UI + Behavior)",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "Data",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n3",
+    "label": "Data",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

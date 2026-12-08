@@ -1,0 +1,88 @@
+{
+ "figure_id": "BM-A0181",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0181.png",
+ "source": {
+  "course_id": "6197",
+  "split": "train",
+  "slide": "6197_012",
+  "slide_path": "images/final_images/6197_012.jpg",
+  "crop_path": "crops/business_management/flowchart/6197_012_r0.png",
+  "bbox_0_1000": [
+   180,
+   268,
+   840,
+   860
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "ERP/ Business Systems",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "SAP/Oracle",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Excel/Legacy",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Tax Compliance/Risk Operations",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Labor",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Internal/External Technology",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Outputs",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Filings/Financial Statements",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Reporting",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

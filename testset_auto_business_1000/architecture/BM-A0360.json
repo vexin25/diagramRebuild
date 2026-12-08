@@ -1,0 +1,75 @@
+{
+ "figure_id": "BM-A0360",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0360.png",
+ "source": {
+  "course_id": "1268",
+  "split": "train",
+  "slide": "1268_014",
+  "slide_path": "images/final_images/1268_014.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/1268_014_r0.png",
+  "bbox_0_1000": [
+   275,
+   432,
+   660,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n2",
+    "label": "vIPS",
+    "group": "n1"
+   },
+   {
+    "id": "n3",
+    "label": "vOMS",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "vWMS",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "vPOS",
+    "group": "n1"
+   },
+   {
+    "id": "n6",
+    "label": "vPOS Control",
+    "group": "n1"
+   }
+  ],
+  "connections": [
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

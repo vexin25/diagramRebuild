@@ -1,0 +1,136 @@
+{
+ "figure_id": "BM-A0279",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0279.png",
+ "source": {
+  "course_id": "16761",
+  "split": "train",
+  "slide": "16761_012",
+  "slide_path": "images/final_images/16761_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/16761_012_r0.png",
+  "bbox_0_1000": [
+   258,
+   228,
+   740,
+   752
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "IRGaster",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Room 4: view and control set-top box using Infrared remote control",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Room 3: view set-top box channels from any TV",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Room 2: view set-top box channels from any TV",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "CableCaster",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "Antenna or CATV",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "Ground Block",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "MediaCaster",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "PCGaster",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "Room 1: Premium Cable TV or Digital Cable TV Set-top box",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n8",
+    "target": "n10",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

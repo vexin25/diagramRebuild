@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0595",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0595.png",
+ "source": {
+  "course_id": "24802",
+  "split": "train",
+  "slide": "24802_020",
+  "slide_path": "images/final_images/24802_020.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/24802_020_r0.png",
+  "bbox_0_1000": [
+   183,
+   258,
+   930,
+   875
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Control\nHigher gross margins\nDirect customer relationship\nNecessary for complex sale"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Harder to scale\nHigher fixed costs\nLess flexible – seasonal sales"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Can scale quickly\nUse established customer relationships\nFill product gaps\nCompanion selling opportunities\nLocal support\nIncreased demand generation\nOffload financing risk"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Ongoing investment in recruitment & training\nBig margin sacrifice\nUp front MDF investment\nLoss of customer relationship & feedback\nFighting for mindshare\nQuality of channel partner"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

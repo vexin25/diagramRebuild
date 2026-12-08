@@ -1,0 +1,57 @@
+{
+ "figure_id": "BM-A0387",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0387.png",
+ "source": {
+  "course_id": "4186",
+  "split": "train",
+  "slide": "4186_012",
+  "slide_path": "images/final_images/4186_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/4186_012_r0.png",
+  "bbox_0_1000": [
+   38,
+   240,
+   528,
+   558
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "n1",
+    "label": "Service Provider",
+    "parent": ""
+   },
+   {
+    "id": "n2",
+    "label": "User",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n3",
+    "label": "QMS",
+    "group": "n1"
+   },
+   {
+    "id": "n4",
+    "label": "Cloud Storage",
+    "group": "n1"
+   },
+   {
+    "id": "n5",
+    "label": "Local Storage",
+    "group": "n2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

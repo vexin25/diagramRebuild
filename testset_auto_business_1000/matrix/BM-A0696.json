@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0696",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0696.png",
+ "source": {
+  "course_id": "7299",
+  "split": "train",
+  "slide": "7299_030",
+  "slide_path": "images/final_images/7299_030.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/7299_030_r0.png",
+  "bbox_0_1000": [
+   238,
+   310,
+   848,
+   853
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Personal Practices"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Personal Practices"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Interpersonal practices"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "(Meta)systemic practices"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

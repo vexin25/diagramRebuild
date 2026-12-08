@@ -1,0 +1,84 @@
+{
+ "figure_id": "BM-A0675",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0675.png",
+ "source": {
+  "course_id": "4369",
+  "split": "train",
+  "slide": "4369_072",
+  "slide_path": "images/final_images/4369_072.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/4369_072_r0.png",
+  "bbox_0_1000": [
+   22,
+   214,
+   975,
+   915
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "comparison_grid",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "OPERATING MODEL: Creates Value",
+   "VALUE PROPOSITION: Delivers Value"
+  ],
+  "col_labels": [
+   "Cost Model (Pain)",
+   "PROFIT MODEL: Captures Value",
+   "Revenue Model (Delight)"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Value Chain"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Product/Service"
+   },
+   {
+    "row": 0,
+    "col": 2,
+    "text": "Customer/Client"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Organization"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   },
+   {
+    "row": 1,
+    "col": 2,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   3
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

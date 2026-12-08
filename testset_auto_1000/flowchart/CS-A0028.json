@@ -1,0 +1,223 @@
+{
+ "figure_id": "CS-A0028",
+ "type": "flowchart",
+ "image": "testset_auto_1000/flowchart/CS-A0028.png",
+ "source": {
+  "course_id": "21274",
+  "split": "train",
+  "slide": "21274_010",
+  "slide_path": "images/final_images/21274_010.jpg",
+  "crop_path": "crops/computer_science_information_technology/flowchart/21274_010_r0.png",
+  "bbox_0_1000": [
+   148,
+   42,
+   833,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Post-production stage",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Pre-production stage",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Quality management",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Production",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Customer",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Process & In-process Inspection",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Reject and failure Analysis",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Final Inspection",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Statistical Process control",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Quality performance file",
+    "shape": "data"
+   },
+   {
+    "id": "n12",
+    "label": "SPC file",
+    "shape": "data"
+   },
+   {
+    "id": "n13",
+    "label": "Failure mode file",
+    "shape": "data"
+   },
+   {
+    "id": "n14",
+    "label": "Quality assurance",
+    "shape": "data"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "Production Plans"
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": "Process Plans"
+   },
+   {
+    "source": "n2",
+    "target": "n5",
+    "condition": "Operational evaluations"
+   },
+   {
+    "source": "n5",
+    "target": "n4",
+    "condition": "Product use quality data"
+   },
+   {
+    "source": "n5",
+    "target": "n8",
+    "condition": "Final product Data"
+   },
+   {
+    "source": "n5",
+    "target": "n2",
+    "condition": "Process evaluations"
+   },
+   {
+    "source": "n4",
+    "target": "n1",
+    "condition": "Operational & technical support"
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": "Quality policy and goal"
+   },
+   {
+    "source": "n6",
+    "target": "n4",
+    "condition": "Process & Product data"
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "condition": "Failure data Feedback"
+   },
+   {
+    "source": "n7",
+    "target": "n4",
+    "condition": "Failure analysis"
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n11",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n12",
+    "target": "n7",
+    "condition": "Out of control Alarming"
+   },
+   {
+    "source": "n9",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n14",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n10",
+    "condition": "Organizational performance evaluations"
+   },
+   {
+    "source": "n10",
+    "target": "n6",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

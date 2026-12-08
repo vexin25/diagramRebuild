@@ -1,0 +1,258 @@
+{
+ "figure_id": "BM-A0085",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0085.png",
+ "source": {
+  "course_id": "10449",
+  "split": "train",
+  "slide": "10449_059",
+  "slide_path": "images/final_images/10449_059.jpg",
+  "crop_path": "crops/business_management/flowchart/10449_059_r1.png",
+  "bbox_0_1000": [
+   342,
+   520,
+   720,
+   890
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n16",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n17",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n18",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n19",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n20",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n21",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n22",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n23",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n24",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n25",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n26",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n27",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n28",
+    "label": "",
+    "shape": "process"
+   },
+   {
+    "id": "n29",
+    "label": "Sprint",
+    "shape": "process"
+   },
+   {
+    "id": "n30",
+    "label": "",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n11",
+    "target": "n12",
+    "condition": ""
+   },
+   {
+    "source": "n13",
+    "target": "n14",
+    "condition": ""
+   },
+   {
+    "source": "n15",
+    "target": "n16",
+    "condition": ""
+   },
+   {
+    "source": "n17",
+    "target": "n18",
+    "condition": ""
+   },
+   {
+    "source": "n19",
+    "target": "n20",
+    "condition": ""
+   },
+   {
+    "source": "n21",
+    "target": "n22",
+    "condition": ""
+   },
+   {
+    "source": "n23",
+    "target": "n24",
+    "condition": ""
+   },
+   {
+    "source": "n25",
+    "target": "n26",
+    "condition": ""
+   },
+   {
+    "source": "n27",
+    "target": "n28",
+    "condition": ""
+   },
+   {
+    "source": "n29",
+    "target": "n30",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

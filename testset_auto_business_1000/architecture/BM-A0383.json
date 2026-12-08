@@ -1,0 +1,180 @@
+{
+ "figure_id": "BM-A0383",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0383.png",
+ "source": {
+  "course_id": "20902",
+  "split": "train",
+  "slide": "20902_015",
+  "slide_path": "images/final_images/20902_015.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/20902_015_r0.png",
+  "bbox_0_1000": [
+   207,
+   157,
+   810,
+   983
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Mobile",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Web",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Windows",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Enterprise",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Dashboard",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "User interfaces",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "RESTful and SOA* services",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "Standard ANSI/SQL",
+    "group": ""
+   },
+   {
+    "id": "n9",
+    "label": "z/OS Applications Programs: COBOL, CICS, REXX Dula: DB2, IMS, ADABAS, VSAM",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "VME Applications IJ, FORJL, JCL, JMS",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "UNIX Applications",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "Linux Applications & Data",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "Windows Applications & Data",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "IBM i Applications & Data",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n7",
+    "target": "n9",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n10",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n11",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n12",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n13",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n14",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

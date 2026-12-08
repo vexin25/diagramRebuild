@@ -1,0 +1,92 @@
+{
+ "figure_id": "BM-A0285",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0285.png",
+ "source": {
+  "course_id": "3136",
+  "split": "train",
+  "slide": "3136_019",
+  "slide_path": "images/final_images/3136_019.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/3136_019_r1.png",
+  "bbox_0_1000": [
+   415,
+   320,
+   960,
+   760
+  ]
+ },
+ "typeir": {
+  "title": "3rd Party Apps",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "101 001 100",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "101 001 100",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "101 001 100",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "3rd Party Apps",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "DEALER: ABC Inc. ADDRESS:",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "DEALER: ABC Inc. ADDRESS: 7 Street",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "label": "",
+    "directed": true
+   },
+   {
+    "source": "n4",
+    "target": "n6",
+    "label": "",
+    "directed": true
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

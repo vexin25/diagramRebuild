@@ -1,0 +1,73 @@
+{
+ "figure_id": "CS-A0679",
+ "type": "matrix",
+ "image": "testset_auto_1000/matrix/CS-A0679.png",
+ "source": {
+  "course_id": "1144",
+  "split": "train",
+  "slide": "1144_066",
+  "slide_path": "images/final_images/1144_066.jpg",
+  "crop_path": "crops/computer_science_information_technology/matrix_diagram/1144_066_r0.png",
+  "bbox_0_1000": [
+   308,
+   362,
+   820,
+   833
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "",
+   ""
+  ],
+  "col_labels": [
+   "",
+   ""
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Ordinal\n[size: S, M...]\nQuantitative\n[counts: 1, 2, 3...]"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Fields\n[altitude temperature...]"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Nominal\n[shape, geo...]"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": "Cyclic values\ndirections, hues...]"
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

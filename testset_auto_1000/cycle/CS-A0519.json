@@ -1,0 +1,81 @@
+{
+ "figure_id": "CS-A0519",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0519.png",
+ "source": {
+  "course_id": "3891",
+  "split": "train",
+  "slide": "3891_002",
+  "slide_path": "images/final_images/3891_002.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/3891_002_r0.png",
+  "bbox_0_1000": [
+   78,
+   308,
+   908,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "diagnosis"
+   },
+   {
+    "id": "n2",
+    "label": "(re)design"
+   },
+   {
+    "id": "n3",
+    "label": "implementation"
+   },
+   {
+    "id": "n4",
+    "label": "(re)configuration"
+   },
+   {
+    "id": "n5",
+    "label": "execution"
+   },
+   {
+    "id": "n6",
+    "label": "adjustment"
+   },
+   {
+    "id": "n7",
+    "label": "analysis"
+   }
+  ],
+  "extra_edges": [
+   {
+    "source": "n5",
+    "target": "n6",
+    "label": ""
+   },
+   {
+    "source": "n6",
+    "target": "n5",
+    "label": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": ""
+   },
+   {
+    "source": "n7",
+    "target": "n2",
+    "label": ""
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": true
+ }
+}

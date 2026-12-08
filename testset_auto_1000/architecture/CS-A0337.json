@@ -1,0 +1,89 @@
+{
+ "figure_id": "CS-A0337",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0337.png",
+ "source": {
+  "course_id": "21429",
+  "split": "train",
+  "slide": "21429_016",
+  "slide_path": "images/final_images/21429_016.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/21429_016_r0.png",
+  "bbox_0_1000": [
+   62,
+   245,
+   938,
+   781
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "ON THE SMARTPHONE",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "DATA TRANSFER",
+    "parent": ""
+   },
+   {
+    "id": "g3",
+    "label": "IMAGE RECOGNITION AND CONTENT DISTRIBUTION",
+    "parent": ""
+   },
+   {
+    "id": "g4",
+    "label": "MOBILE CLIENTS",
+    "parent": "g1"
+   },
+   {
+    "id": "g5",
+    "label": "CENTRAL SERVER",
+    "parent": "g3"
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "WEB SERVICES (REST)",
+    "group": "g2"
+   },
+   {
+    "id": "n2",
+    "label": "MYSQL - DB",
+    "group": "g5"
+   },
+   {
+    "id": "n3",
+    "label": "TOMCAT",
+    "group": "g5"
+   },
+   {
+    "id": "n4",
+    "label": ".NET - FRAMEWORK",
+    "group": "g5"
+   },
+   {
+    "id": "n5",
+    "label": "IMAGE RECOGNITION/ ALGORITHM",
+    "group": "g5"
+   }
+  ],
+  "connections": [
+   {
+    "source": "g4",
+    "target": "g5",
+    "label": "",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

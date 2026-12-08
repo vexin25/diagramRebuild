@@ -1,0 +1,61 @@
+{
+ "figure_id": "CS-A0752",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0752.png",
+ "source": {
+  "course_id": "12557",
+  "split": "train",
+  "slide": "12557_005",
+  "slide_path": "images/final_images/12557_005.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/12557_005_r0.png",
+  "bbox_0_1000": [
+   163,
+   170,
+   820,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "Global population and Internet users, 2000-2020",
+  "orientation": "vertical",
+  "layout": "grouped",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "Number of people (billions)",
+   "unit": "billions"
+  },
+  "categories": [
+   "2000",
+   "2010",
+   "2020"
+  ],
+  "series": [
+   {
+    "name": "Global population",
+    "values": [
+     6.1,
+     6.9,
+     7.6
+    ]
+   },
+   {
+    "name": "Internet users",
+    "values": [
+     0.4,
+     1.6,
+     4.9
+    ]
+   }
+  ],
+  "value_source": "estimated"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "figure_id": "BM-A0257",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0257.png",
+ "source": {
+  "course_id": "5185",
+  "split": "train",
+  "slide": "5185_012",
+  "slide_path": "images/final_images/5185_012.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/5185_012_r0.png",
+  "bbox_0_1000": [
+   38,
+   285,
+   733,
+   478
+  ]
+ },
+ "typeir": {
+  "title": "Device Cloud",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "Standard Solutions with Partners",
+    "parent": ""
+   },
+   {
+    "id": "g2",
+    "label": "Custom Coding",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Device Management",
+    "group": "g1"
+   },
+   {
+    "id": "n2",
+    "label": "Analytic Services",
+    "group": "g1"
+   },
+   {
+    "id": "n3",
+    "label": "CRM",
+    "group": "g1"
+   },
+   {
+    "id": "n4",
+    "label": "Web & Middleware",
+    "group": "g2"
+   },
+   {
+    "id": "n5",
+    "label": "Mobile",
+    "group": "g2"
+   },
+   {
+    "id": "n6",
+    "label": "Big Data",
+    "group": "g2"
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

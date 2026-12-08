@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0572",
+ "type": "matrix",
+ "image": "testset_auto_business_1000/matrix/BM-A0572.png",
+ "source": {
+  "course_id": "9682",
+  "split": "train",
+  "slide": "9682_038",
+  "slide_path": "images/final_images/9682_038.jpg",
+  "crop_path": "crops/business_management/matrix_diagram/9682_038_r0.png",
+  "bbox_0_1000": [
+   148,
+   202,
+   485,
+   808
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "kind": "quadrant_2x2",
+  "x_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "y_axis": {
+   "label": "",
+   "low": "",
+   "high": ""
+  },
+  "row_labels": [
+   "Benefits",
+   "Features"
+  ],
+  "col_labels": [
+   "",
+   "Experience"
+  ],
+  "cells": [
+   {
+    "row": 0,
+    "col": 0,
+    "text": "Benefits"
+   },
+   {
+    "row": 0,
+    "col": 1,
+    "text": "Experience"
+   },
+   {
+    "row": 1,
+    "col": 0,
+    "text": "Features"
+   },
+   {
+    "row": 1,
+    "col": 1,
+    "text": ""
+   }
+  ]
+ },
+ "derived": {
+  "shape": [
+   2,
+   2
+  ]
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "figure_id": "BM-A0100",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0100.png",
+ "source": {
+  "course_id": "15027",
+  "split": "train",
+  "slide": "15027_016",
+  "slide_path": "images/final_images/15027_016.jpg",
+  "crop_path": "crops/business_management/flowchart/15027_016_r0.png",
+  "bbox_0_1000": [
+   95,
+   262,
+   902,
+   822
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Prepare invoice data",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "First Mile",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Create invoice",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Send or make available",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Receipt and technical verification",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Formal verification",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Last Mile",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Material verification & processing",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Master Data",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Archiving and auditability",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "Integrity and authenticity management",
+    "shape": "process"
+   },
+   {
+    "id": "n12",
+    "label": "Trading partner on- and off-boarding",
+    "shape": "process"
+   },
+   {
+    "id": "n13",
+    "label": "Supplier",
+    "shape": "process"
+   },
+   {
+    "id": "n14",
+    "label": "Service Provider",
+    "shape": "process"
+   },
+   {
+    "id": "n15",
+    "label": "Buyer",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

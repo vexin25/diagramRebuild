@@ -1,0 +1,56 @@
+{
+ "figure_id": "BM-A0224",
+ "type": "architecture",
+ "image": "testset_auto_business_1000/architecture/BM-A0224.png",
+ "source": {
+  "course_id": "24868",
+  "split": "train",
+  "slide": "24868_006",
+  "slide_path": "images/final_images/24868_006.jpg",
+  "crop_path": "crops/business_management/architecture_diagram/24868_006_r0.png",
+  "bbox_0_1000": [
+   88,
+   188,
+   318,
+   828
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [],
+  "components": [
+   {
+    "id": "n1",
+    "label": "Cloud Business Services and Operations",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "Cloud Business Solutions",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "Cloud Platforms & Hubs",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "Cloud Infrastructure Services",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "Cloud Technologies",
+    "group": ""
+   }
+  ],
+  "connections": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

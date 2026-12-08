@@ -1,0 +1,63 @@
+{
+ "figure_id": "BM-A0701",
+ "type": "bar_chart",
+ "image": "testset_auto_business_1000/bar_chart/BM-A0701.png",
+ "source": {
+  "course_id": "1484",
+  "split": "train",
+  "slide": "1484_005",
+  "slide_path": "images/final_images/1484_005.jpg",
+  "crop_path": "crops/business_management/bar_chart/1484_005_r0.png",
+  "bbox_0_1000": [
+   95,
+   238,
+   920,
+   862
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "categories": [
+   "Played music on computer",
+   "Burned music CD",
+   "Purchased music in store",
+   "Downloaded whole track",
+   "Downloaded music clip",
+   "Streamed music",
+   "Went to live concert",
+   "Paid to stream / download"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     33.6,
+     10.7,
+     10.5,
+     10.3,
+     5.3,
+     4.2,
+     3.3,
+     0.4
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

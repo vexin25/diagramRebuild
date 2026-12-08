@@ -1,0 +1,156 @@
+{
+ "figure_id": "CS-A0387",
+ "type": "architecture",
+ "image": "testset_auto_1000/architecture/CS-A0387.png",
+ "source": {
+  "course_id": "1177",
+  "split": "train",
+  "slide": "1177_036",
+  "slide_path": "images/final_images/1177_036.jpg",
+  "crop_path": "crops/computer_science_information_technology/architecture_diagram/1177_036_r0.png",
+  "bbox_0_1000": [
+   152,
+   28,
+   715,
+   750
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "groups": [
+   {
+    "id": "g1",
+    "label": "studio area",
+    "parent": ""
+   }
+  ],
+  "components": [
+   {
+    "id": "n1",
+    "label": "projector",
+    "group": ""
+   },
+   {
+    "id": "n2",
+    "label": "projector",
+    "group": ""
+   },
+   {
+    "id": "n3",
+    "label": "projector",
+    "group": ""
+   },
+   {
+    "id": "n4",
+    "label": "analogue light",
+    "group": ""
+   },
+   {
+    "id": "n5",
+    "label": "analogue light",
+    "group": ""
+   },
+   {
+    "id": "n6",
+    "label": "camera",
+    "group": ""
+   },
+   {
+    "id": "n7",
+    "label": "camera",
+    "group": ""
+   },
+   {
+    "id": "n8",
+    "label": "computers",
+    "group": "g1"
+   },
+   {
+    "id": "n9",
+    "label": "image stream",
+    "group": ""
+   },
+   {
+    "id": "n10",
+    "label": "image stream",
+    "group": ""
+   },
+   {
+    "id": "n11",
+    "label": "video stream",
+    "group": ""
+   },
+   {
+    "id": "n12",
+    "label": "video stream",
+    "group": ""
+   },
+   {
+    "id": "n13",
+    "label": "synchronization",
+    "group": ""
+   },
+   {
+    "id": "n14",
+    "label": "video and",
+    "group": ""
+   }
+  ],
+  "connections": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n6",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n3",
+    "target": "n7",
+    "label": "",
+    "directed": false
+   },
+   {
+    "source": "n6",
+    "target": "n8",
+    "label": "video stream",
+    "directed": true
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "label": "video stream",
+    "directed": true
+   },
+   {
+    "source": "n14",
+    "target": "n8",
+    "label": "video and",
+    "directed": true
+   },
+   {
+    "source": "n13",
+    "target": "n8",
+    "label": "synchronization",
+    "directed": false
+   }
+  ]
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

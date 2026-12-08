@@ -1,0 +1,108 @@
+{
+ "figure_id": "BM-A0077",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0077.png",
+ "source": {
+  "course_id": "25356",
+  "split": "val",
+  "slide": "25356_009",
+  "slide_path": "images/final_images/25356_009.jpg",
+  "crop_path": "crops/business_management/flowchart/25356_009_r0.png",
+  "bbox_0_1000": [
+   48,
+   188,
+   408,
+   842
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "1",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "2",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "3",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "4",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "5",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "Connect",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Discover",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Generate UI",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Define Data",
+    "shape": "process"
+   },
+   {
+    "id": "n10",
+    "label": "Publish",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n10",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

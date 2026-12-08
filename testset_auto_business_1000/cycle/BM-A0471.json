@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0471",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0471.png",
+ "source": {
+  "course_id": "3389",
+  "split": "train",
+  "slide": "3389_017",
+  "slide_path": "images/final_images/3389_017.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/3389_017_r0.png",
+  "bbox_0_1000": [
+   668,
+   315,
+   948,
+   855
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "LEARNING CONTENT",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "AUTHOR"
+   },
+   {
+    "id": "n2",
+    "label": "PUBLISH"
+   },
+   {
+    "id": "n3",
+    "label": "DELIVER"
+   },
+   {
+    "id": "n4",
+    "label": "ANALYZE"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

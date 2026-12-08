@@ -1,0 +1,52 @@
+{
+ "figure_id": "BM-A0523",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0523.png",
+ "source": {
+  "course_id": "2107",
+  "split": "train",
+  "slide": "2107_013",
+  "slide_path": "images/final_images/2107_013.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/2107_013_r2.png",
+  "bbox_0_1000": [
+   670,
+   398,
+   888,
+   685
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "A\nnalyse\nData"
+   },
+   {
+    "id": "n2",
+    "label": "Predict"
+   },
+   {
+    "id": "n3",
+    "label": "Make\nDecision"
+   },
+   {
+    "id": "n4",
+    "label": "Collect\nData"
+   },
+   {
+    "id": "n5",
+    "label": "Understand\nData"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

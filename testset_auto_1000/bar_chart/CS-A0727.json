@@ -1,0 +1,71 @@
+{
+ "figure_id": "CS-A0727",
+ "type": "bar_chart",
+ "image": "testset_auto_1000/bar_chart/CS-A0727.png",
+ "source": {
+  "course_id": "17228",
+  "split": "train",
+  "slide": "17228_011",
+  "slide_path": "images/final_images/17228_011.jpg",
+  "crop_path": "crops/computer_science_information_technology/bar_chart/17228_011_r0.png",
+  "bbox_0_1000": [
+   118,
+   368,
+   895,
+   912
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "orientation": "horizontal",
+  "layout": "single",
+  "category_axis": {
+   "label": "",
+   "unit": ""
+  },
+  "value_axis": {
+   "label": "",
+   "unit": "%"
+  },
+  "categories": [
+   "Proactive alerts",
+   "Single interface to view the state of all the Citrix and non-Citrix tiers that impact Citrix performance",
+   "Ability to measure and alert on end user experience",
+   "Simple interface that even the helpdesk can use to troubleshoot a problem and call the right expert",
+   "Intuitive dashboard",
+   "In-depth metrics that help you troubleshoot problems quickly",
+   "Ability to generate reports for your management",
+   "Capacity planning and forecasting reports",
+   "Reporting for post-mortem diagnosis of problems",
+   "Capability to generate reports for compliance",
+   "Not sure",
+   "Other"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     68,
+     66,
+     60,
+     52,
+     52,
+     51,
+     47,
+     37,
+     32,
+     30,
+     4,
+     1
+    ]
+   }
+  ],
+  "value_source": "labeled"
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

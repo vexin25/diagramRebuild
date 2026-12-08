@@ -1,0 +1,138 @@
+{
+ "figure_id": "BM-A0003",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0003.png",
+ "source": {
+  "course_id": "7626",
+  "split": "train",
+  "slide": "7626_031",
+  "slide_path": "images/final_images/7626_031.jpg",
+  "crop_path": "crops/business_management/flowchart/7626_031_r0.png",
+  "bbox_0_1000": [
+   58,
+   238,
+   945,
+   885
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "What are you trying to get done?",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Build a Fence",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Why?",
+    "shape": "decision"
+   },
+   {
+    "id": "n4",
+    "label": "So I can surround my front yard.",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Why?",
+    "shape": "decision"
+   },
+   {
+    "id": "n6",
+    "label": "So that I can plant a garden.",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Why?",
+    "shape": "decision"
+   },
+   {
+    "id": "n8",
+    "label": "So I can grow my own food.",
+    "shape": "process"
+   },
+   {
+    "id": "n9",
+    "label": "Why?",
+    "shape": "decision"
+   },
+   {
+    "id": "n10",
+    "label": "So that I can save money on groceries.",
+    "shape": "process"
+   },
+   {
+    "id": "n11",
+    "label": "USE CASE!",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   },
+   {
+    "source": "n7",
+    "target": "n8",
+    "condition": ""
+   },
+   {
+    "source": "n8",
+    "target": "n9",
+    "condition": ""
+   },
+   {
+    "source": "n9",
+    "target": "n10",
+    "condition": ""
+   },
+   {
+    "source": "n10",
+    "target": "n11",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 4
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

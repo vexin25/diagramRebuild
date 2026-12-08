@@ -1,0 +1,56 @@
+{
+ "figure_id": "CS-A0491",
+ "type": "cycle",
+ "image": "testset_auto_1000/cycle/CS-A0491.png",
+ "source": {
+  "course_id": "16393",
+  "split": "train",
+  "slide": "16393_009",
+  "slide_path": "images/final_images/16393_009.jpg",
+  "crop_path": "crops/computer_science_information_technology/cycle_diagram/16393_009_r0.png",
+  "bbox_0_1000": [
+   385,
+   318,
+   615,
+   588
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "1-5 Days",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "Analysis"
+   },
+   {
+    "id": "n2",
+    "label": "Target"
+   },
+   {
+    "id": "n3",
+    "label": "Execute"
+   },
+   {
+    "id": "n4",
+    "label": "Track"
+   },
+   {
+    "id": "n5",
+    "label": "Fulfill"
+   },
+   {
+    "id": "n6",
+    "label": "Confirm"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

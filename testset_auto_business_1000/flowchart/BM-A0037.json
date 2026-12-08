@@ -1,0 +1,73 @@
+{
+ "figure_id": "BM-A0037",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0037.png",
+ "source": {
+  "course_id": "24969",
+  "split": "train",
+  "slide": "24969_004",
+  "slide_path": "images/final_images/24969_004.jpg",
+  "crop_path": "crops/business_management/flowchart/24969_004_r0.png",
+  "bbox_0_1000": [
+   78,
+   260,
+   830,
+   820
+  ]
+ },
+ "typeir": {
+  "title": "Rules – Activity Theory",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "PLAN",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Patterns of BEHAVIOUR",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Legal or Other GUIDELINES",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "Rational ORGANISATION",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "Definition of the situation",
+    "shape": "process"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": "Implementation of Plan"
+   },
+   {
+    "source": "n1",
+    "target": "n3",
+    "condition": "Interpretation of the Guidelines"
+   },
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": "Direct, Inform, Instruct and Train all participants in the organisation"
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

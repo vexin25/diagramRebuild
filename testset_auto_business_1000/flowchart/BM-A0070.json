@@ -1,0 +1,103 @@
+{
+ "figure_id": "BM-A0070",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0070.png",
+ "source": {
+  "course_id": "21658",
+  "split": "train",
+  "slide": "21658_010",
+  "slide_path": "images/final_images/21658_010.jpg",
+  "crop_path": "crops/business_management/flowchart/21658_010_r1.png",
+  "bbox_0_1000": [
+   50,
+   450,
+   790,
+   810
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "PO Flip",
+    "shape": "process"
+   },
+   {
+    "id": "n2",
+    "label": "Web Entry",
+    "shape": "process"
+   },
+   {
+    "id": "n3",
+    "label": "Direct Vendor Integration",
+    "shape": "process"
+   },
+   {
+    "id": "n4",
+    "label": "E-Invoice Submission",
+    "shape": "process"
+   },
+   {
+    "id": "n5",
+    "label": "E-Workflow",
+    "shape": "process"
+   },
+   {
+    "id": "n6",
+    "label": "E-Voucher",
+    "shape": "process"
+   },
+   {
+    "id": "n7",
+    "label": "Invoices Online",
+    "shape": "process"
+   },
+   {
+    "id": "n8",
+    "label": "Electronic PO & Invoice Data",
+    "shape": "data"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   },
+   {
+    "source": "n4",
+    "target": "n5",
+    "condition": ""
+   },
+   {
+    "source": "n5",
+    "target": "n6",
+    "condition": ""
+   },
+   {
+    "source": "n6",
+    "target": "n7",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 0
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "figure_id": "BM-A0052",
+ "type": "flowchart",
+ "image": "testset_auto_business_1000/flowchart/BM-A0052.png",
+ "source": {
+  "course_id": "6744",
+  "split": "train",
+  "slide": "6744_018",
+  "slide_path": "images/final_images/6744_018.jpg",
+  "crop_path": "crops/business_management/flowchart/6744_018_r0.png",
+  "bbox_0_1000": [
+   235,
+   538,
+   760,
+   792
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "nodes": [
+   {
+    "id": "n1",
+    "label": "Data Skills",
+    "shape": "decision"
+   },
+   {
+    "id": "n2",
+    "label": "Capturing & Analysis",
+    "shape": "decision"
+   },
+   {
+    "id": "n3",
+    "label": "Predictive Modeling",
+    "shape": "decision"
+   },
+   {
+    "id": "n4",
+    "label": "Optimization",
+    "shape": "decision"
+   }
+  ],
+  "edges": [
+   {
+    "source": "n1",
+    "target": "n2",
+    "condition": ""
+   },
+   {
+    "source": "n2",
+    "target": "n3",
+    "condition": ""
+   },
+   {
+    "source": "n3",
+    "target": "n4",
+    "condition": ""
+   }
+  ]
+ },
+ "derived": {
+  "n_decisions": 4
+ },
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}

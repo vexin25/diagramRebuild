@@ -1,0 +1,48 @@
+{
+ "figure_id": "BM-A0433",
+ "type": "cycle",
+ "image": "testset_auto_business_1000/cycle/BM-A0433.png",
+ "source": {
+  "course_id": "24339",
+  "split": "train",
+  "slide": "24339_013",
+  "slide_path": "images/final_images/24339_013.jpg",
+  "crop_path": "crops/business_management/cycle_diagram/24339_013_r0.png",
+  "bbox_0_1000": [
+   318,
+   215,
+   715,
+   758
+  ]
+ },
+ "typeir": {
+  "title": "",
+  "center_label": "4 good reasons",
+  "direction": "clockwise",
+  "stages": [
+   {
+    "id": "n1",
+    "label": "1"
+   },
+   {
+    "id": "n2",
+    "label": "2"
+   },
+   {
+    "id": "n3",
+    "label": "3"
+   },
+   {
+    "id": "n4",
+    "label": "4"
+   }
+  ],
+  "extra_edges": []
+ },
+ "derived": {},
+ "provenance": {
+  "annotator": "qwen3.8:27b",
+  "method": "auto: screen + structured annotation + rule validation",
+  "retried": false
+ }
+}
