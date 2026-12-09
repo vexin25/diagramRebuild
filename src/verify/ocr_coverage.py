@@ -1,7 +1,7 @@
 """lambda_3 OCR coverage: the share of a figure's OCR text that a TypeIR accounts for.
 
 coverage(ir, figure) uses the figure_ocr record of the figure (index/ocr/figure_ocr.jsonl): lines with
-conf >= conf_tiers.index, junk fragments removed, and axis tick labels left out of the denominator.
+conf >= conf_tiers.index, junk fragments removed, and (exclude_ticks=True, charts) axis tick labels left out.
 
 Axis ticks (axis_ticks): lines that hold only a number (canon_number parses them: 0, 20%, $5k, 1990 ...) and that
 form a run of >= MIN_TICKS lines along one axis: aligned (same vertical centre for an x axis; same left edge, centre
@@ -12,8 +12,9 @@ A line is covered when some IR text matches it with match_text(mode="auto") (lab
 numbers and dates exact), or when the line is one row of a multi-line IR label (its normalized text, >= 3
 characters, is a part of that label's normalized text).
 
-lambda_3 is computed for structure figures only (STRUCTURE_TYPES); for charts (bar/line/pie) coverage() still
-works and is reported as a diagnostic, not used as lambda_3 (lambda3() returns None for them).
+lambda_3 is computed for structure figures only (STRUCTURE_TYPES: 7 structure types + table), with every line counted
+(no tick rule). For charts (bar/line/pie) coverage() with the tick rule is reported as a diagnostic, not used as
+lambda_3 (lambda3() returns None for them).
 Returns {coverage, n_lines, covered, uncovered: [texts], ticks: [texts left out]}; coverage is None when the
 figure has no usable text.
 """
@@ -96,9 +97,10 @@ def coverage(ir: dict, figure: dict, min_conf: float = 0.6, exclude_ticks: bool 
                 uncovered=[t for t, h in zip(keep, hit) if not h], ticks=[lines[i]["text_norm"] for i in sorted(ticks)])
 
 
-def lambda3(ir: dict, figure: dict, min_conf: float = 0.6, tick_exempt_types: tuple = ()) -> float | None:
+def lambda3(ir: dict, figure: dict, min_conf: float = 0.6, tick_exempt_types: tuple = STRUCTURE_TYPES) -> float | None:
     """lambda_3 for structure figures; None for charts (their coverage is a diagnostic only) or without text.
-    tick_exempt_types: types whose evenly spaced numbers are content (e.g. timeline years) and keep them."""
+    The axis tick rule applies to charts only: every structure type is in tick_exempt_types, so no line of a
+    structure figure is left out (timeline years, table numbers and step numbers are content)."""
     if figure.get("type") not in STRUCTURE_TYPES:
         return None
     return coverage(ir, figure, min_conf, exclude_ticks=figure.get("type") not in tick_exempt_types)["coverage"]

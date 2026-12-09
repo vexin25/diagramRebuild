@@ -56,6 +56,15 @@ class OcrTextTest(unittest.TestCase):
         ir = dict(schema_version="ir-1.0", type="bar_chart", title="Sales", categories=["2010", "2011"],
                   series=[dict(name="China", values=[64771.0, None])], style=dict(orientation="vertical"))
         self.assertEqual(ir_texts(ir), ["Sales", "2010", "2011", "China", "64771"])
+        venn = dict(sets=[dict(id="n1", label="Program"), dict(id="n2", label="Project")],
+                    regions=[dict(sets=["n1", "n2"], items=["Shared goals"])])
+        self.assertEqual(ir_texts(venn), ["Program", "Project", "Shared goals"])
+        mx = dict(kind="quadrant_2x2", cells=[dict(row=0, col=1, text="Keep Satisfied")],
+                  x_axis=dict(label="Interest", low="Low", high="High"))
+        self.assertEqual(ir_texts(mx), ["Keep Satisfied", "Interest", "Low", "High"])
+        fc = dict(nodes=[dict(id="n1", label="Start", shape="start_end")], edges=[dict(source="n1", target="n2", condition="Yes")])
+        tl = dict(events=[dict(id="e1", label="Launch", time="Q3 2014")])
+        self.assertEqual(ir_texts(fc) + ir_texts(tl), ["Start", "Yes", "Launch", "Q3 2014"])
 
 
 class CoverageEvidenceTest(unittest.TestCase):
@@ -103,8 +112,8 @@ class AxisTickTest(unittest.TestCase):
         self.assertEqual(coverage(ir, fig)["coverage"], 1.0)
         self.assertEqual(coverage(ir, fig, exclude_ticks=False)["coverage"], 0.2)
         self.assertIsNone(lambda3(ir, fig))
-        self.assertEqual(lambda3(ir, dict(fig, type="timeline")), 1.0)
-        self.assertEqual(lambda3(ir, dict(fig, type="timeline"), tick_exempt_types=("timeline",)), 0.2)
+        self.assertEqual(lambda3(ir, dict(fig, type="timeline")), 0.2)   # structure figures keep every line
+        self.assertEqual(lambda3(ir, dict(fig, type="timeline"), tick_exempt_types=()), 1.0)
 
 
 class GridMergeTest(unittest.TestCase):

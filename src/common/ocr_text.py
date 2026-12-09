@@ -10,7 +10,9 @@ from __future__ import annotations
 import re
 
 JUNK = re.compile(r"^(?=[^\W_]*\d)(?=[^\W_]*[^\W\d_])[^\W_]{1,3}$")  # <= 3 chars mixing digits and letters: "C9", "1E", "N4"
-_NON_TEXT_KEYS = {"id", "source", "target", "parent", "child", "group", "sets", "schema_version", "type", "style"}
+# not printed on the figure: ids and id references, schema bookkeeping, style, and enumerations the parser chooses
+_NON_TEXT_KEYS = {"id", "source", "target", "parent", "child", "group", "schema_version", "type", "style",
+                  "shape", "kind", "layout", "value_source", "scale", "row", "col", "directed"}
 
 
 def is_junk(token: str) -> bool:
@@ -24,12 +26,16 @@ def clean_line(text: str) -> str:
 
 
 def ir_texts(ir: dict) -> list[str]:
-    """every printed string and number in a TypeIR's content (labels, times, cell texts, values); ids and style left out"""
+    """every printed string and number in a TypeIR's content: labels, titles, conditions, times, values, units,
+    axis labels and ends, cell / item / column texts, series names, x values. Left out: ids and id references,
+    schema_version, type, style, and enumerations (shape, kind, layout, value_source, scale, directed, matrix row/col)."""
     out = []
 
     def walk(v, key=""):
         if key in _NON_TEXT_KEYS:
             return
+        if key == "sets" and isinstance(v, list) and all(isinstance(x, str) for x in v):
+            return  # venn regions[].sets = ids of the sets; the top-level sets[] objects (with labels) are walked
         if isinstance(v, dict):
             for k, x in v.items():
                 walk(x, k)
