@@ -1,0 +1,33 @@
+# S04.1 neighbour index + S04.2 OCR batch (data_pipeline/neighbors.py, data_pipeline/ocr_batch.py).
+# OCR runs in .venv-ocr (Python 3.13): PaddlePaddle has no Python 3.14 wheel yet.
+extends: default.yaml
+
+neighbors:
+  image_dir: images/final_images
+  segments: index/segments.jsonl
+  out: index/pages/neighbors.csv
+
+ocr:
+  lists:                       # name -> how the page list is built
+    testset:                   # test-set pages + the existing pages before and after them in the same course
+      manifest: index/testset_v2/testset_manifest.csv
+      neighbors_k: 1
+  list_dir: index/ocr          # <name>_pages.txt (committed) and <name>_summary.json
+  out_dir: ocr/pages           # one JSON per page: ocr/pages/<course_id>/<page_id>.json (git-ignored, like crops/)
+  failures: index/ocr/failures.jsonl
+  lock: index/ocr/ocr.lock
+  preload_libs:                # loaded before paddle; libgomp is not installed system-wide (symlink to the copy Ollama ships)
+    - .venv-ocr/lib/extra/libgomp.so.1
+  engine:                      # PaddleOCR 3.x, PP-OCRv5 server models (Chinese + English in one model)
+    lang: ch
+    ocr_version: PP-OCRv5
+    device: gpu:0
+    use_doc_orientation_classify: false
+    use_doc_unwarping: false
+    use_textline_orientation: false
+    text_recognition_batch_size: 16
+  batch_pages: 8               # pages per predict() call
+  max_retries: 2               # extra attempts per page in one run (failed pages are retried again on rerun)
+  min_conf: 0.0                # lines below this score are kept but flagged low_conf
+  trial_n: 30
+  metrics_every: 100

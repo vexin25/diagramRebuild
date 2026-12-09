@@ -1,0 +1,19 @@
+{
+ "list": "testset",
+ "engine": "PaddleOCR 3.8.0 / PaddlePaddle 3.4.0 GPU, PP-OCRv5_server det+rec, lang ch (ocr-1)",
+ "pages": 2796,
+ "centre_pages": 995,
+ "neighbour_pages": 1801,
+ "ok": 2796,
+ "failed": 0,
+ "sec_per_page_mean": 0.137,
+ "sec_per_page_median": 0.126,
+ "gpu_mem_peak_mib": 13003,
+ "lines_per_page_median": 27,
+ "lines_per_page_min": 3,
+ "lines_per_page_max": 274,
+ "mean_conf_median": 0.948,
+ "pages_mean_conf_below_0.75": 89,
+ "checks": "every page in testset_pages.txt has a parseable JSON; no .tmp left; all bboxes inside the image; all 995 test-figure pages covered; neighbours are the nearest existing pages of the same course",
+ "known_issues_for_S04.4": ["fi/fl ligatures split ('fi rst')", "two-column slides interleave line by line in `text` (bboxes are kept)", "low conf mostly handwriting or photos (e.g. 3381_049, Russian sticky notes)"]
+}

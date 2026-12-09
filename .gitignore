@@ -29,3 +29,12 @@ mlruns/
 # prelabel background job: lock file and live console log
 index/testset_v2/prelabel.lock
 index/testset_v2/*.log
+
+# S04.2 OCR: Python 3.13 env, per-page JSON outputs, lock
+.venv-ocr/
+/ocr/
+index/ocr/ocr.lock
+index/ocr/*.log
+index/ocr/failures.jsonl
+# S04.1 neighbour index (rebuilt by data_pipeline.neighbors, ~33 MB)
+index/pages/neighbors.csv

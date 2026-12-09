@@ -3,9 +3,10 @@
 
 ```
 src/            ir/（schema.py：TypeIR ir-1.0 Pydantic schema；triples.py）、convert/（feasibility.py、phi.py、graph.py）、common/（設定、種子、實驗紀錄）
-data_pipeline/  sample_testset.py（分層抽樣測試集）、prelabel.py（篩選＋TypeIR 預標註草稿，背景執行）
-eval/           feasibility_report.py（重跑轉換標記＋新舊差異）
-configs/        default.yaml、testset.yaml、prelabel.yaml、schema/（匯出的 JSON Schema）、category_map.yaml、phi_map.yaml、rules/feasibility.yaml、feasibility_report.yaml
+data_pipeline/  sample_testset.py（分層抽樣測試集）、prelabel.py（篩選＋TypeIR 預標註草稿，背景執行）、recrop_testset.py（補裁測試集圖）、
+                neighbors.py（S04.1 前後頁索引）、ocr_batch.py（S04.2 PaddleOCR 批次，背景執行）
+eval/           feasibility_report.py（重跑轉換標記＋新舊差異）、screening_report.py（測試集篩選報告）
+configs/        default.yaml、testset.yaml、prelabel.yaml、ocr.yaml、schema/（匯出的 JSON Schema）、category_map.yaml、phi_map.yaml、rules/feasibility.yaml、feasibility_report.yaml
 docs/           轉換標記標註說明.md
 tests/          單元測試
 scripts/        前期流程（索引、領域分類、切圖、去重、舊版測試集）
@@ -24,7 +25,29 @@ scripts/        前期流程（索引、領域分類、切圖、去重、舊版�
 .venv/bin/python -m data_pipeline.prelabel trial --n 20    # 試跑：顯存與單張秒數
 nohup .venv/bin/python -u -m data_pipeline.prelabel run > index/testset_v2/prelabel_run.log 2>&1 &   # 背景執行，可斷點續跑
 .venv/bin/python -m data_pipeline.prelabel status          # 進度
+.venv/bin/python -m data_pipeline.recrop_testset           # 補裁 crop_path 不存在的測試集圖（--check 只檢查）
+.venv/bin/python -m eval.screening_report                  # → index/testset_v2/screening_report.md
+.venv/bin/python -m data_pipeline.neighbors                # S04.1 → index/pages/neighbors.csv
 ```
+
+測試集 v2 的版本是 git tag `testset-v2`，manifest 的 SHA-256 記在 `index/testset_v2/allocation.md`；
+`index/testset_v2/courses.txt` 是測試集的課程清單，S08.2 依此排除弱監督課程。
+
+OCR（S04.2）用另一個 Python 3.13 環境 `.venv-ocr`（PaddlePaddle 還沒有 Python 3.14 的 wheel）：
+
+```bash
+.venv/bin/uv venv .venv-ocr --python 3.13
+.venv/bin/uv pip install --python .venv-ocr/bin/python paddlepaddle-gpu==3.4.0 \
+    --index-url https://www.paddlepaddle.org.cn/packages/stable/cu129/ --extra-index-url https://pypi.org/simple --index-strategy unsafe-best-match
+.venv/bin/uv pip install --python .venv-ocr/bin/python paddleocr pyyaml
+.venv-ocr/bin/python -m data_pipeline.ocr_batch build-list        # 測試集頁＋同課程實際存在的前後頁 → index/ocr/testset_pages.txt
+.venv-ocr/bin/python -m data_pipeline.ocr_batch trial --n 30      # 試跑：顯存與每頁秒數
+nohup .venv-ocr/bin/python -u -m data_pipeline.ocr_batch run > index/ocr/ocr_run.log 2>&1 &   # 背景執行，可斷點續跑
+.venv-ocr/bin/python -m data_pipeline.ocr_batch status
+```
+
+每頁輸出 `ocr/pages/<course_id>/<page_id>.json`（text、每行的 bbox 與 conf），不進 git。已有 JSON 的頁會跳過；
+失敗的頁先重試，仍失敗就記在 `index/ocr/failures.jsonl`，下次執行再試。
 
 `prelabel.py` 產生的 TypeIR 一律標為預標註草稿（`provenance.status = prelabel_draft`、`is_gold = false`），
 不是標準答案，S06 人工修正後才是。中途停止（Ctrl-C 或 `kill <pid>`，pid 在 `index/testset_v2/prelabel.lock`）

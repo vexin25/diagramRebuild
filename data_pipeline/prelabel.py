@@ -39,6 +39,7 @@ from PIL import Image
 
 from data_pipeline import sample_testset as st
 from src.common.config import ROOT, load_config, resolve, set_seed
+from src.common.lock import Lock
 from src.common.tracking import start_run
 from src.ir.schema import SCHEMA_VERSION, from_legacy, generation_schema, validation_errors
 
@@ -296,26 +297,6 @@ class Log:
             f.flush()
             os.fsync(f.fileno())
         self.records[rec["crop_path"]] = rec
-
-
-class Lock:
-    def __init__(self, path):
-        self.path = path
-
-    def __enter__(self):
-        if os.path.exists(self.path):
-            pid = int(open(self.path).read().strip() or 0)
-            try:
-                os.kill(pid, 0)
-                raise SystemExit(f"another prelabel run is active (pid {pid}, {self.path})")
-            except ProcessLookupError:
-                pass  # stale lock
-        open(self.path, "w").write(str(os.getpid()))
-        return self
-
-    def __exit__(self, *a):
-        if os.path.exists(self.path):
-            os.remove(self.path)
 
 
 def round_robin(rows: list[dict]) -> list[dict]:
