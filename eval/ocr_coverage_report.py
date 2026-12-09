@@ -71,6 +71,7 @@ def main():
     per_fig = collections.defaultdict(list)
     rule_n = collections.defaultdict(collections.Counter)
     rule_ex = collections.defaultdict(list)
+    groups_n = collections.Counter()
     for l in open(resolve(a.prelabel), encoding="utf-8"):
         r = json.loads(l)
         t, f = r["type"], fo[r["test_id"]]
@@ -84,8 +85,11 @@ def main():
         R[t]["match_only"].append(len(c["by_rule"]["match"]) / c["n_lines"])
         rule_n[t].update(counted=c["n_lines"], short=len(c["short"]), uncovered=len(c["uncovered"]),
                          **{k: len(v) for k, v in c["by_rule"].items()})
-        for k in ("composite", "fragment"):
-            rule_ex[k] += [(r["test_id"], x, source_of(k, x, r["typeir"])) for x in c["by_rule"][k]]
+        rule_ex["composite"] += [(r["test_id"], x, source_of("composite", x, r["typeir"])) for x in c["by_rule"]["composite"]]
+        if t in STRUCTURE_TYPES:
+            rule_ex["fragment"] += [(r["test_id"], " / ".join(g["lines"]), g["ir_text"].replace("\n", " "))
+                                    for g in c["fragment_groups"]]
+            groups_n.update(len(g["lines"]) for g in c["fragment_groups"])
         if chart:
             R[t]["no_tick_rule"].append(coverage(r["typeir"], f, min_conf, exclude_ticks=False)["coverage"])
             R[t]["ticks"].append(len(c["ticks"]))
@@ -101,8 +105,9 @@ def main():
           "（shape、kind、layout、value_source、scale、directed、矩陣格子的 row／col）。", "",
           "**比對規則**（`src/verify/ocr_coverage.py`）：2 個字元以下、不含數字的 OCR 片段不列入分母（規則 3）。"
           "計入的行依序檢查：`match`＝與某段 IR 文字 match_text 相符；`composite`＝同一個 IR 元素的多個欄位依序相連拼成"
-          "（例如 label＋time，不同元素的文字不合併，規則 1）；`fragment`＝某段 IR 文字的一部分，頭尾落在完整的字或數字上、"
-          "長度 ≥ 4，數字須完全相同（規則 2）。", "",
+          "（例如 label＋time，不同元素的文字不合併，規則 1）；`fragment`＝拼回完整標籤：幾個 OCR 片段各是同一段 IR 文字中以完整字詞為邊界的一部分"
+          "（忽略空格，數字須完全相同），在位置上相鄰（同一標籤範圍內上下排列：水平重疊、上下間距 ≤ 1 個行高），"
+          "合起來涵蓋該 IR 文字至少 80% 的字元且至少兩個字，才一起算已涵蓋；只對上單一個字的不算（規則 2）。", "",
           "## 結構圖：λ₃（不排除任何行）", "",
           "| 類型 | 圖數 | 有可用文字 | λ₃ 中位數 | λ₃ 平均 | 只用 match 的中位數 | 每圖 OCR 行數中位數 |",
           "|---|---:|---:|---:|---:|---:|---:|"]
@@ -128,16 +133,15 @@ def main():
         md.append(f"| {t} | {n['counted']} | {pc('match')} | {pc('composite')} | {pc('fragment')} | {pc('uncovered')} | {n['short']} |")
     pt = lambda k: f"{tot[k]} ({tot[k] / tot['counted']:.1%})"
     md += [f"| **結構圖合計** | {tot['counted']} | {pt('match')} | {pt('composite')} | {pt('fragment')} | {pt('uncovered')} | {tot['short']} |", ""]
-    frag = [x for _, x, _ in rule_ex["fragment"]]
-    one = [x for x in frag if len(tokens(x)) == 1]
-    md += [f"規則 2 的 {len(frag)} 行中，{len(one)} 行（{len(one) / max(1, len(frag)):.1%}）只有一個字。"
-           "這類最可能是巧合（同一個字出現在別的元素裡），抽查規則 2 時請優先看這些。常見的單字片段："
-           + "、".join(f"`{w}` {n}" for w, n in collections.Counter(one).most_common(12)) + "。", ""]
+    ng = sum(groups_n.values())
+    md += [f"規則 2 在結構圖拼回了 {ng} 個標籤，每個標籤由幾行組成："
+           + "、".join(f"{k} 行 {v} 個" for k, v in sorted(groups_n.items())) + "。", ""]
     rng = random.Random(int(cfg["seed"]))
     for k, name in (("composite", "規則 1 composite"), ("fragment", "規則 2 fragment")):
         ex = list(rule_ex[k])
         rng.shuffle(ex)
-        md += [f"{name} 的隨機抽樣（{min(a.samples, len(ex))} / {len(ex)} 行）：", ""]
+        unit = "行" if k == "composite" else "個標籤"
+        md += [f"{name} 的隨機抽樣（{min(a.samples, len(ex))} / {len(ex)} {unit}）：", ""]
         md += [f"- `{tid}`：OCR `{x.replace('|', '/')}` ← IR `{src.replace('|', '/')}`" for tid, x, src in ex[:a.samples]]
         md += [""]
     md += ["## 統計圖：覆蓋率（診斷用，不算 λ₃）", "",

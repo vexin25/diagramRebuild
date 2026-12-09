@@ -70,9 +70,10 @@ class OcrTextTest(unittest.TestCase):
 class CoverageEvidenceTest(unittest.TestCase):
     def test_coverage(self):
         ir = dict(nodes=[dict(id="n1", label="Registration Process"), dict(id="n2", label="Sign in")])
-        fig = dict(lines=[dict(text_norm="Registration", conf=0.9), dict(text_norm="Process", conf=0.95),
-                          dict(text_norm="Sign ln", conf=0.9), dict(text_norm="45%", conf=0.99),
-                          dict(text_norm="noise", conf=0.3)])
+        B = lambda y: [0, y, 100, y + 20]
+        fig = dict(lines=[dict(text_norm="Registration", conf=0.9, bbox_crop=B(0)), dict(text_norm="Process", conf=0.95, bbox_crop=B(22)),
+                          dict(text_norm="Sign ln", conf=0.9, bbox_crop=B(200)), dict(text_norm="45%", conf=0.99, bbox_crop=B(300)),
+                          dict(text_norm="noise", conf=0.3, bbox_crop=B(400))])
         r = coverage(ir, fig, 0.6)
         self.assertEqual((r["n_lines"], r["covered"], r["uncovered"]), (4, 3, ["45%"]))
 
@@ -130,18 +131,36 @@ class CoverageRulesTest(unittest.TestCase):
         self.assertFalse(composite_match("Launch 2014", els))         # skips a field: not consecutive
         self.assertFalse(composite_match("Qinshan I 1992", els))      # numbers stay exact
 
-    def test_rule2_fragment_whole_words_min_len_numbers_exact(self):
-        from src.verify.ocr_coverage import fragment_match, tokens
-        t = [tokens("Official Fan Club (19.6%)"), tokens("Facebook is Social")]
-        self.assertTrue(fragment_match("(19.6%)", t))
-        self.assertTrue(fragment_match("Fan Club", t))
-        self.assertTrue(fragment_match("FanClub", t))                 # OCR dropped the space
-        self.assertFalse(fragment_match("anClub", t))                 # starts inside a word
-        self.assertFalse(fragment_match("Fan Clu", t))                # ends inside a word
-        self.assertFalse(fragment_match("Fan", t))                    # < 4 characters
-        self.assertFalse(fragment_match("Club (19.5%)", t))           # number differs
-        self.assertFalse(fragment_match("Club (19%)", t))             # 19 is not the whole number 19.6
-        self.assertFalse(fragment_match("Social Club", t))            # words from two different IR texts
+    @staticmethod
+    def _fig(*rows):
+        """rows of (text, x1, y1, x2, y2)"""
+        return dict(lines=[dict(text_norm=t, conf=0.9, bbox_crop=[x1, y1, x2, y2]) for t, x1, y1, x2, y2 in rows])
+
+    def test_rule2_stacked_pieces_rebuild_the_label(self):
+        from src.verify.ocr_coverage import coverage
+        ir = dict(nodes=[dict(id="n1", label="Registration Process Overview")])
+        c = coverage(ir, self._fig(("Registration", 0, 0, 120, 20), ("Process", 10, 24, 90, 44),
+                                   ("Overview", 5, 48, 100, 68)))
+        self.assertEqual((c["covered"], len(c["by_rule"]["fragment"])), (3, 3))
+        self.assertEqual(c["fragment_groups"][0]["ir_text"], "Registration Process Overview")
+
+    def test_rule2_spaces_ignored_numbers_exact(self):
+        from src.verify.ocr_coverage import coverage
+        ir = dict(title="Official Fan Club (19.6%)")
+        ok = coverage(ir, self._fig(("OfficialFan", 0, 0, 100, 20), ("Club (19.6%)", 0, 22, 100, 42)))
+        self.assertEqual(ok["covered"], 2)
+        bad = coverage(ir, self._fig(("OfficialFan", 0, 0, 100, 20), ("Club (19.5%)", 0, 22, 100, 42)))
+        self.assertEqual(bad["covered"], 0)                           # 19.5 is not 19.6: only 'Official Fan' left
+
+    def test_rule2_rejects_lone_words_far_pieces_and_low_cover(self):
+        from src.verify.ocr_coverage import coverage
+        ir = dict(nodes=[dict(id="n1", label="Enterprise Systems"), dict(id="n2", label="Customer Relationship Management Suite")])
+        lone = coverage(ir, self._fig(("Enterprise", 0, 0, 100, 20)))
+        self.assertEqual(lone["covered"], 0)                          # one word only
+        far = coverage(ir, self._fig(("Enterprise", 0, 0, 100, 20), ("Systems", 400, 300, 480, 320)))
+        self.assertEqual(far["covered"], 0)                           # not stacked in one label
+        low = coverage(ir, self._fig(("Customer", 0, 0, 100, 20), ("Suite", 0, 22, 60, 42)))
+        self.assertEqual(low["covered"], 0)                           # 13 of 35 characters < 80%
 
     def test_rule3_short_lines_not_counted(self):
         from src.verify.ocr_coverage import coverage, too_short
@@ -153,10 +172,10 @@ class CoverageRulesTest(unittest.TestCase):
 
     def test_by_rule_attribution(self):
         from src.verify.ocr_coverage import coverage
-        ir = dict(events=[dict(id="e1", label="Qinshan I", time="1991")], title="Official Fan Club (19.6%)")
-        fig = dict(lines=[dict(text_norm=x, conf=0.9) for x in ("Qinshan I", "Qinshan I- 1991", "(19.6%)", "Taishan")])
-        c = coverage(ir, fig)
-        self.assertEqual({k: len(v) for k, v in c["by_rule"].items()}, dict(match=1, composite=1, fragment=1))
+        ir = dict(events=[dict(id="e1", label="Qinshan I", time="1991")], title="Official Fan Club")
+        c = coverage(ir, self._fig(("Qinshan I", 0, 0, 90, 20), ("Qinshan I- 1991", 0, 100, 150, 120),
+                                   ("Official", 300, 0, 380, 20), ("Fan Club", 300, 22, 380, 42), ("Taishan", 0, 200, 80, 220)))
+        self.assertEqual({k: len(v) for k, v in c["by_rule"].items()}, dict(match=1, composite=1, fragment=2))
         self.assertEqual(c["uncovered"], ["Taishan"])
 
 

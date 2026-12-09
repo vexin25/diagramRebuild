@@ -12,8 +12,11 @@ Lines of <= 2 characters without a digit ("is", "A") are not counted at all (rul
   match      match_text(mode="auto") against one IR text (labels within edit distance 1, numbers and dates exact);
   composite  rule 1: two or more consecutive fields of one IR element joined in IR order ("Qinshan I- 1991" =
              label "Qinshan I" + time "1991"); texts of different elements are never joined;
-  fragment   rule 2: a part of one IR text that starts and ends on whole words or numbers, >= 4 characters, with
-             any number in it identical ("(19.6%)" in "Official Fan Club (19.6%)").
+  fragment   rule 2, rebuild the whole label: lines that are whole-word parts of one IR text (spaces ignored,
+             numbers exact), stacked next to each other inside the label (overlapping horizontally, vertical gap
+             <= 1 line height), together covering >= 80% of the IR text's characters and at least two of its
+             words, are covered together ("Registration" / "Process" = "Registration Process"). A single
+             word on its own, or pieces that do not add up to 80%, are not covered.
 coverage() reports which rule covered each line (by_rule), so a rule that is too loose shows up.
 
 lambda_3 is computed for structure figures only (STRUCTURE_TYPES: 7 structure types + table), with every line counted
@@ -33,7 +36,8 @@ from src.common.textmatch import canon_number, match_text, norm
 STRUCTURE_TYPES = ("flowchart", "architecture", "hierarchy", "timeline", "cycle", "matrix", "venn", "table")
 CHART_TYPES = ("bar_chart", "line_chart", "pie_chart")
 MIN_TICKS = 3
-FRAGMENT_MIN_LEN = 4
+FRAGMENT_COVER = 0.8   # rule 2: stacked fragments must cover >= 80% of the IR text's characters ...
+STACK_GAP = 1.0        # ... and lie in one label: vertical gap <= 1 line height
 SHORT_MAX = 2
 SPACING_TOL = 0.2
 
@@ -96,23 +100,66 @@ def composite_match(line: str, elements: list[list[str]]) -> bool:
     return False
 
 
-def fragment_match(line: str, ir_tokens: list[list[str]]) -> bool:
-    """rule 2: the line is a part of one IR text that starts and ends on whole words / numbers: with spaces and
-    punctuation ignored it equals a run of consecutive IR tokens joined; >= FRAGMENT_MIN_LEN characters; tokens
-    compare exactly, so any number in it must be the same number"""
-    lj = "".join(tokens(line))  # spaces ignored: OCR often drops them ("YourVisitors"), word edges still required
-    if len(lj) < FRAGMENT_MIN_LEN:
-        return False
-    for t in ir_tokens:
-        for k in range(len(t)):
-            run = ""
-            for m in range(k, len(t)):
-                run += t[m]
-                if run == lj:
-                    return True
-                if len(run) >= len(lj) or not lj.startswith(run):
-                    break
-    return False
+def fragment_spans(line: str, ir_tokens: list[str]) -> list[tuple[int, int]]:
+    """token ranges [k, m) of one IR text that the line equals, on whole-word / whole-number edges, with spaces and
+    punctuation ignored (OCR often drops spaces: "YourVisitors"); tokens compare exactly, so numbers stay exact"""
+    lj = "".join(tokens(line))
+    out = []
+    if not lj:
+        return out
+    for k in range(len(ir_tokens)):
+        run = ""
+        for m in range(k, len(ir_tokens)):
+            run += ir_tokens[m]
+            if run == lj:
+                out.append((k, m + 1))
+                break
+            if len(run) >= len(lj) or not lj.startswith(run):
+                break
+    return out
+
+
+def stacked(a: list[int], b: list[int]) -> bool:
+    """two line boxes in one label: they overlap horizontally (or are centred within a line height of each other)
+    and the vertical gap between them is at most STACK_GAP line heights"""
+    h = max(1, min(a[3] - a[1], b[3] - b[1]))
+    x_overlap = min(a[2], b[2]) - max(a[0], b[0])
+    centred = abs((a[0] + a[2]) / 2 - (b[0] + b[2]) / 2) <= h
+    gap = max(a[1], b[1]) - min(a[3], b[3])
+    return (x_overlap > 0 or centred) and gap <= STACK_GAP * h
+
+
+def fragment_groups(lines: list[dict], idx: list[int], ir_tokens: list[list[str]]) -> dict[int, tuple[int, list[int]]]:
+    """rule 2, rebuild a whole label: for each IR text, the candidate lines (each one a whole-word part of it) that
+    are stacked next to each other form groups; a group counts when together its lines cover >= FRAGMENT_COVER of
+    the IR text's characters and at least two of its words. Returns line index -> (IR text index, group lines)."""
+    out: dict[int, tuple[int, list[int]]] = {}
+    for ti, tt in enumerate(ir_tokens):
+        if len(tt) < 2:
+            continue
+        cand = {i: fragment_spans(lines[i]["text_norm"], tt) for i in idx if i not in out}
+        cand = {i: sp for i, sp in cand.items() if sp}
+        if not cand:
+            continue
+        left, total = set(cand), sum(len(t) for t in tt)
+        while left:  # connected components of the "stacked" relation
+            comp, todo = [], [left.pop()]
+            while todo:
+                i = todo.pop()
+                comp.append(i)
+                nb = [j for j in left if stacked(_box(lines[i]), _box(lines[j]))]
+                for j in nb:
+                    left.discard(j)
+                    todo.append(j)
+            words = set()
+            for i in comp:
+                for k, m in cand[i]:
+                    words.update(range(k, m))
+            covered = sum(len(tt[w]) for w in words)
+            if len(words) >= 2 and covered >= FRAGMENT_COVER * total:
+                for i in comp:
+                    out[i] = (ti, sorted(comp))
+    return out
 
 
 def too_short(line: str) -> bool:
@@ -121,16 +168,15 @@ def too_short(line: str) -> bool:
     return len(n) <= SHORT_MAX and not any(ch.isdigit() for ch in n)
 
 
-def line_rule(line: str, texts: list[str], elements: list[list[str]], ir_tokens: list[list[str]]) -> str | None:
-    """which rule covers the line: 'match' (match_text against one IR text), 'composite', 'fragment'; else None"""
+def line_rule(line: str, texts: list[str], elements: list[list[str]]) -> str | None:
+    """'match' (match_text against one IR text) or 'composite' (rule 1); rule 2 needs the neighbouring lines and
+    is applied in coverage()"""
     if not norm(line):
         return None
     if any(match_text(line, t, "auto") for t in texts):
         return "match"
     if composite_match(line, elements):
         return "composite"
-    if fragment_match(line, ir_tokens):
-        return "fragment"
     return None
 
 
@@ -146,13 +192,21 @@ def coverage(ir: dict, figure: dict, min_conf: float = 0.6, exclude_ticks: bool 
     short = [l["text_norm"] for l in lines if too_short(l["text_norm"])]
     lines = [l for l in lines if not too_short(l["text_norm"])]
     ticks = axis_ticks(lines) if exclude_ticks else set()
-    keep = [l["text_norm"] for i, l in enumerate(lines) if i not in ticks]
-    rule = [line_rule(t, texts, elements, ir_tokens) for t in keep]
-    by_rule = {k: [t for t, r in zip(keep, rule) if r == k] for k in ("match", "composite", "fragment")}
-    n_cov = sum(1 for r in rule if r)
+    keep = [i for i in range(len(lines)) if i not in ticks]
+    rule = {i: line_rule(lines[i]["text_norm"], texts, elements) for i in keep}
+    groups = fragment_groups(lines, [i for i in keep if not rule[i]], ir_tokens)
+    for i in groups:
+        rule[i] = "fragment"
+    by_rule = {k: [lines[i]["text_norm"] for i in keep if rule[i] == k] for k in ("match", "composite", "fragment")}
+    seen, frag_groups = set(), []
+    for i, (ti, comp) in groups.items():
+        if (ti, tuple(comp)) not in seen:
+            seen.add((ti, tuple(comp)))
+            frag_groups.append(dict(ir_text=texts[ti], lines=[lines[j]["text_norm"] for j in comp]))
+    n_cov = sum(1 for i in keep if rule[i])
     return dict(coverage=round(n_cov / len(keep), 4) if keep else None, n_lines=len(keep), covered=n_cov,
-                uncovered=[t for t, r in zip(keep, rule) if not r], by_rule=by_rule, short=short,
-                ticks=[lines[i]["text_norm"] for i in sorted(ticks)])
+                uncovered=[lines[i]["text_norm"] for i in keep if not rule[i]], by_rule=by_rule,
+                fragment_groups=frag_groups, short=short, ticks=[lines[i]["text_norm"] for i in sorted(ticks)])
 
 
 def lambda3(ir: dict, figure: dict, min_conf: float = 0.6, tick_exempt_types: tuple = STRUCTURE_TYPES) -> float | None:
