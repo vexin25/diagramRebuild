@@ -38,3 +38,13 @@
 - 排除規則：{'architecture': {'max_components': 30}}。
 - 切點由目前已保留的圖計算，篩選更多圖之後可能移動；`stratum_actual` 是圖本身所在的層，`stratum_slot` 是它占用的配額層（跨層補足時兩者不同）。
 - 已選圖與 TypeIR 草稿在 `testset_prelabel.jsonl`；S06 人工修正後才是標準答案。
+
+## 檔案雜湊（SHA-256）
+
+用 `sha256sum index/testset_v2/<檔名>` 核對；manifest 改變代表測試集版本改變。
+
+| 檔案 | SHA-256 |
+|---|---|
+| `testset_manifest.csv` | `66df25f1b664f9f83f0346571789b4663268d5004bc1559edb5b05d91fbb0ffe` |
+| `testset_prelabel.jsonl` | `f7994a8641ade9e9361ad055203ec26dab6c730492f1d614e8f3c6b6f3e68e25` |
+| `courses.txt` | `10183aed9ac90e2daf376255d4e80ab551bb2eccfe3bbbe9bfee3d891d58a335` |

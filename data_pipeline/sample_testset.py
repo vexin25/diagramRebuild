@@ -30,7 +30,7 @@ Procedure (for the dataset section):
 Re-run after screening the queue: selection fills up and the queue shrinks. A type is `complete` when all its
 strata are full. Every TypeIR here is a prelabel draft (provenance.status = prelabel_draft), corrected in S06.
 
-Outputs (out_dir): testset_manifest.csv, screening_queue.csv, testset_courses.csv, testset_prelabel.jsonl
+Outputs (out_dir): testset_manifest.csv, screening_queue.csv, testset_courses.csv, courses.txt, testset_prelabel.jsonl
 (selected figures with their draft TypeIR), allocation.md
 """
 from __future__ import annotations
@@ -38,6 +38,7 @@ from __future__ import annotations
 import argparse
 import collections
 import csv
+import hashlib
 import json
 import math
 import os
@@ -270,6 +271,14 @@ def allocate(cfg, log: dict | None = None):
     return selected, queue, report, course_n
 
 
+def sha256_file(path: str) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
 def write_outputs(cfg, selected, queue, report, course_n, log: dict | None = None):
     tc = cfg["testset"]
     out = resolve(tc["out_dir"])
@@ -287,6 +296,9 @@ def write_outputs(cfg, selected, queue, report, course_n, log: dict | None = Non
     write_csv(os.path.join(out, "testset_courses.csv"),
               [dict(course_id=c, n_selected=v["selected"], n_queued=v["queued_for_screening"]) for c, v in sorted(courses.items())],
               ["course_id", "n_selected", "n_queued"])
+    # S08.2 exclusion list: every course that holds a selected test figure, one id per line
+    test_courses = sorted({r["course_id"] for r in selected}, key=lambda c: (len(c), c))
+    open(os.path.join(out, "courses.txt"), "w", encoding="utf-8").write("\n".join(test_courses) + "\n")
     log = load_screen_log(cfg) if log is None else log
     with open(os.path.join(out, "testset_prelabel.jsonl"), "w", encoding="utf-8") as f:
         for r in sorted(selected, key=key):
@@ -338,6 +350,11 @@ def write_outputs(cfg, selected, queue, report, course_n, log: dict | None = Non
            "- 切點由目前已保留的圖計算，篩選更多圖之後可能移動；`stratum_actual` 是圖本身所在的層，"
            "`stratum_slot` 是它占用的配額層（跨層補足時兩者不同）。",
            "- 已選圖與 TypeIR 草稿在 `testset_prelabel.jsonl`；S06 人工修正後才是標準答案。"]
+    md += ["", "## 檔案雜湊（SHA-256）", "",
+           "用 `sha256sum index/testset_v2/<檔名>` 核對；manifest 改變代表測試集版本改變。", "",
+           "| 檔案 | SHA-256 |", "|---|---|"]
+    md += [f"| `{f}` | `{sha256_file(os.path.join(out, f))}` |"
+           for f in ("testset_manifest.csv", "testset_prelabel.jsonl", "courses.txt")]
     open(os.path.join(out, "allocation.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
     return out, dict(selected=tot["sel"], short=tot["short"], queued=tot["queued"], gold_ir=tot["gold"],
                      courses=n_courses)
