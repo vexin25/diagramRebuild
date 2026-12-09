@@ -65,7 +65,7 @@ mkdir -p .venv-ocr/lib/extra && ln -sf /usr/local/lib/ollama/libgomp.so.1 .venv-
 裝了 mlflow 並把 `tracking.backend` 設為 `mlflow` 時改記到 MLflow。
 
 ```bash
-.venv/bin/python -m unittest discover -s tests -t .        # 單元測試（82 個）
+.venv/bin/python -m unittest discover -s tests -t .        # 單元測試（86 個）
 ```
 
 ## 執行方式
@@ -122,7 +122,7 @@ nohup .venv-ocr/bin/python -u -m data_pipeline.ocr_batch run > index/ocr/ocr_run
 - **figure_ocr**：每張測試集圖在框選範圍內的 OCR 行。不套用閱讀順序，只保留 bbox；表格圖另有依列與欄重建的 `grid`。
 - **文字比對**：一律用 `match_text(a, b, mode)`。標籤容許編輯距離 1，但短標籤與標籤內的數字必須相同；數字與日期必須完全相符，單位只寫在一側時仍算相符。
 - **檢索介面**：`ChunkIndex.load(cfg).search(query, chunk_id, include_neighbors)`。
-- **λ₃**（`src/verify/ocr_coverage.py` 的 `lambda3`）：只在結構圖上計算（7 種結構圖加表格），每一行都算進分母。IR 文字收集所有印在圖上的欄位（label、time、value、unit、座標軸文字、格子與項目文字等），不收 id 與列舉值。統計圖的覆蓋率排除座標軸刻度，只放在 `index/ocr/lambda3_report.md` 當診斷用；刻度規則的定義與決定也記在那份報告裡。
+- **λ₃**（`src/verify/ocr_coverage.py` 的 `lambda3`）：只在結構圖上計算（7 種結構圖加表格），每一行都算進分母（只有 2 個字元以下、不含數字的片段不算）。OCR 行可以直接對上某段 IR 文字，也可以由同一個 IR 元素的相連欄位拼成（例如 label＋time），或是某段 IR 文字中以完整字詞為邊界、至少 4 個字元的片段。IR 文字收集所有印在圖上的欄位（label、time、value、unit、座標軸文字、格子與項目文字等），不收 id 與列舉值。統計圖的覆蓋率排除座標軸刻度，只放在 `index/ocr/lambda3_report.md` 當診斷用；刻度規則的定義與決定也記在那份報告裡。
 
 ## 待決事項
 

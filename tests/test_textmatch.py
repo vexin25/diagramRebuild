@@ -116,6 +116,50 @@ class AxisTickTest(unittest.TestCase):
         self.assertEqual(lambda3(ir, dict(fig, type="timeline"), tick_exempt_types=()), 1.0)
 
 
+class CoverageRulesTest(unittest.TestCase):
+    """the three lambda_3 rules, each with what it must and must not accept"""
+
+    def test_rule1_composite_one_element_in_order(self):
+        from src.verify.ocr_coverage import composite_match
+        els = [["Qinshan I", "1991"], ["Daya Bay", "1994"], ["Launch", "Q3", "2014"]]
+        self.assertTrue(composite_match("Qinshan I- 1991", els))
+        self.assertTrue(composite_match("Launch Q3", els))            # consecutive fields
+        self.assertTrue(composite_match("Q3 2014", els))
+        self.assertFalse(composite_match("Qinshan I 1994", els))      # label of one event + time of another
+        self.assertFalse(composite_match("1991 Qinshan I", els))      # reversed order
+        self.assertFalse(composite_match("Launch 2014", els))         # skips a field: not consecutive
+        self.assertFalse(composite_match("Qinshan I 1992", els))      # numbers stay exact
+
+    def test_rule2_fragment_whole_words_min_len_numbers_exact(self):
+        from src.verify.ocr_coverage import fragment_match, tokens
+        t = [tokens("Official Fan Club (19.6%)"), tokens("Facebook is Social")]
+        self.assertTrue(fragment_match("(19.6%)", t))
+        self.assertTrue(fragment_match("Fan Club", t))
+        self.assertTrue(fragment_match("FanClub", t))                 # OCR dropped the space
+        self.assertFalse(fragment_match("anClub", t))                 # starts inside a word
+        self.assertFalse(fragment_match("Fan Clu", t))                # ends inside a word
+        self.assertFalse(fragment_match("Fan", t))                    # < 4 characters
+        self.assertFalse(fragment_match("Club (19.5%)", t))           # number differs
+        self.assertFalse(fragment_match("Club (19%)", t))             # 19 is not the whole number 19.6
+        self.assertFalse(fragment_match("Social Club", t))            # words from two different IR texts
+
+    def test_rule3_short_lines_not_counted(self):
+        from src.verify.ocr_coverage import coverage, too_short
+        self.assertTrue(too_short("is") and too_short("A") and too_short("三"))
+        self.assertFalse(too_short("Q3") or too_short("7") or too_short("CRM"))
+        fig = dict(lines=[dict(text_norm=x, conf=0.9) for x in ("is", "Facebook is Social", "B")])
+        c = coverage(dict(labels=["Facebook is Social"]), fig)
+        self.assertEqual((c["n_lines"], c["covered"], c["short"]), (1, 1, ["is", "B"]))
+
+    def test_by_rule_attribution(self):
+        from src.verify.ocr_coverage import coverage
+        ir = dict(events=[dict(id="e1", label="Qinshan I", time="1991")], title="Official Fan Club (19.6%)")
+        fig = dict(lines=[dict(text_norm=x, conf=0.9) for x in ("Qinshan I", "Qinshan I- 1991", "(19.6%)", "Taishan")])
+        c = coverage(ir, fig)
+        self.assertEqual({k: len(v) for k, v in c["by_rule"].items()}, dict(match=1, composite=1, fragment=1))
+        self.assertEqual(c["uncovered"], ["Taishan"])
+
+
 class GridMergeTest(unittest.TestCase):
     def test_table_grid(self):
         L = lambda t, x1, y1, x2, y2: dict(text_norm=t, conf=0.95, bbox_crop=[x1, y1, x2, y2])

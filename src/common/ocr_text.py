@@ -51,3 +51,56 @@ def ir_texts(ir: dict) -> list[str]:
 
     walk({k: v for k, v in ir.items() if k not in _NON_TEXT_KEYS})
     return out
+
+
+def _scalar(v) -> str | None:
+    if isinstance(v, bool) or v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return str(int(v)) if float(v).is_integer() else str(v)
+    if isinstance(v, str) and v.strip():
+        return v.strip()
+    return None
+
+
+def ir_elements(ir: dict) -> list[list[str]]:
+    """the IR's printed texts grouped by element, each element's fields in IR order (same texts as ir_texts):
+    a dict (event, node, point, slice, cell, the figure itself) -> its own scalar fields, e.g. [label, time];
+    a table row -> its cells; a list of plain strings or numbers inside a dict (items, categories, values,
+    columns) -> one element per entry. Used by the composite rule of lambda_3: fields of one element may be
+    joined, texts of different elements may not."""
+    out: list[list[str]] = []
+
+    def walk(v, key=""):
+        if key in _NON_TEXT_KEYS:
+            return
+        if key == "sets" and isinstance(v, list) and all(isinstance(x, str) for x in v):
+            return
+        if isinstance(v, dict):
+            own = []
+            for k, x in v.items():
+                if k in _NON_TEXT_KEYS:
+                    continue
+                s = _scalar(x)
+                if s is not None:
+                    own.append(s)
+                elif isinstance(x, (dict, list)):
+                    walk(x, k)
+            if own:
+                out.append(own)
+        elif isinstance(v, list):
+            if key == "rows" and v and all(isinstance(r, list) for r in v):
+                for r in v:
+                    cells = [s for s in (_scalar(c) for c in r) if s is not None]
+                    if cells:
+                        out.append(cells)
+                return
+            for x in v:
+                s = _scalar(x)
+                if s is not None:
+                    out.append([s])
+                elif isinstance(x, (dict, list)):
+                    walk(x, key)
+
+    walk({k: v for k, v in ir.items() if k not in _NON_TEXT_KEYS})
+    return out
