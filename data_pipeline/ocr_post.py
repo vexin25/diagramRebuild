@@ -19,10 +19,14 @@ So "Syst em" is joined, "Best of" / "most important" are not.
 Other word splits ("wi th", "estab lishes") are joined under stricter rules (kind "split"): a+b occurs >= min_split_count
 times, "a b" is rare as above, and the rarer part occurs < 1/part_ratio as often as a+b (so "Ship ping", "in to" stay).
 
+  noisy_page           >= conf_tiers.noisy_share of the lines have conf < conf_tiers.noisy_line (BM25 down-weights it)
+
 figure_ocr: for every selected test-set figure, the page lines whose bbox lies inside the figure region (overlap of
 the line box >= min_overlap of its own area; region = manifest bbox, 0-1000 units, padded like the crop).
-Written to index/ocr/figure_ocr.jsonl: test_id, page_id, region, lines (text, text_norm, conf, bbox page px,
-bbox_crop px), and text_norm of the lines with conf >= min_conf (for lambda_3 and gap filling).
+No reading order is applied inside a figure: lines stay in OCR order with their bboxes (page px and crop px).
+Written to index/ocr/figure_ocr.jsonl: test_id, page_id, region, noisy_page, lines (line index, text, text_norm,
+conf, bbox, bbox_crop), counts per confidence tier; table figures also get `grid` (cells rebuilt by rows and
+columns, see table_grid). Consumers pick their tier: lambda_3 coverage >= index (0.6), attr_fill evidence >= 0.8.
 
   .venv/bin/python -m data_pipeline.ocr_post [--config configs/ocr.yaml] [--force]
 """
@@ -39,7 +43,7 @@ import unicodedata
 from src.common.config import load_config, resolve
 from src.common.tracking import start_run
 
-POST_VERSION = "post-3"
+POST_VERSION = "post-4"
 LIGS = ("ffi", "ffl", "fi", "fl", "ff", "st", "ct", "ft", "tt", "Th")
 WORD = re.compile(r"[A-Za-z]+")
 TOKEN = re.compile(r"\S+")
@@ -219,16 +223,60 @@ def figure_lines(page: dict, region_0_1000: list[int], pad: int, min_overlap: fl
     rx1, ry1 = max(0, x1 - pad) * W / 1000, max(0, y1 - pad) * H / 1000
     rx2, ry2 = min(1000, x2 + pad) * W / 1000, min(1000, y2 + pad) * H / 1000
     out = []
-    for i in page.get("order") or range(len(page["lines"])):
-        l = page["lines"][i]
+    for i, l in enumerate(page["lines"]):  # OCR order: no reading order inside a figure, the bboxes carry the layout
         a, b, c, d = l["bbox"]
         iw, ih = min(c, rx2) - max(a, rx1), min(d, ry2) - max(b, ry1)
         area = max(1, (c - a) * (d - b))
         if iw > 0 and ih > 0 and iw * ih / area >= min_overlap:
-            out.append(dict(text=l["text"], text_norm=l.get("text_norm", l["text"]), conf=l["conf"], bbox=l["bbox"],
+            out.append(dict(line=i, text=l["text"], text_norm=l.get("text_norm", l["text"]), conf=l["conf"], bbox=l["bbox"],
                             bbox_crop=[int(max(a, rx1) - int(rx1)), int(max(b, ry1) - int(ry1)),
                                        int(min(c, rx2) - int(rx1)), int(min(d, ry2) - int(ry1))]))
     return out
+
+
+def table_grid(lines: list[dict], min_conf: float = 0.6, full_share: float = 0.8, span_share: float = 0.5) -> dict:
+    """rebuild table cells from line bboxes (bbox_crop): rows = lines whose vertical centres fall within half a line
+    height of each other; column bands = merged x-ranges of the lines in the fullest rows (>= full_share of the most
+    cells in any row), so a wide header does not merge columns; every line goes to the band it overlaps most and is
+    marked as spanning when it covers >= span_share of the width of more than one band.
+    Returns {n_rows, n_cols, cells: [[text_norm]], spans: [{row, cols, text}]}; a cell with two lines joins them."""
+    ls = [l for l in lines if l["conf"] >= min_conf and l["text_norm"].strip()]
+    if not ls:
+        return dict(n_rows=0, n_cols=0, cells=[], spans=[])
+    cy = lambda l: (l["bbox_crop"][1] + l["bbox_crop"][3]) / 2
+    hs = sorted(l["bbox_crop"][3] - l["bbox_crop"][1] for l in ls)
+    h = max(1, hs[len(hs) // 2])
+    rows, cur = [], []
+    for l in sorted(ls, key=cy):
+        if cur and cy(l) - cy(cur[-1]) > h / 2:
+            rows.append(cur)
+            cur = []
+        cur.append(l)
+    rows.append(cur)
+    most = max(len(r) for r in rows)
+    full = [l for r in rows if len(r) >= full_share * most for l in r]
+    iv = sorted((l["bbox_crop"][0], l["bbox_crop"][2]) for l in full)
+    bands = [list(iv[0])]
+    for a, b in iv[1:]:
+        if a <= bands[-1][1]:
+            bands[-1][1] = max(bands[-1][1], b)
+        else:
+            bands.append([a, b])
+    cells = [["" for _ in bands] for _ in rows]
+    spans = []
+    for ri, r in enumerate(rows):
+        for l in sorted(r, key=lambda l: l["bbox_crop"][0]):
+            a, b = l["bbox_crop"][0], l["bbox_crop"][2]
+            ov = [max(0, min(b, x2) - max(a, x1)) for x1, x2 in bands]
+            if not any(ov):  # outside every band: nearest band by centre
+                c = min(range(len(bands)), key=lambda k: abs((a + b) / 2 - (bands[k][0] + bands[k][1]) / 2))
+            else:
+                c = max(range(len(bands)), key=lambda k: ov[k])
+            cells[ri][c] = (cells[ri][c] + " " + l["text_norm"]).strip()
+            multi = [k for k, o in enumerate(ov) if o >= span_share * max(1, bands[k][1] - bands[k][0])]
+            if len(multi) > 1:
+                spans.append(dict(row=ri, cols=multi, text=l["text_norm"]))
+    return dict(n_rows=len(rows), n_cols=len(bands), cells=cells, spans=spans)
 
 
 # ---------------------------------------------------------------- driver
@@ -272,6 +320,9 @@ def process_page(page: dict, norm: Normalizer, pc: dict) -> dict:
     page["order"], page["columns"] = order, cols
     page["two_column"] = two_column_text(boxes, splits, page["width"])
     page["text_norm"] = "\n".join(page["lines"][i]["text_norm"] for i in order)
+    t = pc["conf_tiers"]
+    low = sum(1 for l in page["lines"] if l["conf"] < t["noisy_line"])
+    page["noisy_page"] = bool(page["lines"]) and low >= t["noisy_share"] * len(page["lines"])
     kinds = collections.Counter(r[2] for l in page["lines"] for r in l.get("repairs", []))
     page["post"] = dict(version=POST_VERSION, repairs=n_rep, repairs_ligature=kinds["ligature"], repairs_split=kinds["split"], order_changed=order != list(range(len(order))))
     return page
@@ -314,7 +365,10 @@ def main():
             st["pages_two_column_text"] += p["two_column"]
             st["pages_order_changed"] += p["post"]["order_changed"]
             st["lines"] += len(p["lines"])
-            st["lines_below_min_conf"] += sum(1 for l in p["lines"] if l["conf"] < pc["min_conf"])
+            t = pc["conf_tiers"]
+            st["lines_below_index_conf"] += sum(1 for l in p["lines"] if l["conf"] < t["index"])
+            st["lines_below_evidence_conf"] += sum(1 for l in p["lines"] if l["conf"] < t["evidence"])
+            st["noisy_pages"] += p["noisy_page"]
         # figure_ocr
         man = [r for r in csv.DictReader(open(resolve(cfg["ocr"]["lists"]["testset"]["manifest"]), encoding="utf-8-sig"))
                if r["status"] == "selected"]
@@ -325,12 +379,17 @@ def main():
                 pid = os.path.splitext(os.path.basename(r["slide_path"]))[0]
                 region = [int(r[k]) for k in ("bbox_x1", "bbox_y1", "bbox_x2", "bbox_y2")]
                 ls = figure_lines(pages[pid], region, pc["figure_pad"], pc["figure_min_overlap"])
-                kept = [l for l in ls if l["conf"] >= pc["min_conf"]]
-                n_empty += not kept
-                f.write(json.dumps(dict(test_id=r["test_id"], type=r["type"], page_id=pid, chunk_id=pages[pid]["chunk_id"],
-                                        region_0_1000=region, n_lines=len(ls), n_lines_kept=len(kept),
-                                        min_conf=pc["min_conf"], text_norm="\n".join(l["text_norm"] for l in kept),
-                                        lines=ls), ensure_ascii=False) + "\n")
+                t = pc["conf_tiers"]
+                n_index = sum(1 for l in ls if l["conf"] >= t["index"])
+                n_empty += not n_index
+                rec = dict(test_id=r["test_id"], type=r["type"], page_id=pid, chunk_id=pages[pid]["chunk_id"],
+                           region_0_1000=region, noisy_page=pages[pid]["noisy_page"], n_lines=len(ls),
+                           n_lines_index=n_index, n_lines_evidence=sum(1 for l in ls if l["conf"] >= t["evidence"]),
+                           conf_tiers=dict(index=t["index"], evidence=t["evidence"]), lines=ls)
+                if r["type"] == "table":
+                    rec["grid"] = table_grid(ls, t["index"])
+                    st["table_grids"] += 1
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
         st["figures"] = len(man)
         st["figures_without_text"] = n_empty
         tr.log_metrics(dict(st))

@@ -1,30 +1,30 @@
-# S04.4 OCR 人工抽查（30 頁）
+# S04.4 OCR 人工抽查（35 頁）
 
-由 `python -m eval.ocr_review_sample` 產生（seed 2026）。三個抽樣層各 10 頁，每頁來自不同課程：雙欄（`two_column`，看閱讀順序）、低信心度（`low_conf`：平均信心度 < 0.75，或 ≥20% 的行低於 0.5）、連字（`ligature`：text_norm 有修復連字）。每頁也列出其他標籤（`split` 有一般斷字修復，如 `wi th` → `with`；`cjk` 有中文；圖類型 = 這頁上的測試集圖）。
+由 `python -m eval.ocr_review_sample` 產生（seed 2026）。三個抽樣層各 10 頁，另加表格頁（`table`，頁上有測試集表格圖）5 頁，每頁來自不同課程；重新產生時沿用 csv 裡已有的頁與已填的內容：雙欄（`two_column`，看閱讀順序）、低信心度（`low_conf`：平均信心度 < 0.75，或 ≥20% 的行低於 0.5）、連字（`ligature`：text_norm 有修復連字）。每頁也列出其他標籤（`split` 有一般斷字修復，如 `wi th` → `with`；`cjk` 有中文；`orient` 統計圖／時間軸頁以文字方向分類重跑並逐行取信心度較高者；`noisy` 低信心度行 ≥30% 的頁；圖類型 = 這頁上的測試集圖）。
 
-請在 `s04_4_review.csv` 填寫：主要文字是否正確讀出、閱讀順序、連字修復是否正確、中英混排／小字／表格的問題、常見錯誤。下方 text_norm 依閱讀順序排列；⚠ 標記信心度低於 0.5 的行（建索引時排除）。
+請在 `s04_4_review.csv` 填寫：主要文字是否正確讀出、閱讀順序、連字修復是否正確、中英混排／小字／表格的問題、常見錯誤。下方 text_norm 依閱讀順序排列；⚠ 標記信心度低於 0.6 的行（建索引時排除）；表格頁另附依列與欄重建的格子。
 
 | # | 頁 | 抽樣層 | 其他標籤 | 測試集圖 | 行數 | 平均信心度 | 低信心度行 | 連字修復 | 一般斷字修復 |
 |---:|---|---|---|---|---:|---:|---:|---:|---:|
 | 1 | [11876_001](#p1) | two_column | split, cjk | （前後頁） | 33 | 0.9605 | 0 | 0 | 8 |
 | 2 | [21310_014](#p2) | two_column | split | （前後頁） | 28 | 0.9062 | 0 | 0 | 4 |
 | 3 | [20146_020](#p3) | two_column | split | matrix | 19 | 0.9601 | 0 | 0 | 1 |
-| 4 | [4815_005](#p4) | two_column |  | pie_chart | 103 | 0.8979 | 7 | 0 | 0 |
+| 4 | [4815_005](#p4) | two_column | orient | pie_chart | 103 | 0.8979 | 7 | 0 | 0 |
 | 5 | [11314_008](#p5) | two_column | ligature, cjk | flowchart | 26 | 0.8082 | 4 | 1 | 0 |
 | 6 | [24_008](#p6) | two_column |  | （前後頁） | 26 | 0.8875 | 2 | 0 | 0 |
 | 7 | [23979_022](#p7) | two_column |  | （前後頁） | 19 | 0.9687 | 0 | 0 | 0 |
-| 8 | [19311_007](#p8) | two_column | low_conf, split, cjk | （前後頁） | 127 | 0.5075 | 69 | 0 | 2 |
+| 8 | [19311_007](#p8) | two_column | low_conf, split, cjk, noisy | （前後頁） | 127 | 0.5075 | 69 | 0 | 2 |
 | 9 | [12669_043](#p9) | two_column |  | （前後頁） | 26 | 0.9652 | 0 | 0 | 0 |
 | 10 | [1430_012](#p10) | two_column | ligature | （前後頁） | 38 | 0.8997 | 0 | 1 | 0 |
-| 11 | [17022_019](#p11) | low_conf | ligature, split, cjk | （前後頁） | 54 | 0.5997 | 25 | 1 | 2 |
+| 11 | [17022_019](#p11) | low_conf | ligature, split, cjk, noisy | （前後頁） | 54 | 0.5997 | 25 | 1 | 2 |
 | 12 | [12719_045](#p12) | low_conf |  | （前後頁） | 48 | 0.7059 | 4 | 0 | 0 |
-| 13 | [1212_057](#p13) | low_conf | split | （前後頁） | 24 | 0.6161 | 11 | 0 | 2 |
-| 14 | [9627_065](#p14) | low_conf | cjk | （前後頁） | 53 | 0.6322 | 19 | 0 | 0 |
+| 13 | [1212_057](#p13) | low_conf | split, noisy | （前後頁） | 24 | 0.6161 | 11 | 0 | 2 |
+| 14 | [9627_065](#p14) | low_conf | cjk, noisy | （前後頁） | 53 | 0.6322 | 19 | 0 | 0 |
 | 15 | [4866_039](#p15) | low_conf |  | （前後頁） | 49 | 0.6605 | 11 | 0 | 0 |
 | 16 | [19038_021](#p16) | low_conf |  | （前後頁） | 80 | 0.6888 | 10 | 0 | 0 |
 | 17 | [822_043](#p17) | low_conf |  | （前後頁） | 15 | 0.8154 | 3 | 0 | 0 |
-| 18 | [5724_040](#p18) | low_conf |  | line_chart | 27 | 0.6754 | 9 | 0 | 0 |
-| 19 | [16340_011](#p19) | low_conf |  | line_chart | 42 | 0.7827 | 9 | 0 | 0 |
+| 18 | [5724_040](#p18) | low_conf | orient | line_chart | 27 | 0.9433 | 2 | 0 | 0 |
+| 19 | [16340_011](#p19) | low_conf | orient | line_chart | 42 | 0.9304 | 2 | 0 | 0 |
 | 20 | [4982_038](#p20) | low_conf |  | （前後頁） | 85 | 0.8268 | 17 | 0 | 0 |
 | 21 | [10892_009](#p21) | ligature | split, cjk | cycle | 19 | 0.9357 | 1 | 1 | 2 |
 | 22 | [5762_043](#p22) | ligature | two_column, split | （前後頁） | 18 | 0.9685 | 0 | 1 | 3 |
@@ -36,6 +36,11 @@
 | 28 | [3496_001](#p28) | ligature | split | （前後頁） | 42 | 0.9469 | 0 | 1 | 9 |
 | 29 | [16199_011](#p29) | ligature |  | （前後頁） | 12 | 0.9491 | 0 | 3 | 0 |
 | 30 | [3887_004](#p30) | ligature | split | flowchart | 25 | 0.9798 | 0 | 1 | 1 |
+| 31 | [17859_053](#p31) | table |  | table | 86 | 0.9636 | 0 | 0 | 0 |
+| 32 | [15769_006](#p32) | table | split | table | 22 | 0.9662 | 0 | 0 | 1 |
+| 33 | [365_005](#p33) | table |  | table | 36 | 0.9812 | 0 | 0 | 0 |
+| 34 | [24883_008](#p34) | table | split | table | 54 | 0.9563 | 0 | 0 | 4 |
+| 35 | [21072_007](#p35) | table | split | table | 26 | 0.9559 | 0 | 0 | 6 |
 
 <a id="p1"></a>
 ## 1. 11876_001（two_column）
@@ -263,7 +268,7 @@ DELL
 <a id="p4"></a>
 ## 4. 4815_005（two_column）
 
-標籤：two_column；片段 4815_001-006；1024×768；欄數判定 two_column=True
+標籤：two_column, orient；片段 4815_001-006；1024×768；欄數判定 two_column=True
 
 <img src="../../images/final_images/4815_005.jpg" width="640">
 
@@ -352,7 +357,7 @@ DELL
   0.98  timely
   0.68  To
   0.97  products
-  0.52  lecnthe
+⚠ 0.52  lecnthe
   0.99  marketing
   0.99  current
   0.99  information
@@ -518,7 +523,7 @@ lwiller.com/solichoicewww.soflchoice.com|crealive@soflchoice.om
   0.96  bluecean
   0.61  ak.adxu
 ⚠ 0.23  2
-  0.58  p
+⚠ 0.58  p
 ⚠ 0.28  有
   0.94  Initiate data extraction from social platforms
   0.94  Run process and businesslogic for auto segmentation
@@ -593,7 +598,7 @@ ak.adxu
   0.94  of various indices
 ⚠ 0.43  1L0rC
 ⚠ 0.44  :--:1
-  0.56  ):grd>g
+⚠ 0.56  ):grd>g
 ```
 </details>
 
@@ -689,7 +694,7 @@ Teamwork & HiTEC Meetings:
 <a id="p8"></a>
 ## 8. 19311_007（two_column）
 
-標籤：two_column, low_conf, split, cjk；片段 19311_007-013；794×595；欄數判定 two_column=True
+標籤：two_column, low_conf, split, cjk, noisy；片段 19311_007-013；794×595；欄數判定 two_column=True
 
 <img src="../../images/final_images/19311_007.jpg" width="640">
 
@@ -708,27 +713,27 @@ Teamwork & HiTEC Meetings:
   0.96  Follow the corrective actions and
   0.94  preventiveactions(CAPA)
   0.96  • Visualize and measure results in dashboards
-  0.51  Areh-QRs-sas
+⚠ 0.51  Areh-QRs-sas
 ⚠ 0.33  -
 ⚠ 0.49  xna
-  0.53  Trar 1a
+⚠ 0.53  Trar 1a
 ⚠ 0.49  77
 ⚠ 0.50  741.
-  0.57  .204:.M
+⚠ 0.57  .204:.M
   0.75  :21542
-  0.57  21542M
+⚠ 0.57  21542M
 ⚠ 0.43  212
 ⚠ 0.40  2002
 ⚠ 0.37  24
-  0.53  225e
-  0.59  21542
+⚠ 0.53  225e
+⚠ 0.59  21542
   0.70  21
   0.86  2
   0.69  21542
-  0.57  2102
-  0.58  :202
+⚠ 0.57  2102
+⚠ 0.58  :202
 ⚠ 0.28  N4
-  0.56  22540129
+⚠ 0.56  22540129
   0.71  254120
 ⚠ 0.40  7oe
 ⚠ 0.36  wrraeg
@@ -739,49 +744,49 @@ Teamwork & HiTEC Meetings:
 ⚠ 0.21  2
 ⚠ 0.26  9
 ⚠ 0.42  Wongs
-  0.51  W-1
-  0.58  Woye
+⚠ 0.51  W-1
+⚠ 0.58  Woye
 ⚠ 0.32  wy
 ⚠ 0.37  god
 ⚠ 0.48  2
 ⚠ 0.26  9
-  0.53  woomtoge
+⚠ 0.53  woomtoge
   0.63  Wocane
 ⚠ 0.34  Wovx)>
 ⚠ 0.27  w
 ⚠ 0.44  Wrye
   0.64  Wouy
   0.68  Af
-  0.60  Mode
+⚠ 0.60  Mode
 ⚠ 0.49  1012
 ⚠ 0.47  EHI2DGm:
 ⚠ 0.39  42
 ⚠ 0.35  ACR
 ⚠ 0.39  D
-  0.54  7-1s1141x
-  0.58  LM1206:
+⚠ 0.54  7-1s1141x
+⚠ 0.58  LM1206:
 ⚠ 0.41  ACE2
 ⚠ 0.35  CW
-  0.56  CWTX
-  0.52  N10 2
-  0.54  LIS.
+⚠ 0.56  CWTX
+⚠ 0.52  N10 2
+⚠ 0.54  LIS.
 ⚠ 0.47  APC2C
 ⚠ 0.32  ACWDD
 ⚠ 0.41  P
-  0.53  CN1500
+⚠ 0.53  CN1500
 ⚠ 0.50  10
 ⚠ 0.43  y
-  0.58  2Cotarstexx
+⚠ 0.58  2Cotarstexx
 ⚠ 0.21  2
-  0.54  宋亿:
-  0.58  y
+⚠ 0.54  宋亿:
+⚠ 0.58  y
 ⚠ 0.31  m
 ⚠ 0.39  Cdn1x
-  0.51  5
+⚠ 0.51  5
 ⚠ 0.47  >pyo
 ⚠ 0.42  a
 ⚠ 0.30  2
-  0.54  hi
+⚠ 0.54  hi
 ⚠ 0.30  NC
 ⚠ 0.26  N
 ⚠ 0.46  ate:x
@@ -791,7 +796,7 @@ Teamwork & HiTEC Meetings:
 ⚠ 0.33  :
 ⚠ 0.24  心
 ⚠ 0.21  :
-  0.58  0
+⚠ 0.58  0
 ⚠ 0.48  70
 ⚠ 0.46  0
   0.70  :
@@ -802,20 +807,20 @@ Teamwork & HiTEC Meetings:
   0.79  :m
 ⚠ 0.34  :m
   0.89  200
-  0.59  10
+⚠ 0.59  10
 ⚠ 0.36  ;5
   0.76  .00
 ⚠ 0.25  1n
 ⚠ 0.42  vncy
 ⚠ 0.27  1
-  0.58  17y
+⚠ 0.58  17y
 ⚠ 0.18  U
 ⚠ 0.24  5
-  0.56  10
+⚠ 0.56  10
   0.70  17
 ⚠ 0.45  VC
 ⚠ 0.27  1003
-  0.51  16cy
+⚠ 0.51  16cy
 ⚠ 0.41  vc)
 ⚠ 0.34  uncig
 ⚠ 0.27  1
@@ -1132,7 +1137,7 @@ from thefr insurance provlder
 <a id="p11"></a>
 ## 11. 17022_019（low_conf）
 
-標籤：low_conf, ligature, split, cjk；片段 17022_017-022；720×540；欄數判定 two_column=False
+標籤：low_conf, ligature, split, cjk, noisy；片段 17022_017-022；720×540；欄數判定 two_column=False
 
 <img src="../../images/final_images/17022_019.jpg" width="640">
 
@@ -1161,7 +1166,7 @@ from thefr insurance provlder
   1.00  20
   0.97  IC POTASH
 ⚠ 0.24  联
-  0.51  2228288889
+⚠ 0.51  2228288889
 ⚠ 0.46  228
 ⚠ 0.34  ET
   0.63  3
@@ -1189,10 +1194,10 @@ from thefr insurance provlder
 ⚠ 0.25  S
   0.98  2
 ⚠ 0.40  8
-  0.52  16
+⚠ 0.52  16
   0.68  3
 ⚠ 0.32  S
-  0.52  S
+⚠ 0.52  S
   0.99  2
   0.89  6
   0.62  4
@@ -1279,9 +1284,9 @@ IC
   0.67  IP Yendore
   0.82  Semiconcuctoe
   0.65  Venwin(IIM
-  0.56  Tmndirs
-  0.60  Munaa
-  0.50  Venkn's
+⚠ 0.56  Tmndirs
+⚠ 0.60  Munaa
+⚠ 0.50  Venkn's
   0.82  Cansumablca
   0.66  Fabic3a
   0.69  Semicnnedw.tw
@@ -1290,19 +1295,19 @@ IC
   0.89  Manutoctunng
   0.91  ond Design
 ⚠ 0.40  Selc8e
-  0.53  L5,UUM
+⚠ 0.53  L5,UUM
   0.85  TeE and
   0.76  Parknging
 ⚠ 0.49  SR UiES
-  0.53  SuLLUPA
-  0.59  OEMe
-  0.60  or Ms
+⚠ 0.53  SuLLUPA
+⚠ 0.59  OEMe
+⚠ 0.60  or Ms
   0.63  Equied
   0.68  DiiLuliun
   0.89  Chonncl
   0.71  ReL, VAR
   0.64  Dlrcol)
-  0.52  SErNCE
+⚠ 0.52  SErNCE
   0.89  Pmuid
 ⚠ 0.46  HmYemanr
   0.71  CLe
@@ -1310,7 +1315,7 @@ IC
   0.85  EU
   0.66  Eyipual
   0.68  Wendore
-  0.50  1--mrlnpmpy-nn mh=i-n-mrhn
+⚠ 0.50  1--mrlnpmpy-nn mh=i-n-mrhn
   0.62  ODt-_iiur=rOEiviin==rR-l=
   0.79  5ourcc:Gartncr(March2oo5)
   0.99  Profitable supply chain needs
@@ -1378,7 +1383,7 @@ The Proven Path to Success
 <a id="p13"></a>
 ## 13. 1212_057（low_conf）
 
-標籤：low_conf, split；片段 1212_049-057；792×612；欄數判定 two_column=False
+標籤：low_conf, split, noisy；片段 1212_049-057；792×612；欄數判定 two_column=False
 
 <img src="../../images/final_images/1212_057.jpg" width="640">
 
@@ -1447,7 +1452,7 @@ ee
 <a id="p14"></a>
 ## 14. 9627_065（low_conf）
 
-標籤：low_conf, cjk；片段 9627_064-070；792×612；欄數判定 two_column=False
+標籤：low_conf, cjk, noisy；片段 9627_064-070；792×612；欄數判定 two_column=False
 
 <img src="../../images/final_images/9627_065.jpg" width="640">
 
@@ -1470,7 +1475,7 @@ ee
   0.61  O
 ⚠ 0.17  C
 ⚠ 0.12  用
-  0.58  SU
+⚠ 0.58  SU
   0.98  G
   0.94  R
 ⚠ 0.27  名
@@ -1485,7 +1490,7 @@ ee
   1.00  T
 ⚠ 0.06  N
 ⚠ 0.36  N
-  0.54  Ak
+⚠ 0.54  Ak
 ⚠ 0.12  3
   1.00  D
   0.84  SD
@@ -1582,30 +1587,30 @@ wunderman
   0.95  Mational
   0.97  Santo Domingo enters the ranking of
   0.99  sustainable cities
-  0.52  Vetnesdy ta G 201 Hevews
+⚠ 0.52  Vetnesdy ta G 201 Hevews
   0.78  ★
-  0.53  Oee ee San
+⚠ 0.53  Oee ee San
   0.61  Deming: Is intrc 1t psticn of th lndexcts
-  0.54  MMsyyl
+⚠ 0.54  MMsyyl
 ⚠ 0.49  se Ue vevemno le st
 ⚠ 0.39  w
   0.66  Hes.and pr:mote chanesloa.
 ⚠ 0.42  c
 ⚠ 0.42  X:
-  0.50  cn s pgdlar.s e
-  0.58  t Harr In Chna Caraa Ih Vnucla and
+⚠ 0.50  cn s pgdlar.s e
+⚠ 0.58  t Harr In Chna Caraa Ih Vnucla and
 ⚠ 0.39  1w
   0.73  Sharc
-  0.55  Hew YoUSo ul
+⚠ 0.55  Hew YoUSo ul
   0.62  ParsInFranAstmamIntheNctoran
   0.63  0
   0.62  0
-  0.51  cw
-  0.56  Lan ar odue 24 eSee
+⚠ 0.51  cw
+⚠ 0.56  Lan ar odue 24 eSee
 ⚠ 0.43  Nanla
-  0.55  x
+⚠ 0.55  x
   0.71  1.
-  0.57  TE
+⚠ 0.57  TE
 ⚠ 0.39  ry
   0.82  WKIILMUY:
   0.75  S
@@ -1613,11 +1618,11 @@ wunderman
 ⚠ 0.45  Wr3xeCtBoa(7
   0.89  HE
 ⚠ 0.45  N
-  0.57  Hedr(1C7Montve1s)Cal(1C
+⚠ 0.57  Hedr(1C7Montve1s)Cal(1C
 ⚠ 0.46  11
-  0.57  Hn(114Gu121A
-  0.58  Fcrakz12cc(12Rdnc133Ead13Bczn1LPz1an
-  0.52  1
+⚠ 0.57  Hn(114Gu121A
+⚠ 0.58  Fcrakz12cc(12Rdnc133Ead13Bczn1LPz1an
+⚠ 0.52  1
   0.93  ICCAResearch.Sales&MarketingProgramme
   0.91  Twitter:#RSMP15
   0.99  Worldwide:
@@ -1626,7 +1631,7 @@ wunderman
   1.00  65th
   1.00  297th
   1.00  RSMP
-  0.51  mii
+⚠ 0.51  mii
   0.99  ICCA
 ```
 </details>
@@ -1705,12 +1710,12 @@ ICCA
   0.63  Mrtig cormyican
 ⚠ 0.47  [vef
   0.69  reetns
-  0.59  sociseents
+⚠ 0.59  sociseents
   0.68  Pinleulue
-  0.55  rxdut/rv
+⚠ 0.55  rxdut/rv
 ⚠ 0.46  bches
 ⚠ 0.50  crpc
-  0.55  1bueineas cands
+⚠ 0.55  1bueineas cands
   0.62  Whsi.
   0.84  Medle re alos
 ⚠ 0.43  .w
@@ -1722,12 +1727,12 @@ ICCA
   0.79  iteme communicatin
   0.64  Menie
   0.80  Jint promot ons
-  0.56  Meda velalcas
+⚠ 0.56  Meda velalcas
   0.74  .nes rvienses
 ⚠ 0.39  Pe
   0.76  .facilty isits
   0.91  .reatures
-  0.59  .CCusis
+⚠ 0.59  .CCusis
   0.80  teme commnicatin
   0.76  .lecfings
   0.80  .nlcetcards
@@ -1740,38 +1745,38 @@ ICCA
   0.62  Inel cunci
   0.77  Financiel public relations
   0.68  Putli:aT
-  0.57  Copul:sialresxl
+⚠ 0.57  Copul:sialresxl
   0.80  prcgramme
-  0.51  l
+⚠ 0.51  l
   0.65  orarit,giig
-  0.60  eplevueeng
+⚠ 0.60  eplevueeng
   0.64  wnity pcts
   0.68  Invesloreations
-  0.52  cty :nyhig
+⚠ 0.52  cty :nyhig
   0.72  sherenoler aisn
   0.85  Issuesmaraceret
 ⚠ 0.48  2g
   0.64  Interralmmuncaor
   0.71  ir
-  0.50  employeεcorεeros
+⚠ 0.50  employeεcorεeros
   0.83  ewsleters
   0.70  +crocr groupg
   0.87  Publlc relat ons cepartnent ard
 ⚠ 0.38  j
-  0.54  A:hsgahcrcrnanrr sgintc wsardtn l
+⚠ 0.54  A:hsgahcrcrnanrr sgintc wsardtn l
   0.83  Drcline
   0.74  Marketing communicoin
   0.80  Irvestorelatins
   0.70  Crisis g
-  0.57  Meers an: aouton
+⚠ 0.57  Meers an: aouton
   0.62  Iealmcai
   0.72  orkinEwitHRtohandk
-  0.58  lasaednies cr
-  0.58  r workingarrrgnerts
+⚠ 0.58  lasaednies cr
+⚠ 0.58  r workingarrrgnerts
   0.77  Marketing comnicatin
 ⚠ 0.43  cslgmei
   0.83  Sucplier relat cne
-  0.50  lcran
+⚠ 0.50  lcran
   0.79  Speciallspubl relsuors start
   0.96  Table 2.1 Example of how public relations activity may be structured at various
   0.97  stages of the organisational lifecycle
@@ -1917,7 +1922,7 @@ AmbidextrousGrowthStrategist.Dr.Rod King.rodkuhnhking@gmail.com &.http://busines
 <a id="p18"></a>
 ## 18. 5724_040（low_conf）
 
-標籤：low_conf；片段 5724_036-043；720×540；欄數判定 two_column=False
+標籤：orient；片段 5724_036-043；720×540；欄數判定 two_column=False
 
 <img src="../../images/final_images/5724_040.jpg" width="640">
 
@@ -1936,21 +1941,21 @@ AmbidextrousGrowthStrategist.Dr.Rod King.rodkuhnhking@gmail.com &.http://busines
   1.00  6
   1.00  3
   0.96  0
-  0.93  00-00
-  0.55  20-0.0
-  0.50  00-0.0
-  0.86  90-0.0
-  0.84  80-0.0
-  0.59  0-00
-⚠ 0.46  0.0-00
-⚠ 0.29  2000
-⚠ 0.35  50-00
-⚠ 0.38  1.000
-⚠ 0.33  800
-  0.55  0040
-⚠ 0.32  3000
-⚠ 0.30  5000
-  0.51  9.000
+  1.00  0.0-0.0   〔另一次辨識：00-00 0.93〕
+  1.00  0.0-0.2   〔另一次辨識：20-0.0 0.55〕
+  1.00  0.0-0.4   〔另一次辨識：00-0.0 0.50〕
+  1.00  0.0-0.6   〔另一次辨識：90-0.0 0.86〕
+  1.00  0.0-0.8   〔另一次辨識：80-0.0 0.84〕
+  1.00  0.0-1.0   〔另一次辨識：0-00 0.59〕
+  1.00  0.2-0.0   〔另一次辨識：0.0-00 0.46〕
+  1.00  0.2-0.2   〔另一次辨識：2000 0.29〕
+  1.00  0.2-0.4   〔另一次辨識：50-00 0.35〕
+  1.00  0.2-0.6   〔另一次辨識：1.000 0.38〕
+  1.00  0.2-0.8   〔另一次辨識：800 0.33〕
+  1.00  0.4-0.0   〔另一次辨識：0040 0.55〕
+  1.00  0.4-0.2   〔另一次辨識：3000 0.32〕
+  1.00  0.4-0.4   〔另一次辨識：5000 0.30〕
+  1.00  0.4-0.6   〔另一次辨識：9.000 0.51〕
 ```
 </details>
 
@@ -1969,28 +1974,28 @@ $(q\10$
 6
 3
 0
-00-00
-20-0.0
-00-0.0
-90-0.0
-80-0.0
-0-00
-0.0-00
-2000
-50-00
-1.000
-800
-0040
-3000
-5000
-9.000
+0.0-0.0
+0.0-0.2
+0.0-0.4
+0.0-0.6
+0.0-0.8
+0.0-1.0
+0.2-0.0
+0.2-0.2
+0.2-0.4
+0.2-0.6
+0.2-0.8
+0.4-0.0
+0.4-0.2
+0.4-0.4
+0.4-0.6
 ```
 </details>
 
 <a id="p19"></a>
 ## 19. 16340_011（low_conf）
 
-標籤：low_conf；片段 16340_011-011；720×540；欄數判定 two_column=False
+標籤：orient；片段 16340_011-011；720×540；欄數判定 two_column=False
 
 <img src="../../images/final_images/16340_011.jpg" width="640">
 
@@ -2015,24 +2020,24 @@ $(q\10$
   0.96  0
   0.81  0861
 ⚠ 0.39  2860
-⚠ 0.44  5860
-  0.90  9861
-  0.93  886T
-  0.68  0661
-  0.55  2661
-⚠ 0.26  5665
-  0.97  966
-  0.92  866T
-  0.56  2000
-⚠ 0.44  2000
-⚠ 0.36  0000
-  0.56  2000
-  0.68  8000
-⚠ 0.41  2000
-⚠ 0.37  2000
-⚠ 0.34  0000
-  0.99  Newsprint
-  0.98  P&W
+  1.00  1984   〔另一次辨識：5860 0.44〕
+  1.00  1986   〔另一次辨識：9861 0.90〕
+  1.00  1988   〔另一次辨識：886T 0.93〕
+  1.00  1990   〔另一次辨識：0661 0.68〕
+  1.00  1992   〔另一次辨識：2661 0.55〕
+  1.00  1994   〔另一次辨識：5665 0.26〕
+  1.00  1996   〔另一次辨識：966 0.97〕
+  1.00  1998   〔另一次辨識：866T 0.92〕
+⚠ 0.56  2000
+  1.00  2002   〔另一次辨識：2000 0.44〕
+  1.00  2004   〔另一次辨識：0000 0.36〕
+  1.00  2006   〔另一次辨識：2000 0.56〕
+  1.00  2008   〔另一次辨識：8000 0.68〕
+  1.00  2010   〔另一次辨識：2000 0.41〕
+  1.00  2012   〔另一次辨識：2000 0.37〕
+  1.00  2014   〔另一次辨識：0000 0.34〕
+  0.99  Newsprint   〔另一次辨識：udsmn 0.22〕
+  0.98  P&W   〔另一次辨識：M8d 0.64〕
   1.00  Boards
   0.99  Tissue
   1.00  12
@@ -2063,22 +2068,22 @@ So0OT
 0
 0861
 2860
-5860
-9861
-886T
-0661
-2661
-5665
-966
-866T
+1984
+1986
+1988
+1990
+1992
+1994
+1996
+1998
 2000
-2000
-0000
-2000
-8000
-2000
-2000
-0000
+2002
+2004
+2006
+2008
+2010
+2012
+2014
 Newsprint
 P&W
 Boards
@@ -2438,9 +2443,9 @@ OPEN SOURCE SOLUTIONS
   1.00  +0.7%
   1.00  -1.9%
 ⚠ 0.49  ............
-  0.58  ...
+⚠ 0.58  ...
 ⚠ 0.45  ...
-  0.57  ......
+⚠ 0.57  ......
   1.00  Europe
   0.96  MiddleEast
   1.00  Africa
@@ -2875,7 +2880,7 @@ Source: Neste.com
   1.00  936,000
   0.94  $
   0.99  1,076,000
-  0.54  S
+⚠ 0.54  S
   0.97  133,714
   0.98  153,714
   0.91  engage
@@ -3428,5 +3433,629 @@ Build buffe r
 impact
 in project
 schedule
+```
+</details>
+
+<a id="p31"></a>
+## 31. 17859_053（table）
+
+標籤：table；片段 17859_050-054；720×540；欄數判定 two_column=False
+
+<img src="../../images/final_images/17859_053.jpg" width="640">
+
+<details open><summary>text_norm（閱讀順序）</summary>
+
+```text
+  0.99  HUAWEI
+  0.97  Sales Revenue
+  0.99  China
+  0.98  Overseas
+  0.98  Total
+  0.97  CNY Million
+  1.00  2010
+  1.00  2009
+  0.90  YOY (%)
+  0.96  64,771
+  0.99  120,405
+  0.93  59.038
+  0.98  9.7%
+  0.96  90,021
+  1.00  33.8%
+  0.92  185,176
+  0.93  149,059
+  1.00  24.2%
+  0.89  TelecomNetworks
+  0.88  Global Services
+  0.98  Devices
+  0.94  Total
+  1.00  2010
+  0.92  CNY Million
+  1.00  2009
+  0.90  YOY (%)
+  0.97  122,921
+  0.92  99.943
+  1.00  23.0%
+  0.98  31,507
+  0.98  24,499
+  0.97  28.6%
+  0.96  30,748
+  0.95  24,617
+  1.00  24.9%
+  0.98  185,176
+  0.98  149,059
+  0.99  24.2%
+  0.90  CNY Million
+  0.99  Revenue
+  0.94  Operating profit
+  0.96  Operating Margin
+  0.96  Net Profit
+  1.00  2010
+  0.97  185,176
+  0.97  29,271
+  1.00  15.8%
+  0.98  23,757
+  1.00  2009
+  0.96  149,059
+  0.94  21,052
+  0.99  14.1%
+  0.99  18,274
+  0.99  2008
+  0.95  125,217
+  0.97  16,197
+  1.00  12.9%
+  0.98  7,848
+  1.00  2007
+  0.99  93,792
+  0.93  9,115
+  0.92  9.7%
+  0.99  7,558
+  1.00  2006
+  0.95  66,365
+  0.95  4,846
+  0.99  7.3%
+  0.99  3,999
+  0.95  To enrich life through communication
+  0.86  ARPU 1
+  0.90  Bandwidth 1
+  0.86  Cost1
+  0.97  Telecom Networks
+  0.93  AllHIP Convergence
+  0.94  Application Support
+  0.95  Responsive
+  0.98  Global Services
+  0.99  Collaboration
+  0.95  Agility
+  0.95  Reduction
+  0.98  Enhancement
+  0.99  Devices
+  0.97  Partnership
+  0.97  Customization
+  0.96  Value
+  0.97  ContinuousCustomer-CentricInnovationandWin-WinCooperation
+```
+</details>
+
+表格格子重建（BM-table-022，5 列 × 4 欄，信心度 ≥ 0.6 的行）：
+
+| c0 | c1 | c2 | c3 |
+|---|---|---|---|
+|  |  |  | CNY Million |
+|  | 2010 | 2009 | YOY (%) |
+| China | 64,771 | 59.038 | 9.7% |
+| Overseas | 120,405 | 90,021 | 33.8% |
+| Total | 185,176 | 149,059 | 24.2% |
+
+<details><summary>原始 OCR text（未重排、未修復）</summary>
+
+```text
+HUAWEI
+CNY Million
+2010
+2009
+2008
+2007
+2006
+Sales Revenue
+Revenue
+185,176
+149,059
+125,217
+93,792
+66,365
+CNY Million
+Operating profit
+29,271
+21,052
+16,197
+9,115
+4,846
+2010
+2009
+YOY (%)
+China
+64,771
+59.038
+9.7%
+Operating Margin
+15.8%
+14.1%
+12.9%
+9.7%
+7.3%
+Overseas
+120,405
+90,021
+33.8%
+Net Profit
+23,757
+18,274
+7,848
+7,558
+3,999
+Total
+185,176
+149,059
+24.2%
+CNY Million
+2010
+2009
+YOY (%)
+To enrich life through communication
+TelecomNetworks
+122,921
+99.943
+23.0%
+Global Services
+31,507
+24,499
+28.6%
+ARPU 1
+Bandwidth 1
+Cost1
+Devices
+30,748
+24,617
+24.9%
+Total
+185,176
+149,059
+24.2%
+Telecom Networks
+Global Services
+Devices
+AllHIP Convergence
+Collaboration
+Partnership
+Application Support
+Agility
+Customization
+Responsive
+Reduction
+Value
+Enhancement
+ContinuousCustomer-CentricInnovationandWin-WinCooperation
+```
+</details>
+
+<a id="p32"></a>
+## 32. 15769_006（table）
+
+標籤：split, table；片段 15769_006-008；720×540；欄數判定 two_column=False
+
+<img src="../../images/final_images/15769_006.jpg" width="640">
+
+一般斷字修復：`Memb ers` → `Members`
+
+<details open><summary>text_norm（閱讀順序）</summary>
+
+```text
+  0.99  Key People
+  0.98  Key Members
+  0.99  Name
+  0.99  Designation
+  0.97  Date of
+  0.99  Appointment
+  0.96  Age (years)
+  0.94  Shareholders of the Company
+  0.92  NiDEK
+  0.99  Name
+  0.96  No. of Shares held
+  0.96  Shareholding Pattern
+  0.98  Ownership Structure
+  0.93  Total Paid-up Capital
+  0.87  x%
+  0.99  SAMPL
+  0.98  Total Number of shareholders
+  0.98  y%
+  0.89  Source:
+  1.00  researchonindia
+  0.99  INRA
+  1.00  7
+```
+</details>
+
+表格格子重建（BM-table-056，1 列 × 4 欄，信心度 ≥ 0.6 的行）：
+
+| c0 | c1 | c2 | c3 |
+|---|---|---|---|
+| Name | Designation | Appointment Date of | Age (years) |
+
+<details><summary>原始 OCR text（未重排、未修復）</summary>
+
+```text
+Key People
+NiDEK
+Key Memb ers
+Shareholders of the Company
+Name
+Designation
+Appointment
+Date of
+Age (years)
+Name
+No. of Shares held
+Shareholding Pattern
+Ownership Structure
+Total Paid-up Capital
+INRA
+x%
+SAMPL
+Total Number of shareholders
+y%
+Source:
+researchonindia
+7
+```
+</details>
+
+<a id="p33"></a>
+## 33. 365_005（table）
+
+標籤：table；片段 365_003-009；720×540；欄數判定 two_column=False
+
+<img src="../../images/final_images/365_005.jpg" width="640">
+
+<details open><summary>text_norm（閱讀順序）</summary>
+
+```text
+  0.97  Brandon Hall
+  0.86  -QROUP
+  0.99  Importance of Learning Programs to
+  0.98  Business Strategy
+  0.95  Overall
+  0.98  Program
+  0.98  Job Specific Technical Skills
+  0.98  Products and Services
+  0.98  Regulatory Compliance
+  0.99  Leadership Development
+  0.99  Company compliance
+  0.97  Job-specific soft skills
+  1.00  Rank
+  1.00  1
+  1.00  2
+  1.00  3
+  1.00  4
+  1.00  5
+  1.00  6
+  0.99  High Consequence
+  0.99  Program
+  0.97  Regulatory Compliance
+  0.97  Job Specific Technical Skills
+  0.99  Company compliance
+  0.97  Products and Services
+  1.00  Leadership Development
+  0.96  Job-specific soft skills
+  1.00  Rank
+  1.00  1
+  1.00  2
+  1.00  3
+  1.00  4
+  1.00  5
+  1.00  6
+  0.86  BHG,Compliance,2014
+  1.00  NetDimensions
+```
+</details>
+
+表格格子重建（BM-table-010，7 列 × 2 欄，信心度 ≥ 0.6 的行）：
+
+| c0 | c1 |
+|---|---|
+| Program | Rank |
+| Job Specific Technical Skills | 1 |
+| Products and Services | 2 |
+| Regulatory Compliance | 3 |
+| Leadership Development | 4 |
+| Company compliance | 5 |
+| Job-specific soft skills | 6 |
+
+<details><summary>原始 OCR text（未重排、未修復）</summary>
+
+```text
+Brandon Hall
+-QROUP
+Importance of Learning Programs to
+Business Strategy
+Overall
+High Consequence
+Program
+Rank
+Program
+Rank
+Job Specific Technical Skills
+1
+Regulatory Compliance
+1
+Products and Services
+2
+Job Specific Technical Skills
+2
+Regulatory Compliance
+3
+Company compliance
+3
+Leadership Development
+4
+Products and Services
+4
+Company compliance
+5
+Leadership Development
+5
+Job-specific soft skills
+6
+Job-specific soft skills
+6
+BHG,Compliance,2014
+NetDimensions
+```
+</details>
+
+<a id="p34"></a>
+## 34. 24883_008（table）
+
+標籤：split, table；片段 24883_008-010；720×540；欄數判定 two_column=False
+
+<img src="../../images/final_images/24883_008.jpg" width="640">
+
+一般斷字修復：`Ma rgin` → `Margin`、`Marg in` → `Margin`、`Eq uity` → `Equity`、`Curre nt` → `Current`
+
+<details open><summary>text_norm（閱讀順序）</summary>
+
+```text
+  1.00  Ratio Analysis
+  0.99  Key Ratios
+  0.97  Profit & Loss Statement
+  0.90  y-o-y
+  0.99  Particulars
+  1.00  change
+  1.00  2010
+  1.00  2009
+  0.99  2008
+  1.00  Particulars
+  0.96  (2010-09)
+  0.96  Profitability Ratios
+  0.94  Operating Margin
+  0.95  Net Margin
+  0.93  Profit Before Tax Margin
+  0.92  Retum on Equity
+  0.94  Retum on Capital Emplyed
+  0.90  Retum On Working Capital
+  0.96  Retum on Assets
+  0.92  Retum on Fixed Assets
+  0.95  Cost Ratios
+  0.89  Operating costs(% ofSales)
+  0.96  Liquidity Ratios
+  0.96  Current Rat io
+  0.96  Cash Rat io
+  0.97  Efficiency Ratios
+  0.93  Fixed Asset Tumover
+  0.97  Asset Tumover
+  0.97  Current Asset Turnover
+  0.99  Financial Snapshot
+  0.95  Working Capital Tumover
+  0.96  Capital Empbyed Tumover
+  0.96  Key Ratio Analysis
+  0.92  1mproved
+  0.94  INR mn
+  0.96  Total Income
+  0.95  Net Profit/Loss
+  1.00  20
+  1.00  A
+  0.96  •analysis 1
+  0.83  SAMTL
+  0.97  15
+  1.00  10
+  0.95  • analysis 2
+  1.00  5
+  0.97  0
+  0.95  B
+  0.99  20-
+  0.80  source:
+  0.98  Note:
+  0.99  researchonindia
+  0.87  MBDAlchemie
+  1.00  2010
+  1.00  9
+```
+</details>
+
+表格格子重建（BM-table-042，22 列 × 5 欄，信心度 ≥ 0.6 的行）：
+
+| c0 | c1 | c2 | c3 | c4 |
+|---|---|---|---|---|
+|  | y-o-y |  |  |  |
+| Particulars | change | 2010 | 2009 | 2008 |
+|  | (2010-09) |  |  |  |
+| Profitability Ratios |  |  |  |  |
+| Operating Margin |  |  |  |  |
+| Net Margin |  |  |  |  |
+| Profit Before Tax Margin |  |  |  |  |
+| Retum on Equity |  |  |  |  |
+| Retum on Capital Emplyed |  |  |  |  |
+| Retum On Working Capital |  |  |  |  |
+| Retum on Assets |  |  |  |  |
+| Retum on Fixed Assets |  |  |  |  |
+| Cost Ratios |  |  |  |  |
+| Operating costs(% ofSales) |  |  |  |  |
+| Liquidity Ratios |  |  |  |  |
+| Current Rat io |  |  |  |  |
+| Cash Rat io |  |  |  |  |
+| Efficiency Ratios |  |  |  |  |
+| Fixed Asset Tumover |  |  |  |  |
+| Asset Tumover |  |  |  |  |
+| Current Asset Turnover |  |  |  |  |
+| Working Capital Tumover |  |  |  |  |
+
+<details><summary>原始 OCR text（未重排、未修復）</summary>
+
+```text
+Ratio Analysis
+MBDAlchemie
+Key Ratios
+Profit & Loss Statement
+Particulars
+change
+y-o-y
+2010
+2009
+2008
+Particulars
+2010
+(2010-09)
+Profitability Ratios
+Operating Margin
+Net Ma rgin
+Profit Before Tax Marg in
+Retum on Eq uity
+Retum on Capital Emplyed
+Retum On Working Capital
+Retum on Assets
+Retum on Fixed Assets
+Cost Ratios
+Operating costs(% ofSales)
+Liquidity Ratios
+Curre nt Rat io
+Cash Rat io
+Efficiency Ratios
+Fixed Asset Tumover
+Asset Tumover
+Current Asset Turnover
+Financial Snapshot
+Working Capital Tumover
+Capital Empbyed Tumover
+Key Ratio Analysis
+1mproved
+INR mn
+Total Income
+Net Profit/Loss
+•analysis 1
+SAMTL
+20
+15
+A
+10
+• analysis 2
+5
+B
+0
+20-
+Note:
+source:
+researchonindia
+9
+```
+</details>
+
+<a id="p35"></a>
+## 35. 21072_007（table）
+
+標籤：split, table；片段 21072_003-020；720×540；欄數判定 two_column=False
+
+<img src="../../images/final_images/21072_007.jpg" width="640">
+
+一般斷字修復：`in teract` → `interact`、`ar ound` → `around`、`per ceptions` → `perceptions`、`org anisation` → `organisation`、`per ceptions` → `perceptions`、`econom ic` → `economic`
+
+<details open><summary>text_norm（閱讀順序）</summary>
+
+```text
+  0.87  And..
+  1.00  propellernet
+  0.89  make life better"
+  0.99  Motivations
+  0.96  Beh aviours
+  0.98  Information goals
+  0.97  Current brand
+  0.99  experience
+  0.94  Experiencewith
+  0.98  competition
+  0.94  Landscape-cultural
+  1.00  trends
+  0.94  Landscape-socio-
+  0.94  economic
+  0.99  Landscape-media
+  0.96  experts,commentators
+  0.95  Your customers' worlds
+  0.96  What motivates your target audiences to interact with brands like yours?
+  0.94  What do we know about their specific b ehaviours around products and services like yours, online and
+  0.93  offline?
+  0.97  What information do people seek around your products and / or services?
+  0.93  What are people's perceptions ofyour organisation based on the experiences they have with it?
+  0.96  What are people's perceptions ofyour competitors based on the experiences they have with them?
+  0.95  What cultural trends are shaping your target audiences' worlds?
+  0.98  What economic and social factors are shaping your target audiences worlds?
+  0.96  Who are the comm entators, media sites and publications that your target audiences will be reading?
+```
+</details>
+
+表格格子重建（BM-table-068，15 列 × 2 欄，信心度 ≥ 0.6 的行）：
+
+| c0 | c1 |
+|---|---|
+|  | Your customers' worlds |
+| Motivations | What motivates your target audiences to interact with brands like yours? |
+| Beh aviours | What do we know about their specific b ehaviours around products and services like yours, online and |
+|  | offline? |
+| Information goals | What information do people seek around your products and / or services? |
+| Current brand | What are people's perceptions ofyour organisation based on the experiences they have with it? |
+| experience |  |
+| Experiencewith | What are people's perceptions ofyour competitors based on the experiences they have with them? |
+| competition |  |
+| Landscape-cultural | What cultural trends are shaping your target audiences' worlds? |
+| trends |  |
+| Landscape-socio- | What economic and social factors are shaping your target audiences worlds? |
+| economic |  |
+| Landscape-media | Who are the comm entators, media sites and publications that your target audiences will be reading? |
+| experts,commentators |  |
+
+<details><summary>原始 OCR text（未重排、未修復）</summary>
+
+```text
+And..
+propellernet
+make life better"
+Your customers' worlds
+Motivations
+What motivates your target audiences to in teract with brands like yours?
+Beh aviours
+What do we know about their specific b ehaviours ar ound products and services like yours, online and
+offline?
+Information goals
+What information do people seek around your products and / or services?
+Current brand
+What are people's per ceptions ofyour org anisation based on the experiences they have with it?
+experience
+Experiencewith
+What are people's per ceptions ofyour competitors based on the experiences they have with them?
+competition
+Landscape-cultural
+What cultural trends are shaping your target audiences' worlds?
+trends
+Landscape-socio-
+What econom ic and social factors are shaping your target audiences worlds?
+economic
+Landscape-media
+Who are the comm entators, media sites and publications that your target audiences will be reading?
+experts,commentators
 ```
 </details>

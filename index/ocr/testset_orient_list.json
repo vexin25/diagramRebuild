@@ -1,0 +1,10 @@
+{
+ "list": "testset_orient",
+ "figures": 320,
+ "centre_pages": 319,
+ "pages": 319,
+ "neighbour_pages": 0,
+ "centre_missing_in_index": 0,
+ "no_prev": 14,
+ "no_next": 15
+}

@@ -12,6 +12,13 @@ ocr:
     testset:                   # test-set pages + the existing pages before and after them in the same course
       manifest: index/testset_v2/testset_manifest.csv
       neighbors_k: 1
+    testset_orient:            # rerun with the textline orientation classifier, merged per line (higher conf wins)
+      manifest: index/testset_v2/testset_manifest.csv
+      types: [bar_chart, line_chart, pie_chart, timeline]
+      neighbors_k: 0           # only the pages that hold these figures
+      engine_overrides:
+        use_textline_orientation: true
+      merge: max_conf
   list_dir: index/ocr          # <name>_pages.txt (committed) and <name>_summary.json
   out_dir: ocr/pages           # one JSON per page: ocr/pages/<course_id>/<page_id>.json (git-ignored, like crops/)
   failures: index/ocr/failures.jsonl
@@ -24,7 +31,7 @@ ocr:
     device: gpu:0
     use_doc_orientation_classify: false
     use_doc_unwarping: false
-    use_textline_orientation: false
+    use_textline_orientation: false   # base run; testset_orient turns it on for chart/timeline pages
     text_recognition_batch_size: 16
   batch_pages: 8               # pages per predict() call
   max_retries: 2               # extra attempts per page in one run (failed pages are retried again on rerun)
@@ -41,7 +48,11 @@ ocr_post:                      # S04.3 post-processing (data_pipeline/ocr_post.p
   part_ratio: 50               # ... and the rarer part under 1/50 as often as a+b
   min_x_gap: 1.0               # XY-cut: column gutter >= 1.0 median line height
   min_y_gap: 0.3               # XY-cut: horizontal cut >= 0.3 median line height
-  min_conf: 0.5                # lines below this are kept in the JSON but left out of the index and figure_ocr text_norm
+  conf_tiers:                  # lines below a tier stay in the JSON; each consumer filters by its tier
+    index: 0.6                 # BM25 index and lambda_3 OCR coverage (also drops <= 3-char digit+letter fragments)
+    evidence: 0.8              # attr_fill evidence
+    noisy_line: 0.5            # noisy_page: >= noisy_share of the lines below noisy_line
+    noisy_share: 0.3
   figure_ocr: index/ocr/figure_ocr.jsonl
   figure_pad: 10               # 0-1000 units, same pad as the crops
   figure_min_overlap: 0.5      # share of a line box inside the figure region
@@ -51,3 +62,4 @@ chunk_index:                   # S04.3 BM25 (data_pipeline/chunk_index.py)
   k1: 1.5
   b: 0.75
   top_k: 10
+  noisy_weight: 0.5            # score multiplier for noisy_page pages

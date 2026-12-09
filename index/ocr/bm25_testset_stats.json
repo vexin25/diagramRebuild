@@ -1,9 +1,11 @@
 {
- "version": "bm25-1",
- "min_conf": 0.5,
+ "version": "bm25-2",
+ "min_conf": 0.6,
+ "noisy_weight": 0.5,
+ "noisy_pages": 37,
  "pages": 2796,
  "chunks": 1305,
- "vocab": 38501,
- "avg_tokens": 65.2,
+ "vocab": 36869,
+ "avg_tokens": 64.0,
  "empty_pages": 0
 }

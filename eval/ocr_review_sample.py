@@ -4,6 +4,8 @@ Strata (each page from a different course, fixed seed):
   two_column   ocr_post found side-by-side running text (reading order matters)
   low_conf     page mean conf < low_page_conf, or >= low_line_share of its lines below ocr_post.min_conf
   ligature     at least one ligature repair in text_norm (tag "split": other word-split repairs on the page)
+  table        the page holds a test-set table figure (the review also shows its rebuilt grid)
+An existing s04_4_review.csv is kept: its pages stay (with whatever was filled in) and only missing strata are added.
 Other tags shown for each page: cjk (Chinese text), table / figure types of test figures on the page.
 
 Writes index/ocr/s04_4_review.md (slide image, text_norm in reading order with low-confidence lines marked,
@@ -32,9 +34,13 @@ def main():
     ap.add_argument("--n-per", type=int, default=10)
     ap.add_argument("--low-page-conf", type=float, default=0.75)
     ap.add_argument("--low-line-share", type=float, default=0.2)
+    ap.add_argument("--n-table", type=int, default=5, help="extra pages holding test-set table figures")
+    ap.add_argument("--resample", action="store_true", help="ignore the pages already in s04_4_review.csv")
     a = ap.parse_args()
     cfg = load_config(a.config)
-    min_conf = cfg["ocr_post"]["min_conf"]
+    tiers = cfg["ocr_post"]["conf_tiers"]
+    min_conf = tiers["noisy_line"]   # "low confidence line" for sampling (0.5, as in the first sample)
+    mark_conf = tiers["index"]       # lines below this are marked: they are left out of the index
     out_dir = resolve(cfg["ocr"]["list_dir"])
     pages = [x.strip() for x in open(os.path.join(out_dir, "testset_pages.txt"), encoding="utf-8") if x.strip()]
     root = resolve(cfg["ocr"]["out_dir"])
@@ -57,10 +63,27 @@ def main():
             tags.append("split")
         if CJK.search(p["text"]):
             tags.append("cjk")
+        if "table" in figs.get(pid, []):
+            tags.append("table")
+        if "testset_orient" in (p["engine"].get("merges") or []):
+            tags.append("orient")
+        if p.get("noisy_page"):
+            tags.append("noisy")
         P[pid] = dict(page=p, tags=tags, low=low)
     rng = random.Random(int(cfg["seed"]))
     chosen, used_courses = [], set()
-    for stratum in ("two_column", "low_conf", "ligature"):
+    csv_path = os.path.join(out_dir, "s04_4_review.csv")
+    kept_rows = {}
+    if os.path.exists(csv_path) and not a.resample:  # keep the pages (and anything filled in) of the earlier sample
+        for r in csv.DictReader(open(csv_path, encoding="utf-8-sig")):
+            kept_rows[r["page_id"]] = r
+            chosen.append((r["page_id"], r["stratum"]))
+            used_courses.add(r["page_id"].rsplit("_", 1)[0])
+    want = [(s, a.n_per) for s in ("two_column", "low_conf", "ligature")] + [("table", a.n_table)]
+    for stratum, n_want in want:
+        have = sum(1 for _, s in chosen if s == stratum)
+        if have >= n_want:
+            continue
         pool = sorted(pid for pid, v in P.items() if stratum in v["tags"])
         rng.shuffle(pool)
         k = 0
@@ -71,15 +94,22 @@ def main():
             chosen.append((pid, stratum))
             used_courses.add(c)
             k += 1
-            if k == a.n_per:
+            if have + k == n_want:
                 break
-    md = ["# S04.4 OCR 人工抽查（30 頁）", "",
-          f"由 `python -m eval.ocr_review_sample` 產生（seed {cfg['seed']}）。三個抽樣層各 {a.n_per} 頁，每頁來自不同課程："
+    grids = collections.defaultdict(list)
+    for l in open(resolve(cfg["ocr_post"]["figure_ocr"]), encoding="utf-8"):
+        r = json.loads(l)
+        if r.get("grid"):
+            grids[r["page_id"]].append((r["test_id"], r["grid"]))
+    md = [f"# S04.4 OCR 人工抽查（{len(chosen)} 頁）", "",
+          f"由 `python -m eval.ocr_review_sample` 產生（seed {cfg['seed']}）。三個抽樣層各 {a.n_per} 頁，"
+          f"另加表格頁（`table`，頁上有測試集表格圖）{a.n_table} 頁，每頁來自不同課程；重新產生時沿用 csv 裡已有的頁與已填的內容："
           "雙欄（`two_column`，看閱讀順序）、低信心度（`low_conf`：平均信心度 < "
           f"{a.low_page_conf}，或 ≥{a.low_line_share:.0%} 的行低於 {min_conf}）、連字（`ligature`：text_norm 有修復連字）。"
-          "每頁也列出其他標籤（`split` 有一般斷字修復，如 `wi th` → `with`；`cjk` 有中文；圖類型 = 這頁上的測試集圖）。", "",
+          "每頁也列出其他標籤（`split` 有一般斷字修復，如 `wi th` → `with`；`cjk` 有中文；`orient` 統計圖／時間軸頁"
+          "以文字方向分類重跑並逐行取信心度較高者；`noisy` 低信心度行 ≥30% 的頁；圖類型 = 這頁上的測試集圖）。", "",
           f"請在 `s04_4_review.csv` 填寫：主要文字是否正確讀出、閱讀順序、連字修復是否正確、中英混排／小字／表格的問題、常見錯誤。"
-          f"下方 text_norm 依閱讀順序排列；⚠ 標記信心度低於 {min_conf} 的行（建索引時排除）。", "",
+          f"下方 text_norm 依閱讀順序排列；⚠ 標記信心度低於 {mark_conf} 的行（建索引時排除）；表格頁另附依列與欄重建的格子。", "",
           "| # | 頁 | 抽樣層 | 其他標籤 | 測試集圖 | 行數 | 平均信心度 | 低信心度行 | 連字修復 | 一般斷字修復 |",
           "|---:|---|---|---|---|---:|---:|---:|---:|---:|"]
     rows = []
@@ -92,6 +122,9 @@ def main():
                          main_text_ok="", reading_order_ok="", ligature_ok="" if p["post"]["repairs_ligature"] else "n/a",
                          split_ok="" if p["post"]["repairs_split"] else "n/a",
                          mixed_zh_en="", small_text="", table="", errors="", notes=""))
+        for k, v in (kept_rows.get(pid) or {}).items():  # keep what the reviewer already filled in
+            if k in rows[-1] and k not in ("no", "page_id", "stratum", "tags", "figure_types") and v not in ("", "n/a"):
+                rows[-1][k] = v
     for i, (pid, s) in enumerate(chosen, 1):
         p = P[pid]["page"]
         img = os.path.relpath(resolve(p["slide_path"]), out_dir).replace(os.sep, "/")
@@ -103,9 +136,18 @@ def main():
             if reps:
                 md += [f"{name}：" + "、".join(reps), ""]
         md += ["<details open><summary>text_norm（閱讀順序）</summary>", "", "```text"]
-        md += [("⚠ " if p["lines"][j]["conf"] < min_conf else "  ") + f"{p['lines'][j]['conf']:.2f}  {p['lines'][j]['text_norm']}"
+        md += [("⚠ " if p["lines"][j]["conf"] < mark_conf else "  ") + f"{p['lines'][j]['conf']:.2f}  {p['lines'][j]['text_norm']}"
+               + (f"   〔另一次辨識：{p['lines'][j]['alt']['text']} {p['lines'][j]['alt']['conf']:.2f}〕" if "alt" in p["lines"][j] else "")
                for j in p["order"]]
-        md += ["```", "</details>", "", "<details><summary>原始 OCR text（未重排、未修復）</summary>", "", "```text",
+        md += ["```", "</details>", ""]
+        for tid, g in grids.get(pid, []):
+            md += [f"表格格子重建（{tid}，{g['n_rows']} 列 × {g['n_cols']} 欄，信心度 ≥ {mark_conf} 的行）：", "",
+                   "| " + " | ".join(f"c{k}" for k in range(g["n_cols"])) + " |", "|" + "---|" * g["n_cols"]]
+            md += ["| " + " | ".join(c.replace("|", "/") for c in row) + " |" for row in g["cells"]]
+            if g["spans"]:
+                md += ["", "跨欄：" + "、".join(f"第 {x['row']} 列 `{x['text']}` 跨 c{x['cols'][0]}–c{x['cols'][-1]}" for x in g["spans"])]
+            md += [""]
+        md += [ "<details><summary>原始 OCR text（未重排、未修復）</summary>", "", "```text",
                p["text"], "```", "</details>"]
     open(os.path.join(out_dir, "s04_4_review.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
     with open(os.path.join(out_dir, "s04_4_review.csv"), "w", encoding="utf-8-sig", newline="") as f:
@@ -114,7 +156,7 @@ def main():
         w.writerows(rows)
     c = collections.Counter(t for pid, _ in chosen for t in P[pid]["tags"])
     print(f"{len(chosen)} pages; tags {dict(c)}; strata available "
-          f"{ {s: sum(1 for v in P.values() if s in v['tags']) for s in ('two_column', 'low_conf', 'ligature', 'split', 'cjk')} }")
+          f"{ {s: sum(1 for v in P.values() if s in v['tags']) for s in ('two_column', 'low_conf', 'ligature', 'split', 'cjk', 'table', 'orient', 'noisy')} }")
 
 
 if __name__ == "__main__":

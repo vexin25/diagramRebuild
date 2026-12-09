@@ -44,6 +44,8 @@ OCR（S04.2）用另一個 Python 3.13 環境 `.venv-ocr`（PaddlePaddle 還沒�
 .venv-ocr/bin/python -m data_pipeline.ocr_batch build-list        # 測試集頁＋同課程實際存在的前後頁 → index/ocr/testset_pages.txt
 .venv-ocr/bin/python -m data_pipeline.ocr_batch trial --n 30      # 試跑：顯存與每頁秒數
 nohup .venv-ocr/bin/python -u -m data_pipeline.ocr_batch run > index/ocr/ocr_run.log 2>&1 &   # 背景執行，可斷點續跑
+.venv-ocr/bin/python -m data_pipeline.ocr_batch build-list --list testset_orient   # 統計圖與時間軸頁
+.venv-ocr/bin/python -m data_pipeline.ocr_batch run --list testset_orient          # 開文字方向分類重跑，逐行取信心度較高者合併
 .venv-ocr/bin/python -m data_pipeline.ocr_batch status
 ```
 
@@ -57,8 +59,12 @@ nohup .venv-ocr/bin/python -u -m data_pipeline.ocr_batch run > index/ocr/ocr_run
 .venv/bin/python -m eval.ocr_review_sample        # S04.4 抽查 30 頁 → index/ocr/s04_4_review.{md,csv}
 ```
 
-原始 OCR 的 `text` 與每行的 `text`/`conf`/`bbox` 不會改動；比對與檢索一律用 `text_norm`。信心度低於 0.5 的行留在 JSON，
-但不進 BM25 索引，也不進 figure_ocr 的 `text_norm`。程式介面：`ChunkIndex.load(cfg).search(query, chunk_id, include_neighbors)`。
+原始 OCR 的 `text` 與每行的 `text`/`conf`/`bbox` 不會被 ocr_post 改動；比對與檢索一律用 `text_norm`。
+信心度分級（`configs/ocr.yaml` 的 `ocr_post.conf_tiers`）：BM25 與 λ₃ 覆蓋率用 ≥ 0.6（並去掉 ≤3 字元、數字字母混雜的片段），
+attr_fill 證據用 ≥ 0.8；低於 0.5 的行占 30% 以上的頁標為 `noisy_page`，檢索分數乘 0.5。figure_ocr 不套用閱讀順序，
+只留 bbox；表格圖另有依列與欄重建的 `grid`。文字比對一律用 `src/common/textmatch.py` 的 `match_text(a, b, mode)`
+（標籤容許編輯距離 1，數字與日期須完全相符），λ₃ 覆蓋率（`src/verify/ocr_coverage.py`）與 attr_fill 證據
+（`src/need/attr_fill.py` 的 `find_evidence`）都用它。程式介面：`ChunkIndex.load(cfg).search(query, chunk_id, include_neighbors)`。
 
 `prelabel.py` 產生的 TypeIR 一律標為預標註草稿（`provenance.status = prelabel_draft`、`is_gold = false`），
 不是標準答案，S06 人工修正後才是。中途停止（Ctrl-C 或 `kill <pid>`，pid 在 `index/testset_v2/prelabel.lock`）

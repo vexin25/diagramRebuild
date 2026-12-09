@@ -6,6 +6,10 @@ Runs in .venv-ocr (Python 3.13; PaddlePaddle has no 3.14 wheel):
   .venv-ocr/bin/python -m data_pipeline.ocr_batch run [--list testset]          # background job
   .venv-ocr/bin/python -m data_pipeline.ocr_batch status [--list testset]
 
+Page list "testset_orient": the pages holding test-set bar/line/pie charts and timelines, OCR'd again with
+use_textline_orientation (rotated axis labels such as years) and merged into the existing JSON line by line,
+keeping the higher-confidence reading (the other one stays as lines[i].alt). Then rerun data_pipeline.ocr_post.
+
 Page list "testset": every slide page of the selected test-set figures plus up to neighbors_k existing pages before
 and after it in the same course (index/pages/neighbors.csv, data_pipeline.neighbors; page numbers skip, so these
 are the nearest pages that exist, not page_no +/- 1).
@@ -48,7 +52,8 @@ def _sig(*_):
 def build_list(cfg, name: str) -> tuple[list[str], dict]:
     spec = cfg["ocr"]["lists"][name]
     nb = load_neighbors(resolve(cfg["neighbors"]["out"]))
-    rows = [r for r in csv.DictReader(open(resolve(spec["manifest"]), encoding="utf-8-sig")) if r["status"] == "selected"]
+    rows = [r for r in csv.DictReader(open(resolve(spec["manifest"]), encoding="utf-8-sig")) if r["status"] == "selected"
+            and (not spec.get("types") or r["type"] in spec["types"])]
     centre = sorted({os.path.splitext(os.path.basename(r["slide_path"]))[0] for r in rows})
     missing = [p for p in centre if p not in nb]
     pages, seen = [], set()
@@ -80,7 +85,44 @@ def out_path(cfg, pid: str) -> str:
 
 
 def done(cfg, pid: str) -> bool:
-    return os.path.exists(out_path(cfg, pid))
+    """the page JSON exists; for a merge list (cfg ocr.active_merge) it must also hold that merge"""
+    path = out_path(cfg, pid)
+    if not os.path.exists(path):
+        return False
+    m = cfg["ocr"].get("active_merge")
+    return not m or m in (json.load(open(path, encoding="utf-8"))["engine"].get("merges") or [])
+
+
+def merge_max_conf(old: dict, new: dict, name: str, overrides: dict) -> dict:
+    """same detection boxes, two recognitions: keep the higher-confidence reading per line, the other as `alt`.
+    Lines matched by identical bbox; lines only in one run are kept as they are."""
+    by_box = {tuple(l["bbox"]): l for l in new["lines"]}
+    n_alt = n_new = 0
+    for l in old["lines"]:
+        m = by_box.get(tuple(l["bbox"]))
+        if not m or m["text"] == l["text"]:
+            continue
+        n_alt += 1
+        if m["conf"] > l["conf"]:
+            n_new += 1
+            l["alt"] = dict(text=l["text"], conf=l["conf"], engine="base")
+            l.update(text=m["text"], conf=m["conf"], bbox_0_1000=m["bbox_0_1000"], poly=m["poly"], picked=name)
+            l.pop("low_conf", None)
+            if "low_conf" in m:
+                l["low_conf"] = True
+        else:
+            l["alt"] = dict(text=m["text"], conf=m["conf"], engine=name)
+    old["text"] = "\n".join(l["text"] for l in old["lines"])
+    old["mean_conf"] = round(sum(l["conf"] for l in old["lines"]) / len(old["lines"]), 4) if old["lines"] else None
+    old["engine"].setdefault("merges", []).append(name)
+    old["engine"].setdefault("merge_settings", {})[name] = dict(rule="max_conf_per_line", **overrides,
+                                                                 lines_differing=n_alt, lines_taken=n_new)
+    for k in ("text_norm", "order", "columns", "two_column", "post", "noisy_page"):  # stale: ocr_post must rerun
+        old.pop(k, None)
+    for l in old["lines"]:
+        l.pop("text_norm", None)
+        l.pop("repairs", None)
+    return old
 
 
 # ---------------------------------------------------------------- engine
@@ -187,7 +229,11 @@ def process(cfg, name: str, todo: list[str], tr, label: str) -> dict:
         batch, queue = queue[:int(oc["batch_pages"])], queue[int(oc["batch_pages"]):]
         ok, bad = ocr_pages(engine, cfg, nb, batch)
         for rec in ok:
-            write_atomic(out_path(cfg, rec["page_id"]), rec)
+            path = out_path(cfg, rec["page_id"])
+            if oc.get("active_merge") and os.path.exists(path):
+                rec = merge_max_conf(json.load(open(path, encoding="utf-8")), rec, oc["active_merge"],
+                                     oc["lists"][name].get("engine_overrides") or {})
+            write_atomic(path, rec)
             n_ok += 1
             secs.append(rec["seconds"])
             lines_n.append(rec["n_lines"])
@@ -284,6 +330,11 @@ def main():
     ap.add_argument("--n", type=int, default=0)
     a = ap.parse_args()
     cfg = load_config(a.config, a.set)
+    spec = cfg["ocr"]["lists"].get(a.list) or {}
+    if spec.get("engine_overrides"):  # e.g. testset_orient: rerun some pages with other engine settings ...
+        cfg["ocr"]["engine"].update(spec["engine_overrides"])
+    if spec.get("merge"):  # ... and merge into the existing page JSON instead of replacing it
+        cfg["ocr"]["active_merge"] = a.list
     os.makedirs(resolve(cfg["ocr"]["list_dir"]), exist_ok=True)
     dict(build_list=cmd_build_list, trial=cmd_trial, run=cmd_run, status=cmd_status)[a.cmd.replace("-", "_")](cfg, a)
 
