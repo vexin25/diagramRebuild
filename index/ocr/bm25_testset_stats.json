@@ -1,0 +1,9 @@
+{
+ "version": "bm25-1",
+ "min_conf": 0.5,
+ "pages": 2796,
+ "chunks": 1305,
+ "vocab": 38501,
+ "avg_tokens": 65.2,
+ "empty_pages": 0
+}

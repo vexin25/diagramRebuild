@@ -31,3 +31,23 @@ ocr:
   min_conf: 0.0                # lines below this score are kept but flagged low_conf
   trial_n: 30
   metrics_every: 100
+
+ocr_post:                      # S04.3 post-processing (data_pipeline/ocr_post.py), adds fields in place
+  vocab_source: index/segments.jsonl   # summaries + QA: word counts for ligature repair
+  vocab_cache: ocr/vocab_lig.json
+  min_join_count: 5            # a+b must occur at least this often as one word
+  split_ratio: 20              # ... and "a b" at most 1/20 as often
+  min_split_count: 50          # non-ligature splits ("wi th"): a+b at least this often ...
+  part_ratio: 50               # ... and the rarer part under 1/50 as often as a+b
+  min_x_gap: 1.0               # XY-cut: column gutter >= 1.0 median line height
+  min_y_gap: 0.3               # XY-cut: horizontal cut >= 0.3 median line height
+  min_conf: 0.5                # lines below this are kept in the JSON but left out of the index and figure_ocr text_norm
+  figure_ocr: index/ocr/figure_ocr.jsonl
+  figure_pad: 10               # 0-1000 units, same pad as the crops
+  figure_min_overlap: 0.5      # share of a line box inside the figure region
+
+chunk_index:                   # S04.3 BM25 (data_pipeline/chunk_index.py)
+  stats: index/ocr/bm25_testset_stats.json
+  k1: 1.5
+  b: 0.75
+  top_k: 10

@@ -4,8 +4,9 @@
 ```
 src/            ir/（schema.py：TypeIR ir-1.0 Pydantic schema；triples.py）、convert/（feasibility.py、phi.py、graph.py）、common/（設定、種子、實驗紀錄）
 data_pipeline/  sample_testset.py（分層抽樣測試集）、prelabel.py（篩選＋TypeIR 預標註草稿，背景執行）、recrop_testset.py（補裁測試集圖）、
-                neighbors.py（S04.1 前後頁索引）、ocr_batch.py（S04.2 PaddleOCR 批次，背景執行）
-eval/           feasibility_report.py（重跑轉換標記＋新舊差異）、screening_report.py（測試集篩選報告）
+                neighbors.py（S04.1 前後頁索引）、ocr_batch.py（S04.2 PaddleOCR 批次，背景執行）、
+                ocr_post.py（S04.3 text_norm、閱讀順序、figure_ocr）、chunk_index.py（S04.3 BM25 檢索）
+eval/           feasibility_report.py（重跑轉換標記＋新舊差異）、screening_report.py（測試集篩選報告）、ocr_review_sample.py（S04.4 抽查表）
 configs/        default.yaml、testset.yaml、prelabel.yaml、ocr.yaml、schema/（匯出的 JSON Schema）、category_map.yaml、phi_map.yaml、rules/feasibility.yaml、feasibility_report.yaml
 docs/           轉換標記標註說明.md
 tests/          單元測試
@@ -48,6 +49,16 @@ nohup .venv-ocr/bin/python -u -m data_pipeline.ocr_batch run > index/ocr/ocr_run
 
 每頁輸出 `ocr/pages/<course_id>/<page_id>.json`（text、每行的 bbox 與 conf），不進 git。已有 JSON 的頁會跳過；
 失敗的頁先重試，仍失敗就記在 `index/ocr/failures.jsonl`，下次執行再試。
+
+```bash
+.venv/bin/python -m data_pipeline.ocr_post        # S04.3：每頁加 text_norm（修復連字/斷字）、order（XY-cut）、two_column；產生 index/ocr/figure_ocr.jsonl
+.venv/bin/python -m data_pipeline.chunk_index build
+.venv/bin/python -m data_pipeline.chunk_index search "customer journey" --chunk 10009_035-052 --neighbors
+.venv/bin/python -m eval.ocr_review_sample        # S04.4 抽查 30 頁 → index/ocr/s04_4_review.{md,csv}
+```
+
+原始 OCR 的 `text` 與每行的 `text`/`conf`/`bbox` 不會改動；比對與檢索一律用 `text_norm`。信心度低於 0.5 的行留在 JSON，
+但不進 BM25 索引，也不進 figure_ocr 的 `text_norm`。程式介面：`ChunkIndex.load(cfg).search(query, chunk_id, include_neighbors)`。
 
 `prelabel.py` 產生的 TypeIR 一律標為預標註草稿（`provenance.status = prelabel_draft`、`is_gold = false`），
 不是標準答案，S06 人工修正後才是。中途停止（Ctrl-C 或 `kill <pid>`，pid 在 `index/testset_v2/prelabel.lock`）
