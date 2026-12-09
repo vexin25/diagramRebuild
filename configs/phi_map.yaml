@@ -1,0 +1,60 @@
+# S01.4  Relation mapping phi_T: source predicate -> target predicate, per (source, target).
+#   <pred>   : the triple becomes (s, <pred>, o) in the target
+#   ~<pred>  : same, with subject and object swapped
+#   null     : the target cannot express it -> the triple is lost (Loss(T))
+# A predicate the source emits but that is not listed here is also lost (and reported as unmapped).
+# Qualifiers after "@" (value@1 = series 1) are kept. Predicates come from src/ir/triples.py.
+# After the mapping, the target's structure constraint ("projection" in configs/rules/feasibility.yaml)
+# may drop further triples, e.g. edges that a single path cannot hold.
+
+flowchart:
+  timeline:  {label: label, next: before, condition: null}
+  list:      {label: label, next: before, condition: null}
+  cycle:     {label: label, next: next, condition: condition}
+  hierarchy: {label: label, next: "~child_of", condition: null}
+
+architecture:
+  hierarchy:     {label: label, in_group: child_of, sub_group_of: child_of, connects: null}
+  layered_stack: {label: label, in_group: in_group, sub_group_of: null, connects: null}
+  list:          {label: label, in_group: null, sub_group_of: null, connects: null}
+
+hierarchy:
+  pyramid: {label: label, child_of: child_of}
+  list:    {label: label, child_of: null}
+
+timeline:
+  flowchart: {label: label, before: next, time: null}
+  list:      {label: label, before: before, time: note}
+  cycle:     {label: label, before: next, time: null}
+
+cycle:
+  flowchart: {label: label, next: next, link: next}
+  list:      {label: label, next: before, link: null}
+  timeline:  {label: label, next: before, link: null}
+  hierarchy: {label: label, next: null, link: null}
+
+matrix:
+  list:      {text: label, label: null, low: null, high: null, in_row: null, in_col: null}
+  bar_chart: {text: value, label: label, low: null, high: null, in_row: in_row, in_col: in_col}
+
+venn:
+  matrix:    {label: label, member_of: member_of}
+  list:      {label: label, member_of: null}
+  hierarchy: {label: label, member_of: child_of}
+
+bar_chart:
+  pie_chart:  {label: label, value: value}
+  line_chart: {label: label, value: value}
+
+line_chart:
+  bar_chart: {label: label, value: value, before: before}
+  pie_chart: {label: label, value: value, before: null}
+
+pie_chart:
+  bar_chart:  {label: label, value: value, part_of: part_of}
+  line_chart: {label: label, value: value, part_of: null}
+
+table:
+  bar_chart:  {label: label, cell: value}
+  line_chart: {label: label, cell: value}
+  pie_chart:  {label: label, cell: value}

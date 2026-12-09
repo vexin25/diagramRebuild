@@ -1,0 +1,21 @@
+# S01.5  re-run conversion flags on the automatically annotated test sets and diff against the old A/B/C run
+extends: default.yaml
+
+report:
+  annotations:
+    cs: testset_auto_1000_annotations.jsonl
+    business: testset_auto_business_1000_annotations.jsonl
+  type_map: {}                       # annotation type -> project type (names already agree)
+  old_csv: index/conversion_feasibility.csv
+  old_target_map:                    # old target name -> new target type; unlisted = no longer judged
+    timeline: timeline
+    cycle: cycle
+    mindmap: hierarchy
+    layered_stack: layered_stack
+    flowchart: flowchart
+    step_list: list
+    pie: pie_chart
+    line: line_chart
+    bar: bar_chart
+    grouped_bar: bar_chart
+  out_dir: index/feasibility_v3

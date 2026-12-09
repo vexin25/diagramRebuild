@@ -1,0 +1,61 @@
+# S02.1  VLM category (step 4, scripts/vlm_regions.py) -> project type.
+# Any category not listed under `map` is out of scope.
+# Architecture diagrams are back in scope (new 1,000-figure quota, 2026-12-09); the v3.1 plan had listed them
+# as out of scope.
+map:
+  flowchart: flowchart
+  architecture_diagram: architecture
+  tree_hierarchy: hierarchy
+  timeline: timeline
+  cycle_diagram: cycle
+  matrix_diagram: matrix
+  venn_diagram: venn
+  bar_chart: bar_chart
+  line_chart: line_chart
+  pie_chart: pie_chart
+  table: table
+
+out_of_scope:   # no fixed structure: no schema and no expressible relations can be defined
+  - concept_diagram
+  - network_graph
+  - uml_er_diagram
+  - map
+  - other_diagram
+  - other_chart
+  - scatter_plot
+  - histogram
+
+# Role of each project type in conversions.
+roles:
+  structure: [flowchart, architecture, hierarchy, timeline, cycle, matrix, venn]   # source and target
+  target_only: [pyramid, list, layered_stack]
+  statistic: [bar_chart, line_chart, pie_chart]                                    # source and target (stage 2)
+  source_only: [table]
+
+# Expected de-duplicated counts (representatives of near-duplicate groups): the plan v3.1 table, plus
+# architecture taken from figures_<domain>_dedup.csv. Checked by `python -m data_pipeline.sample_testset --check-counts`.
+expected_counts:
+  computer_science_information_technology:
+    flowchart: 3838
+    architecture: 5599
+    cycle: 394
+    hierarchy: 1147
+    timeline: 659
+    matrix: 227
+    venn: 483
+    bar_chart: 2657
+    line_chart: 3553
+    pie_chart: 832
+    table: 7088
+  business_management:
+    flowchart: 2957
+    architecture: 768
+    cycle: 843
+    hierarchy: 758
+    timeline: 866
+    matrix: 755
+    venn: 734
+    bar_chart: 10971
+    line_chart: 3418
+    pie_chart: 3588
+    table: 8055

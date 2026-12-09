@@ -1,0 +1,2330 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>類型轉換規則人工驗證</title>
+<style>
+body{font:14px system-ui,sans-serif;margin:0;background:#f4f4f5;color:#18181b}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ddd;padding:8px 16px;z-index:2}
+header .row{display:flex;gap:16px;align-items:center} header details{margin-top:4px;color:#3f3f46}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(760px,1fr));gap:12px;padding:12px}
+.card{background:#fff;border:2px solid #ddd;border-radius:8px;padding:8px}
+.card.cur{box-shadow:0 0 0 3px #93c5fd} .card.agree{border-color:#16a34a} .card.disagree{border-color:#dc2626}
+.desc{color:#71717a} .body{display:flex;gap:8px;margin:6px 0;align-items:flex-start}
+.body img{max-width:340px;max-height:300px;border:1px solid #ccc;flex:none}
+pre{margin:0;font:12px ui-monospace,monospace;white-space:pre-wrap;max-height:300px;overflow:auto;background:#fafafa;
+ border:1px solid #eee;padding:4px;flex:1}
+.q button{margin:2px;padding:3px 10px;border:1px solid #bbb;border-radius:4px;background:#fafafa;cursor:pointer}
+.q button.on{background:#18181b;color:#fff} .q input{width:260px;margin-left:6px} .sep{margin-left:14px}
+.reveal{display:none;margin-top:6px;padding:6px;background:#f8fafc;border-left:3px solid #94a3b8}
+.card.labeled .reveal{display:block} .rv{font-size:16px} .raw{color:#a1a1aa;font-size:11px}
+</style>
+<header><div class="row"><b>類型轉換規則人工驗證（盲測）</b><span id="prog"></span>
+<span>鍵盤：1/2/3 = A/B/C，O/X = IR 一致／有錯，J/K 上下</span><button id="exp">Export CSV</button></div>
+<details open><summary>判定標準</summary>
+<b>A 無損</b>：轉成目標圖後，原圖的語意資訊都保留（換排版不算損失）。
+<b>B 有損</b>：轉得過去，但必須丟掉某些資訊（分支、連線、順序、某些系列…）。
+<b>C 棄權</b>：轉過去會需要原圖沒有的資訊，或會改變原意（例如無序類別畫成折線、非整體的資料畫成圓餅）。<br>
+請<b>依原圖</b>判斷，並假設空白標籤、null 數值之後會被補齊（那些是「缺口」，不影響 A/B/C）。
+如果 IR 本身抽錯，仍依原圖判定，另外按「IR 有錯」。</details></header>
+<main><div class="card" data-key="BM-A0304|mindmap" data-fig="BM-A0304" data-src="architecture"
+ data-tgt="mindmap" data-rule="C">
+<div class="hd"><b>1.</b> BM-A0304 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0304.png">
+<pre>  元件 n1 &#x27;IP Switch&#x27;  ∈ —
+  元件 n2 &#x27;IP Switch&#x27;  ∈ —
+  元件 n3 &#x27;IP Switch&#x27;  ∈ —
+  元件 n4 &#x27;IP Switch&#x27;  ∈ —
+  元件 n5 &quot;External SDN Application &#x27;Control&#x27; System&quot;  ∈ —
+  n1 — n2
+  n1 — n3
+  n2 — n4
+  n3 — n4
+  n1 — n5
+  n2 — n5
+  n3 — n5
+  n4 — n5</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 結構全在連線上、沒有群組<span class=raw> [structure_is_only_connections]</span></div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="CS-A0086|cycle" data-fig="CS-A0086" data-src="flowchart"
+ data-tgt="cycle" data-rule="C">
+<div class="hd"><b>2.</b> CS-A0086 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0086.png">
+<pre>  n1 [process] &#x27;Curate&#x27;
+  n2 [process] &#x27;Enrich&#x27;
+  n3 [process] &#x27;Segment&#x27;
+  n4 [process] &#x27;Rank\n(within segments)&#x27;
+  n5 [process] &#x27;Enrich&#x27;
+  n6 [process] &#x27;Rank&#x27;
+  n7 [process] &#x27;Enrich&#x27;
+  n8 [process] &#x27;Suggest&#x27;
+  n1 → n2
+  n3 → n4
+  n5 → n6
+  n7 → n8</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有主迴圈<span class=raw> [no_main_loop]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0194|timeline" data-fig="BM-A0194" data-src="flowchart"
+ data-tgt="timeline" data-rule="C">
+<div class="hd"><b>3.</b> BM-A0194 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0194.png">
+<pre>  n1 [connector] &#x27;Manufacturers&#x27;
+  n2 [connector] &#x27;Warehouses&#x27;
+  n3 [connector] &#x27;Transporters&#x27;
+  n4 [connector] &#x27;Retailers&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有連線、無法決定順序<span class=raw> [no_edges_no_order]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0341|table" data-fig="BM-A0341" data-src="architecture"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>4.</b> BM-A0341 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0341.png">
+<pre>  群組 g1 &#x27;SaaS - Solve Biz Opportunities&#x27;
+  群組 g2 &#x27;PaaS App4Gile&#x27;
+  群組 g3 &#x27;IaaS&#x27;
+  元件 n1 &#x27;Pay as you go&#x27;  ∈ —
+  元件 n2 &#x27;Cloud of Things (IoT), Pharma Cloud\nCRM ISV, Integration ISV, Vertical ISV, ...\nCLOUD - Ecosystem&#x27;  ∈ g1
+  元件 n3 &#x27;Time2Market\nIndustrialize IT services\nBridge between LOB and IT\nAgile development&#x27;  ∈ g2
+  元件 n4 &#x27;Private / Public / Hybrid\nvCLOUD, AZURE, PCF ...&#x27;  ∈ g3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0724|pie" data-fig="BM-A0724" data-src="bar_chart"
+ data-tgt="pie" data-rule="A">
+<div class="hd"><b>5.</b> BM-A0724 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0724.png">
+<pre>horizontal / single / 單位 &#x27;%&#x27; / 數值 estimated
+  類別 | s1
+  &#x27;increase&#x27; | 55
+  &#x27;unchanged&#x27; | 25
+  &#x27;decrease&#x27; | 12
+  &#x27;n/a&#x27; | 5</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0972|table" data-fig="CS-A0972" data-src="line_chart"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>6.</b> CS-A0972 · <b>line_chart → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0972.png">
+<pre>標題: Server side page request time
+x: &#x27;&#x27; (time)  y: &#x27;&#x27; &#x27;ms&#x27;  數值 estimated
+  upper_25: 12:00=100, 12:10=100, 12:20=100, 12:30=100, 12:40=100, 12:50=100, 13:00=100, 13:10=100, 13:20=100, 13:30=100, 13:40=100, 13:50=100
+  upper_50: 12:00=150, 12:10=150, 12:20=150, 12:30=150, 12:40=150, 12:50=150, 13:00=150, 13:10=150, 13:20=150, 13:30=150, 13:40=150, 13:50=150
+  upper_75: 12:00=180, 12:10=180, 12:20=180, 12:30=180, 12:40=180, 12:50=180, 13:00=180, 13:10=180, 13:20=180, 13:30=180, 13:40=180, 13:50=180
+  upper_90: 12:00=200, 12:10=200, 12:20=200, 12:30=200, 12:40=200, 12:50=200, 13:00=200, 13:10=200, 13:20=200, 13:30=200, 13:40=200, 13:50=200
+  upper_95: 12:00=220, 12:10=220, 12:20=220, 12:30=220, 12:40=220, 12:50=220, 13:00=220, 13:10=220, 13:20=220, 13:30=220, 13:40=220, 13:50=220</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0859|line" data-fig="BM-A0859" data-src="pie_chart"
+ data-tgt="line" data-rule="C">
+<div class="hd"><b>7.</b> BM-A0859 · <b>pie_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/pie_chart/BM-A0859.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;&#x27;: 40.0
+  &#x27;&#x27;: 29.0
+  &#x27;&#x27;: 27.0
+  &#x27;&#x27;: 5.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 部分與整體沒有順序<span class=raw> [parts_of_whole_have_no_order]</span></div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(4/4)]</span></div></div></div><div class="card" data-key="BM-A0851|treemap" data-fig="BM-A0851" data-src="pie_chart"
+ data-tgt="treemap" data-rule="C">
+<div class="hd"><b>8.</b> BM-A0851 · <b>pie_chart → treemap</b>
+ <span class="desc">（矩形樹圖：面積代表占比）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/pie_chart/BM-A0851.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;&#x27;: 0.0
+  &#x27;&#x27;: 45.0
+  &#x27;&#x27;: 18.0
+  &#x27;&#x27;: 10.0
+  &#x27;&#x27;: 9.0
+  &#x27;&#x27;: 0.0
+  &#x27;&#x27;: 17.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 有非正值<span class=raw> [non_positive_values]</span></div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(7/7)]</span></div></div></div><div class="card" data-key="BM-A0307|layered_stack" data-fig="BM-A0307" data-src="architecture"
+ data-tgt="layered_stack" data-rule="B">
+<div class="hd"><b>9.</b> BM-A0307 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0307.png">
+<pre>  群組 g1 &#x27;WMS&#x27;
+  群組 g2 &#x27;WMS&#x27;
+  群組 g3 &#x27;TMS&#x27;
+  群組 g4 &#x27;YMS&#x27;
+  群組 g5 &#x27;MES&#x27;
+  元件 n1 &#x27;TRANSPORT&#x27;  ∈ g3
+  元件 n2 &#x27;WAREHOUSING\nraw materials\ncomponents\npackagings&#x27;  ∈ g1
+  元件 n3 &#x27;MANUFACTURING\nplanning\nexecution&#x27;  ∈ —
+  元件 n4 &#x27;WAREHOUSING\nfinal goods&#x27;  ∈ g2
+  元件 n5 &#x27;PLANT SURROUNDINGS&#x27;  ∈ g4
+  元件 n6 &#x27;PLANT SURROUNDINGS&#x27;  ∈ g4
+  元件 n7 &#x27;PLANT SURROUNDINGS&#x27;  ∈ g4
+  g3 → n2
+  n2 → n3
+  n3 → n4</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span>、未分組的元件<span class=raw> [ungrouped_components]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 層的上下順序未知<span class=raw> [layer_order_unknown]</span></div></div></div><div class="card" data-key="BM-A0984|area" data-fig="BM-A0984" data-src="line_chart"
+ data-tgt="area" data-rule="B">
+<div class="hd"><b>10.</b> BM-A0984 · <b>line_chart → area</b>
+ <span class="desc">（面積圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/line_chart/BM-A0984.png">
+<pre>標題: PV OF SEARCH ENGINE ON PC (Mn)
+x: &#x27;&#x27; (categorical)  y: &#x27;&#x27; &#x27;Mn&#x27;  數值 estimated
+  Baidu: Jul-14=210000, Aug-14=210000, Sep-14=200000, Oct-14=195000, Nov-14=200000, Dec-14=210000, Jan-15=200000, Feb-15=160000, Mar-15=210000, Apr-15=220000, May-15=220000, Jun-15=220000
+  360: Jul-14=30000, Aug-14=30000, Sep-14=30000, Oct-14=30000, Nov-14=30000, Dec-14=30000, Jan-15=30000, Feb-15=30000, Mar-15=40000, Apr-15=40000, May-15=40000, Jun-15=40000
+  搜狗搜索: Jul-14=20000, Aug-14=20000, Sep-14=20000, Oct-14=20000, Nov-14=20000, Dec-14=20000, Jan-15=20000, Feb-15=20000, Mar-15=20000, Apr-15=20000, May-15=20000, Jun-15=20000</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 多系列面積重疊或暗示加總<span class=raw> [overlapping_areas_or_implied_sum]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0466|mindmap" data-fig="CS-A0466" data-src="cycle"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>11.</b> CS-A0466 · <b>cycle → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/cycle/CS-A0466.png">
+<pre>標題: Planning/Feedback Loops
+中心: &#x27;&#x27;  方向: clockwise
+  1. n1 &#x27;Release Plan&#x27;
+  2. n2 &#x27;Iteration Plan&#x27;
+  3. n3 &#x27;Acceptance Test&#x27;
+  4. n4 &#x27;Stand Up Meeting&#x27;
+  5. n5 &#x27;Pair Negotiation&#x27;
+  6. n6 &#x27;Unit Test&#x27;
+  7. n7 &#x27;Pair Programming&#x27;
+  8. n8 &#x27;Code&#x27;
+  額外: n8 → n1
+  額外: n8 → n2
+  額外: n8 → n3
+  額外: n8 → n4
+  額外: n8 → n5
+  額外: n8 → n6
+  額外: n8 → n7</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 階段順序丟失<span class=raw> [stage_order]</span>、額外連線丟失<span class=raw> [extra_edges]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0225|layered_stack" data-fig="CS-A0225" data-src="architecture"
+ data-tgt="layered_stack" data-rule="C">
+<div class="hd"><b>12.</b> CS-A0225 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0225.png">
+<pre>  群組 n1 &#x27;Member Graph&#x27;
+  元件 n2 &#x27;LEO&#x27;  ∈ —
+  元件 n3 &#x27;Lucene&#x27;  ∈ n1
+  元件 n4 &#x27;DB&#x27;  ∈ —
+  n1 → n2  (RPC)
+  n2 — n4
+  n4 → n1  (Connection / Profile Updates)</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 不足兩個群組、無法分層<span class=raw> [&lt;2_groups_no_layers]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0277|mindmap" data-fig="CS-A0277" data-src="architecture"
+ data-tgt="mindmap" data-rule="C">
+<div class="hd"><b>13.</b> CS-A0277 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0277.png">
+<pre>標題: MySQL to HDFS Integration: Hadoop Applier
+  元件 n1 &#x27;MySQL Server&#x27;  ∈ —
+  元件 n2 &#x27;MySQL Binlog&#x27;  ∈ —
+  元件 n3 &#x27;Hadoop Applier&#x27;  ∈ —
+  元件 n4 &#x27;Hadoop Eco-System&#x27;  ∈ —
+  元件 n5 &#x27;Datafile in HDFS&#x27;  ∈ —
+  元件 n6 &#x27;Hive&#x27;  ∈ —
+  n1 → n2  (Fetch Real Time Data)
+  n2 → n3  (Row Data)
+  n3 → n5  (Write inserts in real time)
+  n5 → n4
+  n5 → n6  (Populates Hive tables)</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 結構全在連線上、沒有群組<span class=raw> [structure_is_only_connections]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0814|bar" data-fig="CS-A0814" data-src="pie_chart"
+ data-tgt="bar" data-rule="A">
+<div class="hd"><b>14.</b> CS-A0814 · <b>pie_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0814.png">
+<pre>donut / 單位 &#x27;&#x27; / 數值 labeled
+  &#x27;Alarm 1&#x27;: None
+  &#x27;Alarm 2&#x27;: None
+  &#x27;Alarm 3&#x27;: None
+  &#x27;Alarm 4&#x27;: None
+  &#x27;&#x27;: None
+  &#x27;&#x27;: None
+  &#x27;&#x27;: None
+  &#x27;&#x27;: None
+  &#x27;&#x27;: None
+  &#x27;&#x27;: None
+  &#x27;&#x27;: None
+  &#x27;&#x27;: None</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(8/12)]</span>、⚠ 阻斷：數值為 null<span class=raw> [!values_null(12/12)]</span></div></div></div><div class="card" data-key="BM-A0754|line" data-fig="BM-A0754" data-src="bar_chart"
+ data-tgt="line" data-rule="A">
+<div class="hd"><b>15.</b> BM-A0754 · <b>bar_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0754.png">
+<pre>vertical / single / 單位 &#x27;$&#x27; / 數值 estimated
+  類別 | s1
+  &#x27;1&#x27; | 5.3
+  &#x27;2&#x27; | 8.5
+  &#x27;3&#x27; | 4.4
+  &#x27;4&#x27; | 5.4
+  &#x27;5&#x27; | 6.1
+  &#x27;6&#x27; | 5.0
+  &#x27;7&#x27; | 1.8
+  &#x27;8&#x27; | None</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: ⚠ 阻斷：數值為 null<span class=raw> [!values_null(1/8)]</span>、數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0455|step_list" data-fig="CS-A0455" data-src="cycle"
+ data-tgt="step_list" data-rule="B">
+<div class="hd"><b>16.</b> CS-A0455 · <b>cycle → step_list</b>
+ <span class="desc">（步驟清單：線性 1→2→3，沒有回到起點）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/cycle/CS-A0455.png">
+<pre>中心: &#x27;&#x27;  方向: clockwise
+  1. n1 &#x27;Normal Operations&#x27;
+  2. n2 &#x27;Disaster Strikes&#x27;
+  3. n3 &#x27;Disrupted Operations&#x27;
+  4. n4 &#x27;DR Restored Operations&#x27;
+  5. n5 &#x27;Disaster Cleared&#x27;
+  6. n6 &#x27;Reconstitution Process&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 失去「回到起點」<span class=raw> [loop_closure]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0663|grouped_bar" data-fig="CS-A0663" data-src="matrix"
+ data-tgt="grouped_bar" data-rule="A">
+<div class="hd"><b>17.</b> CS-A0663 · <b>matrix → grouped_bar</b>
+ <span class="desc">（群組長條圖：儲存格須為數值）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/matrix/CS-A0663.png">
+<pre>標題: IMPACT
+kind: comparison_grid
+x_axis: &#x27;IMPACT&#x27;  low=&#x27;Low&#x27; high=&#x27;High&#x27;
+y_axis: &#x27;URGENCY&#x27;  low=&#x27;Low&#x27; high=&#x27;High&#x27;
+列標籤: [&#x27;Low&#x27;, &#x27;Medium&#x27;, &#x27;High&#x27;]
+欄標籤: [&#x27;Low&#x27;, &#x27;Medium&#x27;, &#x27;High&#x27;]
+  [0,0] &#x27;4&#x27;
+  [0,1] &#x27;3&#x27;
+  [0,2] &#x27;2&#x27;
+  [1,0] &#x27;3&#x27;
+  [1,1] &#x27;2&#x27;
+  [1,2] &#x27;1&#x27;
+  [2,0] &#x27;2&#x27;
+  [2,1] &#x27;1&#x27;
+  [2,2] &#x27;1&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0463|flowchart" data-fig="BM-A0463" data-src="cycle"
+ data-tgt="flowchart" data-rule="A">
+<div class="hd"><b>18.</b> BM-A0463 · <b>cycle → flowchart</b>
+ <span class="desc">（流程圖：節點＋有向箭頭（可有回指））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/cycle/BM-A0463.png">
+<pre>中心: &#x27;Minimize the total time through the loop&#x27;  方向: clockwise
+  1. n1 &#x27;Ideas&#x27;
+  2. n2 &#x27;Build&#x27;
+  3. n3 &#x27;Code&#x27;
+  4. n4 &#x27;Measure&#x27;
+  5. n5 &#x27;Data&#x27;
+  額外: n1 → n5
+  額外: n5 → n1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0721|table" data-fig="CS-A0721" data-src="bar_chart"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>19.</b> CS-A0721 · <b>bar_chart → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/bar_chart/CS-A0721.png">
+<pre>horizontal / grouped / 單位 &#x27;&#x27; / 數值 estimated
+  類別 | s1
+  &#x27;2008 &quot;Security&quot;&#x27; | 75
+  &#x27;2010 &quot;Security of sensitive data&quot;&#x27; | 52
+  &#x27;2008 &quot;Hard to integrate&quot;&#x27; | 62
+  &#x27;2010 &quot;Integration with existing inf&quot;&#x27; | 20
+  &#x27;2008 &quot;Worried will cost more&quot;&#x27; | 50
+  &#x27;2010 &quot;Costs are too high&quot;&#x27; | 18
+  &#x27;2008 &quot;Regulatory reqs prohibit&quot;&#x27; | 48
+  &#x27;2010 &quot;Geog legal/comp issues&quot;&#x27; | 19</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0831|stacked_100_bar" data-fig="BM-A0831" data-src="pie_chart"
+ data-tgt="stacked_100_bar" data-rule="A">
+<div class="hd"><b>20.</b> BM-A0831 · <b>pie_chart → stacked_100_bar</b>
+ <span class="desc">（100% 堆疊長條（單條））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/pie_chart/BM-A0831.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;&#x27;: 33.0
+  &#x27;&#x27;: 16.0
+  &#x27;&#x27;: 15.0
+  &#x27;&#x27;: 11.0
+  &#x27;&#x27;: 8.0
+  &#x27;&#x27;: 5.0
+  &#x27;&#x27;: 5.0
+  &#x27;&#x27;: 5.0
+  &#x27;&#x27;: 2.0
+  &#x27;&#x27;: 1.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(10/10)]</span></div></div></div><div class="card" data-key="BM-A0318|layered_stack" data-fig="BM-A0318" data-src="architecture"
+ data-tgt="layered_stack" data-rule="B">
+<div class="hd"><b>21.</b> BM-A0318 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0318.png">
+<pre>標題: Google Local Business Architecture
+  群組 g1 &#x27;Location Mgmt&#x27;
+  群組 g2 &#x27;Ad Monetization&#x27;
+  群組 g3 &#x27;Applications&#x27;
+  群組 g4 &#x27;Content&#x27;
+  群組 g5 &#x27;Platforms&#x27;
+  元件 n1 &#x27;Google latitude&#x27;  ∈ g1
+  元件 n2 &#x27;Advertising/Marketing&#x27;  ∈ g2
+  元件 n3 &#x27;admob&#x27;  ∈ g2
+  元件 n4 &#x27;AdWords/Adsense&#x27;  ∈ g2
+  元件 n5 &#x27;Google Boost&#x27;  ∈ g2
+  元件 n6 &#x27;Local Business Center&#x27;  ∈ g2
+  元件 n7 &#x27;Analytics&#x27;  ∈ g2
+  元件 n8 &#x27;Adsense&#x27;  ∈ g2
+  元件 n9 &#x27;Boost&#x27;  ∈ g2
+  元件 n10 &#x27;Navigation&#x27;  ∈ g3
+  元件 n11 &#x27;Google Maps &amp; Navigation&#x27;  ∈ g3
+  元件 n12 &#x27;Soc. Nets&#x27;  ∈ g3
+  元件 n13 &#x27;orkut&#x27;  ∈ g3
+  元件 n14 &#x27;Local Search&#x27;  ∈ g3
+  元件 n15 &#x27;Google Local&#x27;  ∈ g3
+  元件 n16 &#x27;Commerce&#x27;  ∈ g3
+  元件 n17 &#x27;Google Checkout&#x27;  ∈ g3
+  元件 n18 &#x27;Millions of affiliate apps&#x27;  ∈ g3
+  元件 n19 &#x27;Google Maps&#x27;  ∈ g4
+  元件 n20 &#x27;Google Base&#x27;  ∈ g4
+  元件 n21 &#x27;Traffic Data&#x27;  ∈ g4
+  元件 n22 &#x27;Crawled Web Content&#x27;  ∈ g4
+  元件 n23 &#x27;Search Results&#x27;  ∈ g4
+  元件 n24 &#x27;Google Places&#x27;  ∈ g4
+  元件 n25 &#x27;Google Base&#x27;  ∈ g4
+  元件 n26 &#x27;Maps/Routes&#x27;  ∈ g5
+  元件 n27 &#x27;Google Maps Icon&#x27;  ∈ g5
+  元件 n28 &#x27;and/or&#x27;  ∈ g5
+  元件 n29 &#x27;Places&#x27;  ∈ g5
+  元件 n30 &#x27;Places Icon&#x27;  ∈ g5
+  g4 → g5
+  g5 → g3
+  g3 → g2
+  g4 → g1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 層的上下順序未知<span class=raw> [layer_order_unknown]</span></div></div></div><div class="card" data-key="CS-A0252|layered_stack" data-fig="CS-A0252" data-src="architecture"
+ data-tgt="layered_stack" data-rule="B">
+<div class="hd"><b>22.</b> CS-A0252 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0252.png">
+<pre>標題: Example: A Single Session
+  群組 g1 &#x27;DC NY1&#x27;
+  群組 g2 &#x27;DC NY2&#x27;
+  元件 n1 &#x27;session&#x27;  ∈ g1
+  元件 n2 &#x27;&#x27;  ∈ g1
+  元件 n3 &#x27;C*&#x27;  ∈ g1
+  元件 n4 &#x27;App Server&#x27;  ∈ g2
+  元件 n5 &#x27;Cache&#x27;  ∈ g2
+  元件 n6 &#x27;C*&#x27;  ∈ g2
+  n3 → n2
+  n1 → n2
+  n4 → n5
+  n5 → n4
+  n3 → n6
+  n6 → n3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 標籤空白<span class=raw> [label_empty(1/8)]</span>、層的上下順序未知<span class=raw> [layer_order_unknown]</span></div></div></div><div class="card" data-key="CS-A0787|line" data-fig="CS-A0787" data-src="bar_chart"
+ data-tgt="line" data-rule="C">
+<div class="hd"><b>23.</b> CS-A0787 · <b>bar_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/bar_chart/CS-A0787.png">
+<pre>horizontal / stacked / 單位 &#x27;&#x27; / 數值 labeled
+  類別 | s1
+  &#x27;http://united.com&#x27; | None
+  &#x27;1: united.com - /&#x27; | 676
+  &#x27;2: www.united.com - /&#x27; | 405
+  &#x27;3: mobile.united.com - /&#x27; | 955
+  &#x27;4: mobile.united.com - konyiFramework.js&#x27; | 6373
+  &#x27;5: mobile.united.com - konyiphone.css&#x27; | 3377
+  &#x27;6: mobile.united.com - konycalendar.js&#x27; | 1252
+  &#x27;7: mobile.united.com - motionpack.js&#x27; | 1247
+  &#x27;8: mobile.united.com - inewbg.png&#x27; | 4868
+  &#x27;9: mobile.united.com - inewh.png&#x27; | 754
+  &#x27;10: mobile.united.com - bac.png&#x27; | 606
+  &#x27;11: mobile.united.com - icin.png&#x27; | 609
+  &#x27;12: mobile.united.com - ind2.png&#x27; | 6044
+  &#x27;13: mobile.united.com - ifstat.png&#x27; | 5771
+  &#x27;14: mobile.united.com - ires.png&#x27; | 5648
+  &#x27;15: mobile.united.com - ifavail.png&#x27; | 409
+  &#x27;16: mobile.united.com - imps.png&#x27; | 6277
+  &#x27;17: mobile.united.com - ifnot.png&#x27; | 407
+  &#x27;18: mobile.united.com - imore.png&#x27; | 401
+  &#x27;19: mobile.united.com - istar.png&#x27; | 639</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 類別無序，折線會暗示連續<span class=raw> [nominal_categories_line_implies_continuity]</span></div><div><b>缺口</b>: ⚠ 阻斷：數值為 null<span class=raw> [!values_null(1/20)]</span></div></div></div><div class="card" data-key="CS-A0470|mindmap" data-fig="CS-A0470" data-src="cycle"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>24.</b> CS-A0470 · <b>cycle → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/cycle/CS-A0470.png">
+<pre>中心: &#x27;&#x27;  方向: clockwise
+  1. n1 &#x27;Release Plan&#x27;
+  2. n2 &#x27;Iteration Plan&#x27;
+  3. n3 &#x27;Acceptance Test&#x27;
+  4. n4 &#x27;Stand Up Meeting&#x27;
+  5. n5 &#x27;Pair Negotiation&#x27;
+  6. n6 &#x27;Unit Test&#x27;
+  7. n7 &#x27;Pair Programming&#x27;
+  8. n8 &#x27;Code&#x27;
+  額外: n8 → n1
+  額外: n8 → n2
+  額外: n8 → n3
+  額外: n8 → n4
+  額外: n8 → n5
+  額外: n8 → n6
+  額外: n8 → n7</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 階段順序丟失<span class=raw> [stage_order]</span>、額外連線丟失<span class=raw> [extra_edges]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="CS-A0858|line" data-fig="CS-A0858" data-src="pie_chart"
+ data-tgt="line" data-rule="C">
+<div class="hd"><b>25.</b> CS-A0858 · <b>pie_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0858.png">
+<pre>標題: Visits by New and Returning
+pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;New Visitor&#x27;: 92.37
+  &#x27;Returning Visitor&#x27;: None</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 部分與整體沒有順序<span class=raw> [parts_of_whole_have_no_order]</span></div><div><b>缺口</b>: 缺一個值，可由 100 減其他推得<span class=raw> [values_null_derivable(1=100-sum)]</span></div></div></div><div class="card" data-key="CS-A0011|mindmap" data-fig="CS-A0011" data-src="flowchart"
+ data-tgt="mindmap" data-rule="C">
+<div class="hd"><b>26.</b> CS-A0011 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0011.png">
+<pre>標題: Ad Exchange Process Flow
+  n1 [connector] &#x27;User123\nSports Fan\nAges 18 - 24&#x27;
+  n2 [connector] &#x27;Sports News\nSite\nAd\nSpace&#x27;
+  n3 [connector] &#x27;Ad\nExchange&#x27;
+  n4 [connector] &#x27;Sports\nShoes\nBids $2&#x27;
+  n5 [connector] &#x27;Energy\nDrink\nBids $1&#x27;
+  n6 [connector] &#x27;Sports\nShoes&#x27;
+  n7 [connector] &#x27;Ad\nExchange&#x27;
+  n8 [connector] &#x27;Sports News\nSite\nSports\nShoes&#x27;
+  n9 [connector] &#x27;User123\nSports Fan\nAges 18 - 24&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n3 → n5
+  n4 → n6
+  n6 → n7
+  n7 → n8
+  n8 → n9</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有連線、無階層<span class=raw> [no_edges_no_hierarchy]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0978|area" data-fig="BM-A0978" data-src="line_chart"
+ data-tgt="area" data-rule="A">
+<div class="hd"><b>27.</b> BM-A0978 · <b>line_chart → area</b>
+ <span class="desc">（面積圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/line_chart/BM-A0978.png">
+<pre>標題: AT&amp;T Wireless OIBDA Service Margin
+x: &#x27;&#x27; (categorical)  y: &#x27;&#x27; &#x27;%&#x27;  數值 labeled
+  —: 1Q08=41.7, 2Q08=41.2, 3Q08=33.5, 4Q08=35.8, 1Q09=40.9</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0239|mindmap" data-fig="CS-A0239" data-src="architecture"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>28.</b> CS-A0239 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0239.png">
+<pre>標題: Data in Motion and Data at Rest Architecture
+  群組 g1 &#x27;DATASTREAM&#x27;
+  群組 g2 &#x27;Data at Rest&#x27;
+  元件 n1 &#x27;Weather&#x27;  ∈ —
+  元件 n2 &#x27;Stock Feed&#x27;  ∈ —
+  元件 n3 &#x27;Linux&#x27;  ∈ g1
+  元件 n4 &#x27;NonStop&#x27;  ∈ g1
+  元件 n5 &#x27;Real-time Analytics&#x27;  ∈ g1
+  元件 n6 &#x27;FAST ODS&#x27;  ∈ g1
+  元件 n7 &#x27;Ingest&#x27;  ∈ g1
+  元件 n8 &#x27;Decide&#x27;  ∈ g1
+  元件 n9 &#x27;Passthru&#x27;  ∈ g1
+  元件 n10 &#x27;Data in Motion&#x27;  ∈ g1
+  元件 n11 &#x27;Autonomy IDOL&#x27;  ∈ g2
+  元件 n12 &#x27;Vertica&#x27;  ∈ g2
+  元件 n13 &#x27;Hadoop&#x27;  ∈ g2
+  元件 n14 &#x27;DATA LAKE&#x27;  ∈ g2
+  元件 n15 &#x27;NoSQL&#x27;  ∈ g2
+  元件 n16 &#x27;EDW&#x27;  ∈ g2
+  元件 n17 &#x27;CRM&#x27;  ∈ g2
+  元件 n18 &#x27;ERP&#x27;  ∈ g2
+  元件 n19 &#x27;MES&#x27;  ∈ g2
+  元件 n20 &#x27;ETL&#x27;  ∈ g2
+  n1 → n3
+  n2 → n6
+  n5 → n14
+  n6 → n14
+  n7 → n8
+  n8 → n9
+  n9 → n6
+  n12 → n14  (SQ)
+  n14 → n16
+  n16 → n14  (SQ)
+  n17 → n20
+  n18 → n20
+  n19 → n20
+  n20 → n16</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0271|table" data-fig="BM-A0271" data-src="architecture"
+ data-tgt="table" data-rule="C">
+<div class="hd"><b>29.</b> BM-A0271 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0271.png">
+<pre>  元件 n1 &#x27;Pollmaker suite&#x27;  ∈ —
+  元件 n2 &#x27;Wallbreaker platform&#x27;  ∈ —
+  元件 n3 &#x27;Social Media Stream&#x27;  ∈ —
+  元件 n4 &#x27;Pollbreaker app&#x27;  ∈ —
+  元件 n5 &#x27;LIVE polls on TV&#x27;  ∈ —
+  n1 → n3
+  n3 → n1
+  n1 → n4
+  n4 → n1
+  n1 → n5
+  n5 → n1
+  n3 → n4
+  n4 → n3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有群組、無法成欄<span class=raw> [no_groups_no_columns]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0762|table" data-fig="CS-A0762" data-src="bar_chart"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>30.</b> CS-A0762 · <b>bar_chart → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/bar_chart/CS-A0762.png">
+<pre>vertical / stacked / 單位 &#x27;&#x27; / 數值 labeled
+  類別 | s1
+  &#x27;2013&#x27; | 29071
+  &#x27;2014&#x27; | 35884
+  &#x27;2015&#x27; | 44204
+  &#x27;2016&#x27; | 54635
+  &#x27;2017&#x27; | 67671
+  &#x27;2018&#x27; | 83299</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0670|table" data-fig="CS-A0670" data-src="matrix"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>31.</b> CS-A0670 · <b>matrix → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/matrix/CS-A0670.png">
+<pre>標題: Spending by Category
+kind: quadrant_2x2
+x_axis: &#x27;&#x27;  low=&#x27;LEFT&#x27; high=&#x27;RIGHT&#x27;
+y_axis: &#x27;&#x27;  low=&#x27;BOTTOM&#x27; high=&#x27;TOP&#x27;
+列標籤: [&#x27;TOP&#x27;, &#x27;BOTTOM&#x27;]
+欄標籤: [&#x27;LEFT&#x27;, &#x27;RIGHT&#x27;]
+  [0,0] &#x27;Spending by Category&#x27;
+  [0,1] &#x27;TOP&#x27;
+  [1,0] &#x27;LEFT&#x27;
+  [1,1] &#x27;RIGHT&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0234|mindmap" data-fig="BM-A0234" data-src="architecture"
+ data-tgt="mindmap" data-rule="A">
+<div class="hd"><b>32.</b> BM-A0234 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0234.png">
+<pre>標題: Verifier
+  群組 n1 &#x27;Verifier&#x27;
+  元件 n2 &#x27;Test Data Mg&#x27;  ∈ n1
+  元件 n3 &#x27;Test Suit&#x27;  ∈ n1
+  元件 n4 &#x27;Test Case&#x27;  ∈ n1
+  元件 n5 &#x27;Test Result&#x27;  ∈ n1
+  元件 n6 &#x27;Simulation Driver&#x27;  ∈ n1
+  元件 n7 &#x27;Web Simulation Driver&#x27;  ∈ n1
+  元件 n8 &#x27;Adapter Simulation Driver&#x27;  ∈ n1
+  元件 n9 &#x27;Script Template Mg&#x27;  ∈ n1
+  元件 n10 &#x27;Report Mg&#x27;  ∈ n1
+  元件 n11 &#x27;Test Data Repository&#x27;  ∈ n1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0919|bar" data-fig="BM-A0919" data-src="line_chart"
+ data-tgt="bar" data-rule="A">
+<div class="hd"><b>33.</b> BM-A0919 · <b>line_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/line_chart/BM-A0919.png">
+<pre>x: &#x27;&#x27; (time)  y: &#x27;Interest&#x27; &#x27;&#x27;  數值 estimated
+  User activation: Sign-up=0.8, Peak of interest=0.9, Trough of disinterest=0.1, Rescue=0.2</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0404|flowchart" data-fig="BM-A0404" data-src="cycle"
+ data-tgt="flowchart" data-rule="A">
+<div class="hd"><b>34.</b> BM-A0404 · <b>cycle → flowchart</b>
+ <span class="desc">（流程圖：節點＋有向箭頭（可有回指））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/cycle/BM-A0404.png">
+<pre>標題: ERP SYSTEM
+中心: &#x27;ERP SYSTEM&#x27;  方向: clockwise
+  1. n1 &#x27;Financial Management&#x27;
+  2. n2 &#x27;Human Resource Management&#x27;
+  3. n3 &#x27;Manufacturing Planning&#x27;
+  4. n4 &#x27;Service Management&#x27;
+  5. n5 &#x27;Customer Relationship Management&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0172|timeline" data-fig="CS-A0172" data-src="flowchart"
+ data-tgt="timeline" data-rule="B">
+<div class="hd"><b>35.</b> CS-A0172 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0172.png">
+<pre>  n1 [process] &#x27;Dev/QA Labs&#x27;
+  n2 [process] &#x27;UAT1 (OK)&#x27;
+  n3 [process] &#x27;Pre-Prod [DOWN]&#x27;
+  n4 [process] &#x27;Production&#x27;
+  n5 [process] &#x27;New feature being developed&#x27;
+  n6 [process] &#x27;Dev/QA teams&#x27;
+  n7 [process] &#x27;NAT Partner&#x27;
+  n8 [process] &#x27;Integration team&#x27;
+  n9 [process] &#x27;Vendor software patch drop/lab&#x27;
+  n10 [process] &#x27;Testing in prod??&#x27;
+  n11 [process] &#x27;Performance&#x27;
+  n1 → n2  (≠)
+  n2 → n3  (≠)
+  n3 → n4  (≠)
+  n5 → n1
+  n6 → n1
+  n7 → n2
+  n8 → n2
+  n9 → n3
+  n10 → n4
+  n11 → n4</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 分支被攤平成單線<span class=raw> [branches_linearised]</span>、判斷條件丟失<span class=raw> [decision_conditions]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 沒有時間標籤<span class=raw> [no_time_labels]</span></div></div></div><div class="card" data-key="CS-A0375|table" data-fig="CS-A0375" data-src="architecture"
+ data-tgt="table" data-rule="C">
+<div class="hd"><b>36.</b> CS-A0375 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0375.png">
+<pre>  元件 n1 &#x27;Clang C/C++/ObjC Frontend&#x27;  ∈ —
+  元件 n2 &#x27;llvm-gcc Frontend&#x27;  ∈ —
+  元件 n3 &#x27;GHC Frontend&#x27;  ∈ —
+  元件 n4 &#x27;LLVM Optimizer&#x27;  ∈ —
+  元件 n5 &#x27;LLVM X86 Backend&#x27;  ∈ —
+  元件 n6 &#x27;LLVM PowerPC Backend&#x27;  ∈ —
+  元件 n7 &#x27;LLVM ARM Backend&#x27;  ∈ —
+  n1 → n4
+  n2 → n4
+  n3 → n4
+  n4 → n5
+  n4 → n6
+  n4 → n7</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有群組、無法成欄<span class=raw> [no_groups_no_columns]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0731|pie" data-fig="BM-A0731" data-src="bar_chart"
+ data-tgt="pie" data-rule="B">
+<div class="hd"><b>37.</b> BM-A0731 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0731.png">
+<pre>vertical / stacked / 單位 &#x27;&#x27; / 數值 labeled
+  類別 | s1 | s2 | s3 | s4 | s5
+  &#x27;1024&#x27; | 303 | 1400 | 1179 | 367 | 1024
+  &#x27;313&#x27; | 313 | 2065 | 1352 | 925 | 2365</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 堆疊長條→每個類別一個圓餅<span class=raw> [one_pie_per_category(small_multiples)]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0368|layered_stack" data-fig="CS-A0368" data-src="architecture"
+ data-tgt="layered_stack" data-rule="C">
+<div class="hd"><b>38.</b> CS-A0368 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0368.png">
+<pre>標題: The fundamental data center flaw
+  群組 n1 &#x27;IT silos&#x27;
+  元件 n2 &#x27;Business&#x27;  ∈ —
+  元件 n3 &#x27;Application&#x27;  ∈ —
+  元件 n4 &#x27;Servers&#x27;  ∈ n1
+  元件 n5 &#x27;Storage&#x27;  ∈ n1
+  元件 n6 &#x27;Network&#x27;  ∈ n1
+  n2 — n3
+  n4 → n3
+  n5 → n3
+  n6 → n3
+  n4 — n5
+  n5 — n6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 不足兩個群組、無法分層<span class=raw> [&lt;2_groups_no_layers]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0101|cycle" data-fig="BM-A0101" data-src="flowchart"
+ data-tgt="cycle" data-rule="B">
+<div class="hd"><b>39.</b> BM-A0101 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0101.png">
+<pre>標題: FAST
+  n1 [process] &#x27;1\nCustomer Interactions&#x27;
+  n2 [process] &#x27;2\nTechnology Vendors&#x27;
+  n3 [process] &#x27;3\nVisitor / Customer Data&#x27;
+  n4 [process] &#x27;4\nData Preparation&#x27;
+  n5 [process] &#x27;5\nStorage&#x27;
+  n6 [process] &#x27;6\nBI / Mining&#x27;
+  n7 [process] &#x27;Live/visitor interaction with dynamic content and in-flow data and governance&#x27;
+  n8 [process] &#x27;Application layer fueled by 1000+ Marketplace vendors&#x27;
+  n9 [process] &#x27;Use actionable data provided via APIs, tags, or feeds&#x27;
+  n10 [process] &#x27;Data processing to insert into data warehouse&#x27;
+  n11 [process] &#x27;Enterprise data warehouse&#x27;
+  n12 [process] &#x27;Analytics, prediction, and segmentation&#x27;
+  n13 [process] &#x27;Customer interaction or personalization services&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n5 → n6
+  n7 → n8
+  n8 → n9
+  n9 → n10
+  n10 → n11
+  n11 → n12
+  n12 → n13
+  n13 → n7</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 環外節點丟失<span class=raw> [off_cycle_nodes]</span>、環上的分支／弦丟失<span class=raw> [chords_or_branches]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0816|table" data-fig="BM-A0816" data-src="pie_chart"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>40.</b> BM-A0816 · <b>pie_chart → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/pie_chart/BM-A0816.png">
+<pre>donut / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;&#x27;: 54.0
+  &#x27;&#x27;: 46.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(2/2)]</span></div></div></div><div class="card" data-key="CS-A0803|treemap" data-fig="CS-A0803" data-src="pie_chart"
+ data-tgt="treemap" data-rule="C">
+<div class="hd"><b>41.</b> CS-A0803 · <b>pie_chart → treemap</b>
+ <span class="desc">（矩形樹圖：面積代表占比）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0803.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;pattern 1&#x27;: 2
+  &#x27;pattern 2&#x27;: 4
+  &#x27;pattern 3&#x27;: 0
+  &#x27;pattern 4&#x27;: 35
+  &#x27;pattern 5&#x27;: 47
+  &#x27;DoS (TCP)&#x27;: 6
+  &#x27;DoS (ICMP)&#x27;: 6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 有非正值<span class=raw> [non_positive_values]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0096|mindmap" data-fig="CS-A0096" data-src="flowchart"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>42.</b> CS-A0096 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0096.png">
+<pre>  n1 [process] &#x27;Task Definition&#x27;
+  n2 [process] &#x27;Evaluating Alternatives&#x27;
+  n3 [process] &#x27;Modeling&#x27;
+  n4 [process] &#x27;Refining&#x27;
+  n5 [process] &#x27;Executing&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n5 → n4  (Validation Cycle)</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 多重上層邊丟失<span class=raw> [multi_parent_edges]</span>、迴圈丟失<span class=raw> [loops_dropped]</span>、判斷條件丟失<span class=raw> [decision_conditions]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0916|bar" data-fig="CS-A0916" data-src="line_chart"
+ data-tgt="bar" data-rule="B">
+<div class="hd"><b>43.</b> CS-A0916 · <b>line_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0916.png">
+<pre>x: &#x27;Subcarrier Index&#x27; (numeric)  y: &#x27;Normalized amplitude&#x27; &#x27;normalized amplitude (0-1 scale, with negative values shown)&#x27;  數值 estimated
+  OFDM spectrum: -5=0.0, -4=0.0, -3=0.0, -2=0.0, -1=-0.1, 0=0.0, 1=1.1, 2=0.85, 3=1.0, 4=0.85, 5=1.0, 6=0.0, 7=-0.1, 8=0.0, 9=0.0, 10=0.0, 11=0.0, 12=0.0
+  CC at the left side: -5=0.0, -4=0.0, -3=0.0, -2=0.0, -1=0.0, 0=0.0, 1=0.25, 2=0.0, 3=0.0, 4=0.0, 5=0.0, 6=0.0, 7=0.0, 8=0.0, 9=0.0, 10=0.0, 11=0.0, 12=0.0
+  CC at the right side: -5=0.0, -4=0.0, -3=0.0, -2=0.0, -1=0.0, 0=0.0, 1=0.0, 2=0.0, 3=0.0, 4=0.0, 5=0.0, 6=0.0, 7=0.0, 8=0.25, 9=0.0, 10=0.0, 11=0.0, 12=0.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 連續 x 被離散化<span class=raw> [continuous_x_discretised]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0967|area" data-fig="CS-A0967" data-src="line_chart"
+ data-tgt="area" data-rule="A">
+<div class="hd"><b>44.</b> CS-A0967 · <b>line_chart → area</b>
+ <span class="desc">（面積圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0967.png">
+<pre>x: &#x27;&#x27; (categorical)  y: &#x27;&#x27; &#x27;m/s&#x27;  數值 estimated
+  n1: 66=1.68, 121=1.68, 158=1.68, 214=1.68, 321=1.68, 507=1.68, 889=1.68, 1327=1.68, 2114=1.68, 4143=1.68, 11554=1.68</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0090|timeline" data-fig="CS-A0090" data-src="flowchart"
+ data-tgt="timeline" data-rule="B">
+<div class="hd"><b>45.</b> CS-A0090 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0090.png">
+<pre>  n1 [process] &#x27;Generate random strings\n0 0 0\n1 0 0\n1 0 1\n...&#x27;
+  n2 [process] &#x27;1011\n2000&#x27;
+  n3 [process] &#x27;1011\n2000&#x27;
+  n4 [process] &#x27;1101&#x27;
+  n5 [process] &#x27;1000&#x27;
+  n1 → n3
+  n2 → n3
+  n3 → n4  (No (Accept))
+  n3 → n5  (Yes (Reject))</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 分支被攤平成單線<span class=raw> [branches_linearised]</span>、判斷條件丟失<span class=raw> [decision_conditions]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0874|table" data-fig="BM-A0874" data-src="pie_chart"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>46.</b> BM-A0874 · <b>pie_chart → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/pie_chart/BM-A0874.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;&#x27;: 69.9
+  &#x27;&#x27;: 30.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(2/2)]</span></div></div></div><div class="card" data-key="CS-A0761|pie" data-fig="CS-A0761" data-src="bar_chart"
+ data-tgt="pie" data-rule="C">
+<div class="hd"><b>47.</b> CS-A0761 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/bar_chart/CS-A0761.png">
+<pre>標題: Predicted global mobile device shipments
+vertical / stacked / 單位 &#x27;billion&#x27; / 數值 estimated
+  類別 | s1
+  &#x27;2012&#x27; | 1.2
+  &#x27;2013&#x27; | 1.3
+  &#x27;2014&#x27; | 1.2
+  &#x27;2015&#x27; | 1.3
+  &#x27;2016&#x27; | 1.1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 類別是時間，不是整體的部分<span class=raw> [categories_are_time_not_parts]</span></div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0916|area" data-fig="CS-A0916" data-src="line_chart"
+ data-tgt="area" data-rule="B">
+<div class="hd"><b>48.</b> CS-A0916 · <b>line_chart → area</b>
+ <span class="desc">（面積圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0916.png">
+<pre>x: &#x27;Subcarrier Index&#x27; (numeric)  y: &#x27;Normalized amplitude&#x27; &#x27;normalized amplitude (0-1 scale, with negative values shown)&#x27;  數值 estimated
+  OFDM spectrum: -5=0.0, -4=0.0, -3=0.0, -2=0.0, -1=-0.1, 0=0.0, 1=1.1, 2=0.85, 3=1.0, 4=0.85, 5=1.0, 6=0.0, 7=-0.1, 8=0.0, 9=0.0, 10=0.0, 11=0.0, 12=0.0
+  CC at the left side: -5=0.0, -4=0.0, -3=0.0, -2=0.0, -1=0.0, 0=0.0, 1=0.25, 2=0.0, 3=0.0, 4=0.0, 5=0.0, 6=0.0, 7=0.0, 8=0.0, 9=0.0, 10=0.0, 11=0.0, 12=0.0
+  CC at the right side: -5=0.0, -4=0.0, -3=0.0, -2=0.0, -1=0.0, 0=0.0, 1=0.0, 2=0.0, 3=0.0, 4=0.0, 5=0.0, 6=0.0, 7=0.0, 8=0.25, 9=0.0, 10=0.0, 11=0.0, 12=0.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 多系列面積重疊或暗示加總<span class=raw> [overlapping_areas_or_implied_sum]</span>、負值面積語意不清<span class=raw> [negative_area_ambiguous]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0061|cycle" data-fig="CS-A0061" data-src="flowchart"
+ data-tgt="cycle" data-rule="A">
+<div class="hd"><b>49.</b> CS-A0061 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0061.png">
+<pre>  n1 [process] &#x27;Read A&#x27;
+  n2 [process] &#x27;Read A.next (B)&#x27;
+  n3 [process] &#x27;CAS(Top,A,B)&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0873|treemap" data-fig="CS-A0873" data-src="pie_chart"
+ data-tgt="treemap" data-rule="C">
+<div class="hd"><b>50.</b> CS-A0873 · <b>pie_chart → treemap</b>
+ <span class="desc">（矩形樹圖：面積代表占比）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0873.png">
+<pre>標題: KEEP ALIVES
+pie / 單位 &#x27;&#x27; / 數值 labeled
+  &#x27;A&#x27;: 117
+  &#x27;B&#x27;: 42
+  &#x27;C&#x27;: 3
+  &#x27;D&#x27;: 48
+  &#x27;E&#x27;: 0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 有非正值<span class=raw> [non_positive_values]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0242|mindmap" data-fig="CS-A0242" data-src="architecture"
+ data-tgt="mindmap" data-rule="C">
+<div class="hd"><b>51.</b> CS-A0242 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0242.png">
+<pre>  元件 n1 &#x27;CPU&#x27;  ∈ —
+  元件 n2 &#x27;Memory&#x27;  ∈ —
+  元件 n3 &#x27;I/O&#x27;  ∈ —
+  n1 — n2
+  n1 — n3
+  n2 — n3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 結構全在連線上、沒有群組<span class=raw> [structure_is_only_connections]</span></div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="BM-A0145|mindmap" data-fig="BM-A0145" data-src="flowchart"
+ data-tgt="mindmap" data-rule="C">
+<div class="hd"><b>52.</b> BM-A0145 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0145.png">
+<pre>  n1 [connector] &#x27;Problems defined&#x27;
+  n2 [connector] &#x27;Idea groupings&#x27;
+  n3 [connector] &#x27;Three alternatives&#x27;
+  n4 [connector] &#x27;Two alternatives&#x27;
+  n5 [connector] &#x27;One design&#x27;
+  n6 [connector] &#x27;Specifications&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n5 → n6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有連線、無階層<span class=raw> [no_edges_no_hierarchy]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0719|pie" data-fig="CS-A0719" data-src="bar_chart"
+ data-tgt="pie" data-rule="C">
+<div class="hd"><b>53.</b> CS-A0719 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/bar_chart/CS-A0719.png">
+<pre>vertical / single / 單位 &#x27;&#x27; / 數值 estimated
+  類別 | s1
+  &#x27;Jan&#x27; | 50
+  &#x27;Feb&#x27; | 55
+  &#x27;Mar&#x27; | 80
+  &#x27;Apr&#x27; | 60
+  &#x27;May&#x27; | 50
+  &#x27;Jun&#x27; | 50
+  &#x27;Jul&#x27; | 40
+  &#x27;Aug&#x27; | 45
+  &#x27;Sep&#x27; | 55
+  &#x27;Oct&#x27; | 50
+  &#x27;Nov&#x27; | 40
+  &#x27;Dec&#x27; | 55</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 類別是時間，不是整體的部分<span class=raw> [categories_are_time_not_parts]</span></div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0170|timeline" data-fig="CS-A0170" data-src="flowchart"
+ data-tgt="timeline" data-rule="C">
+<div class="hd"><b>54.</b> CS-A0170 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0170.png">
+<pre>  n1 [connector] &#x27;data&#x27;
+  n2 [connector] &#x27;Target data&#x27;
+  n3 [connector] &#x27;Processed data&#x27;
+  n4 [connector] &#x27;Patterns&#x27;
+  n5 [connector] &#x27;Knowledge&#x27;
+  n6 [connector] &#x27;The input consists of examples featured by different characteristics&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n6 → n4</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有連線、無法決定順序<span class=raw> [no_edges_no_order]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0927|bar" data-fig="CS-A0927" data-src="line_chart"
+ data-tgt="bar" data-rule="B">
+<div class="hd"><b>55.</b> CS-A0927 · <b>line_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0927.png">
+<pre>x: &#x27;Num Train per Category&#x27; (numeric)  y: &#x27;Mean Accuracy per Category&#x27; &#x27;accuracy (0-1 scale)&#x27;  數值 estimated
+  LogReg DeCAF6 w/ Dropout: 1=0.35, 2=0.55, 5=0.65, 10=0.75, 15=0.8, 20=0.82, 25=0.85, 30=0.85
+  SVM DeCAF6 w/ Dropout: 1=0.35, 2=0.6, 5=0.7, 10=0.8, 15=0.82, 20=0.85, 25=0.85, 30=0.85
+  Yang et al. (2009): 1=0.35, 2=0.55, 5=0.65, 10=0.7, 15=0.75, 20=0.8, 25=0.82, 30=0.85</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 連續 x 被離散化<span class=raw> [continuous_x_discretised]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0097|timeline" data-fig="BM-A0097" data-src="flowchart"
+ data-tgt="timeline" data-rule="A">
+<div class="hd"><b>56.</b> BM-A0097 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0097.png">
+<pre>  n1 [process] &#x27;An Internet user&#x27;
+  n2 [process] &#x27;Visits your site&#x27;
+  n3 [process] &#x27;Leaves your site&#x27;
+  n4 [process] &#x27;Later, as they browse the Internet, your ad will display on other sites.&#x27;
+  n5 [process] &#x27;Your retargeting ad captures their interest.&#x27;
+  n6 [process] &#x27;The Internet user then converts into a loyal customer.&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n5 → n6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 沒有時間標籤<span class=raw> [no_time_labels]</span></div></div></div><div class="card" data-key="BM-A0600|mindmap" data-fig="BM-A0600" data-src="matrix"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>57.</b> BM-A0600 · <b>matrix → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/matrix/BM-A0600.png">
+<pre>kind: comparison_grid
+列標籤: [&#x27;Bob the Builder&#x27;, &#x27;Andreas&#x27;]
+欄標籤: [&#x27;To do&#x27;, &#x27;Doing&#x27;, &#x27;Reviewing&#x27;, &#x27;Done&#x27;]
+  [0,0] &#x27;Find moderators\nFind speakers\nDescribe sessions\nSchedule sessions&#x27;
+  [0,1] &#x27;&#x27;
+  [0,2] &#x27;Build venue\nTranslate texts&#x27;
+  [0,3] &#x27;Find moderators\nFind speakers\nDescribe sessions\nSchedule sessions\nDesign venue\nDesign catalogue\nTranslate texts\nSet up website&#x27;
+  [1,0] &#x27;Describe sessions\nDescribe catalogue\nTranslate texts\nSet up website&#x27;
+  [1,1] &#x27;Evaluate project\nHelp&#x27;
+  [1,2] &#x27;&#x27;
+  [1,3] &#x27;Find moderators\nFind speakers\nDescribe sessions\nSchedule sessions\nDesign venue\nDesign catalogue\nTranslate texts\nSet up website&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 二維座標軸意義被攤平<span class=raw> [2d_axes_flattened]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 儲存格空白<span class=raw> [cell_text_empty(2/8)]</span>、根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="CS-A0964|bar" data-fig="CS-A0964" data-src="line_chart"
+ data-tgt="bar" data-rule="A">
+<div class="hd"><b>58.</b> CS-A0964 · <b>line_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0964.png">
+<pre>標題: NUS Internet - Singapore Traffic
+x: &#x27;Time&#x27; (categorical)  y: &#x27;Bytes&#x27; &#x27;M&#x27;  數值 estimated
+  Total Inbound: 00:00=40, 06:00=20, 12:00=60, 18:00=50
+  Total Outbound: 00:00=60, 06:00=20, 12:00=30, 18:00=40</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0122|cycle" data-fig="BM-A0122" data-src="flowchart"
+ data-tgt="cycle" data-rule="A">
+<div class="hd"><b>59.</b> BM-A0122 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0122.png">
+<pre>  n1 [start_end] &#x27;Establish Context&#x27;
+  n2 [process] &#x27;Identify&#x27;
+  n3 [process] &#x27;Analyze&#x27;
+  n4 [process] &#x27;Evaluate&#x27;
+  n5 [start_end] &#x27;Treat&#x27;
+  n6 [process] &#x27;Assess Risk&#x27;
+  n7 [process] &#x27;Monitor &amp; Review&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n5 → n7
+  n7 → n6
+  n6 → n1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0008|mindmap" data-fig="BM-A0008" data-src="flowchart"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>60.</b> BM-A0008 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0008.png">
+<pre>  n1 [start_end] &#x27;Start&#x27;
+  n2 [process] &#x27;&#x27;
+  n3 [process] &#x27;&#x27;
+  n4 [process] &#x27;&#x27;
+  n5 [process] &#x27;&#x27;
+  n6 [start_end] &#x27;Finish&#x27;
+  n1 → n2  (A)
+  n1 → n3  (C)
+  n2 → n4  (B)
+  n3 → n5  (D)
+  n4 → n6  (E)
+  n5 → n6  (F)</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 多重上層邊丟失<span class=raw> [multi_parent_edges]</span>、判斷條件丟失<span class=raw> [decision_conditions]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 節點標籤空白<span class=raw> [node_label_empty(4/6)]</span></div></div></div><div class="card" data-key="BM-A0783|pie" data-fig="BM-A0783" data-src="bar_chart"
+ data-tgt="pie" data-rule="A">
+<div class="hd"><b>61.</b> BM-A0783 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0783.png">
+<pre>標題: Types of Asset Manager (%)
+horizontal / single / 單位 &#x27;%&#x27; / 數值 labeled
+  類別 | s1
+  &#x27;Equity/fixed income strategies&#x27; | 49
+  &#x27;Highly diversified (major offerings in both equity/fixed income and alternative strategies)&#x27; | 36
+  &#x27;Alternative strategies&#x27; | 15</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0966|pie" data-fig="CS-A0966" data-src="line_chart"
+ data-tgt="pie" data-rule="C">
+<div class="hd"><b>62.</b> CS-A0966 · <b>line_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0966.png">
+<pre>x: &#x27;&#x27; (categorical)  y: &#x27;&#x27; &#x27;time (HH:MM:SS format)&#x27;  數值 estimated
+  128 Samples: 50=0.05, 100=0.04, 150=0.06, 200=0.08, 250=0.09
+  512 Samples: 50=0.12, 100=0.11, 150=0.18, 200=0.25, 250=0.26
+  1024 Samples: 50=0.22, 100=0.19, 150=0.58, 200=0.62, 250=0.59
+  2048 Samples: 50=0.78, 100=0.35, 150=0.75, 200=0.98, 250=0.92</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: x 上的序列不是整體的部分<span class=raw> [series_over_x_not_parts_of_whole]</span></div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0757|pie" data-fig="BM-A0757" data-src="bar_chart"
+ data-tgt="pie" data-rule="B">
+<div class="hd"><b>63.</b> BM-A0757 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0757.png">
+<pre>horizontal / single / 單位 &#x27;%&#x27; / 數值 estimated
+  類別 | s1
+  &#x27;Need property management system&#x27; | 31
+  &#x27;Improve efficiency&#x27; | 31
+  &#x27;Modernize&#x27; | 13
+  &#x27;Company growth&#x27; | 6
+  &#x27;Missing features&#x27; | 4
+  &#x27;New owner&#x27; | 4
+  &#x27;Go electronic&#x27; | 4
+  &#x27;Current has poor interface&#x27; | 4</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 超過 7 類，尾端併入「其他」<span class=raw> [tail_merged_into_other(&gt;7)]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0388|layered_stack" data-fig="CS-A0388" data-src="architecture"
+ data-tgt="layered_stack" data-rule="B">
+<div class="hd"><b>64.</b> CS-A0388 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0388.png">
+<pre>  群組 g1 &#x27;Client-side&#x27;
+  群組 g2 &#x27;Front-end&#x27;
+  群組 g3 &#x27;Back-end&#x27;
+  群組 g4 &#x27;Persistence Layer&#x27;
+  元件 n1 &#x27;js libs&#x27;  ∈ g1
+  元件 n2 &#x27;uwsgi + flask&#x27;  ∈ g2
+  元件 n3 &#x27;uwsgi + flask&#x27;  ∈ g2
+  元件 n4 &#x27;memcached&#x27;  ∈ g3
+  元件 n5 &#x27;git&#x27;  ∈ g4
+  元件 n6 &#x27;gerrit&#x27;  ∈ g4
+  元件 n7 &#x27;launchpad&#x27;  ∈ g4
+  元件 n8 &#x27;mail archives&#x27;  ∈ g4
+  n2 — n3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 層的上下順序未知<span class=raw> [layer_order_unknown]</span></div></div></div><div class="card" data-key="BM-A0200|timeline" data-fig="BM-A0200" data-src="flowchart"
+ data-tgt="timeline" data-rule="C">
+<div class="hd"><b>65.</b> BM-A0200 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0200.png">
+<pre>  n1 [connector] &#x27;ENGAGE\nYour Visitors&#x27;
+  n2 [connector] &#x27;CONVERT\nVisitors to Leads&#x27;
+  n3 [connector] &#x27;NURTURE\nLeads to Customers&#x27;
+  n1 → n2
+  n2 → n3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有連線、無法決定順序<span class=raw> [no_edges_no_order]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0604|mindmap" data-fig="CS-A0604" data-src="matrix"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>66.</b> CS-A0604 · <b>matrix → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/matrix/CS-A0604.png">
+<pre>kind: quadrant_2x2
+x_axis: &#x27;&#x27;  low=&#x27;Intensional&#x27; high=&#x27;Extensional&#x27;
+y_axis: &#x27;&#x27;  low=&#x27;Local&#x27; high=&#x27;Non-local&#x27;
+列標籤: [&#x27;Non-local&#x27;, &#x27;Local&#x27;]
+欄標籤: [&#x27;Intensional&#x27;, &#x27;Extensional&#x27;]
+  [0,0] &#x27;NL&#x27;
+  [0,1] &#x27;&#x27;
+  [1,0] &#x27;LF&#x27;
+  [1,1] &#x27;LE&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 二維座標軸意義被攤平<span class=raw> [2d_axes_flattened]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 儲存格空白<span class=raw> [cell_text_empty(1/4)]</span>、根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="CS-A0109|timeline" data-fig="CS-A0109" data-src="flowchart"
+ data-tgt="timeline" data-rule="B">
+<div class="hd"><b>67.</b> CS-A0109 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0109.png">
+<pre>  n1 [process] &#x27;Monitor input data&#x27;
+  n2 [process] &#x27;Analyse input data with optimization algorithms&#x27;
+  n3 [decision] &#x27;Meet the targets?&#x27;
+  n4 [process] &#x27;Execute corrective actions&#x27;
+  n5 [decision] &#x27;System state better after the corrective actions execution?&#x27;
+  n6 [process] &#x27;One time self-optimization procedure ends&#x27;
+  n7 [process] &#x27;Fallback mechanism&#x27;
+  n8 [process] &#x27;Keep monitoring&#x27;
+  n9 [process] &#x27;UE measurements\nUE signaling (e.g. RLF)\nCell global counters&#x27;
+  n10 [process] &#x27;Apply optimization algorithm and parameter adaptation&#x27;
+  n11 [process] &#x27;Restore the system to the previous state (before the corrective actions were executed)&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n1  (Yes)
+  n3 → n4  (No)
+  n4 → n5
+  n5 → n6  (Yes)
+  n5 → n7  (No)
+  n7 → n1
+  n8 → n1
+  n9 → n1
+  n10 → n4
+  n11 → n7</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 分支被攤平成單線<span class=raw> [branches_linearised]</span>、迴圈丟失<span class=raw> [loops_dropped]</span>、判斷條件丟失<span class=raw> [decision_conditions]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 沒有時間標籤<span class=raw> [no_time_labels]</span></div></div></div><div class="card" data-key="BM-A0148|mindmap" data-fig="BM-A0148" data-src="flowchart"
+ data-tgt="mindmap" data-rule="A">
+<div class="hd"><b>68.</b> BM-A0148 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0148.png">
+<pre>  n1 [process] &#x27;1. Manage campaign information&#x27;
+  n2 [process] &#x27;2. Include logistic information&#x27;
+  n3 [process] &#x27;3. Let a system calculate&#x27;
+  n4 [process] &#x27;4. Review and adjust forecasts&#x27;
+  n5 [process] &#x27;5. Collaborate with suppliers&#x27;
+  n6 [process] &#x27;Execute and review&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n5 → n6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0816|stacked_100_bar" data-fig="CS-A0816" data-src="pie_chart"
+ data-tgt="stacked_100_bar" data-rule="A">
+<div class="hd"><b>69.</b> CS-A0816 · <b>pie_chart → stacked_100_bar</b>
+ <span class="desc">（100% 堆疊長條（單條））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0816.png">
+<pre>標題: Team Collaboration
+pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;UI/UX&#x27;: None
+  &#x27;Development&#x27;: None
+  &#x27;Design&#x27;: None
+  &#x27;Support - QA&#x27;: None
+  &#x27;95%&#x27;: 95</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: ⚠ 阻斷：數值為 null<span class=raw> [!values_null(4/5)]</span></div></div></div><div class="card" data-key="CS-A0368|table" data-fig="CS-A0368" data-src="architecture"
+ data-tgt="table" data-rule="B">
+<div class="hd"><b>70.</b> CS-A0368 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0368.png">
+<pre>標題: The fundamental data center flaw
+  群組 n1 &#x27;IT silos&#x27;
+  元件 n2 &#x27;Business&#x27;  ∈ —
+  元件 n3 &#x27;Application&#x27;  ∈ —
+  元件 n4 &#x27;Servers&#x27;  ∈ n1
+  元件 n5 &#x27;Storage&#x27;  ∈ n1
+  元件 n6 &#x27;Network&#x27;  ∈ n1
+  n2 — n3
+  n4 → n3
+  n5 → n3
+  n6 → n3
+  n4 — n5
+  n5 — n6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0568|mindmap" data-fig="BM-A0568" data-src="matrix"
+ data-tgt="mindmap" data-rule="A">
+<div class="hd"><b>71.</b> BM-A0568 · <b>matrix → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/matrix/BM-A0568.png">
+<pre>kind: quadrant_2x2
+  [0,0] &#x27;Killers\nDefined by:\nA focus on winning, rank, and direct peer to peer competition.\nEngaged by:\nLeaderboards, Ranks&#x27;
+  [0,1] &#x27;Achievers\nDefined by:\nA focus on attaining status and achieving preset goals quickly and/or completely.\nEngaged by:\nAchievements&#x27;
+  [1,0] &#x27;Socialites\nDefined by:\nA focus on socializing and a drive to develop a network of friends and contacts.\nEngaged by:\nNews/feeds, Friends Lists, Chat&#x27;
+  [1,1] &#x27;Explorers\nDefined by:\nA focus on exploring and a drive to uncover the unknown.\nEngaged by:\nObscured Achievements&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="BM-A0321|table" data-fig="BM-A0321" data-src="architecture"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>72.</b> BM-A0321 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0321.png">
+<pre>  群組 g1 &#x27;CLOUD MARKETPLACE CONSUMPTION PORTAL&#x27;
+  群組 g2 &#x27;SERVICE DELIVERY AND SUPPLY CHAIN MANAGEMENT&#x27;
+  元件 n1 &#x27;IT Architect&#x27;  ∈ —
+  元件 n2 &#x27;IT Admin&#x27;  ∈ —
+  元件 n3 &#x27;IT Executive&#x27;  ∈ —
+  元件 n4 &#x27;BU Developer&#x27;  ∈ —
+  元件 n5 &#x27;Screen&#x27;  ∈ g1
+  元件 n6 &#x27;Compare&#x27;  ∈ g1
+  元件 n7 &#x27;Design&#x27;  ∈ g1
+  元件 n8 &#x27;Order&#x27;  ∈ g1
+  元件 n9 &#x27;Govern&#x27;  ∈ g1
+  元件 n10 &#x27;Manage&#x27;  ∈ g1
+  元件 n11 &#x27;Provider Management&#x27;  ∈ g2
+  元件 n12 &#x27;Marketplace Management&#x27;  ∈ g2
+  元件 n13 &#x27;Billing Management&#x27;  ∈ g2
+  元件 n14 &#x27;User Management&#x27;  ∈ g2
+  元件 n15 &#x27;Broker Operations Group&#x27;  ∈ —</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0941|area" data-fig="BM-A0941" data-src="line_chart"
+ data-tgt="area" data-rule="B">
+<div class="hd"><b>73.</b> BM-A0941 · <b>line_chart → area</b>
+ <span class="desc">（面積圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/line_chart/BM-A0941.png">
+<pre>x: &#x27;&#x27; (categorical)  y: &#x27;&#x27; &#x27;&#x27;  數值 estimated
+  —: 2008=0, 2009=0, 2010=150, 2011=525, 2012=1150
+  —: 2008=250, 2009=300, 2010=375, 2011=400, 2012=350</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 多系列面積重疊或暗示加總<span class=raw> [overlapping_areas_or_implied_sum]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span>、y 軸意義缺<span class=raw> [y_axis_meaning_missing]</span></div></div></div><div class="card" data-key="CS-A0565|table" data-fig="CS-A0565" data-src="matrix"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>74.</b> CS-A0565 · <b>matrix → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/matrix/CS-A0565.png">
+<pre>kind: quadrant_2x2
+列標籤: [&#x27;tailored&#x27;, &#x27;generic&#x27;]
+  [0,0] &#x27;X&#x27;
+  [0,1] &#x27;✓&#x27;
+  [1,0] &#x27;X&#x27;
+  [1,1] &#x27;X&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0696|grouped_bar" data-fig="BM-A0696" data-src="matrix"
+ data-tgt="grouped_bar" data-rule="C">
+<div class="hd"><b>75.</b> BM-A0696 · <b>matrix → grouped_bar</b>
+ <span class="desc">（群組長條圖：儲存格須為數值）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/matrix/BM-A0696.png">
+<pre>kind: quadrant_2x2
+  [0,0] &#x27;Personal Practices&#x27;
+  [0,1] &#x27;Personal Practices&#x27;
+  [1,0] &#x27;Interpersonal practices&#x27;
+  [1,1] &#x27;(Meta)systemic practices&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 儲存格不是數值<span class=raw> [cells_not_numeric]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0745|line" data-fig="CS-A0745" data-src="bar_chart"
+ data-tgt="line" data-rule="C">
+<div class="hd"><b>76.</b> CS-A0745 · <b>bar_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/bar_chart/CS-A0745.png">
+<pre>horizontal / stacked / 單位 &#x27;%&#x27; / 數值 estimated
+  類別 | s1
+  &#x27;I do not have one.&#x27; | 81
+  &#x27;My advisor&#x27; | 3
+  &#x27;A faculty member in the department&#x27; | 7
+  &#x27;A student in the department&#x27; | 7
+  &#x27;A faculty member outside the department&#x27; | 0
+  &#x27;A student outside the department.&#x27; | 0
+  &#x27;Other&#x27; | 3
+  &#x27;Undergraduates&#x27; | 1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 類別無序，折線會暗示連續<span class=raw> [nominal_categories_line_implies_continuity]</span></div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0806|bar" data-fig="CS-A0806" data-src="pie_chart"
+ data-tgt="bar" data-rule="A">
+<div class="hd"><b>77.</b> CS-A0806 · <b>pie_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0806.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;&#x27;: 20.0
+  &#x27;&#x27;: 52.0
+  &#x27;&#x27;: 6.0
+  &#x27;&#x27;: 22.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(4/4)]</span></div></div></div><div class="card" data-key="BM-A0266|mindmap" data-fig="BM-A0266" data-src="architecture"
+ data-tgt="mindmap" data-rule="A">
+<div class="hd"><b>78.</b> BM-A0266 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0266.png">
+<pre>  群組 g1 &#x27;Positioning&#x27;
+  群組 g2 &#x27;Content&#x27;
+  群組 g3 &#x27;Activations&#x27;
+  群組 g4 &#x27;Editorial themes&#x27;
+  群組 g5 &quot;Target and KPI&#x27;s&quot;
+  群組 g6 &#x27;Brand&#x27;
+  元件 n1 &#x27;Social Media&#x27;  ∈ g1
+  元件 n2 &#x27;Media co-labs&#x27;  ∈ g1
+  元件 n3 &#x27;PR&#x27;  ∈ g1
+  元件 n4 &#x27;Partnerships&#x27;  ∈ g1
+  元件 n5 &#x27;Ambassadors&#x27;  ∈ g1
+  元件 n6 &#x27;Earned media&#x27;  ∈ g1
+  元件 n7 &#x27;Events&#x27;  ∈ g1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="BM-A0850|treemap" data-fig="BM-A0850" data-src="pie_chart"
+ data-tgt="treemap" data-rule="A">
+<div class="hd"><b>79.</b> BM-A0850 · <b>pie_chart → treemap</b>
+ <span class="desc">（矩形樹圖：面積代表占比）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/pie_chart/BM-A0850.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;Asia&#x27;: 5
+  &#x27;Americas&#x27;: 68
+  &#x27;EMEA&#x27;: 27</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0500|step_list" data-fig="BM-A0500" data-src="cycle"
+ data-tgt="step_list" data-rule="B">
+<div class="hd"><b>80.</b> BM-A0500 · <b>cycle → step_list</b>
+ <span class="desc">（步驟清單：線性 1→2→3，沒有回到起點）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/cycle/BM-A0500.png">
+<pre>標題: Advocacy Programs
+中心: &#x27;&#x27;  方向: clockwise
+  1. n1 &#x27;Advocacy Programs&#x27;
+  2. n2 &#x27;Maximize Organic Reach and Trust of your Content&#x27;
+  3. n3 &#x27;Increase Engagement: Sharing, Voting, Attending, Buying&#x27;
+  4. n4 &#x27;Gain Insight through Analytics, Improve Content Performance&#x27;
+  5. n5 &#x27;Boost Employee Morale, Build Brand Champions&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 失去「回到起點」<span class=raw> [loop_closure]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0260|mindmap" data-fig="CS-A0260" data-src="architecture"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>81.</b> CS-A0260 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0260.png">
+<pre>標題: Servers
+  群組 g1 &#x27;Client 1&#x27;
+  群組 g2 &#x27;Client 2&#x27;
+  群組 g3 &#x27;Server A&#x27;
+  元件 n1 &#x27;Browser&#x27;  ∈ g1
+  元件 n2 &#x27;Browser&#x27;  ∈ g2
+  元件 n3 &#x27;Internet&#x27;  ∈ —
+  元件 n4 &#x27;Server B&#x27;  ∈ —
+  元件 n5 &#x27;Bank Server&#x27;  ∈ —
+  元件 n6 &#x27;ERP&#x27;  ∈ —
+  元件 n7 &#x27;HTTP Server&#x27;  ∈ g3
+  元件 n8 &#x27;App. Server&#x27;  ∈ g3
+  元件 n9 &#x27;Database Server&#x27;  ∈ g3
+  元件 n10 &#x27;URL index.html prog1.cgi&#x27;  ∈ g3
+  元件 n11 &#x27;prog2.class&#x27;  ∈ g3
+  n1 — n3
+  n2 — n3
+  n3 — n4
+  n3 — n5
+  n3 — g3  (HTTP TCP/IP)
+  n6 — g3
+  n7 — n8
+  n8 — n9
+  n10 → n7
+  n11 → n8</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0202|layered_stack" data-fig="BM-A0202" data-src="architecture"
+ data-tgt="layered_stack" data-rule="A">
+<div class="hd"><b>82.</b> BM-A0202 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0202.png">
+<pre>  群組 g1 &#x27;External Application&#x27;
+  群組 g2 &#x27;Web UI&#x27;
+  群組 g3 &#x27;cortex&#x27;
+  群組 g4 &#x27;Model&#x27;
+  元件 n1 &#x27;View&#x27;  ∈ g1
+  元件 n2 &#x27;Controller&#x27;  ∈ g1
+  元件 n3 &#x27;View&#x27;  ∈ g2
+  元件 n4 &#x27;Controller&#x27;  ∈ g2
+  元件 n5 &#x27;View&#x27;  ∈ g3
+  元件 n6 &#x27;Controller&#x27;  ∈ g3
+  元件 n7 &#x27;Business Logic&#x27;  ∈ g3
+  元件 n8 &#x27;Business Logic&#x27;  ∈ g4
+  元件 n9 &#x27;Data Model&#x27;  ∈ g4</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 層的上下順序未知<span class=raw> [layer_order_unknown]</span></div></div></div><div class="card" data-key="BM-A0103|cycle" data-fig="BM-A0103" data-src="flowchart"
+ data-tgt="cycle" data-rule="C">
+<div class="hd"><b>83.</b> BM-A0103 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0103.png">
+<pre>標題: Stage 6 – Managerial Analysis
+  n1 [process] &#x27;6.1 Update Schedule Progress&#x27;
+  n2 [process] &#x27;6.2 Integrate All Schedule data and assess issues&#x27;
+  n3 [process] &#x27;6.3 Identify top SV to PD and PM&#x27;
+  n4 [process] &#x27;6.4 PD Identify the Schedule Variances for options&#x27;
+  n5 [process] &#x27;6.5 Provide options for cost, time and do nothing&#x27;
+  n6 [process] &#x27;6.9 Provide options for cost, time and do nothing&#x27;
+  n7 [process] &#x27;6.8 PD Identify the Cost Variances for options&#x27;
+  n8 [process] &#x27;6.7 Identify top CV to PD and PM&#x27;
+  n9 [process] &#x27;6.6 PM Agree Actions&#x27;
+  n10 [process] &#x27;6.12 Confirm the decision from the option analysis&#x27;
+  n11 [process] &#x27;6.13 Capture actions and minutes&#x27;
+  n12 [process] &#x27;6.14 Implement the decisions&#x27;
+  n13 [process] &#x27;6.10 Produce EV reports&#x27;
+  n14 [process] &#x27;6.11 Review options in meeting&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n13
+  n3 → n5
+  n5 → n13
+  n6 → n7
+  n7 → n13
+  n8 → n9
+  n9 → n10
+  n10 → n11
+  n11 → n12
+  n13 → n14</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有主迴圈<span class=raw> [no_main_loop]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0077|mindmap" data-fig="BM-A0077" data-src="flowchart"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>84.</b> BM-A0077 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0077.png">
+<pre>  n1 [process] &#x27;1&#x27;
+  n2 [process] &#x27;2&#x27;
+  n3 [process] &#x27;3&#x27;
+  n4 [process] &#x27;4&#x27;
+  n5 [process] &#x27;5&#x27;
+  n6 [process] &#x27;Connect&#x27;
+  n7 [process] &#x27;Discover&#x27;
+  n8 [process] &#x27;Generate UI&#x27;
+  n9 [process] &#x27;Define Data&#x27;
+  n10 [process] &#x27;Publish&#x27;
+  n1 → n6
+  n2 → n7
+  n3 → n8
+  n4 → n9
+  n5 → n10</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 加上虛擬根節點<span class=raw> [virtual_root_added]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0058|timeline" data-fig="BM-A0058" data-src="flowchart"
+ data-tgt="timeline" data-rule="A">
+<div class="hd"><b>85.</b> BM-A0058 · <b>flowchart → timeline</b>
+ <span class="desc">（時間軸／步驟圖：單一路徑、依先後排列）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0058.png">
+<pre>  n1 [process] &#x27;Desired perceptions about brand&#x27;
+  n2 [process] &#x27;Visual Identity\nLogos\nPhotos, videos\nWriting/copy\nBrand experiences&#x27;
+  n3 [process] &#x27;Actual perceptions about brand&#x27;
+  n1 → n2
+  n2 → n3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 沒有時間標籤<span class=raw> [no_time_labels]</span></div></div></div><div class="card" data-key="CS-A0735|pie" data-fig="CS-A0735" data-src="bar_chart"
+ data-tgt="pie" data-rule="B">
+<div class="hd"><b>86.</b> CS-A0735 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/bar_chart/CS-A0735.png">
+<pre>horizontal / grouped / 單位 &#x27;seconds&#x27; / 數值 estimated
+  類別 | Series 1 | Series 2
+  &#x27;Features&#x27; | 0.7 | None
+  &#x27;aspx?noc&#x27; | 0.1 | 0.1
+  &#x27;css/features.css&#x27; | 0.15 | 0.15
+  &#x27;m/css/print.css&#x27; | 0.15 | 0.15
+  &#x27;overview&#x27; | 0.7 | 0.7
+  &#x27;.tant-tall-bg.gif&#x27; | 0.8 | None
+  &#x27;n-fact-sheet.gif&#x27; | 1.3 | None
+  &#x27;ext/swfobject.js&#x27; | 1.3 | 1.4
+  &#x27;mtext=Overview&#x27; | 1.5 | None
+  &#x27;23679998568&#x27; | 1.7 | 1.7
+  &#x27;.aspx?noc&#x27; | 1.7 | None
+  &#x27;=V&amp;amp;AQE=1&#x27; | 1.7 | None
+  &#x27;islanding_Page_1&#x27; | 2.4 | 2.5</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 多系列只能取一個或拆成多個圓餅<span class=raw> [only_one_series_or_small_multiples]</span>、超過 7 類，尾端併入「其他」<span class=raw> [tail_merged_into_other(&gt;7)]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: ⚠ 阻斷：數值為 null<span class=raw> [!values_null(6/26)]</span>、數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0908|bar" data-fig="CS-A0908" data-src="line_chart"
+ data-tgt="bar" data-rule="B">
+<div class="hd"><b>87.</b> CS-A0908 · <b>line_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0908.png">
+<pre>x: &#x27;&#x27; (categorical)  y: &#x27;&#x27; &#x27;&#x27;  數值 estimated
+  —: 0.80=0.7, 0.85=0.78, 0.90=0.85, 0.95=0.92, 1.00=1.0
+  —: 0.80=0.62, 0.85=0.7, 0.90=0.78, 0.95=0.88, 1.00=1.0
+  —: 0.80=0.58, 0.85=0.65, 0.90=0.72, 0.95=0.82, 1.00=1.0
+  —: 0.80=0.55, 0.85=0.62, 0.90=0.68, 0.95=0.78, 1.00=1.0
+  —: 0.80=0.52, 0.85=0.58, 0.90=0.65, 0.95=0.75, 1.00=1.0
+  —: 0.80=0.5, 0.85=0.55, 0.90=0.62, 0.95=0.72, 1.00=1.0
+  —: 0.80=0.48, 0.85=0.52, 0.90=0.58, 0.95=0.68, 1.00=1.0
+  —: 0.80=0.45, 0.85=0.5, 0.90=0.55, 0.95=0.65, 1.00=1.0
+  —: 0.80=0.42, 0.85=0.48, 0.90=0.52, 0.95=0.62, 1.00=1.0
+  —: 0.80=0.4, 0.85=0.45, 0.90=0.5, 0.95=0.58, 1.00=1.0
+  —: 0.80=0.38, 0.85=0.42, 0.90=0.48, 0.95=0.55, 1.00=1.0
+  —: 0.80=0.35, 0.85=0.4, 0.90=0.45, 0.95=0.52, 1.00=1.0
+  —: 0.80=0.32, 0.85=0.38, 0.90=0.42, 0.95=0.5, 1.00=1.0
+  —: 0.85=0.3, 0.90=0.38, 0.95=0.48, 1.00=1.0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 各系列 x 不對齊<span class=raw> [series_x_not_aligned]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span>、y 軸意義缺<span class=raw> [y_axis_meaning_missing]</span></div></div></div><div class="card" data-key="CS-A0668|grouped_bar" data-fig="CS-A0668" data-src="matrix"
+ data-tgt="grouped_bar" data-rule="A">
+<div class="hd"><b>88.</b> CS-A0668 · <b>matrix → grouped_bar</b>
+ <span class="desc">（群組長條圖：儲存格須為數值）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/matrix/CS-A0668.png">
+<pre>kind: quadrant_2x2
+  [0,0] &#x27;1&#x27;
+  [0,1] &#x27;2&#x27;
+  [1,0] &#x27;3&#x27;
+  [1,1] &#x27;4&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 列／欄標籤空白<span class=raw> [row_col_label_empty(4/4)]</span></div></div></div><div class="card" data-key="CS-A0280|mindmap" data-fig="CS-A0280" data-src="architecture"
+ data-tgt="mindmap" data-rule="C">
+<div class="hd"><b>89.</b> CS-A0280 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0280.png">
+<pre>  元件 n1 &#x27;Sub-system 1&#x27;  ∈ —
+  元件 n2 &#x27;Sub-system 2&#x27;  ∈ —
+  元件 n3 &#x27;Sub-system 3&#x27;  ∈ —
+  元件 n4 &#x27;Sub-system 4&#x27;  ∈ —
+  元件 n5 &#x27;Event and message handler&#x27;  ∈ —
+  n1 — n5
+  n2 — n5
+  n3 — n5
+  n4 — n5</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 結構全在連線上、沒有群組<span class=raw> [structure_is_only_connections]</span></div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="CS-A0287|mindmap" data-fig="CS-A0287" data-src="architecture"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>90.</b> CS-A0287 · <b>architecture → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0287.png">
+<pre>  群組 n1 &#x27;dating business&#x27;
+  群組 n2 &#x27;dating website&#x27;  ⊂ n1
+  群組 n3 &#x27;daters&#x27;
+  元件 n4 &#x27;guidelines&#x27;  ∈ n1
+  元件 n5 &#x27;EULA&#x27;  ∈ n1
+  元件 n6 &#x27;service policy enforcement&#x27;  ∈ n2
+  元件 n7 &#x27;community managers&#x27;  ∈ n2
+  元件 n8 &#x27;filter algorithms&#x27;  ∈ n2
+  元件 n9 &#x27;marketing&#x27;  ∈ n1
+  元件 n10 &#x27;website designers&#x27;  ∈ n1
+  元件 n11 &#x27;developers&#x27;  ∈ n1
+  元件 n12 &#x27;site copy + images&#x27;  ∈ n2
+  元件 n13 &#x27;images&#x27;  ∈ n2
+  元件 n14 &#x27;msging tools&#x27;  ∈ n2
+  元件 n15 &#x27;profile tools&#x27;  ∈ n2
+  元件 n16 &#x27;user profiles&#x27;  ∈ n3
+  元件 n17 &#x27;filtering tools&#x27;  ∈ n2
+  元件 n18 &#x27;user activity data&#x27;  ∈ n2
+  元件 n19 &#x27;free text&#x27;  ∈ n2
+  元件 n20 &#x27;structured data&#x27;  ∈ n2
+  元件 n21 &#x27;database&#x27;  ∈ n2
+  元件 n22 &#x27;algorithm designers&#x27;  ∈ n1
+  元件 n23 &#x27;matching code&#x27;  ∈ n2
+  元件 n24 &#x27;desirable match results&#x27;  ∈ n3
+  元件 n25 &#x27;undesirable match results&#x27;  ∈ n3
+  元件 n26 &#x27;pseudocode&#x27;  ∈ n1
+  元件 n27 &#x27;back-end&#x27;  ∈ n2
+  n18 — n21
+  n19 — n21
+  n20 — n21
+  n21 — n23
+  n23 — n24
+  n23 — n25
+  n26 — n23
+  n22 — n23
+  n11 — n27
+  n10 — n27
+  n9 — n27
+  n12 — n27
+  n13 — n27
+  n14 — n27
+  n15 — n27
+  n17 — n27
+  n18 — n27
+  n19 — n27
+  n20 — n27
+  n21 — n27
+  n23 — n27
+  n24 — n27
+  n25 — n27
+  n26 — n27
+  n22 — n27
+  n16 — n27</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="CS-A0959|bar" data-fig="CS-A0959" data-src="line_chart"
+ data-tgt="bar" data-rule="B">
+<div class="hd"><b>91.</b> CS-A0959 · <b>line_chart → bar</b>
+ <span class="desc">（長條圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0959.png">
+<pre>標題: FFT, N=512
+x: &#x27;Frequency index, p&#x27; (numeric)  y: &#x27;Imag(X)&#x27; &#x27;p&#x27;  數值 estimated
+  Anti-Symmetric: 0=0, 50=0, 100=0, 150=0, 200=0, 250=0, 300=0, 350=0, 400=0, 450=0, 500=0</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 連續 x 被離散化<span class=raw> [continuous_x_discretised]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0831|treemap" data-fig="CS-A0831" data-src="pie_chart"
+ data-tgt="treemap" data-rule="A">
+<div class="hd"><b>92.</b> CS-A0831 · <b>pie_chart → treemap</b>
+ <span class="desc">（矩形樹圖：面積代表占比）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0831.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;&#x27;: 30
+  &#x27;&#x27;: 23
+  &#x27;&#x27;: 19
+  &#x27;&#x27;: 14
+  &#x27;&#x27;: 14</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 扇形標籤空白<span class=raw> [slice_label_empty(5/5)]</span></div></div></div><div class="card" data-key="BM-A0214|layered_stack" data-fig="BM-A0214" data-src="architecture"
+ data-tgt="layered_stack" data-rule="C">
+<div class="hd"><b>93.</b> BM-A0214 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0214.png">
+<pre>標題: Motion Power
+  群組 g1 &#x27;Motion Power&#x27;
+  元件 n1 &#x27;Logic&#x27;  ∈ g1
+  元件 n2 &#x27;HMI&#x27;  ∈ g1
+  元件 n3 &#x27;Process Control&#x27;  ∈ g1
+  元件 n4 &#x27;Device Network&#x27;  ∈ g1
+  元件 n5 &#x27;Control Network&#x27;  ∈ g1
+  元件 n6 &#x27;Logic&#x27;  ∈ —
+  元件 n7 &#x27;HMI&#x27;  ∈ —
+  元件 n8 &#x27;Common Development Platform &amp; Configuration Tools&#x27;  ∈ —
+  元件 n9 &#x27;Common Tagging &amp; Single Database&#x27;  ∈ —
+  元件 n10 &#x27;Process Control&#x27;  ∈ —
+  元件 n11 &#x27;Motion&#x27;  ∈ —
+  元件 n12 &#x27;Power&#x27;  ∈ —
+  n6 — n8
+  n7 — n9
+  n6 — n10
+  n7 — n12
+  n6 — n11
+  n7 — n11</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 不足兩個群組、無法分層<span class=raw> [&lt;2_groups_no_layers]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0193|mindmap" data-fig="CS-A0193" data-src="flowchart"
+ data-tgt="mindmap" data-rule="A">
+<div class="hd"><b>94.</b> CS-A0193 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0193.png">
+<pre>  n1 [process] &#x27;Document Load&#x27;
+  n2 [process] &#x27;Parsing&#x27;
+  n3 [process] &#x27;Extraction&#x27;
+  n4 [process] &#x27;Transformation&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0472|step_list" data-fig="BM-A0472" data-src="cycle"
+ data-tgt="step_list" data-rule="B">
+<div class="hd"><b>95.</b> BM-A0472 · <b>cycle → step_list</b>
+ <span class="desc">（步驟清單：線性 1→2→3，沒有回到起點）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/cycle/BM-A0472.png">
+<pre>中心: &#x27;&#x27;  方向: clockwise
+  1. n1 &#x27;Solve one/more projects&#x27;
+  2. n2 &#x27;Prove value&#x27;
+  3. n3 &#x27;Expand to other use cases&#x27;
+  4. n4 &#x27;Reusability and scalability&#x27;
+  5. n5 &#x27;Expand enterprise-wide&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 失去「回到起點」<span class=raw> [loop_closure]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0915|pie" data-fig="CS-A0915" data-src="line_chart"
+ data-tgt="pie" data-rule="C">
+<div class="hd"><b>96.</b> CS-A0915 · <b>line_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0915.png">
+<pre>x: &#x27;d&#x27; (numeric)  y: &#x27;Number of rules&#x27; &#x27;x 10^4&#x27;  數值 estimated
+  rules: 2=0, 3=0, 4=0, 5=0, 6=0, 7=0.2, 8=0.5, 9=1.5, 10=5.8</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: x 上的序列不是整體的部分<span class=raw> [series_over_x_not_parts_of_whole]</span></div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0227|table" data-fig="BM-A0227" data-src="architecture"
+ data-tgt="table" data-rule="B">
+<div class="hd"><b>97.</b> BM-A0227 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0227.png">
+<pre>  群組 g1 &#x27;Offsite&#x27;
+  群組 g2 &#x27;Onsite/Shop&#x27;
+  群組 g3 &#x27;internal Tracking and Logging&#x27;  ⊂ g2
+  群組 g4 &#x27;Collect and Distribute Messages&#x27;  ⊂ g2
+  群組 g5 &#x27;external Tracking&#x27;  ⊂ g2
+  群組 g6 &#x27;process and analyse&#x27;  ⊂ g2
+  元件 n1 &#x27;Adwords&#x27;  ∈ g1
+  元件 n2 &#x27;Marketplaces&#x27;  ∈ g1
+  元件 n3 &#x27;Affiliates&#x27;  ∈ g1
+  元件 n4 &#x27;Banner&#x27;  ∈ g1
+  元件 n5 &#x27;Visitor Actions&#x27;  ∈ g2
+  元件 n6 &#x27;Order Data&#x27;  ∈ g2
+  元件 n7 &#x27;Logistics&#x27;  ∈ g2
+  元件 n8 &#x27;Service and Operations&#x27;  ∈ g2
+  元件 n9 &#x27;Own Visitor Tracking&#x27;  ∈ g3
+  元件 n10 &#x27;Application Logging&#x27;  ∈ g3
+  元件 n11 &#x27;RabbitMQ&#x27;  ∈ g4
+  元件 n12 &#x27;Logstash &amp; Lumberjack&#x27;  ∈ g4
+  元件 n13 &#x27;webrekit&#x27;  ∈ g5
+  元件 n14 &#x27;google analytics&#x27;  ∈ g5
+  元件 n15 &#x27;HDFS&#x27;  ∈ g6
+  元件 n16 &#x27;Hadoop&#x27;  ∈ g6
+  元件 n17 &#x27;DWH + BI&#x27;  ∈ g6
+  g2 → g3
+  g1 → g3
+  g3 → g4
+  g1 → g5
+  g5 → g6
+  g4 → g6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span>、群組巢狀被攤平<span class=raw> [group_nesting]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0559|mindmap" data-fig="BM-A0559" data-src="matrix"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>98.</b> BM-A0559 · <b>matrix → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/matrix/BM-A0559.png">
+<pre>kind: quadrant_2x2
+x_axis: &#x27;&#x27;  low=&#x27;Factory&#x27; high=&#x27;Support&#x27;
+  [0,0] &#x27;Strategic\nService oriented\nCosts important but\nsecondary to delivery&#x27;
+  [0,1] &#x27;High potential\nInnovative\nGive it a try\nBe prepared to cut&#x27;
+  [1,0] &#x27;High quality\nReliable\nDisciplined operation\nTightly managed\nFactory&#x27;
+  [1,1] &#x27;Get the job done\nReliable\nMinimise cost\nSupport&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 二維座標軸意義被攤平<span class=raw> [2d_axes_flattened]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="BM-A0180|cycle" data-fig="BM-A0180" data-src="flowchart"
+ data-tgt="cycle" data-rule="B">
+<div class="hd"><b>99.</b> BM-A0180 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0180.png">
+<pre>  n1 [process] &#x27;Idea\nNew and On-going\nProjects (for\nsubsequent years)&#x27;
+  n2 [process] &#x27;SUBMISSION\nLoad Project\nrequirements into\nForumPass EIC Portfolio\nHopper&#x27;
+  n3 [process] &#x27;QUALIFICATION\nPMO Quality validation,\nprioritisation, alignment to\nHorizontals / Verticals&#x27;
+  n4 [process] &#x27;THEME REVIEW\nStrategic review and\nprioritisation / shortlist&#x27;
+  n5 [process] &#x27;EIC EXECUTIVE REVIEW\nFinal joint approval of\nproject portfolio to be\nplanned and delivered&#x27;
+  n6 [process] &quot;Rejected Projects either\nNo-Go or &#x27;holding&#x27; as\nreserve projects&quot;
+  n7 [process] &#x27;LAUNCH\nFinal projects budgeted as\nWork Centre level and\nLaunch requirements\ncreated&#x27;
+  n8 [process] &#x27;BASELINE\nDetailed planning and\nbudgeting completed\n(minimum @ Work\nCentre level)&#x27;
+  n9 [process] &#x27;LIVE PROJECTS\nActive Projects loaded\nand managed for delivery&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5
+  n5 → n6
+  n5 → n7
+  n7 → n8
+  n8 → n9
+  n6 → n1</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 環外節點丟失<span class=raw> [off_cycle_nodes]</span>、環上的分支／弦丟失<span class=raw> [chords_or_branches]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0370|layered_stack" data-fig="BM-A0370" data-src="architecture"
+ data-tgt="layered_stack" data-rule="A">
+<div class="hd"><b>100.</b> BM-A0370 · <b>architecture → layered_stack</b>
+ <span class="desc">（分層堆疊圖：數個平行的層，每層放若干元件）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/architecture/BM-A0370.png">
+<pre>標題: Specialization Portfolio
+  群組 g1 &#x27;Architecture&#x27;
+  群組 g2 &#x27;Technology&#x27;
+  群組 g3 &#x27;Unified Communications&#x27;
+  群組 g4 &#x27;Security&#x27;
+  群組 g5 &#x27;Entry&#x27;
+  群組 g6 &#x27;Express&#x27;
+  群組 g7 &#x27;Advanced&#x27;
+  群組 g8 &#x27;Master&#x27;
+  群組 g9 &#x27;Global Commerce&#x27;
+  元件 n1 &#x27;Collaboration Architecture&#x27;  ∈ g1
+  元件 n2 &#x27;Data Center Architecture&#x27;  ∈ g1
+  元件 n3 &#x27;Borderless Network Architecture&#x27;  ∈ g1
+  元件 n4 &#x27;Unified Computing&#x27;  ∈ g2
+  元件 n5 &#x27;Unified Fabric&#x27;  ∈ g2
+  元件 n6 &#x27;Unified Communications&#x27;  ∈ g2
+  元件 n7 &#x27;Wireless LAN&#x27;  ∈ g2
+  元件 n8 &#x27;Security&#x27;  ∈ g2
+  元件 n9 &#x27;Routing &amp; Switching&#x27;  ∈ g2
+  元件 n10 &#x27;Data Center Storage Networking&#x27;  ∈ g2
+  元件 n11 &#x27;Data Center Networking Infrastructure&#x27;  ∈ g2
+  元件 n12 &#x27;Small Business&#x27;  ∈ g5
+  元件 n13 &#x27;Small Business Foundation&#x27;  ∈ g5
+  元件 n14 &#x27;Unified Communications&#x27;  ∈ g6
+  元件 n15 &#x27;Foundation&#x27;  ∈ g6
+  元件 n16 &#x27;Integrated Architectures Specialization (IAS)&#x27;  ∈ g9</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 層的上下順序未知<span class=raw> [layer_order_unknown]</span></div></div></div><div class="card" data-key="CS-A0355|table" data-fig="CS-A0355" data-src="architecture"
+ data-tgt="table" data-rule="C">
+<div class="hd"><b>101.</b> CS-A0355 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0355.png">
+<pre>  元件 n1 &#x27;PostgresSQL&#x27;  ∈ —
+  元件 n2 &#x27;Automate Explorer Read/Write/Reset/Restore&#x27;  ∈ —
+  元件 n3 &#x27;Tools (Export/Import)&#x27;  ∈ —
+  元件 n4 &#x27;Automate Engine Process Model&#x27;  ∈ —
+  n1 → n2  (R/W)
+  n1 → n3  (R/W)
+  n4 → n1  (R)</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有群組、無法成欄<span class=raw> [no_groups_no_columns]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0148|cycle" data-fig="CS-A0148" data-src="flowchart"
+ data-tgt="cycle" data-rule="C">
+<div class="hd"><b>102.</b> CS-A0148 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0148.png">
+<pre>  n1 [process] &#x27;Intro +\nConsent&#x27;
+  n2 [process] &#x27;UI1\n2 tasks&#x27;
+  n3 [process] &#x27;UI2\n2 tasks&#x27;
+  n4 [process] &#x27;UI3\n2 tasks&#x27;
+  n5 [process] &#x27;QA +\nDebrief&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n5</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有主迴圈<span class=raw> [no_main_loop]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0686|grouped_bar" data-fig="CS-A0686" data-src="matrix"
+ data-tgt="grouped_bar" data-rule="C">
+<div class="hd"><b>103.</b> CS-A0686 · <b>matrix → grouped_bar</b>
+ <span class="desc">（群組長條圖：儲存格須為數值）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/matrix/CS-A0686.png">
+<pre>kind: comparison_grid
+列標籤: [&#x27;Quiet&#x27;, &#x27;Transmit&#x27;]
+欄標籤: [&#x27;Quiet&#x27;, &#x27;Transmit&#x27;]
+  [0,0] &#x27;(0, 0)&#x27;
+  [0,1] &#x27;(0, 1-c)&#x27;
+  [1,0] &#x27;(1-c, 0)&#x27;
+  [1,1] &#x27;(-c, -c)&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 儲存格不是數值<span class=raw> [cells_not_numeric]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0746|pie" data-fig="BM-A0746" data-src="bar_chart"
+ data-tgt="pie" data-rule="C">
+<div class="hd"><b>104.</b> BM-A0746 · <b>bar_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0746.png">
+<pre>horizontal / single / 單位 &#x27;%&#x27; / 數值 labeled
+  類別 | s1
+  &#x27;…I don’t usually click on ads&#x27; | 90
+  &#x27;…I don’t usually interact with ads&#x27; | 87
+  &#x27;There was nothing more that I wanted to learn about the products&#x27; | 73
+  &#x27;…I got all the information I needed without interacting with the ad&#x27; | 54
+  &#x27;…I was afraid the ad would open a new page&#x27; | 42
+  &#x27;…the ad did not seem unique&#x27; | 40
+  &#x27;…the ad did not seem me relevant&#x27; | 36
+  &#x27;…I didn’t know I could interact with the ad&#x27; | 36
+  &#x27;…the ad did not seem informative&#x27; | 29</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 百分比加總不是 100<span class=raw> [pct_sum_487_not_100(multi_response?)]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0298|table" data-fig="CS-A0298" data-src="architecture"
+ data-tgt="table" data-rule="B">
+<div class="hd"><b>105.</b> CS-A0298 · <b>architecture → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/architecture/CS-A0298.png">
+<pre>  群組 g1 &#x27;Input&#x27;
+  群組 g2 &#x27;Architecture Work&#x27;
+  群組 g3 &#x27;Related work&#x27;
+  元件 n1 &#x27;Requirements&#x27;  ∈ g1
+  元件 n2 &#x27;Motivation&#x27;  ∈ g1
+  元件 n3 &#x27;Goals&#x27;  ∈ g1
+  元件 n4 &#x27;Reference Architectures&#x27;  ∈ g2
+  元件 n5 &#x27;Patterns&#x27;  ∈ g2
+  元件 n6 &#x27;Concrete Architectures&#x27;  ∈ g2
+  元件 n7 &#x27;Related Models&#x27;  ∈ g2
+  元件 n8 &#x27;Protocols&#x27;  ∈ g3
+  元件 n9 &#x27;Profiles&#x27;  ∈ g3
+  元件 n10 &#x27;Specifications&#x27;  ∈ g3
+  元件 n11 &#x27;Standards&#x27;  ∈ g3
+  元件 n12 &#x27;Reference Model&#x27;  ∈ —
+  元件 n13 &#x27;Service Oriented Architecture Implementations&#x27;  ∈ —
+  n12 → n4  (guided by)
+  n6 → n4  (derived)
+  g2 → g1  (accounts for)
+  g2 → g3  (considers)
+  n13 → g1  (accounts for)
+  n13 → g2  (constrained by)
+  n13 → g3  (use)</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 元件間連線丟失<span class=raw> [connections]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0957|table" data-fig="CS-A0957" data-src="line_chart"
+ data-tgt="table" data-rule="A">
+<div class="hd"><b>106.</b> CS-A0957 · <b>line_chart → table</b>
+ <span class="desc">（表格）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0957.png">
+<pre>標題: Ramnit Domain Query Patterns by Seed
+x: &#x27;Hours&#x27; (numeric)  y: &#x27;Query Counts&#x27; &#x27;count&#x27;  數值 estimated
+  seed_1: 0=50, 50=75, 100=100, 150=125, 200=150, 250=175, 300=200
+  seed_2: 0=25, 50=50, 100=75, 150=100, 200=125, 250=150, 300=175
+  seed_3: 0=10, 50=25, 100=50, 150=75, 200=100, 250=125, 300=150
+  seed_4: 0=5, 50=15, 100=30, 150=50, 200=75, 250=100, 300=125
+  seed_5: 0=2, 50=10, 100=20, 150=35, 200=50, 250=75, 300=100</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0698|grouped_bar" data-fig="BM-A0698" data-src="matrix"
+ data-tgt="grouped_bar" data-rule="C">
+<div class="hd"><b>107.</b> BM-A0698 · <b>matrix → grouped_bar</b>
+ <span class="desc">（群組長條圖：儲存格須為數值）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/matrix/BM-A0698.png">
+<pre>kind: quadrant_2x2
+x_axis: &#x27;&#x27;  low=&#x27;Trailing Product&#x27; high=&#x27;Leading Product&#x27;
+y_axis: &#x27;&#x27;  low=&#x27;&#x27; high=&#x27;Leading Vendor&#x27;
+  [0,0] &#x27;Innovator\nTableau\nJasperSoft&#x27;
+  [0,1] &#x27;Champion\nMicrosoft\nIBM&#x27;
+  [1,0] &#x27;Emerging Player\nLogiXML\nBirt\nTargit\nPivotLink&#x27;
+  [1,1] &#x27;Market Pillar&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 儲存格不是數值<span class=raw> [cells_not_numeric]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0697|mindmap" data-fig="CS-A0697" data-src="matrix"
+ data-tgt="mindmap" data-rule="A">
+<div class="hd"><b>108.</b> CS-A0697 · <b>matrix → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/matrix/CS-A0697.png">
+<pre>kind: quadrant_2x2
+  [0,0] &#x27;High Uncertainty Low Delay&#x27;
+  [0,1] &#x27;PAIN&#x27;
+  [1,0] &#x27;Low Uncertainty Low Delay&#x27;
+  [1,1] &#x27;Low Uncertainty High Delay&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="CS-A0894|line" data-fig="CS-A0894" data-src="pie_chart"
+ data-tgt="line" data-rule="C">
+<div class="hd"><b>109.</b> CS-A0894 · <b>pie_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/pie_chart/CS-A0894.png">
+<pre>標題: GOOGLE IN 60 SECONDS
+pie / 單位 &#x27;&#x27; / 數值 labeled
+  &#x27;Google&#x27;: 72
+  &#x27;Spotify&#x27;: 2
+  &#x27;Dailymotion&#x27;: 14
+  &#x27;Twitter&#x27;: 70
+  &#x27;Apple&#x27;: 15
+  &#x27;Microsoft&#x27;: 347
+  &#x27;Netflix&#x27;: 571
+  &#x27;Amazon&#x27;: 17
+  &#x27;LinkedIn&#x27;: 20
+  &#x27;Tumblr&#x27;: 204
+  &#x27;Wikipedia&#x27;: 660
+  &#x27;Pinterest&#x27;: 11
+  &#x27;Yahoo&#x27;: 11
+  &#x27;Bing&#x27;: 104
+  &#x27;Baidu&#x27;: 278
+  &#x27;Flickr&#x27;: 20
+  &#x27;Skype&#x27;: 14
+  &#x27;Facebook&#x27;: 41
+  &#x27;YouTube&#x27;: 41</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 部分與整體沒有順序<span class=raw> [parts_of_whole_have_no_order]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0849|line" data-fig="BM-A0849" data-src="pie_chart"
+ data-tgt="line" data-rule="C">
+<div class="hd"><b>110.</b> BM-A0849 · <b>pie_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/pie_chart/BM-A0849.png">
+<pre>pie / 單位 &#x27;%&#x27; / 數值 labeled
+  &#x27;PC&#x27;: 12
+  &#x27;PS4&#x27;: 52
+  &#x27;Xbox1&#x27;: 36</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 部分與整體沒有順序<span class=raw> [parts_of_whole_have_no_order]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0064|cycle" data-fig="BM-A0064" data-src="flowchart"
+ data-tgt="cycle" data-rule="B">
+<div class="hd"><b>111.</b> BM-A0064 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0064.png">
+<pre>  n1 [process] &#x27;Idea&#x27;
+  n2 [process] &#x27;Requirements analysis and UI/UX design&#x27;
+  n3 [process] &#x27;MVP&#x27;
+  n4 [process] &#x27;Launch, user feedback&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n4 → n2</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 環外節點丟失<span class=raw> [off_cycle_nodes]</span>、環上的分支／弦丟失<span class=raw> [chords_or_branches]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0797|line" data-fig="BM-A0797" data-src="bar_chart"
+ data-tgt="line" data-rule="C">
+<div class="hd"><b>112.</b> BM-A0797 · <b>bar_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0797.png">
+<pre>vertical / single / 單位 &#x27;%&#x27; / 數值 labeled
+  類別 | s1
+  &#x27;KOREA&#x27; | 31
+  &#x27;CHINA&#x27; | 27
+  &#x27;JAME&#x27; | 27
+  &#x27;PAPUANEWGUINEA&#x27; | 23
+  &#x27;KONG&#x27; | 23
+  &#x27;GERMANY&#x27; | 20
+  &#x27;TURKEY&#x27; | 17
+  &#x27;MALAYSIA&#x27; | 17
+  &#x27;UK&#x27; | 14
+  &#x27;USA&#x27; | 14
+  &#x27;SPAIN&#x27; | 17
+  &#x27;CHINA&#x27; | 17
+  &#x27;ITALY&#x27; | 14
+  &#x27;VIETNAM&#x27; | 13
+  &#x27;PAKISTAN&#x27; | 13
+  &#x27;AUSTRALIA&#x27; | 13
+  &#x27;BRAZIL&#x27; | 13
+  &#x27;MEXICO&#x27; | 14
+  &#x27;ICELAND&#x27; | 14
+  &#x27;CANADA&#x27; | 13
+  &#x27;FRANCE&#x27; | 12
+  &#x27;SOUTHAFRICA&#x27; | 11
+  &#x27;PHILIPPINES&#x27; | 11
+  &#x27;AUSTRALAND&#x27; | 11
+  &#x27;INDONESIA&#x27; | 9
+  &#x27;INDIA&#x27; | 6
+  &#x27;RUSSIA&#x27; | 6
+  &#x27;JAPAN&#x27; | 6</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 類別無序，折線會暗示連續<span class=raw> [nominal_categories_line_implies_continuity]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0472|step_list" data-fig="CS-A0472" data-src="cycle"
+ data-tgt="step_list" data-rule="B">
+<div class="hd"><b>113.</b> CS-A0472 · <b>cycle → step_list</b>
+ <span class="desc">（步驟清單：線性 1→2→3，沒有回到起點）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/cycle/CS-A0472.png">
+<pre>中心: &#x27;&#x27;  方向: clockwise
+  1. n1 &#x27;Gather Information&#x27;
+  2. n2 &#x27;Plan the attack&#x27;
+  3. n3 &#x27;Play the attack&#x27;
+  4. n4 &#x27;Steal DAIA&#x27;
+  5. n5 &#x27;Select Target&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 失去「回到起點」<span class=raw> [loop_closure]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="BM-A0977|area" data-fig="BM-A0977" data-src="line_chart"
+ data-tgt="area" data-rule="B">
+<div class="hd"><b>114.</b> BM-A0977 · <b>line_chart → area</b>
+ <span class="desc">（面積圖）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/line_chart/BM-A0977.png">
+<pre>x: &#x27;&#x27; (categorical)  y: &#x27;&#x27; &#x27;J -50&#x27;  數值 estimated
+  —: 2009=150, 2010=0, 2011=-10
+  —: 2009=10, 2010=15, 2011=20</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 多系列面積重疊或暗示加總<span class=raw> [overlapping_areas_or_implied_sum]</span>、負值面積語意不清<span class=raw> [negative_area_ambiguous]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="CS-A0465|mindmap" data-fig="CS-A0465" data-src="cycle"
+ data-tgt="mindmap" data-rule="B">
+<div class="hd"><b>115.</b> CS-A0465 · <b>cycle → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/cycle/CS-A0465.png">
+<pre>中心: &#x27;&#x27;  方向: clockwise
+  1. n1 &#x27;Conceptual Modelling&#x27;
+  2. n2 &#x27;General Frameworks&#x27;
+  3. n3 &#x27;Applications&#x27;
+  4. n4 &#x27;User Studies&#x27;</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">B</b><div><b>損失（B）</b>: 階段順序丟失<span class=raw> [stage_order]</span></div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: 根節點名稱缺<span class=raw> [root_label_missing]</span></div></div></div><div class="card" data-key="BM-A0058|cycle" data-fig="BM-A0058" data-src="flowchart"
+ data-tgt="cycle" data-rule="C">
+<div class="hd"><b>116.</b> BM-A0058 · <b>flowchart → cycle</b>
+ <span class="desc">（循環圖：首尾相接的環）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/flowchart/BM-A0058.png">
+<pre>  n1 [process] &#x27;Desired perceptions about brand&#x27;
+  n2 [process] &#x27;Visual Identity\nLogos\nPhotos, videos\nWriting/copy\nBrand experiences&#x27;
+  n3 [process] &#x27;Actual perceptions about brand&#x27;
+  n1 → n2
+  n2 → n3</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有主迴圈<span class=raw> [no_main_loop]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0021|mindmap" data-fig="CS-A0021" data-src="flowchart"
+ data-tgt="mindmap" data-rule="C">
+<div class="hd"><b>117.</b> CS-A0021 · <b>flowchart → mindmap</b>
+ <span class="desc">（心智圖／樹狀圖：單一根節點、每個節點只有一個上層）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/flowchart/CS-A0021.png">
+<pre>  n1 [connector] &#x27;X0&#x27;
+  n2 [connector] &#x27;X1&#x27;
+  n3 [connector] &#x27;X2&#x27;
+  n4 [connector] &#x27;Xt&#x27;
+  n5 [connector] &#x27;E1&#x27;
+  n6 [connector] &#x27;E2&#x27;
+  n7 [connector] &#x27;Et&#x27;
+  n1 → n2
+  n2 → n3
+  n3 → n4
+  n2 → n5
+  n3 → n6
+  n4 → n7</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: 沒有連線、無階層<span class=raw> [no_edges_no_hierarchy]</span></div><div><b>缺口</b>: —</div></div></div><div class="card" data-key="CS-A0973|pie" data-fig="CS-A0973" data-src="line_chart"
+ data-tgt="pie" data-rule="C">
+<div class="hd"><b>118.</b> CS-A0973 · <b>line_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_1000/line_chart/CS-A0973.png">
+<pre>x: &#x27;Day&#x27; (categorical)  y: &#x27;Preference Index (PI)&#x27; &#x27;&#x27;  數值 estimated
+  Rejected-isolated: 6=0.12, 7=0.34, 8=0.31
+  Mated-grouped: 6=-0.29, 7=-0.05, 8=0.09</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: x 上的序列不是整體的部分<span class=raw> [series_over_x_not_parts_of_whole]</span></div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0920|pie" data-fig="BM-A0920" data-src="line_chart"
+ data-tgt="pie" data-rule="C">
+<div class="hd"><b>119.</b> BM-A0920 · <b>line_chart → pie</b>
+ <span class="desc">（圓餅圖：各部分構成一個整體）</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/line_chart/BM-A0920.png">
+<pre>標題: Net Neutrality and Stimulus Impact on Broadband Access
+x: &#x27;Year&#x27; (categorical)  y: &#x27;Subscribers (000s)&#x27; &#x27;000s&#x27;  數值 estimated
+  Series 1: 2007=60000, 2008=70000, 2009=80000, 2010=90000, 2011=100000, 2012=110000, 2013=120000
+  Series 2: 2007=50000, 2008=60000, 2009=70000, 2010=80000, 2011=90000, 2012=100000, 2013=110000</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">C</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: x 上的序列不是整體的部分<span class=raw> [series_over_x_not_parts_of_whole]</span></div><div><b>缺口</b>: 數值為目測估計<span class=raw> [values_estimated]</span></div></div></div><div class="card" data-key="BM-A0747|line" data-fig="BM-A0747" data-src="bar_chart"
+ data-tgt="line" data-rule="A">
+<div class="hd"><b>120.</b> BM-A0747 · <b>bar_chart → line</b>
+ <span class="desc">（折線圖：x 軸有順序（時間／數值））</span></div>
+<div class="body"><img loading="lazy" src="testset_auto_business_1000/bar_chart/BM-A0747.png">
+<pre>vertical / stacked / 單位 &#x27;&#x27; / 數值 labeled
+  類別 | s1
+  &#x27;2010&#x27; | 1.42
+  &#x27;2011&#x27; | 2.16
+  &#x27;2012&#x27; | 3.09
+  &#x27;2013&#x27; | 4.2
+  &#x27;2014&#x27; | 5.64
+  &#x27;2015&#x27; | None</pre></div>
+<div class="q"><span>你的判定：</span><button data-g="A">A</button><button data-g="B">B</button><button data-g="C">C</button>
+ <span class="sep">IR 與原圖：</span><button data-ir="ok">一致</button><button data-ir="err">有錯</button>
+ <input placeholder="備註（為何不同意／IR 錯在哪）"></div>
+<div class="reveal">規則判定 <b class="rv">A</b><div><b>損失（B）</b>: —</div><div><b>棄權原因（C）</b>: —</div><div><b>缺口</b>: ⚠ 阻斷：數值為 null<span class=raw> [!values_null(1/6)]</span></div></div></div></main>
+<script>
+const KEY="conversion_review_v1", st=JSON.parse(localStorage.getItem(KEY)||"{}");
+const cards=[...document.querySelectorAll(".card")]; let cur=0;
+function paint(c){const s=st[c.dataset.key]||{};
+ c.querySelectorAll("[data-g]").forEach(b=>b.classList.toggle("on",b.dataset.g===s.gold));
+ c.querySelectorAll("[data-ir]").forEach(b=>b.classList.toggle("on",b.dataset.ir===s.ir));
+ c.querySelector("input").value=s.note||"";
+ c.classList.toggle("labeled",!!s.gold);
+ c.classList.toggle("agree",!!s.gold&&s.gold===c.dataset.rule);
+ c.classList.toggle("disagree",!!s.gold&&s.gold!==c.dataset.rule);
+ c.classList.toggle("cur",c===cards[cur]);}
+function save(){localStorage.setItem(KEY,JSON.stringify(st));
+ const n=cards.filter(c=>st[c.dataset.key]?.gold).length;
+ document.getElementById("prog").textContent=`已標記 ${n} / ${cards.length}`;}
+function upd(c,patch){st[c.dataset.key]={...(st[c.dataset.key]||{}),...patch};paint(c);save();}
+function go(i){const p=cards[cur];cur=Math.max(0,Math.min(cards.length-1,i));paint(p);paint(cards[cur]);
+ cards[cur].scrollIntoView({block:"center"});}
+cards.forEach((c,i)=>{paint(c);
+ c.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{go(i);upd(c,{gold:b.dataset.g})});
+ c.querySelectorAll("[data-ir]").forEach(b=>b.onclick=()=>{go(i);upd(c,{ir:b.dataset.ir})});
+ c.querySelector("input").onchange=e=>upd(c,{note:e.target.value});});
+document.onkeydown=e=>{if(e.target.tagName==="INPUT")return;const c=cards[cur],k=e.key.toLowerCase();
+ if("123".includes(k)&&k)upd(c,{gold:"ABC"[+k-1]});
+ if(k==="o")upd(c,{ir:"ok"}); if(k==="x")upd(c,{ir:"err"});
+ if(k==="j")go(cur+1); if(k==="k")go(cur-1);};
+document.getElementById("exp").onclick=()=>{
+ const q=v=>'"'+String(v??"").replace(/"/g,'""')+'"';
+ const rows=[["key","figure_id","src","target","rule","gold","ir","note"],...cards.map(c=>{const s=st[c.dataset.key]||{};
+  return [c.dataset.key,c.dataset.fig,c.dataset.src,c.dataset.tgt,c.dataset.rule,s.gold,s.ir,s.note]})];
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob(["\ufeff"+rows.map(r=>r.map(q).join(",")).join("\n")],{type:"text/csv"}));
+ a.download="conversion_review.csv";a.click();};
+save(); go(0);
+</script></html>

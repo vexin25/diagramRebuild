@@ -1,0 +1,1238 @@
+{
+ "$defs": {
+  "ArchComponent": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "label": {
+     "title": "Label",
+     "type": "string"
+    },
+    "group": {
+     "default": "",
+     "description": "id of the innermost enclosing group, empty if none",
+     "title": "Group",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "label"
+   ],
+   "title": "ArchComponent",
+   "type": "object"
+  },
+  "ArchConnection": {
+   "additionalProperties": false,
+   "properties": {
+    "source": {
+     "title": "Source",
+     "type": "string"
+    },
+    "target": {
+     "title": "Target",
+     "type": "string"
+    },
+    "label": {
+     "default": "",
+     "title": "Label",
+     "type": "string"
+    },
+    "directed": {
+     "description": "true if the line has an arrowhead",
+     "title": "Directed",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "source",
+    "target",
+    "directed"
+   ],
+   "title": "ArchConnection",
+   "type": "object"
+  },
+  "ArchGroup": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "label": {
+     "title": "Label",
+     "type": "string"
+    },
+    "parent": {
+     "default": "",
+     "description": "id of the enclosing group, empty if top level",
+     "title": "Parent",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "label"
+   ],
+   "title": "ArchGroup",
+   "type": "object"
+  },
+  "Architecture": {
+   "additionalProperties": false,
+   "description": "components = labeled boxes/modules; groups = enclosing containers, layers or tiers",
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "architecture",
+     "default": "architecture",
+     "title": "Type",
+     "type": "string"
+    },
+    "groups": {
+     "items": {
+      "$ref": "#/$defs/ArchGroup"
+     },
+     "title": "Groups",
+     "type": "array"
+    },
+    "components": {
+     "items": {
+      "$ref": "#/$defs/ArchComponent"
+     },
+     "title": "Components",
+     "type": "array"
+    },
+    "connections": {
+     "items": {
+      "$ref": "#/$defs/ArchConnection"
+     },
+     "title": "Connections",
+     "type": "array"
+    }
+   },
+   "required": [
+    "groups",
+    "components",
+    "connections"
+   ],
+   "title": "Architecture",
+   "type": "object"
+  },
+  "Axis": {
+   "additionalProperties": false,
+   "properties": {
+    "label": {
+     "default": "",
+     "title": "Label",
+     "type": "string"
+    },
+    "unit": {
+     "default": "",
+     "title": "Unit",
+     "type": "string"
+    }
+   },
+   "title": "Axis",
+   "type": "object"
+  },
+  "Axis2": {
+   "additionalProperties": false,
+   "properties": {
+    "label": {
+     "default": "",
+     "title": "Label",
+     "type": "string"
+    },
+    "low": {
+     "default": "",
+     "title": "Low",
+     "type": "string"
+    },
+    "high": {
+     "default": "",
+     "title": "High",
+     "type": "string"
+    }
+   },
+   "title": "Axis2",
+   "type": "object"
+  },
+  "BarChart": {
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "bar_chart",
+     "default": "bar_chart",
+     "title": "Type",
+     "type": "string"
+    },
+    "layout": {
+     "enum": [
+      "single",
+      "grouped",
+      "stacked"
+     ],
+     "title": "Layout",
+     "type": "string"
+    },
+    "category_axis": {
+     "$ref": "#/$defs/Axis",
+     "default": {
+      "label": "",
+      "unit": ""
+     }
+    },
+    "value_axis": {
+     "$ref": "#/$defs/Axis",
+     "default": {
+      "label": "",
+      "unit": ""
+     }
+    },
+    "categories": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Categories",
+     "type": "array"
+    },
+    "series": {
+     "items": {
+      "$ref": "#/$defs/BarSeries"
+     },
+     "minItems": 1,
+     "title": "Series",
+     "type": "array"
+    },
+    "value_source": {
+     "enum": [
+      "labeled",
+      "estimated",
+      "mixed"
+     ],
+     "title": "Value Source",
+     "type": "string"
+    },
+    "style": {
+     "$ref": "#/$defs/BarStyle",
+     "default": {
+      "orientation": "vertical"
+     }
+    }
+   },
+   "required": [
+    "layout",
+    "categories",
+    "series",
+    "value_source"
+   ],
+   "title": "BarChart",
+   "type": "object"
+  },
+  "BarSeries": {
+   "additionalProperties": false,
+   "properties": {
+    "name": {
+     "default": "",
+     "title": "Name",
+     "type": "string"
+    },
+    "values": {
+     "description": "aligned with categories; null if the bar is absent or unreadable",
+     "items": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "title": "Values",
+     "type": "array"
+    }
+   },
+   "required": [
+    "values"
+   ],
+   "title": "BarSeries",
+   "type": "object"
+  },
+  "BarStyle": {
+   "additionalProperties": false,
+   "properties": {
+    "orientation": {
+     "default": "vertical",
+     "enum": [
+      "vertical",
+      "horizontal"
+     ],
+     "title": "Orientation",
+     "type": "string"
+    }
+   },
+   "title": "BarStyle",
+   "type": "object"
+  },
+  "Cycle": {
+   "additionalProperties": false,
+   "description": "stages in loop order; the last stage leads back to the first",
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "cycle",
+     "default": "cycle",
+     "title": "Type",
+     "type": "string"
+    },
+    "center_label": {
+     "default": "",
+     "description": "text in the middle of the cycle, empty if none",
+     "title": "Center Label",
+     "type": "string"
+    },
+    "stages": {
+     "items": {
+      "$ref": "#/$defs/CycleStage"
+     },
+     "title": "Stages",
+     "type": "array"
+    },
+    "extra_edges": {
+     "description": "arrows that are not part of the main loop",
+     "items": {
+      "$ref": "#/$defs/CycleEdge"
+     },
+     "title": "Extra Edges",
+     "type": "array"
+    },
+    "style": {
+     "$ref": "#/$defs/CycleStyle",
+     "default": {
+      "direction": "unknown"
+     }
+    }
+   },
+   "required": [
+    "stages"
+   ],
+   "title": "Cycle",
+   "type": "object"
+  },
+  "CycleEdge": {
+   "additionalProperties": false,
+   "properties": {
+    "source": {
+     "title": "Source",
+     "type": "string"
+    },
+    "target": {
+     "title": "Target",
+     "type": "string"
+    },
+    "label": {
+     "default": "",
+     "title": "Label",
+     "type": "string"
+    }
+   },
+   "required": [
+    "source",
+    "target"
+   ],
+   "title": "CycleEdge",
+   "type": "object"
+  },
+  "CycleStage": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "label": {
+     "title": "Label",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "label"
+   ],
+   "title": "CycleStage",
+   "type": "object"
+  },
+  "CycleStyle": {
+   "additionalProperties": false,
+   "properties": {
+    "direction": {
+     "default": "unknown",
+     "enum": [
+      "clockwise",
+      "counterclockwise",
+      "unknown"
+     ],
+     "title": "Direction",
+     "type": "string"
+    }
+   },
+   "title": "CycleStyle",
+   "type": "object"
+  },
+  "FlowEdge": {
+   "additionalProperties": false,
+   "properties": {
+    "source": {
+     "title": "Source",
+     "type": "string"
+    },
+    "target": {
+     "title": "Target",
+     "type": "string"
+    },
+    "condition": {
+     "default": "",
+     "description": "label on the arrow, e.g. Yes / No; empty if none",
+     "title": "Condition",
+     "type": "string"
+    }
+   },
+   "required": [
+    "source",
+    "target"
+   ],
+   "title": "FlowEdge",
+   "type": "object"
+  },
+  "FlowNode": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "label": {
+     "title": "Label",
+     "type": "string"
+    },
+    "shape": {
+     "enum": [
+      "start_end",
+      "process",
+      "decision",
+      "input_output",
+      "data",
+      "subprocess",
+      "connector",
+      "other"
+     ],
+     "title": "Shape",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "label",
+    "shape"
+   ],
+   "title": "FlowNode",
+   "type": "object"
+  },
+  "Flowchart": {
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "flowchart",
+     "default": "flowchart",
+     "title": "Type",
+     "type": "string"
+    },
+    "nodes": {
+     "items": {
+      "$ref": "#/$defs/FlowNode"
+     },
+     "title": "Nodes",
+     "type": "array"
+    },
+    "edges": {
+     "items": {
+      "$ref": "#/$defs/FlowEdge"
+     },
+     "title": "Edges",
+     "type": "array"
+    }
+   },
+   "required": [
+    "nodes",
+    "edges"
+   ],
+   "title": "Flowchart",
+   "type": "object"
+  },
+  "HierEdge": {
+   "additionalProperties": false,
+   "properties": {
+    "parent": {
+     "title": "Parent",
+     "type": "string"
+    },
+    "child": {
+     "title": "Child",
+     "type": "string"
+    }
+   },
+   "required": [
+    "parent",
+    "child"
+   ],
+   "title": "HierEdge",
+   "type": "object"
+  },
+  "HierNode": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "label": {
+     "title": "Label",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "label"
+   ],
+   "title": "HierNode",
+   "type": "object"
+  },
+  "Hierarchy": {
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "hierarchy",
+     "default": "hierarchy",
+     "title": "Type",
+     "type": "string"
+    },
+    "nodes": {
+     "items": {
+      "$ref": "#/$defs/HierNode"
+     },
+     "title": "Nodes",
+     "type": "array"
+    },
+    "edges": {
+     "items": {
+      "$ref": "#/$defs/HierEdge"
+     },
+     "title": "Edges",
+     "type": "array"
+    }
+   },
+   "required": [
+    "nodes",
+    "edges"
+   ],
+   "title": "Hierarchy",
+   "type": "object"
+  },
+  "LineChart": {
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "line_chart",
+     "default": "line_chart",
+     "title": "Type",
+     "type": "string"
+    },
+    "x_axis": {
+     "$ref": "#/$defs/LineXAxis"
+    },
+    "y_axis": {
+     "$ref": "#/$defs/Axis",
+     "default": {
+      "label": "",
+      "unit": ""
+     }
+    },
+    "series": {
+     "items": {
+      "$ref": "#/$defs/LineSeries"
+     },
+     "minItems": 1,
+     "title": "Series",
+     "type": "array"
+    },
+    "value_source": {
+     "enum": [
+      "labeled",
+      "estimated",
+      "mixed"
+     ],
+     "title": "Value Source",
+     "type": "string"
+    }
+   },
+   "required": [
+    "x_axis",
+    "series",
+    "value_source"
+   ],
+   "title": "LineChart",
+   "type": "object"
+  },
+  "LinePoint": {
+   "additionalProperties": false,
+   "properties": {
+    "x": {
+     "description": "x as printed on the axis",
+     "title": "X",
+     "type": "string"
+    },
+    "y": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Y"
+    }
+   },
+   "required": [
+    "x",
+    "y"
+   ],
+   "title": "LinePoint",
+   "type": "object"
+  },
+  "LineSeries": {
+   "additionalProperties": false,
+   "properties": {
+    "name": {
+     "default": "",
+     "title": "Name",
+     "type": "string"
+    },
+    "points": {
+     "items": {
+      "$ref": "#/$defs/LinePoint"
+     },
+     "title": "Points",
+     "type": "array"
+    }
+   },
+   "required": [
+    "points"
+   ],
+   "title": "LineSeries",
+   "type": "object"
+  },
+  "LineXAxis": {
+   "additionalProperties": false,
+   "properties": {
+    "label": {
+     "default": "",
+     "title": "Label",
+     "type": "string"
+    },
+    "unit": {
+     "default": "",
+     "title": "Unit",
+     "type": "string"
+    },
+    "scale": {
+     "enum": [
+      "numeric",
+      "time",
+      "categorical"
+     ],
+     "title": "Scale",
+     "type": "string"
+    }
+   },
+   "required": [
+    "scale"
+   ],
+   "title": "LineXAxis",
+   "type": "object"
+  },
+  "Matrix": {
+   "additionalProperties": false,
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "matrix",
+     "default": "matrix",
+     "title": "Type",
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "quadrant_2x2",
+      "comparison_grid",
+      "other_grid"
+     ],
+     "title": "Kind",
+     "type": "string"
+    },
+    "x_axis": {
+     "$ref": "#/$defs/Axis2",
+     "default": {
+      "label": "",
+      "low": "",
+      "high": ""
+     }
+    },
+    "y_axis": {
+     "$ref": "#/$defs/Axis2",
+     "default": {
+      "label": "",
+      "low": "",
+      "high": ""
+     }
+    },
+    "row_labels": {
+     "description": "top to bottom, empty string for unlabeled rows",
+     "items": {
+      "type": "string"
+     },
+     "title": "Row Labels",
+     "type": "array"
+    },
+    "col_labels": {
+     "description": "left to right, empty string for unlabeled columns",
+     "items": {
+      "type": "string"
+     },
+     "title": "Col Labels",
+     "type": "array"
+    },
+    "cells": {
+     "items": {
+      "$ref": "#/$defs/MatrixCell"
+     },
+     "title": "Cells",
+     "type": "array"
+    }
+   },
+   "required": [
+    "kind",
+    "row_labels",
+    "col_labels",
+    "cells"
+   ],
+   "title": "Matrix",
+   "type": "object"
+  },
+  "MatrixCell": {
+   "additionalProperties": false,
+   "properties": {
+    "row": {
+     "minimum": 0,
+     "title": "Row",
+     "type": "integer"
+    },
+    "col": {
+     "minimum": 0,
+     "title": "Col",
+     "type": "integer"
+    },
+    "text": {
+     "title": "Text",
+     "type": "string"
+    }
+   },
+   "required": [
+    "row",
+    "col",
+    "text"
+   ],
+   "title": "MatrixCell",
+   "type": "object"
+  },
+  "PieChart": {
+   "additionalProperties": false,
+   "description": "slices clockwise from the top",
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "pie_chart",
+     "default": "pie_chart",
+     "title": "Type",
+     "type": "string"
+    },
+    "unit": {
+     "default": "",
+     "description": "e.g. \"%\"; empty for absolute values without unit",
+     "title": "Unit",
+     "type": "string"
+    },
+    "slices": {
+     "items": {
+      "$ref": "#/$defs/PieSlice"
+     },
+     "title": "Slices",
+     "type": "array"
+    },
+    "value_source": {
+     "enum": [
+      "labeled",
+      "estimated",
+      "mixed"
+     ],
+     "title": "Value Source",
+     "type": "string"
+    },
+    "style": {
+     "$ref": "#/$defs/PieStyle",
+     "default": {
+      "kind": "pie"
+     }
+    }
+   },
+   "required": [
+    "slices",
+    "value_source"
+   ],
+   "title": "PieChart",
+   "type": "object"
+  },
+  "PieSlice": {
+   "additionalProperties": false,
+   "properties": {
+    "label": {
+     "title": "Label",
+     "type": "string"
+    },
+    "value": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Value"
+    }
+   },
+   "required": [
+    "label",
+    "value"
+   ],
+   "title": "PieSlice",
+   "type": "object"
+  },
+  "PieStyle": {
+   "additionalProperties": false,
+   "properties": {
+    "kind": {
+     "default": "pie",
+     "enum": [
+      "pie",
+      "donut"
+     ],
+     "title": "Kind",
+     "type": "string"
+    }
+   },
+   "title": "PieStyle",
+   "type": "object"
+  },
+  "Table": {
+   "additionalProperties": false,
+   "description": "cells as printed (strings); columns = header texts, empty string for an unlabeled column",
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "table",
+     "default": "table",
+     "title": "Type",
+     "type": "string"
+    },
+    "columns": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Columns",
+     "type": "array"
+    },
+    "rows": {
+     "items": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "title": "Rows",
+     "type": "array"
+    },
+    "style": {
+     "$ref": "#/$defs/TableStyle",
+     "default": {
+      "header_row": true
+     }
+    }
+   },
+   "required": [
+    "columns",
+    "rows"
+   ],
+   "title": "Table",
+   "type": "object"
+  },
+  "TableStyle": {
+   "additionalProperties": false,
+   "properties": {
+    "header_row": {
+     "default": true,
+     "description": "the first row is a header (stored in columns)",
+     "title": "Header Row",
+     "type": "boolean"
+    }
+   },
+   "title": "TableStyle",
+   "type": "object"
+  },
+  "Timeline": {
+   "additionalProperties": false,
+   "description": "events in time order as drawn (left->right or top->bottom)",
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "timeline",
+     "default": "timeline",
+     "title": "Type",
+     "type": "string"
+    },
+    "events": {
+     "items": {
+      "$ref": "#/$defs/TimelineEvent"
+     },
+     "title": "Events",
+     "type": "array"
+    },
+    "style": {
+     "$ref": "#/$defs/TimelineStyle",
+     "default": {
+      "orientation": "unknown"
+     }
+    }
+   },
+   "required": [
+    "events"
+   ],
+   "title": "Timeline",
+   "type": "object"
+  },
+  "TimelineEvent": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "label": {
+     "description": "what happens at this point",
+     "title": "Label",
+     "type": "string"
+    },
+    "time": {
+     "description": "date / period exactly as printed (e.g. 1998, Q3 2020, Week 2); empty if none",
+     "title": "Time",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "label",
+    "time"
+   ],
+   "title": "TimelineEvent",
+   "type": "object"
+  },
+  "TimelineStyle": {
+   "additionalProperties": false,
+   "properties": {
+    "orientation": {
+     "default": "unknown",
+     "enum": [
+      "horizontal",
+      "vertical",
+      "unknown"
+     ],
+     "title": "Orientation",
+     "type": "string"
+    }
+   },
+   "title": "TimelineStyle",
+   "type": "object"
+  },
+  "Venn": {
+   "additionalProperties": false,
+   "description": "regions = the distinct areas; a region inside sets A and B (and no other) has sets [A, B]",
+   "properties": {
+    "schema_version": {
+     "const": "ir-1.0",
+     "default": "ir-1.0",
+     "title": "Schema Version",
+     "type": "string"
+    },
+    "title": {
+     "default": "",
+     "description": "the figure's own title, empty if none",
+     "title": "Title",
+     "type": "string"
+    },
+    "type": {
+     "const": "venn",
+     "default": "venn",
+     "title": "Type",
+     "type": "string"
+    },
+    "sets": {
+     "items": {
+      "$ref": "#/$defs/VennSet"
+     },
+     "title": "Sets",
+     "type": "array"
+    },
+    "regions": {
+     "items": {
+      "$ref": "#/$defs/VennRegion"
+     },
+     "title": "Regions",
+     "type": "array"
+    }
+   },
+   "required": [
+    "sets",
+    "regions"
+   ],
+   "title": "Venn",
+   "type": "object"
+  },
+  "VennRegion": {
+   "additionalProperties": false,
+   "properties": {
+    "sets": {
+     "description": "ids of every set this region lies inside",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "title": "Sets",
+     "type": "array"
+    },
+    "items": {
+     "description": "text written inside the region",
+     "items": {
+      "type": "string"
+     },
+     "title": "Items",
+     "type": "array"
+    }
+   },
+   "required": [
+    "sets"
+   ],
+   "title": "VennRegion",
+   "type": "object"
+  },
+  "VennSet": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "label": {
+     "title": "Label",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "label"
+   ],
+   "title": "VennSet",
+   "type": "object"
+  }
+ },
+ "discriminator": {
+  "mapping": {
+   "architecture": "#/$defs/Architecture",
+   "bar_chart": "#/$defs/BarChart",
+   "cycle": "#/$defs/Cycle",
+   "flowchart": "#/$defs/Flowchart",
+   "hierarchy": "#/$defs/Hierarchy",
+   "line_chart": "#/$defs/LineChart",
+   "matrix": "#/$defs/Matrix",
+   "pie_chart": "#/$defs/PieChart",
+   "table": "#/$defs/Table",
+   "timeline": "#/$defs/Timeline",
+   "venn": "#/$defs/Venn"
+  },
+  "propertyName": "type"
+ },
+ "oneOf": [
+  {
+   "$ref": "#/$defs/Flowchart"
+  },
+  {
+   "$ref": "#/$defs/Hierarchy"
+  },
+  {
+   "$ref": "#/$defs/Timeline"
+  },
+  {
+   "$ref": "#/$defs/Cycle"
+  },
+  {
+   "$ref": "#/$defs/Matrix"
+  },
+  {
+   "$ref": "#/$defs/Venn"
+  },
+  {
+   "$ref": "#/$defs/Architecture"
+  },
+  {
+   "$ref": "#/$defs/BarChart"
+  },
+  {
+   "$ref": "#/$defs/LineChart"
+  },
+  {
+   "$ref": "#/$defs/PieChart"
+  },
+  {
+   "$ref": "#/$defs/Table"
+  }
+ ],
+ "$id": "typeir/ir-1.0",
+ "description": "TypeIR ir-1.0 (src/ir/schema.py)"
+}

@@ -1,0 +1,21 @@
+# Screening + TypeIR prelabel drafts for the test-set queue (data_pipeline/prelabel.py).
+extends: testset.yaml
+
+prelabel:
+  model: qwen3.8:27b
+  base_url: http://localhost:11434
+  temperature: 0
+  num_ctx: 8192              # same value for every job on this model, otherwise Ollama reloads it
+  keep_alive: 30m
+  max_tokens:                # num_predict per call: stops a looping generation
+    screen: 512
+    annotate: 4096
+  request_timeout_s: 600
+  max_image_side: 1024
+  trial_n: 20
+  max_rounds: 6              # allocate -> screen queue -> allocate ... at most this many times
+  metrics_every: 25          # log_metrics() every N figures
+  lock: index/testset_v2/prelabel.lock
+  legacy:                    # earlier auto_testset run (qwen3.8:27b), imported once by `import-legacy`
+    screen_log: index/testset_auto_business/log.jsonl
+    annotations: testset_auto_business_1000_annotations.jsonl

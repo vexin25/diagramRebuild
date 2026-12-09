@@ -21,3 +21,11 @@ index/segments.jsonl
 # Python cache
 __pycache__/
 *.py[cod]
+
+# Experiment run folders (src/common/tracking.py, local backend)
+runs/
+mlruns/
+
+# prelabel background job: lock file and live console log
+index/testset_v2/prelabel.lock
+index/testset_v2/*.log

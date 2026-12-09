@@ -1,0 +1,166 @@
+# S01.2  Conversion rules per (source, target). Read by src/convert/feasibility.py.
+#
+# Three flags, decided only by these rules (definitions: docs/轉換標記標註說明.md):
+#   ✗ infeasible : Pre(T) fails = some `contradicts` check fires (the source states something that
+#                  contradicts what the target asserts)                      -> excluded, suggest another target
+#   B lossy      : Loss(T) != {}  = triples lost by phi_T (configs/phi_map.yaml) or by the `projection`
+#   C needs      : Need(T) != {}  = Need_attr (`need_attr` checks: missing time, value, label, root name)
+#                                   U Need_rel (a relation in `requires` that its provider check does not
+#                                   find stated in the source)
+#   A            : feasible, not lossy, needs nothing.  B and C can both hold.
+# ✗ vs C: contradiction -> ✗ ; the source simply does not say -> C.
+#
+#   projection : structure the target allows (src/convert/feasibility.py PROJECTIONS):
+#                none | linear | cycle | tree | pyramid | layers | star_center | single_series |
+#                venn_grid | table_numeric | table_numeric_single
+#   requires   : {relation: provider check}; relation is one of order | hierarchy | part_whole;
+#                provider `never` = the source type can never state it
+#   contradicts: checks; any hit -> ✗
+#   need_attr  : checks that return missing field paths
+version: 3
+relations:
+  order: 順序
+  hierarchy: 層級
+  part_whole: 部分與整體
+
+pairs:
+  flowchart:
+    timeline:
+      projection: linear
+      requires: {order: has_edges}
+      need_attr: [empty_labels, time_for_all]
+    list:
+      projection: linear
+      requires: {order: has_edges}
+      need_attr: [empty_labels]
+    cycle:
+      projection: cycle
+      contradicts: [terminal_without_loop]
+      requires: {order: has_main_loop}        # the loop closure (last -> first) must be stated
+      need_attr: [empty_labels]
+    hierarchy:
+      projection: tree
+      requires: {hierarchy: never}            # "a leads to b" does not say "b belongs under a"
+      need_attr: [empty_labels, root_label]
+
+  architecture:
+    hierarchy:
+      projection: tree
+      requires: {hierarchy: has_groups}
+      need_attr: [empty_labels, root_label]
+    layered_stack:
+      projection: layers
+      requires: {hierarchy: has_two_layers, order: never}   # the IR records no layer order
+      need_attr: [empty_labels]
+    list:
+      projection: none
+      need_attr: [empty_labels]
+
+  hierarchy:
+    pyramid:
+      projection: pyramid
+      need_attr: [empty_labels]
+    list:
+      projection: none
+      need_attr: [empty_labels]
+
+  timeline:
+    flowchart:
+      projection: none
+      need_attr: [empty_labels]
+    list:
+      projection: none
+      need_attr: [empty_labels]
+    cycle:
+      projection: none
+      contradicts: [dated_events]             # dated events do not repeat
+      requires: {order: never}                # closure last -> first
+      need_attr: [empty_labels]
+
+  cycle:
+    flowchart:
+      projection: none
+      need_attr: [empty_labels]
+    list:
+      projection: linear
+      need_attr: [empty_labels]
+    timeline:
+      projection: linear
+      need_attr: [empty_labels, time_for_all]
+    hierarchy:
+      projection: star_center
+      need_attr: [empty_labels, root_label]
+
+  matrix:
+    list:
+      projection: none
+      need_attr: [empty_labels]
+    bar_chart:
+      projection: none
+      contradicts: [cells_not_numeric]
+      need_attr: [empty_labels]
+
+  venn:
+    matrix:
+      projection: venn_grid
+      contradicts: [more_than_two_sets]
+      need_attr: [empty_labels]
+    list:
+      projection: none
+      need_attr: [empty_labels]
+    hierarchy:
+      projection: tree
+      contradicts: [sets_overlap]
+      need_attr: [empty_labels, root_label]
+
+  bar_chart:
+    pie_chart:
+      projection: single_series
+      contradicts: [negative_values, categories_are_time, percent_sum_over_100]
+      requires: {part_whole: percent_sums_to_100}
+      need_attr: [empty_labels, null_values]
+    line_chart:
+      projection: none
+      requires: {order: categories_ordered}
+      need_attr: [empty_labels, null_values]
+
+  line_chart:
+    bar_chart:
+      projection: none
+      need_attr: [empty_labels, null_values]
+    pie_chart:
+      projection: single_series
+      contradicts: [series_over_ordered_x]    # values along an ordered x are not parts of one whole
+      need_attr: [empty_labels, null_values]
+
+  pie_chart:
+    bar_chart:
+      projection: none
+      need_attr: [empty_labels, null_values]
+    line_chart:
+      projection: none
+      requires: {order: never}                # slices have no order
+      need_attr: [empty_labels, null_values]
+
+  table:
+    bar_chart:
+      projection: table_numeric
+      contradicts: [no_numeric_column]
+      need_attr: [empty_labels]
+    line_chart:
+      projection: table_numeric
+      contradicts: [no_numeric_column]
+      requires: {order: first_column_ordered}
+      need_attr: [empty_labels]
+    pie_chart:
+      projection: table_numeric_single
+      contradicts: [no_numeric_column, negative_values, percent_sum_over_100]
+      requires: {part_whole: percent_sums_to_100}
+      need_attr: [empty_labels]
+
+# Thresholds used by the checks.
+params:
+  percent_sum_tolerance: {labeled: 3, estimated: 10}   # |sum - 100| allowed for "sums to 100"
+  percent_sum_over: 110                                 # sum above this contradicts a single whole
+  time_like_share: 0.6                                  # share of categories that look like dates/periods
+  numeric_column_share: 0.8                             # share of a table column's cells that parse as numbers

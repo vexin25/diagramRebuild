@@ -1,0 +1,49 @@
+# S02.2  1,000-figure test set (Business & Management only). Quota table of 2026-12-09.
+extends: default.yaml
+
+testset:
+  domain: business_management
+  category_map: configs/category_map.yaml
+  quota:                    # type -> figures (sum 1,000)
+    flowchart: 130
+    architecture: 110
+    hierarchy: 100
+    timeline: 90
+    cycle: 90
+    matrix: 90
+    venn: 90
+    bar_chart: 90
+    line_chart: 70
+    pie_chart: 70
+    table: 70
+  gold_ir_ratio: 0.3        # share of each type that gets a fully hand-corrected IR (300 in total)
+  per_course_max: 5         # figures per course over the whole test set
+  oversample: 1.3           # candidates queued for screening per still-open slot
+  queue_cap_factor: 3       # queue per type <= 3 x open slots / keep rate (rare strata otherwise need huge queues)
+  allow_backfill: false     # true: fill short strata from neighbouring ones now instead of screening more
+  strata_mode: tertile      # tertile: cut points = 1/3 and 2/3 quantiles of the type's node counts
+                            # fixed  : the `max` values below (<=5 / 6-10 / >10)
+  strata:                   # target shares 4:4:2 of each type's quota
+    - {name: small, max: 5, share: 0.4}
+    - {name: medium, max: 10, share: 0.4}
+    - {name: large, max: null, share: 0.2}
+  exclude:                  # rules on the TypeIR; excluded figures are never selected
+    architecture: {max_components: 30}
+  # what counts as a "node" when the size is measured on the TypeIR
+  size_measure:
+    flowchart: nodes
+    architecture: groups+components
+    hierarchy: nodes
+    timeline: events
+    cycle: stages
+    matrix: cells
+    venn: sets+items
+    bar_chart: bars           # categories x series
+    line_chart: points        # distinct x values
+    pie_chart: slices
+    table: rows
+
+  # screening decisions + TypeIR drafts (data_pipeline/prelabel.py; earlier auto_testset results imported)
+  prelabel_log: index/testset_v2/prelabel_log.jsonl
+
+  out_dir: index/testset_v2

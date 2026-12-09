@@ -1,0 +1,13 @@
+# Shared settings. Other configs start with `extends: default.yaml`.
+seed: 2026
+
+paths:
+  index: index
+  crops: crops
+  slides: images/final_images
+  annotations: annotations
+
+tracking:
+  backend: local        # local | mlflow (falls back to local when mlflow is not installed)
+  dir: runs             # local run folders
+  experiment: diagramRebuild
