@@ -65,7 +65,7 @@ mkdir -p .venv-ocr/lib/extra && ln -sf /usr/local/lib/ollama/libgomp.so.1 .venv-
 裝了 mlflow 並把 `tracking.backend` 設為 `mlflow` 時改記到 MLflow。
 
 ```bash
-.venv/bin/python -m unittest discover -s tests -t .        # 單元測試（79 個）
+.venv/bin/python -m unittest discover -s tests -t .        # 單元測試（82 個）
 ```
 
 ## 執行方式
@@ -109,6 +109,7 @@ nohup .venv-ocr/bin/python -u -m data_pipeline.ocr_batch run > index/ocr/ocr_run
 .venv/bin/python -m data_pipeline.chunk_index build
 .venv/bin/python -m data_pipeline.chunk_index search "customer journey" --chunk 10009_035-052 --neighbors
 .venv/bin/python -m eval.ocr_review_sample                                          # S04.4 抽查表（保留已抽的頁與已填內容）
+.venv/bin/python -m eval.ocr_coverage_report                                        # λ₃ 分類型報告 → index/ocr/lambda3_report.md
 ```
 
 - **OCR 結果**：每頁一個 `ocr/pages/<course_id>/<page_id>.json`，內有每行的 `text`、`conf`、`bbox`。已有 JSON 的頁會跳過；失敗的頁先重試，仍失敗就記在 `index/ocr/failures.jsonl`，下次執行再試。
@@ -121,10 +122,11 @@ nohup .venv-ocr/bin/python -u -m data_pipeline.ocr_batch run > index/ocr/ocr_run
 - **figure_ocr**：每張測試集圖在框選範圍內的 OCR 行。不套用閱讀順序，只保留 bbox；表格圖另有依列與欄重建的 `grid`。
 - **文字比對**：一律用 `match_text(a, b, mode)`。標籤容許編輯距離 1，但短標籤與標籤內的數字必須相同；數字與日期必須完全相符，單位只寫在一側時仍算相符。
 - **檢索介面**：`ChunkIndex.load(cfg).search(query, chunk_id, include_neighbors)`。
+- **λ₃**（`src/verify/ocr_coverage.py` 的 `lambda3`）：只在結構圖上計算（flowchart、architecture、hierarchy、timeline、cycle、matrix、venn、table）。分母排除座標軸刻度，也就是只含數字、沿同一軸排列且間距相等、連續至少 3 個的行。統計圖的覆蓋率只放在報告裡當診斷用。
 
 ## 待決事項
 
 - **layered_stack 的層級順序**：目前一律算「需推論」，但 BM-A0203 的層級順序其實印在圖上（見標註說明第 7 節）。
 - **階層圖提示詞**：36 張「多個父節點」失敗的圖待人工判定（`index/testset_v2/screening_report.md`）。若多數是說明框被 VLM 當成子節點，就在階層圖的提示詞加上「說明框、註解框不算節點」，`PROMPT_VERSION` 從 p2 升到 p3。
-- **λ₃ 的座標軸刻度**：長條圖與折線圖的刻度不在 IR 裡，目前會拉低覆蓋率，要決定是否把刻度排除在 λ₃ 之外。
-- **未讀出的文字**：p19（16340_011）的 1980、1982 仍是上下顛倒讀出；沿圓環彎曲排列的文字（例如 BM-cycle-046）讀不到。
+- **刻度規則用在時間軸與表格**：在結構圖上，被刻度規則排除的大多是內容，例如時間軸的年份、表格的數字欄。要不要讓這兩類不套用刻度規則，待決定（`lambda3(..., tick_exempt_types=("timeline", "table"))`）。
+- **OCR 已知限制**（記在 S04.4 抽查表）：p19（16340_011）的 1980、1982 讀成上下顛倒的字串，維持現狀；沿圓環彎曲排列的文字讀不到（例如 BM-cycle-046）。

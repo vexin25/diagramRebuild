@@ -15,5 +15,14 @@
  "mean_conf_median": 0.948,
  "pages_mean_conf_below_0.75": 89,
  "checks": "every page in testset_pages.txt has a parseable JSON; no .tmp left; all bboxes inside the image; all 995 test-figure pages covered; neighbours are the nearest existing pages of the same course",
- "known_issues_for_S04.4": ["fi/fl ligatures split ('fi rst')", "two-column slides interleave line by line in `text` (bboxes are kept)", "low conf mostly handwriting or photos (e.g. 3381_049, Russian sticky notes)"]
+ "known_issues_for_S04.4": [
+  "upside-down axis labels left after the orientation rerun, e.g. 16340_011 years 1980/1982 read as '0861'/'2860' (kept as is)",
+  "curved text along arcs is not read (e.g. 8882_012, BM-cycle-046)",
+  "word-split repair only joins splits supported by corpus counts ('Ship ping', 'Ch ange' stay)"
+ ],
+ "orientation_rerun": {
+  "pages": 319,
+  "lines_differing": 126,
+  "lines_taken_from_rerun": 61
+ }
 }

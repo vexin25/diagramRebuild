@@ -76,6 +76,37 @@ class CoverageEvidenceTest(unittest.TestCase):
         self.assertEqual(find_evidence("Q4 2014", pages), [])
 
 
+class AxisTickTest(unittest.TestCase):
+    L = staticmethod(lambda t, x1, y1, x2, y2: dict(text_norm=t, conf=0.95, bbox_crop=[x1, y1, x2, y2]))
+
+    def test_y_axis_and_x_axis_ticks(self):
+        from src.verify.ocr_coverage import axis_ticks
+        L = self.L
+        ys = [L(v, 10, 10 + 40 * k, 40, 25 + 40 * k) for k, v in enumerate(["250", "200", "150", "100", "50", "0"])]
+        xs = [L(str(y), 60 + 50 * k, 300, 100 + 50 * k, 315) for k, y in enumerate(range(2010, 2014))]
+        other = [L("Revenue", 60, 0, 140, 15), L("45%", 200, 120, 230, 135)]
+        ticks = axis_ticks(ys + xs + other)
+        self.assertEqual(ticks, set(range(10)))
+
+    def test_uneven_numbers_are_not_ticks(self):
+        from src.verify.ocr_coverage import axis_ticks
+        L = self.L
+        lines = [L("12", 10, 10, 30, 25), L("40", 10, 30, 30, 45), L("7", 10, 200, 30, 215)]  # same x, uneven gaps
+        self.assertEqual(axis_ticks(lines), set())
+
+    def test_coverage_drops_ticks_and_lambda3_skips_charts(self):
+        from src.verify.ocr_coverage import coverage, lambda3
+        L = self.L
+        fig = dict(type="bar_chart", lines=[L(v, 10, 10 + 40 * k, 40, 25 + 40 * k) for k, v in enumerate(["30", "20", "10", "0"])]
+                   + [L("China", 100, 200, 150, 215)])
+        ir = dict(categories=["China"], series=[dict(values=[25.0])])
+        self.assertEqual(coverage(ir, fig)["coverage"], 1.0)
+        self.assertEqual(coverage(ir, fig, exclude_ticks=False)["coverage"], 0.2)
+        self.assertIsNone(lambda3(ir, fig))
+        self.assertEqual(lambda3(ir, dict(fig, type="timeline")), 1.0)
+        self.assertEqual(lambda3(ir, dict(fig, type="timeline"), tick_exempt_types=("timeline",)), 0.2)
+
+
 class GridMergeTest(unittest.TestCase):
     def test_table_grid(self):
         L = lambda t, x1, y1, x2, y2: dict(text_norm=t, conf=0.95, bbox_crop=[x1, y1, x2, y2])
